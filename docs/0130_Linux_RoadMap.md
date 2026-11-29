@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T15:50:42Z`
+Updated @| `2026-11-29T16:04:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -16,23 +16,23 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 - 认识系统
   - [x] [Linux 概览](/0001_Linux)
   - [x] [Linux 历史](/0113_Linux_History)
-  - [ ] 内核与发行版的关系
-  - [ ] 开源协议 GPL
-  - [ ] 发行版对比
+  - [x] [内核与发行版的关系](/0191_Linux_Distro)
+  - [x] [开源协议 GPL](/0193_Linux_License_GPL)
+  - [x] [发行版对比](/0191_Linux_Distro)
 - 发行版
   - [x] [Ubuntu](/0120_Ubuntu)
   - [x] [CentOS](/0107_Desktop_CentOS)
-  - [ ] Debian 系与 RedHat 系的区别
+  - [x] [Debian 系与 RedHat 系的区别](/0192_Linux_Distro_DebianVsRedHat)
 - 安装与环境
-  - [ ] 虚拟机安装
-  - [ ] WSL
-  - [ ] 双系统
-  - [ ] 启动盘制作
+  - [x] [虚拟机安装](/0194_Linux_Install_VM)
+  - [x] [WSL](/0195_Linux_Install_WSL)
+  - [x] [双系统](/0196_Linux_Install_DualBoot)
+  - [x] [启动盘制作](/0197_Linux_Install_BootUSB)
   - [x] [升级系统](/0089_Ubuntu_Upgrade)
 - 第一次使用
-  - [ ] 终端与 Shell 的区别
-  - [ ] 目录结构 FHS
-  - [ ] 路径与当前目录
+  - [x] [终端与 Shell 的区别](/0198_Tools_Shell_Terminal)
+  - [x] [目录结构 FHS](/0199_Linux_FHS)
+  - [x] [路径与当前目录](/0200_Linux_Path)
   - [ ] 帮助系统 man help info
   - [ ] 环境变量与 PATH
 - 文件权限
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
