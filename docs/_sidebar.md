@@ -34,6 +34,9 @@
     - [unit 文件编写](/0254_Linux_systemd_Unit)
 - [File System](/0064_FileSystem)
   - [文件系统格式](/0081_FileSystem_Format)
+  - [LUKS](/0264_FileSystem_LUKS)
+  - [quota](/0265_FileSystem_Quota)
+  - [RAID](/0262_FileSystem_RAID)
   - [ext4 xfs btrfs](/0261_FileSystem_Types)
 - [Driver](/0005_Driver)
 - [Linux Security](/0123_Security)
@@ -144,6 +147,7 @@
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
+    - [SMART](/0263_Tools_OS_smartctl)
     - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
     - yum
@@ -204,7 +208,13 @@
       - [proxychains](/0140_Tools_Networks_Proxy_proxychains)
       - dev
         - [dev-sidecar](/0138_Tools_Networks_Proxy_dev_sidecar)
+    - [DNS 配置与 dig](/0269_Tools_Networks_DNS)
+    - [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)
+    - [NetworkManager 与 netplan](/0268_Tools_Networks_NetworkManager)
+    - [hosts 与 resolv.conf](/0270_Tools_Networks_hosts)
     - [ip](/0190_Tools_Networks_ip)
+    - [ping traceroute mtr](/0267_Tools_Networks_ping)
+    - [ss](/0266_Tools_Networks_ss)
   - [远程管理工具](/0075_Tools_Remote)
     - [ssh 远程管理工具](/0011_Tools_Remote_ssh)
       - [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
@@ -271,4 +281,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0036181130</sub></kbd>
+<kbd><sub>@0041391130</sub></kbd>
