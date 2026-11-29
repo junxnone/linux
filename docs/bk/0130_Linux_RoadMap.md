@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T16:35:29Z`                               |
+| Updated @ | `2026-11-29T16:41:19Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -216,22 +216,23 @@
       - [x] [fdisk parted](/0259_Tools_OS_fdisk)
       - [x] [mount 与 fstab](/0260_Tools_OS_mount)
       - [x] [ext4 xfs btrfs](/0261_FileSystem_Types)
-      - [ ] RAID 与 mdadm
-      - [ ] SMART 磁盘健康
-      - [ ] LUKS 磁盘加密
-      - [ ] quota 配额
+      - [x] [RAID 与 mdadm](/0262_FileSystem_RAID)
+      - [x] [SMART 磁盘健康](/0263_Tools_OS_smartctl)
+      - [x] [LUKS 磁盘加密](/0264_FileSystem_LUKS)
+      - [x] [quota 配额](/0265_FileSystem_Quota)
   - 网络配置
       - [x] [网络工具总览](/0060_Tools_Networks)
       - [x] [端口](/0133_Tools_OS_Port)
       - [x] [端口工具](/0056_Tools_Networks_Port)
       - [x] [nmap](/0062_Tools_nmap)
       - [x] [ip 命令](/0190_Tools_Networks_ip)
-      - [ ] ss
-      - [ ] ping traceroute mtr
-      - [ ] NetworkManager 与 netplan
-      - [ ] DNS 配置与 dig
-      - [ ] hosts 与 resolv.conf
-      - [ ] 防火墙 ufw iptables nftables
+      - [x] [ss](/0266_Tools_Networks_ss)
+      - [x] [ping traceroute mtr](/0267_Tools_Networks_ping)
+      - [x] [NetworkManager 与
+        netplan](/0268_Tools_Networks_NetworkManager)
+      - [x] [DNS 配置与 dig](/0269_Tools_Networks_DNS)
+      - [x] [hosts 与 resolv.conf](/0270_Tools_Networks_hosts)
+      - [x] [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)
       - [ ] 路由与 NAT
       - [ ] tcpdump
       - [ ] Wireshark
