@@ -577,6 +577,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools gcc",
+      "group": 2,
+      "title": "gcc 与 make",
+      "url": "https://junxnone.github.io/linux/#/0242_Tools_gcc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools gdb",
+      "group": 2,
+      "title": "gdb",
+      "url": "https://junxnone.github.io/linux/#/0243_Tools_gdb",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools git",
+      "group": 2,
+      "title": "git",
+      "url": "https://junxnone.github.io/linux/#/0244_Tools_git",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools cmake",
+      "group": 2,
+      "title": "cmake",
+      "url": "https://junxnone.github.io/linux/#/0245_Tools_cmake",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1549,6 +1585,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Process ps",
+      "group": 3,
+      "title": "ps 与 pstree",
+      "url": "https://junxnone.github.io/linux/#/0246_Tools_Process_ps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process htop",
+      "group": 3,
+      "title": "htop",
+      "url": "https://junxnone.github.io/linux/#/0247_Tools_Process_htop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process nice",
+      "group": 3,
+      "title": "nice renice",
+      "url": "https://junxnone.github.io/linux/#/0248_Tools_Process_nice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process Signal",
+      "group": 3,
+      "title": "信号详解",
+      "url": "https://junxnone.github.io/linux/#/0249_Tools_Process_Signal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process Zombie",
+      "group": 3,
+      "title": "僵尸进程与孤儿进程",
+      "url": "https://junxnone.github.io/linux/#/0250_Tools_Process_Zombie",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process nohup",
+      "group": 3,
+      "title": "nohup 与 disown",
+      "url": "https://junxnone.github.io/linux/#/0251_Tools_Process_nohup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2499,6 +2589,34 @@
       "expand": true
     },
     {
+      "source": "linux Tools",
+      "target": "linux Tools gcc",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools gdb",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools git",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools cmake",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux FileSystem",
       "target": "linux FileSystem Format",
       "value": 2,
@@ -2662,6 +2780,48 @@
     {
       "source": "linux Tools Process",
       "target": "linux Tools Process taskset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process ps",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process htop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process nice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process Signal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process Zombie",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process nohup",
       "value": 3,
       "visible": true,
       "expand": true

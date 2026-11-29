@@ -99,6 +99,12 @@
     - [kill 停止进程](/0019_Tools_Process_kill)
     - [taskset 设定程序运行在的CPU](/0034_Tools_Process_taskset)
     - [chrt 管理进程属性](/0012_Tools_chrt)
+    - [信号详解](/0249_Tools_Process_Signal)
+    - [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)
+    - [htop](/0247_Tools_Process_htop)
+    - [nice renice](/0248_Tools_Process_nice)
+    - [nohup 与 disown](/0251_Tools_Process_nohup)
+    - [ps 与 pstree](/0246_Tools_Process_ps)
   - [任务管理工具](/0040_Tools_TaskSchedule)
     - [Task 管理工具 crontab](/0071_Tools_TaskSchedule_crontab)
     - [at 定时任务管理工具](/0037_Tools_TaskSchedule_at)
@@ -216,6 +222,10 @@
     - [bc 浮点计算工具](/0030_Tools_bc)
     - [cal 日历小工具](/0007_Tools_cal)
     - [date - 时间管理工具](/0024_Tools_date)
+  - [cmake](/0245_Tools_cmake)
+  - [gcc 与 make](/0242_Tools_gcc)
+  - [gdb](/0243_Tools_gdb)
+  - [git](/0244_Tools_git)
 - [Ubuntu](/0120_Ubuntu)
   - [APT Ubuntu 包管理工具](/0015_Ubuntu_APT)
     - [APT Source](/0119_Ubuntu_APT_Source)
@@ -251,4 +261,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0025391130</sub></kbd>
+<kbd><sub>@0029311130</sub></kbd>
