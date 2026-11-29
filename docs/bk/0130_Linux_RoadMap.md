@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T16:14:00Z`                               |
+| Updated @ | `2026-11-29T16:18:45Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -94,12 +94,12 @@
       - [x] [rename](/0050_Tools_File_rename)
       - [x] [压缩归档](/0020_Tools_File_Archiver)
       - [x] [7z](/0128_Tools_File_Archiver_7z)
-      - [ ] cp mv rm mkdir
-      - [ ] cat less head tail
+      - [x] [cp mv rm mkdir](/0222_Tools_File_CopyMove)
+      - [x] [cat less head tail](/0223_Tools_File_View)
       - [x] [tar](/0189_Tools_File_tar)
-      - [ ] file stat touch
-      - [ ] locate 与 updatedb
-      - [ ] du df
+      - [x] [file stat touch](/0224_Tools_File_Stat)
+      - [x] [locate 与 updatedb](/0225_Tools_File_locate)
+      - [x] [du df](/0226_Tools_File_DiskUsage)
   - 文本处理
       - [x] [文本工具总览](/0078_Tools_Text)
       - [x] [grep](/0025_Tools_Text_grep)
@@ -109,11 +109,11 @@
       - [x] [tr](/0026_Tools_Text_tr)
       - [x] [xargs](/0022_Tools_xargs)
       - [x] [json](/0042_Tools_Text_json)
-      - [ ] 正则表达式
-      - [ ] cut paste join
-      - [ ] uniq wc
-      - [ ] tee
-      - [ ] diff 与 patch
+      - [x] [正则表达式](/0227_Tools_Text_Regex)
+      - [x] [cut paste join](/0228_Tools_Text_Columns)
+      - [x] [uniq wc](/0229_Tools_Text_uniq)
+      - [x] [tee](/0230_Tools_Text_tee)
+      - [x] [diff 与 patch](/0231_Tools_Text_diff)
       - [ ] jq
   - 编辑器
       - [x] [Vi](/0039_Tools_Text_Vi)
