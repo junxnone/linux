@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T16:53:59Z`
+Updated @| `2026-11-29T17:00:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -327,23 +327,23 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [审计 auditd](/0291_Security_auditd)
 - 备份与恢复
   - [x] [rsync](/0044_Tools_Remote_rsync)
-  - [ ] tar 备份
-  - [ ] 快照
-  - [ ] 系统恢复与救援模式
+  - [x] [tar 备份](/0292_Linux_Backup_tar)
+  - [x] [快照](/0293_Linux_Backup_Snapshot)
+  - [x] [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
 - 常见问题
   - [x] [Ubuntu 问题总览](/0121_Ubuntu_Issues)
 - 容器与虚拟化
-  - [ ] Docker 基础
-  - [ ] 镜像与容器
-  - [ ] Docker 网络与存储
-  - [ ] KVM 与 QEMU
-  - [ ] libvirt
+  - [x] [Docker 基础](/0295_Linux_Container_Docker)
+  - [x] [镜像与容器](/0296_Linux_Container_Docker_Image)
+  - [x] [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)
+  - [x] [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
+  - [x] [libvirt](/0299_Linux_Virtualization_libvirt)
 
 ## 4 性能与排错
 
 - 方法
-  - [ ] USE 方法
-  - [ ] 延迟与吞吐
+  - [x] [USE 方法](/0300_Linux_Perf_USE)
+  - [x] [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
   - [ ] 排错流程
   - [ ] 基线与对比
   - [ ] 负载与 load average
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
