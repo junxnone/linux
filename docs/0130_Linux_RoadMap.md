@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T16:47:36Z`
+Updated @| `2026-11-29T16:53:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -315,16 +315,16 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [前置耳机无声](/0101_Ubuntu_Issues_FrontHeadPhoneNotWorking)
   - [x] [Google 拼音](/0090_Ubuntu_InstallGooglePinyin)
   - [x] [Steam](/0063_Ubuntu_InstallSteam)
-  - [ ] X11 与 Wayland
-  - [ ] 显示管理器
+  - [x] [X11 与 Wayland](/0285_Desktop_DisplayServer)
+  - [x] [显示管理器](/0286_Desktop_DisplayManager)
 - 安全
   - [x] [Security 总览](/0123_Security)
   - [x] [PAM 认证](/0065_Security_PAM)
-  - [ ] ACL
-  - [ ] SELinux 与 AppArmor
-  - [ ] 防火墙与 fail2ban
-  - [ ] 系统加固
-  - [ ] 审计 auditd
+  - [x] [ACL](/0287_Security_ACL)
+  - [x] [SELinux 与 AppArmor](/0288_Security_SELinux)
+  - [x] [防火墙与 fail2ban](/0289_Security_fail2ban)
+  - [x] [系统加固](/0290_Security_Hardening)
+  - [x] [审计 auditd](/0291_Security_auditd)
 - 备份与恢复
   - [x] [rsync](/0044_Tools_Remote_rsync)
   - [ ] tar 备份
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
