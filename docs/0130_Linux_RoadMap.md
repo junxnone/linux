@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T17:42:57Z`
+Updated @| `2026-11-29T17:50:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -434,20 +434,20 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [initramfs](/0361_Linux_Boot_initramfs)
   - [x] [init 与 systemd](/0362_Linux_Boot_Init)
 - 系统调用
-  - [ ] 用户态与内核态
-  - [ ] 系统调用路径
-  - [ ] vDSO
-  - [ ] seccomp
+  - [x] [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
+  - [x] [系统调用路径](/0364_Linux_Kernel_Syscall)
+  - [x] [vDSO](/0365_Linux_Kernel_vDSO)
+  - [x] [seccomp](/0366_Linux_Kernel_seccomp)
 - 进程与线程
-  - [ ] task_struct
-  - [ ] fork exec clone
-  - [ ] 线程与 futex
-  - [ ] 信号机制
-  - [ ] 进程的虚拟地址空间
+  - [x] [task_struct](/0367_Linux_Kernel_TaskStruct)
+  - [x] [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
+  - [x] [线程与 futex](/0369_Linux_Kernel_Futex)
+  - [x] [信号机制](/0370_Linux_Kernel_Signal)
+  - [x] [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
 - 调度
   - [x] [chrt](/0012_Tools_chrt)
   - [x] [taskset](/0034_Tools_Process_taskset)
-  - [ ] CFS 与 EEVDF
+  - [x] [CFS 与 EEVDF](/0372_Linux_Kernel_Sched_CFS)
   - [ ] 实时调度 FIFO RR DEADLINE
   - [ ] 抢占模型
   - [x] [CPU 亲和与 NUMA 调度](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
