@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-30 01:00&nbsp;&nbsp; [libvirt](/0299_Linux_Virtualization_libvirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:libvirt
+- 2026-11-30 01:00&nbsp;&nbsp; [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:KVM
+- 2026-11-30 01:00&nbsp;&nbsp; [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Docker :bookmark:NetworkStorage
+- 2026-11-30 01:00&nbsp;&nbsp; [镜像与容器](/0296_Linux_Container_Docker_Image)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Docker :bookmark:Image
+- 2026-11-30 00:59&nbsp;&nbsp; [Docker 基础](/0295_Linux_Container_Docker)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Docker
+- 2026-11-30 00:59&nbsp;&nbsp; [系统恢复与救援模式](/0294_Linux_Backup_Recovery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Recovery
+- 2026-11-30 00:59&nbsp;&nbsp; [快照](/0293_Linux_Backup_Snapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Snapshot
+- 2026-11-30 00:59&nbsp;&nbsp; [tar 备份](/0292_Linux_Backup_tar)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:tar
 - 2026-11-30 00:53&nbsp;&nbsp; [auditd](/0291_Security_auditd)&nbsp;&nbsp; :bookmark:Security :bookmark:auditd
 - 2026-11-30 00:53&nbsp;&nbsp; [系统加固](/0290_Security_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:Hardening
 - 2026-11-30 00:53&nbsp;&nbsp; [fail2ban](/0289_Security_fail2ban)&nbsp;&nbsp; :bookmark:Security :bookmark:fail2ban
@@ -296,6 +304,14 @@
 
 #### **Updated**
 
+- 2026-11-30 01:00&nbsp;&nbsp; [libvirt](/0299_Linux_Virtualization_libvirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:libvirt
+- 2026-11-30 01:00&nbsp;&nbsp; [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:KVM
+- 2026-11-30 01:00&nbsp;&nbsp; [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Docker :bookmark:NetworkStorage
+- 2026-11-30 01:00&nbsp;&nbsp; [镜像与容器](/0296_Linux_Container_Docker_Image)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Docker :bookmark:Image
+- 2026-11-30 00:59&nbsp;&nbsp; [Docker 基础](/0295_Linux_Container_Docker)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Docker
+- 2026-11-30 00:59&nbsp;&nbsp; [系统恢复与救援模式](/0294_Linux_Backup_Recovery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Recovery
+- 2026-11-30 00:59&nbsp;&nbsp; [快照](/0293_Linux_Backup_Snapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Snapshot
+- 2026-11-30 00:59&nbsp;&nbsp; [tar 备份](/0292_Linux_Backup_tar)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:tar
 - 2026-11-30 00:53&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:53&nbsp;&nbsp; [auditd](/0291_Security_auditd)&nbsp;&nbsp; :bookmark:Security :bookmark:auditd
 - 2026-11-30 00:53&nbsp;&nbsp; [系统加固](/0290_Security_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:Hardening

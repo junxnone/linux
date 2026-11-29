@@ -1999,6 +1999,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Backup tar",
+      "group": 3,
+      "title": "tar 备份",
+      "url": "https://junxnone.github.io/linux/#/0292_Linux_Backup_tar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup Snapshot",
+      "group": 3,
+      "title": "快照",
+      "url": "https://junxnone.github.io/linux/#/0293_Linux_Backup_Snapshot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup Recovery",
+      "group": 3,
+      "title": "系统恢复与救援模式",
+      "url": "https://junxnone.github.io/linux/#/0294_Linux_Backup_Recovery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Docker",
+      "group": 3,
+      "title": "Docker 基础",
+      "url": "https://junxnone.github.io/linux/#/0295_Linux_Container_Docker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virtualization KVM",
+      "group": 3,
+      "title": "KVM 与 QEMU",
+      "url": "https://junxnone.github.io/linux/#/0298_Linux_Virtualization_KVM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virtualization libvirt",
+      "group": 3,
+      "title": "libvirt",
+      "url": "https://junxnone.github.io/linux/#/0299_Linux_Virtualization_libvirt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2291,6 +2345,24 @@
       "group": 4,
       "title": "ssh 端口转发",
       "url": "https://junxnone.github.io/linux/#/0236_Tools_Remote_ssh_Forward",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Docker Image",
+      "group": 4,
+      "title": "镜像与容器",
+      "url": "https://junxnone.github.io/linux/#/0296_Linux_Container_Docker_Image",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Docker NetworkStorage",
+      "group": 4,
+      "title": "Docker 网络与存储",
+      "url": "https://junxnone.github.io/linux/#/0297_Linux_Container_Docker_NetworkStorage",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4274,6 +4346,20 @@
     {
       "source": "linux Tools Networks Proxy",
       "target": "linux Tools Networks Proxy Protocol",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Container Docker",
+      "target": "linux Linux Container Docker Image",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Container Docker",
+      "target": "linux Linux Container Docker NetworkStorage",
       "value": 4,
       "visible": true,
       "expand": true

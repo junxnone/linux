@@ -11,8 +11,16 @@
   - [VNC System](/0105_Linux_VNC)
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
+  - Backup
+    - [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
+    - [快照](/0293_Linux_Backup_Snapshot)
+    - [tar 备份](/0292_Linux_Backup_tar)
   - Build
     - [源码编译](/0208_Linux_Build_Source)
+  - Container
+    - [Docker 基础](/0295_Linux_Container_Docker)
+      - [镜像与容器](/0296_Linux_Container_Docker_Image)
+      - [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)
   - [发行版](/0191_Linux_Distro)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
   - [FHS](/0199_Linux_FHS)
@@ -27,6 +35,9 @@
   - [路径](/0200_Linux_Path)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
+  - Virtualization
+    - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
+    - [libvirt](/0299_Linux_Virtualization_libvirt)
   - [systemd](/0187_Linux_systemd)
     - [开机自启](/0256_Linux_systemd_Autostart)
     - [target 与启动级别](/0255_Linux_systemd_Target)
@@ -301,4 +312,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0054261130</sub></kbd>
+<kbd><sub>@0100441130</sub></kbd>
