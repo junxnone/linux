@@ -1864,6 +1864,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools OS dmesg",
+      "group": 3,
+      "title": "dmesg",
+      "url": "https://junxnone.github.io/linux/#/0277_Tools_OS_dmesg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS last",
+      "group": 3,
+      "title": "last 与 lastb",
+      "url": "https://junxnone.github.io/linux/#/0278_Tools_OS_last",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS timedatectl",
+      "group": 3,
+      "title": "时区与 timedatectl",
+      "url": "https://junxnone.github.io/linux/#/0279_Tools_OS_timedatectl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS chrony",
+      "group": 3,
+      "title": "NTP 与 chrony",
+      "url": "https://junxnone.github.io/linux/#/0280_Tools_OS_chrony",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS lscpu",
+      "group": 3,
+      "title": "lscpu lsmem lsblk",
+      "url": "https://junxnone.github.io/linux/#/0281_Tools_OS_lscpu",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3768,6 +3813,41 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS logrotate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dmesg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS last",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS timedatectl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS chrony",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS lscpu",
       "value": 3,
       "visible": true,
       "expand": true

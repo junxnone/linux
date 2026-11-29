@@ -141,10 +141,14 @@
     - [write](/0116_Tools_OS_write)
     - [watch](/0098_Tools_OS_watch)
     - [xset](/0008_Tools_OS_xset)
+    - [NTP 与 chrony](/0280_Tools_OS_chrony)
+    - [dmesg](/0277_Tools_OS_dmesg)
     - [dpkg](/0206_Tools_OS_dpkg)
     - [fdisk parted](/0259_Tools_OS_fdisk)
     - [journalctl](/0257_Tools_OS_journalctl)
+    - [last 与 lastb](/0278_Tools_OS_last)
     - [logrotate](/0276_Tools_OS_logrotate)
+    - [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
@@ -152,6 +156,7 @@
     - [SMART](/0263_Tools_OS_smartctl)
     - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
+    - [时区与 timedatectl](/0279_Tools_OS_timedatectl)
     - yum
       - [yum 与 dnf](/0207_Tools_OS_yum_dnf)
   - [Networks](/0060_Tools_Networks)
@@ -286,4 +291,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0047331130</sub></kbd>
+<kbd><sub>@0047591130</sub></kbd>
