@@ -35,9 +35,13 @@
   - [路径](/0200_Linux_Path)
   - Perf
     - [基线与对比](/0303_Linux_Perf_Baseline)
+    - [CPU 缓存与 perf 计数器](/0315_Linux_Perf_CPUCache)
     - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
+    - [上下文切换](/0312_Linux_Perf_ContextSwitch)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [负载](/0304_Linux_Perf_LoadAverage)
+    - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
+    - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
@@ -171,6 +175,7 @@
     - [dmidecode](/0283_Tools_OS_dmidecode)
     - [dpkg](/0206_Tools_OS_dpkg)
     - [fdisk parted](/0259_Tools_OS_fdisk)
+    - [free 与 available](/0316_Tools_OS_free)
     - [journalctl](/0257_Tools_OS_journalctl)
     - [last 与 lastb](/0278_Tools_OS_last)
     - [logrotate](/0276_Tools_OS_logrotate)
@@ -183,10 +188,12 @@
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
     - [rsyslog](/0275_Tools_OS_rsyslog)
     - [sensors](/0284_Tools_OS_sensors)
+    - [slabtop 与 smem](/0317_Tools_OS_slabtop)
     - [SMART](/0263_Tools_OS_smartctl)
     - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
     - [时区与 timedatectl](/0279_Tools_OS_timedatectl)
+    - [CPU 频率与功耗 turbostat](/0314_Tools_OS_turbostat)
     - [uptime](/0306_Tools_OS_uptime)
     - [vmstat](/0307_Tools_OS_vmstat)
     - yum
@@ -288,6 +295,7 @@
   - [gcc 与 make](/0242_Tools_gcc)
   - [gdb](/0243_Tools_gdb)
   - [git](/0244_Tools_git)
+  - [valgrind](/0319_Tools_valgrind)
 - [Ubuntu](/0120_Ubuntu)
   - [APT Ubuntu 包管理工具](/0015_Ubuntu_APT)
     - [APT Source](/0119_Ubuntu_APT_Source)
@@ -325,4 +333,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0107301130</sub></kbd>
+<kbd><sub>@0113461130</sub></kbd>

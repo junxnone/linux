@@ -712,6 +712,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools valgrind",
+      "group": 2,
+      "title": "valgrind",
+      "url": "https://junxnone.github.io/linux/#/0319_Tools_valgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -2161,6 +2170,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf ContextSwitch",
+      "group": 3,
+      "title": "上下文切换",
+      "url": "https://junxnone.github.io/linux/#/0312_Linux_Perf_ContextSwitch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf RunQueue",
+      "group": 3,
+      "title": "运行队列与调度延迟",
+      "url": "https://junxnone.github.io/linux/#/0313_Linux_Perf_RunQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS turbostat",
+      "group": 3,
+      "title": "CPU 频率与功耗 turbostat",
+      "url": "https://junxnone.github.io/linux/#/0314_Tools_OS_turbostat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CPUCache",
+      "group": 3,
+      "title": "CPU 缓存与 perf 计数器",
+      "url": "https://junxnone.github.io/linux/#/0315_Linux_Perf_CPUCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS free",
+      "group": 3,
+      "title": "free 与 available",
+      "url": "https://junxnone.github.io/linux/#/0316_Tools_OS_free",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS slabtop",
+      "group": 3,
+      "title": "slabtop 与 smem",
+      "url": "https://junxnone.github.io/linux/#/0317_Tools_OS_slabtop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf MemoryLeak",
+      "group": 3,
+      "title": "内存泄漏排查",
+      "url": "https://junxnone.github.io/linux/#/0318_Linux_Perf_MemoryLeak",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3166,6 +3238,13 @@
     {
       "source": "linux Tools",
       "target": "linux Tools cmake",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools valgrind",
       "value": 2,
       "visible": true,
       "expand": true
@@ -4223,6 +4302,27 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS pidstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS turbostat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS free",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS slabtop",
       "value": 3,
       "visible": true,
       "expand": true
