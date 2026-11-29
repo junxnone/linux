@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T17:00:39Z`
+Updated @| `2026-11-29T17:07:00Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -344,23 +344,23 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 - 方法
   - [x] [USE 方法](/0300_Linux_Perf_USE)
   - [x] [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
-  - [ ] 排错流程
-  - [ ] 基线与对比
-  - [ ] 负载与 load average
-  - [ ] 采样与追踪的区别
+  - [x] [排错流程](/0302_Linux_Perf_Troubleshooting)
+  - [x] [基线与对比](/0303_Linux_Perf_Baseline)
+  - [x] [负载与 load average](/0304_Linux_Perf_LoadAverage)
+  - [x] [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
 - 全局观测
   - [x] [top](/0009_Tools_Process_top)
   - [x] [iostat](/0045_Tools_OS_iostat)
   - [x] [sar](/0048_Tools_Networks_sar)
   - [x] [netdata](/0108_Tools_OS_netdata)
   - [x] [watch](/0098_Tools_OS_watch)
-  - [ ] uptime
-  - [ ] vmstat
-  - [ ] mpstat
-  - [ ] pidstat
-  - [ ] htop 与 btop
+  - [x] [uptime](/0306_Tools_OS_uptime)
+  - [x] [vmstat](/0307_Tools_OS_vmstat)
+  - [x] [mpstat](/0308_Tools_OS_mpstat)
+  - [x] [pidstat](/0309_Tools_OS_pidstat)
+  - [x] [htop 与 btop](/0310_Tools_Process_btop)
 - CPU
-  - [ ] CPU 使用率分解 us sy wa
+  - [x] [CPU 使用率分解 us sy wa](/0311_Linux_Perf_CPUUsage)
   - [ ] 上下文切换
   - [ ] 运行队列与调度延迟
   - [x] [CPU 频率与功耗 turbostat](https://junxnone.github.io/xwiki/#/0399_Hardware_PMUs_Turbostat)
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
