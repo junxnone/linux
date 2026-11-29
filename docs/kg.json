@@ -2305,6 +2305,78 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf PacketLoss",
+      "group": 3,
+      "title": "丢包与重传分析",
+      "url": "https://junxnone.github.io/linux/#/0332_Linux_Perf_PacketLoss",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark sysbench",
+      "group": 3,
+      "title": "sysbench",
+      "url": "https://junxnone.github.io/linux/#/0333_Tools_Benchmark_sysbench",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark stressng",
+      "group": 3,
+      "title": "stress-ng",
+      "url": "https://junxnone.github.io/linux/#/0334_Tools_Benchmark_stressng",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark Phoronix",
+      "group": 3,
+      "title": "Phoronix Test Suite",
+      "url": "https://junxnone.github.io/linux/#/0335_Tools_Benchmark_Phoronix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark Notes",
+      "group": 3,
+      "title": "基准测试的注意事项",
+      "url": "https://junxnone.github.io/linux/#/0336_Tools_Benchmark_Notes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf perfstat",
+      "group": 3,
+      "title": "perf stat",
+      "url": "https://junxnone.github.io/linux/#/0337_Tools_Perf_perfstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf perfrecord",
+      "group": 3,
+      "title": "perf record 与 report",
+      "url": "https://junxnone.github.io/linux/#/0338_Tools_Perf_perfrecord",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf perftop",
+      "group": 3,
+      "title": "perf top",
+      "url": "https://junxnone.github.io/linux/#/0339_Tools_Perf_perftop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -4452,6 +4524,34 @@
     {
       "source": "linux Tools Benchmark",
       "target": "linux Tools Benchmark fio",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark sysbench",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark stressng",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark Phoronix",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark Notes",
       "value": 3,
       "visible": true,
       "expand": true

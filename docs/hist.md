@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-30 01:27&nbsp;&nbsp; [perf top](/0339_Tools_Perf_perftop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perftop
+- 2026-11-30 01:27&nbsp;&nbsp; [perf record 与 report](/0338_Tools_Perf_perfrecord)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perfrecord
+- 2026-11-30 01:27&nbsp;&nbsp; [perf stat](/0337_Tools_Perf_perfstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perfstat
+- 2026-11-30 01:27&nbsp;&nbsp; [基准测试的注意事项](/0336_Tools_Benchmark_Notes)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Notes
+- 2026-11-30 01:27&nbsp;&nbsp; [Phoronix Test Suite](/0335_Tools_Benchmark_Phoronix)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Phoronix
+- 2026-11-30 01:26&nbsp;&nbsp; [stress-ng](/0334_Tools_Benchmark_stressng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:stressng
+- 2026-11-30 01:26&nbsp;&nbsp; [sysbench](/0333_Tools_Benchmark_sysbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:sysbench
+- 2026-11-30 01:26&nbsp;&nbsp; [丢包与重传分析](/0332_Linux_Perf_PacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PacketLoss
 - 2026-11-30 01:20&nbsp;&nbsp; [tcpdump 排错](/0331_Tools_Networks_tcpdump_Troubleshooting)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump :bookmark:Troubleshooting
 - 2026-11-30 01:20&nbsp;&nbsp; [iperf](/0330_Tools_Networks_iperf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:iperf
 - 2026-11-30 01:20&nbsp;&nbsp; [sar 网络指标](/0329_Tools_Networks_sar_Network)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar :bookmark:Network
@@ -336,6 +344,14 @@
 
 #### **Updated**
 
+- 2026-11-30 01:27&nbsp;&nbsp; [perf top](/0339_Tools_Perf_perftop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perftop
+- 2026-11-30 01:27&nbsp;&nbsp; [perf record 与 report](/0338_Tools_Perf_perfrecord)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perfrecord
+- 2026-11-30 01:27&nbsp;&nbsp; [perf stat](/0337_Tools_Perf_perfstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perfstat
+- 2026-11-30 01:27&nbsp;&nbsp; [基准测试的注意事项](/0336_Tools_Benchmark_Notes)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Notes
+- 2026-11-30 01:27&nbsp;&nbsp; [Phoronix Test Suite](/0335_Tools_Benchmark_Phoronix)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Phoronix
+- 2026-11-30 01:26&nbsp;&nbsp; [stress-ng](/0334_Tools_Benchmark_stressng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:stressng
+- 2026-11-30 01:26&nbsp;&nbsp; [sysbench](/0333_Tools_Benchmark_sysbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:sysbench
+- 2026-11-30 01:26&nbsp;&nbsp; [丢包与重传分析](/0332_Linux_Perf_PacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PacketLoss
 - 2026-11-30 01:20&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 01:20&nbsp;&nbsp; [tcpdump 排错](/0331_Tools_Networks_tcpdump_Troubleshooting)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump :bookmark:Troubleshooting
 - 2026-11-30 01:20&nbsp;&nbsp; [iperf](/0330_Tools_Networks_iperf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:iperf

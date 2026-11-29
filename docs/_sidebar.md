@@ -44,6 +44,7 @@
     - [内存带宽测试](/0322_Linux_Perf_MemoryBandwidth)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [OOM 分析](/0320_Linux_Perf_OOM)
+    - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
     - [文件系统缓存与 drop_caches](/0326_Linux_Perf_PageCache)
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
@@ -297,13 +298,20 @@
     - [图像转字符串工具](/0036_Tools_Media_image2string)
     - [RTSP Server live555](/0070_Tools_Media_live555)
   - [Benchmark Tools](/0129_Tools_Benchmark)
+    - [基准测试的注意事项](/0336_Tools_Benchmark_Notes)
+    - [Phoronix Test Suite](/0335_Tools_Benchmark_Phoronix)
     - [fio](/0327_Tools_Benchmark_fio)
+    - [stress-ng](/0334_Tools_Benchmark_stressng)
+    - [sysbench](/0333_Tools_Benchmark_sysbench)
   - 日期与计算
     - [bc 浮点计算工具](/0030_Tools_bc)
     - [cal 日历小工具](/0007_Tools_cal)
     - [date - 时间管理工具](/0024_Tools_date)
   - Perf
     - [blktrace](/0325_Tools_Perf_blktrace)
+    - [perf record 与 report](/0338_Tools_Perf_perfrecord)
+    - [perf stat](/0337_Tools_Perf_perfstat)
+    - [perf top](/0339_Tools_Perf_perftop)
   - [cmake](/0245_Tools_cmake)
   - [gcc 与 make](/0242_Tools_gcc)
   - [gdb](/0243_Tools_gdb)
@@ -346,4 +354,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0121211130</sub></kbd>
+<kbd><sub>@0127491130</sub></kbd>
