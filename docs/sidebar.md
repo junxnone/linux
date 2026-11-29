@@ -1,23 +1,186 @@
-- Linux  
-  - VNC
-  - bashrc
-  - Yocto
-  - IPC
-- Tools
-  - Text
-  - File
-  - TextCompare
-  - Media
-  - Remote
-  - OS
-  - Networks
-- Ubuntu  
-  - APT
-  - Upgrade
-  - UserAdd
-  - InstallGooglePinyin
-- Driver  
-- FileSystem
-- Security
-- Desktop
-
+mode: tree
+- @0130 Linux RoadMap
+- @0001  # Linux
+  - @0113  # Unix History
+  - @0082  # POSIX VS SystemV
+  - @0013  # Linux Kernel
+  - @0086  # IPC
+    - @0088  # Semaphore
+    - @0087  # Tools
+  - @0131  # LVM
+  - @0102  # Linux bashrc
+  - @0105  # VNC System
+  - @0084  # Yocto
+    - @0085  # 设置静态IP
+- @0064  # File System
+  - @0081  # 文件系统格式
+- @0005  # Driver
+- @0123  # Linux Security
+  - @0065  # PAM - Pluggable Authentication Module
+- @0136  # Linux Logs
+- @0059  # Linux Tools
+  - @0134  # Shell
+    - @0135  # Shell 快捷键
+    - @0049  # history 命令行历史管理
+    - @0006  # script 记录终端执行命令历史
+    - @0022  # xargs
+  - @0078  # 文本编辑
+    - @0039  # Vi
+      - @0017  # Vi 常用插件
+      - @0018  # Vi 用例
+      - @0003  # ctags
+    - @0052  # awk
+    - @0025  # grep 文本过滤工具
+    - @0027  # sed 文件流编辑器
+    - @0031  # sort 排序工具
+    - @0026  # tr
+    - @0042  # json
+    - @0028  # shuf 随机选取工具
+  - @0054  # 文本对比工具
+    - @0004  # meld 文件对比工具
+  - @0077  # 文件管理
+    - @0023  # ls
+    - @0035  # tree 优雅地列出文件树
+    - @0043  # find
+    - @0033  # ln 文件链接工具
+    - @0050  # rename
+    - @0020  # 压缩解压
+      - @0128  # 7z
+  - @0032  # 进程管理工具
+    - @0009  # top
+    - @0019  # kill 停止进程
+    - @0034  # taskset 设定程序运行在的CPU
+    - @0012  # chrt 管理进程属性
+  - @0040  # 任务管理工具
+    - @0071  # Task 管理工具 crontab
+    - @0037  # at 定时任务管理工具
+    - @0038  # batch 基于 at 任务管理工具
+    - @0047  # jobs
+  - @0122  # OS Tools
+    - @0068  # Hardware Information  查看工具
+    - @0125  # Memory 监测工具
+    - Disk
+      - @0137  # ncdu
+    - @0045  # iostat IO性能监控
+    - @0048  # sar
+    - @0108  # netdata web资源监控工具
+    - @0127  # log 相关工具
+    - @0041  # ulimit 多用户 资源限制工具
+    - @0061  # 开机相关信息
+    - @0073  # Kernel 升级管理
+    - @0072  # hostname 管理
+    - @0069  # 添加账户 adduser vs useradd
+    - @0021  # snap 软件管理工具
+    - @0016  # updatealternatives 多版本软件管理工具
+    - @0124  # ldd
+    - @0115  # wall
+    - @0116  # write
+    - @0098  # watch
+    - @0008  # xset
+  - @0060  # Networks
+    - @0106  # 网络性能测试工具
+    - @0056  # 查看端口
+    - @0133  # 端口占用
+    - @0062  # 网络工具 nmap
+    - @0080  # Proxy
+      - @0180  # Comparison
+      - @0182  # Protocol
+        - @0142  # VMess
+        - @0143  # VLESS
+        - @0144  # Shadowsocks
+        - @0145  # Trojan
+        - @0146  # Socks
+        - @0147  # HTTP
+        - @0148  # MTProto
+        - @0149  # Freedom
+        - @0150  # Blackhole
+        - @0151  # DokodemoDoor
+        - @0152  # WireGuard
+        - @0153  # Loopback
+      - @0181  # Transport
+        - @0154  # TCP
+        - @0155  # WebSocket
+        - @0156  # HTTP2
+        - @0157  # gRPC
+        - @0158  # mKCP
+        - @0159  # QUIC
+        - @0160  # DomainSocket
+      - Security
+        - @0161  # TLS
+        - @0162  # XTLS
+        - @0163  # Reality
+      - @0066  # V2Ray
+        - @0173  # Client
+        - @0164  # Routing
+        - @0165  # DNS
+        - @0166  # Sniffing
+        - @0167  # Mux
+        - @0168  # Policy
+        - @0170  # Transparent
+        - @0169  # API
+        - @0171  # Systemd
+        - @0172  # Nginx
+        - @0174  # Troubleshooting
+      - @0175  # Xray
+      - sing
+        - @0176  # sing-box
+      - @0177  # Clash
+      - @0067  # ShadowSocks
+      - @0178  # Hysteria
+      - @0179  # TUIC
+      - @0139  # Privoxy
+      - @0141  # Squid
+      - @0140  # proxychains
+      - dev
+        - @0138  # dev-sidecar
+  - @0075  # 远程管理工具
+    - @0011  # ssh 远程管理工具
+      - @0100  # SSH 连接不稳定
+    - @0010  # scp
+    - @0044  # rsync
+    - @0051  # tmux
+      - @0111  # Arch
+      - @0112  # Tmux Plugins
+    - @0046  # samba
+    - @0029  # syncthing
+    - @0103  # VNC Tools
+  - @0076  # 多媒体工具
+    - @0002  # ffmpeg 多媒体工具
+    - @0053  # MediaInfo
+    - @0036  # 图像转字符串工具
+    - @0070  # RTSP Server live555
+  - @0129  # Benchmark Tools
+  - 日期与计算
+    - @0030  # bc 浮点计算工具
+    - @0007  # cal 日历小工具
+    - @0024  # date - 时间管理工具
+- @0120  # Ubuntu
+  - @0015  # APT Ubuntu 包管理工具
+    - @0119  # APT Source
+  - @0089  # Ubuntu OS Version Upgrade
+  - @0114  # 设置默认 Kernel
+  - @0104  # 添加用户
+  - @0093  # 忘记密码
+  - @0083  # 增加 Swap 分区
+  - @0097  # 开机自动挂载硬盘
+  - @0094  # Server Install Desktop
+  - @0058  # Ubuntu Remote Desktop
+  - @0090  # Install Goolge Pinyin
+  - @0014  # Download
+    - @0109  # 命令行下载 Google Drive 文件
+    - @0091  # aria2
+    - @0055  # magnetW 磁力下载工具
+  - @0063  # Ubuntu Install Steam
+  - @0121  # Ubuntu Issues
+    - @0095  # 桌面不显示
+    - @0099  # 硬盘大于 2TB
+    - @0101  # 前置耳机不工作
+    - @0110  # NVIDIA GPU Driver 问题
+    - @0096  # USB 耳机没声音
+    - @0132  # Linux 系统过载 无法通过 ssh 连接
+    - @0126  # Terminal 按 tab 键卡死一段时间
+    - @0092  # thinclient_drives cannot access
+- @0057  # Linux Desktop
+  - @0118  # GNOME
+  - @0117  # KDE
+  - @0107  # CentOS 安装桌面
