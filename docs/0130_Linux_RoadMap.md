@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T16:04:52Z`
+Updated @| `2026-11-29T16:09:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -33,27 +33,27 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [终端与 Shell 的区别](/0198_Tools_Shell_Terminal)
   - [x] [目录结构 FHS](/0199_Linux_FHS)
   - [x] [路径与当前目录](/0200_Linux_Path)
-  - [ ] 帮助系统 man help info
-  - [ ] 环境变量与 PATH
+  - [x] [帮助系统 man help info](/0201_Tools_Shell_Help)
+  - [x] [环境变量与 PATH](/0202_Tools_Shell_Env)
 - 文件权限
   - [x] [权限位 rwx](/0184_Linux_Permission)
   - [x] [chmod chown umask](/0184_Linux_Permission)
-  - [ ] SUID SGID Sticky
-  - [ ] sudo 与 sudoers
+  - [x] [SUID SGID Sticky](/0203_Linux_Permission_Special)
+  - [x] [sudo 与 sudoers](/0204_Tools_OS_sudo)
 - 用户与组
   - [x] [用户管理](/0104_Ubuntu_UserAdd)
   - [x] [adduser](/0069_Tools_OS_adduser)
   - [x] [忘记密码](/0093_Ubuntu_ForgetPassword)
-  - [ ] 用户组与 id 命令
+  - [x] [用户组与 id 命令](/0205_Linux_Group)
 - 软件管理
   - [x] [APT 包管理](/0015_Ubuntu_APT)
   - [x] [APT 源](/0119_Ubuntu_APT_Source)
   - [x] [snap](/0021_Tools_OS_snap)
   - [x] [update-alternatives](/0016_Tools_OS_updatealternatives)
-  - [ ] dpkg
-  - [ ] yum 与 dnf
-  - [ ] 源码编译 configure make
-  - [ ] pip 与虚拟环境
+  - [x] [dpkg](/0206_Tools_OS_dpkg)
+  - [x] [yum 与 dnf](/0207_Tools_OS_yum_dnf)
+  - [x] [源码编译 configure make](/0208_Linux_Build_Source)
+  - [x] [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
 
 ## 2 命令行
 
@@ -64,8 +64,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [快捷键](/0135_Tools_Shell_hotkey)
   - [x] [bashrc](/0102_Linux_bashrc)
   - [x] [history](/0049_Tools_history)
-  - [ ] 通配符与引号
-  - [ ] 命令替换与变量
+  - [x] [通配符与引号](/0210_Tools_Shell_Glob)
+  - [x] [命令替换与变量](/0211_Tools_Shell_Variable)
   - [x] [标准输入输出与重定向](/0183_Tools_Shell_Redirect)
   - [x] [管道](/0185_Tools_Shell_Pipe)
   - [ ] 别名与函数
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
