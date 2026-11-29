@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T16:23:49Z`
+Updated @| `2026-11-29T16:29:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -158,10 +158,10 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 - 开发辅助
   - [x] [ctags](/0003_Tools_ctags)
   - [x] [ldd](/0124_Tools_ldd)
-  - [ ] gcc 与 make
-  - [ ] gdb
-  - [ ] git
-  - [ ] cmake
+  - [x] [gcc 与 make](/0242_Tools_gcc)
+  - [x] [gdb](/0243_Tools_gdb)
+  - [x] [git](/0244_Tools_git)
+  - [x] [cmake](/0245_Tools_cmake)
 - 小工具
   - [x] [date](/0024_Tools_date)
   - [x] [cal](/0007_Tools_cal)
@@ -177,12 +177,12 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [taskset](/0034_Tools_Process_taskset)
   - [x] [chrt](/0012_Tools_chrt)
   - [x] [ulimit](/0041_Tools_OS_ulimit)
-  - [ ] ps 与 pstree
-  - [ ] htop
-  - [ ] nice renice
-  - [ ] 信号详解
-  - [ ] 僵尸进程与孤儿进程
-  - [ ] nohup 与 disown
+  - [x] [ps 与 pstree](/0246_Tools_Process_ps)
+  - [x] [htop](/0247_Tools_Process_htop)
+  - [x] [nice renice](/0248_Tools_Process_nice)
+  - [x] [信号详解](/0249_Tools_Process_Signal)
+  - [x] [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)
+  - [x] [nohup 与 disown](/0251_Tools_Process_nohup)
   - [ ] lsof
 - 定时任务
   - [x] [任务调度总览](/0040_Tools_TaskSchedule)
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
