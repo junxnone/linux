@@ -41,6 +41,9 @@
 - [Driver](/0005_Driver)
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
+  - [ACL](/0287_Security_ACL)
+  - [SELinux 与 AppArmor](/0288_Security_SELinux)
+  - [fail2ban](/0289_Security_fail2ban)
 - [Linux Logs](/0136_Logs)
 - [Linux Tools](/0059_Tools)
   - [Shell](/0134_Tools_Shell)
@@ -143,16 +146,19 @@
     - [xset](/0008_Tools_OS_xset)
     - [NTP 与 chrony](/0280_Tools_OS_chrony)
     - [dmesg](/0277_Tools_OS_dmesg)
+    - [dmidecode](/0283_Tools_OS_dmidecode)
     - [dpkg](/0206_Tools_OS_dpkg)
     - [fdisk parted](/0259_Tools_OS_fdisk)
     - [journalctl](/0257_Tools_OS_journalctl)
     - [last 与 lastb](/0278_Tools_OS_last)
     - [logrotate](/0276_Tools_OS_logrotate)
     - [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)
+    - [lspci lsusb](/0282_Tools_OS_lspci)
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
     - [rsyslog](/0275_Tools_OS_rsyslog)
+    - [sensors](/0284_Tools_OS_sensors)
     - [SMART](/0263_Tools_OS_smartctl)
     - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
@@ -288,7 +294,9 @@
   - [GNOME](/0118_Desktop_GNOME)
   - [KDE](/0117_Desktop_KDE)
   - [CentOS 安装桌面](/0107_Desktop_CentOS)
+  - [显示管理器](/0286_Desktop_DisplayManager)
+  - [X11 与 Wayland](/0285_Desktop_DisplayServer)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0047591130</sub></kbd>
+<kbd><sub>@0054021130</sub></kbd>

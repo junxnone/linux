@@ -649,6 +649,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Desktop DisplayServer",
+      "group": 2,
+      "title": "X11 与 Wayland",
+      "url": "https://junxnone.github.io/linux/#/0285_Desktop_DisplayServer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop DisplayManager",
+      "group": 2,
+      "title": "显示管理器",
+      "url": "https://junxnone.github.io/linux/#/0286_Desktop_DisplayManager",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security ACL",
+      "group": 2,
+      "title": "ACL",
+      "url": "https://junxnone.github.io/linux/#/0287_Security_ACL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security SELinux",
+      "group": 2,
+      "title": "SELinux 与 AppArmor",
+      "url": "https://junxnone.github.io/linux/#/0288_Security_SELinux",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security fail2ban",
+      "group": 2,
+      "title": "fail2ban",
+      "url": "https://junxnone.github.io/linux/#/0289_Security_fail2ban",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1909,6 +1954,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools OS lspci",
+      "group": 3,
+      "title": "lspci lsusb",
+      "url": "https://junxnone.github.io/linux/#/0282_Tools_OS_lspci",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS dmidecode",
+      "group": 3,
+      "title": "dmidecode",
+      "url": "https://junxnone.github.io/linux/#/0283_Tools_OS_dmidecode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS sensors",
+      "group": 3,
+      "title": "sensors",
+      "url": "https://junxnone.github.io/linux/#/0284_Tools_OS_sensors",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2705,6 +2777,20 @@
       "expand": true
     },
     {
+      "source": "linux Desktop",
+      "target": "linux Desktop DisplayServer",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop DisplayManager",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools",
       "target": "linux Tools ctags",
       "value": 2,
@@ -3015,6 +3101,27 @@
     {
       "source": "linux Security",
       "target": "linux Security PAM",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security ACL",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security SELinux",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security fail2ban",
       "value": 2,
       "visible": true,
       "expand": true
@@ -3848,6 +3955,27 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS lscpu",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS lspci",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dmidecode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS sensors",
       "value": 3,
       "visible": true,
       "expand": true

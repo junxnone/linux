@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-30 00:53&nbsp;&nbsp; [fail2ban](/0289_Security_fail2ban)&nbsp;&nbsp; :bookmark:Security :bookmark:fail2ban
+- 2026-11-30 00:53&nbsp;&nbsp; [SELinux 与 AppArmor](/0288_Security_SELinux)&nbsp;&nbsp; :bookmark:Security :bookmark:SELinux
+- 2026-11-30 00:53&nbsp;&nbsp; [ACL](/0287_Security_ACL)&nbsp;&nbsp; :bookmark:Security :bookmark:ACL
+- 2026-11-30 00:53&nbsp;&nbsp; [显示管理器](/0286_Desktop_DisplayManager)&nbsp;&nbsp; :bookmark:Desktop :bookmark:DisplayManager
+- 2026-11-30 00:53&nbsp;&nbsp; [X11 与 Wayland](/0285_Desktop_DisplayServer)&nbsp;&nbsp; :bookmark:Desktop :bookmark:DisplayServer
+- 2026-11-30 00:53&nbsp;&nbsp; [sensors](/0284_Tools_OS_sensors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:sensors
+- 2026-11-30 00:53&nbsp;&nbsp; [dmidecode](/0283_Tools_OS_dmidecode)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dmidecode
+- 2026-11-30 00:53&nbsp;&nbsp; [lspci lsusb](/0282_Tools_OS_lspci)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lspci
 - 2026-11-30 00:47&nbsp;&nbsp; [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lscpu
 - 2026-11-30 00:47&nbsp;&nbsp; [NTP 与 chrony](/0280_Tools_OS_chrony)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:chrony
 - 2026-11-30 00:47&nbsp;&nbsp; [时区与 timedatectl](/0279_Tools_OS_timedatectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:timedatectl
@@ -286,6 +294,14 @@
 
 #### **Updated**
 
+- 2026-11-30 00:53&nbsp;&nbsp; [fail2ban](/0289_Security_fail2ban)&nbsp;&nbsp; :bookmark:Security :bookmark:fail2ban
+- 2026-11-30 00:53&nbsp;&nbsp; [SELinux 与 AppArmor](/0288_Security_SELinux)&nbsp;&nbsp; :bookmark:Security :bookmark:SELinux
+- 2026-11-30 00:53&nbsp;&nbsp; [ACL](/0287_Security_ACL)&nbsp;&nbsp; :bookmark:Security :bookmark:ACL
+- 2026-11-30 00:53&nbsp;&nbsp; [显示管理器](/0286_Desktop_DisplayManager)&nbsp;&nbsp; :bookmark:Desktop :bookmark:DisplayManager
+- 2026-11-30 00:53&nbsp;&nbsp; [X11 与 Wayland](/0285_Desktop_DisplayServer)&nbsp;&nbsp; :bookmark:Desktop :bookmark:DisplayServer
+- 2026-11-30 00:53&nbsp;&nbsp; [sensors](/0284_Tools_OS_sensors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:sensors
+- 2026-11-30 00:53&nbsp;&nbsp; [dmidecode](/0283_Tools_OS_dmidecode)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dmidecode
+- 2026-11-30 00:53&nbsp;&nbsp; [lspci lsusb](/0282_Tools_OS_lspci)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lspci
 - 2026-11-30 00:47&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:47&nbsp;&nbsp; [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lscpu
 - 2026-11-30 00:47&nbsp;&nbsp; [NTP 与 chrony](/0280_Tools_OS_chrony)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:chrony
