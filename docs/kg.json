@@ -2152,6 +2152,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf CPUUsage",
+      "group": 3,
+      "title": "CPU 使用率分解",
+      "url": "https://junxnone.github.io/linux/#/0311_Linux_Perf_CPUUsage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

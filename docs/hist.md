@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-11-30 01:06&nbsp;&nbsp; [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CPUUsage
 - 2026-11-30 01:06&nbsp;&nbsp; [htop 与 btop](/0310_Tools_Process_btop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:btop
 - 2026-11-30 01:06&nbsp;&nbsp; [pidstat](/0309_Tools_OS_pidstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pidstat
 - 2026-11-30 01:06&nbsp;&nbsp; [mpstat](/0308_Tools_OS_mpstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mpstat
@@ -315,6 +316,7 @@
 
 #### **Updated**
 
+- 2026-11-30 01:06&nbsp;&nbsp; [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CPUUsage
 - 2026-11-30 01:06&nbsp;&nbsp; [htop 与 btop](/0310_Tools_Process_btop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:btop
 - 2026-11-30 01:06&nbsp;&nbsp; [pidstat](/0309_Tools_OS_pidstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pidstat
 - 2026-11-30 01:06&nbsp;&nbsp; [mpstat](/0308_Tools_OS_mpstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mpstat

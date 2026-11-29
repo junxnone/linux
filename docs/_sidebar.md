@@ -35,6 +35,7 @@
   - [路径](/0200_Linux_Path)
   - Perf
     - [基线与对比](/0303_Linux_Perf_Baseline)
+    - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [负载](/0304_Linux_Perf_LoadAverage)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
@@ -324,4 +325,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0107121130</sub></kbd>
+<kbd><sub>@0107201130</sub></kbd>
