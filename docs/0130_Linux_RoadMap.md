@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T15:45:38Z`
+Updated @| `2026-11-29T15:50:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -36,8 +36,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] 帮助系统 man help info
   - [ ] 环境变量与 PATH
 - 文件权限
-  - [ ] 权限位 rwx
-  - [ ] chmod chown umask
+  - [x] [权限位 rwx](/0184_Linux_Permission)
+  - [x] [chmod chown umask](/0184_Linux_Permission)
   - [ ] SUID SGID Sticky
   - [ ] sudo 与 sudoers
 - 用户与组
@@ -66,8 +66,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [history](/0049_Tools_history)
   - [ ] 通配符与引号
   - [ ] 命令替换与变量
-  - [ ] 标准输入输出与重定向
-  - [ ] 管道
+  - [x] [标准输入输出与重定向](/0183_Tools_Shell_Redirect)
+  - [x] [管道](/0185_Tools_Shell_Pipe)
   - [ ] 别名与函数
   - [ ] 作业控制与后台运行
 - Shell 脚本
@@ -91,7 +91,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [7z](/0128_Tools_File_Archiver_7z)
   - [ ] cp mv rm mkdir
   - [ ] cat less head tail
-  - [ ] tar
+  - [x] [tar](/0189_Tools_File_tar)
   - [ ] file stat touch
   - [ ] locate 与 updatedb
   - [ ] du df
@@ -124,7 +124,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [ssh](/0011_Tools_Remote_ssh)
   - [x] [ssh 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
   - [x] [sshd 问题](/0132_Ubuntu_Issues_sshd)
-  - [ ] ssh 密钥与免密登录
+  - [x] [ssh 密钥与免密登录](/0188_Tools_Remote_ssh_Key)
   - [ ] ssh config 与跳板机
   - [ ] ssh 端口转发
   - [x] [scp](/0010_Tools_Remote_scp)
@@ -192,8 +192,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [jobs](/0047_Tools_TaskSchedule_jobs)
   - [ ] systemd timer
 - 服务管理
-  - [ ] systemd 概念
-  - [ ] systemctl
+  - [x] [systemd 概念](/0187_Linux_systemd)
+  - [x] [systemctl](/0186_Tools_OS_systemctl)
   - [ ] unit 文件编写
   - [ ] target 与启动级别
   - [ ] 开机自启
@@ -219,7 +219,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [端口](/0133_Tools_OS_Port)
   - [x] [端口工具](/0056_Tools_Networks_Port)
   - [x] [nmap](/0062_Tools_nmap)
-  - [ ] ip 命令
+  - [x] [ip 命令](/0190_Tools_Networks_ip)
   - [ ] ss
   - [ ] ping traceroute mtr
   - [ ] NetworkManager 与 netplan
@@ -582,5 +582,6 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
