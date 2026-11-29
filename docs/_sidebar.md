@@ -42,7 +42,9 @@
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
   - [ACL](/0287_Security_ACL)
+  - [系统加固](/0290_Security_Hardening)
   - [SELinux 与 AppArmor](/0288_Security_SELinux)
+  - [auditd](/0291_Security_auditd)
   - [fail2ban](/0289_Security_fail2ban)
 - [Linux Logs](/0136_Logs)
 - [Linux Tools](/0059_Tools)
@@ -299,4 +301,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0054021130</sub></kbd>
+<kbd><sub>@0054261130</sub></kbd>

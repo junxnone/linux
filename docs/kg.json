@@ -694,6 +694,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Security Hardening",
+      "group": 2,
+      "title": "系统加固",
+      "url": "https://junxnone.github.io/linux/#/0290_Security_Hardening",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security auditd",
+      "group": 2,
+      "title": "auditd",
+      "url": "https://junxnone.github.io/linux/#/0291_Security_auditd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -3122,6 +3140,20 @@
     {
       "source": "linux Security",
       "target": "linux Security fail2ban",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Hardening",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security auditd",
       "value": 2,
       "visible": true,
       "expand": true
