@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T16:29:11Z`                               |
+| Updated @ | `2026-11-29T16:35:29Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -189,22 +189,22 @@
       - [x] [信号详解](/0249_Tools_Process_Signal)
       - [x] [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)
       - [x] [nohup 与 disown](/0251_Tools_Process_nohup)
-      - [ ] lsof
+      - [x] [lsof](/0252_Tools_Process_lsof)
   - 定时任务
       - [x] [任务调度总览](/0040_Tools_TaskSchedule)
       - [x] [crontab](/0071_Tools_TaskSchedule_crontab)
       - [x] [at](/0037_Tools_TaskSchedule_at)
       - [x] [batch](/0038_Tools_TaskSchedule_batch)
       - [x] [jobs](/0047_Tools_TaskSchedule_jobs)
-      - [ ] systemd timer
+      - [x] [systemd timer](/0253_Tools_TaskSchedule_SystemdTimer)
   - 服务管理
       - [x] [systemd 概念](/0187_Linux_systemd)
       - [x] [systemctl](/0186_Tools_OS_systemctl)
-      - [ ] unit 文件编写
-      - [ ] target 与启动级别
-      - [ ] 开机自启
-      - [ ] journalctl
-      - [ ] 服务依赖与排错
+      - [x] [unit 文件编写](/0254_Linux_systemd_Unit)
+      - [x] [target 与启动级别](/0255_Linux_systemd_Target)
+      - [x] [开机自启](/0256_Linux_systemd_Autostart)
+      - [x] [journalctl](/0257_Tools_OS_journalctl)
+      - [x] [服务依赖与排错](/0258_Linux_systemd_Troubleshooting)
   - 磁盘与文件系统
       - [x] [File System](/0064_FileSystem)
       - [x] [格式化与文件系统类型](/0081_FileSystem_Format)
@@ -213,9 +213,9 @@
       - [x] [增加 Swap](/0083_Ubuntu_IncreaseSwap)
       - [x] [大于 2TB 的磁盘](/0099_Ubuntu_Issues_DiskLargerThan2TB)
       - [x] [ncdu](/0137_Tools_OS_Disk_ncdu)
-      - [ ] fdisk parted
-      - [ ] mount 与 fstab
-      - [ ] ext4 xfs btrfs
+      - [x] [fdisk parted](/0259_Tools_OS_fdisk)
+      - [x] [mount 与 fstab](/0260_Tools_OS_mount)
+      - [x] [ext4 xfs btrfs](/0261_FileSystem_Types)
       - [ ] RAID 与 mdadm
       - [ ] SMART 磁盘健康
       - [ ] LUKS 磁盘加密
