@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T17:27:43Z`
+Updated @| `2026-11-29T17:35:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -400,19 +400,19 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [perf top](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
   - [x] [火焰图](/0340_Tools_Perf_FlameGraph)
   - [x] [off-CPU 分析](/0341_Tools_Perf_OffCPU)
-  - [ ] Intel VTune
+  - [x] [Intel VTune](/0342_Tools_Perf_VTune)
 - 追踪
-  - [ ] strace
-  - [ ] ltrace
-  - [ ] ftrace 与 trace-cmd
-  - [ ] uprobe 与 kprobe
-  - [ ] eBPF 与 bpftrace
-  - [ ] BCC 工具集
+  - [x] [strace](/0343_Tools_Trace_strace)
+  - [x] [ltrace](/0344_Tools_Trace_ltrace)
+  - [x] [ftrace 与 trace-cmd](/0345_Tools_Trace_ftrace)
+  - [x] [uprobe 与 kprobe](/0346_Tools_Trace_Probe)
+  - [x] [eBPF 与 bpftrace](/0347_Tools_Trace_bpftrace)
+  - [x] [BCC 工具集](/0348_Tools_Trace_BCC)
 - 崩溃分析
-  - [ ] core dump
-  - [ ] gdb 调试
-  - [ ] kdump 与 crash
-  - [ ] 死锁与卡死排查
+  - [x] [core dump](/0349_Linux_Debug_CoreDump)
+  - [x] [gdb 调试](/0350_Linux_Debug_gdb)
+  - [x] [kdump 与 crash](/0351_Linux_Debug_kdump)
+  - [x] [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
 
 ## 5 内核基础
 
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
