@@ -276,6 +276,7 @@
 
 #### **Updated**
 
+- 2026-11-30 00:41&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:41&nbsp;&nbsp; [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Firewall
 - 2026-11-30 00:41&nbsp;&nbsp; [hosts 与 resolv.conf](/0270_Tools_Networks_hosts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:hosts
 - 2026-11-30 00:41&nbsp;&nbsp; [DNS 配置与 dig](/0269_Tools_Networks_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DNS
@@ -286,7 +287,6 @@
 - 2026-11-30 00:40&nbsp;&nbsp; [LUKS](/0264_FileSystem_LUKS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:LUKS
 - 2026-11-30 00:40&nbsp;&nbsp; [SMART](/0263_Tools_OS_smartctl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:smartctl
 - 2026-11-30 00:40&nbsp;&nbsp; [RAID](/0262_FileSystem_RAID)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:RAID
-- 2026-11-30 00:35&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:35&nbsp;&nbsp; [ext4 xfs btrfs](/0261_FileSystem_Types)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Types
 - 2026-11-30 00:35&nbsp;&nbsp; [mount 与 fstab](/0260_Tools_OS_mount)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mount
 - 2026-11-30 00:35&nbsp;&nbsp; [fdisk parted](/0259_Tools_OS_fdisk)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:fdisk
