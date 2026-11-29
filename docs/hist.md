@@ -256,6 +256,7 @@
 
 #### **Updated**
 
+- 2026-11-30 00:29&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:29&nbsp;&nbsp; [nohup 与 disown](/0251_Tools_Process_nohup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:nohup
 - 2026-11-30 00:28&nbsp;&nbsp; [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Zombie
 - 2026-11-30 00:28&nbsp;&nbsp; [信号详解](/0249_Tools_Process_Signal)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Signal
@@ -267,7 +268,6 @@
 - 2026-11-30 00:28&nbsp;&nbsp; [gdb](/0243_Tools_gdb)&nbsp;&nbsp; :bookmark:Tools :bookmark:gdb
 - 2026-11-30 00:28&nbsp;&nbsp; [gcc 与 make](/0242_Tools_gcc)&nbsp;&nbsp; :bookmark:Tools :bookmark:gcc
 - 2026-11-30 00:24&nbsp;&nbsp; [screen](/0237_Tools_Remote_screen)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:screen
-- 2026-11-30 00:23&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:23&nbsp;&nbsp; [wget](/0241_Ubuntu_Download_wget)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:wget
 - 2026-11-30 00:23&nbsp;&nbsp; [curl](/0240_Ubuntu_Download_curl)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:curl
 - 2026-11-30 00:23&nbsp;&nbsp; [sftp](/0239_Tools_Remote_sftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sftp
