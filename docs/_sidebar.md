@@ -23,7 +23,9 @@
     - [tar 备份](/0292_Linux_Backup_tar)
   - Boot
     - [GRUB](/0360_Linux_Boot_GRUB)
+    - [init 与 systemd](/0362_Linux_Boot_Init)
     - [UEFI 与 BIOS](/0359_Linux_Boot_UEFI)
+    - [initramfs](/0361_Linux_Boot_initramfs)
   - Build
     - [源码编译](/0208_Linux_Build_Source)
   - Container
@@ -378,4 +380,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0143031130</sub></kbd>
+<kbd><sub>@0143251130</sub></kbd>

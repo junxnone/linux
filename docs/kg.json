@@ -2566,6 +2566,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Boot initramfs",
+      "group": 3,
+      "title": "initramfs",
+      "url": "https://junxnone.github.io/linux/#/0361_Linux_Boot_initramfs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot Init",
+      "group": 3,
+      "title": "init 与 systemd",
+      "url": "https://junxnone.github.io/linux/#/0362_Linux_Boot_Init",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

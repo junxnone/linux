@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-11-30 01:42&nbsp;&nbsp; [init 与 systemd](/0362_Linux_Boot_Init)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Init
+- 2026-11-30 01:42&nbsp;&nbsp; [initramfs](/0361_Linux_Boot_initramfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:initramfs
 - 2026-11-30 01:42&nbsp;&nbsp; [GRUB](/0360_Linux_Boot_GRUB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:GRUB
 - 2026-11-30 01:42&nbsp;&nbsp; [UEFI 与 BIOS](/0359_Linux_Boot_UEFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:UEFI
 - 2026-11-30 01:42&nbsp;&nbsp; [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcSys
@@ -365,6 +367,9 @@
 
 #### **Updated**
 
+- 2026-11-30 01:42&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 01:42&nbsp;&nbsp; [init 与 systemd](/0362_Linux_Boot_Init)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Init
+- 2026-11-30 01:42&nbsp;&nbsp; [initramfs](/0361_Linux_Boot_initramfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:initramfs
 - 2026-11-30 01:42&nbsp;&nbsp; [GRUB](/0360_Linux_Boot_GRUB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:GRUB
 - 2026-11-30 01:42&nbsp;&nbsp; [UEFI 与 BIOS](/0359_Linux_Boot_UEFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:UEFI
 - 2026-11-30 01:42&nbsp;&nbsp; [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcSys
@@ -373,7 +378,6 @@
 - 2026-11-30 01:42&nbsp;&nbsp; [编译与安装内核](/0355_Linux_Kernel_Build)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Build
 - 2026-11-30 01:42&nbsp;&nbsp; [内核配置 menuconfig](/0354_Linux_Kernel_Config)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Config
 - 2026-11-30 01:42&nbsp;&nbsp; [内核源码树与版本](/0353_Linux_Kernel_Source)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Source
-- 2026-11-30 01:35&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 01:35&nbsp;&nbsp; [死锁与卡死排查](/0352_Linux_Debug_Deadlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Deadlock
 - 2026-11-30 01:35&nbsp;&nbsp; [kdump 与 crash](/0351_Linux_Debug_kdump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kdump
 - 2026-11-30 01:35&nbsp;&nbsp; [gdb 调试](/0350_Linux_Debug_gdb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:gdb
