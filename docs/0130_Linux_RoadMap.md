@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T16:41:19Z`
+Updated @| `2026-11-29T16:47:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -226,9 +226,9 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [DNS 配置与 dig](/0269_Tools_Networks_DNS)
   - [x] [hosts 与 resolv.conf](/0270_Tools_Networks_hosts)
   - [x] [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)
-  - [ ] 路由与 NAT
-  - [ ] tcpdump
-  - [ ] Wireshark
+  - [x] [路由与 NAT](/0272_Tools_Networks_NAT)
+  - [x] [tcpdump](/0273_Tools_Networks_tcpdump)
+  - [x] [Wireshark](/0274_Tools_Networks_Wireshark)
 - 代理
   - [x] [代理总览](/0080_Tools_Networks_Proxy)
   - [x] [代理对比](/0180_Tools_Networks_Proxy_Comparison)
@@ -286,16 +286,16 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Logs 对照](/0136_Logs)
   - [x] [系统 log](/0127_Tools_OS_log)
   - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
-  - [ ] rsyslog
-  - [ ] logrotate
-  - [ ] dmesg
-  - [ ] last 与 lastb
+  - [x] [rsyslog](/0275_Tools_OS_rsyslog)
+  - [x] [logrotate](/0276_Tools_OS_logrotate)
+  - [x] [dmesg](/0277_Tools_OS_dmesg)
+  - [x] [last 与 lastb](/0278_Tools_OS_last)
 - 时间与主机
   - [x] [hostname](/0072_Tools_OS_hostname)
   - [x] [wall](/0115_Tools_OS_wall)
   - [x] [write](/0116_Tools_OS_write)
-  - [ ] 时区与 timedatectl
-  - [ ] NTP 与 chrony
+  - [x] [时区与 timedatectl](/0279_Tools_OS_timedatectl)
+  - [x] [NTP 与 chrony](/0280_Tools_OS_chrony)
 - 硬件信息
   - [x] [OS 工具总览](/0122_Tools_OS)
   - [x] [硬件信息](/0068_Tools_OS_HardwareInfo)
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
