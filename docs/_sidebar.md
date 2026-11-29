@@ -3,6 +3,12 @@
   - [Unix History](/0113_Linux_History)
   - [POSIX VS SystemV](/0082_Linux_POSIX与SystemV)
   - [Linux Kernel](/0013_Linux_Kernel)
+    - [编译与安装内核](/0355_Linux_Kernel_Build)
+    - [内核启动参数](/0356_Linux_Kernel_Cmdline)
+    - [内核配置 menuconfig](/0354_Linux_Kernel_Config)
+    - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
+    - [内核源码树与版本](/0353_Linux_Kernel_Source)
+    - [sysctl 参数](/0357_Linux_Kernel_sysctl)
   - [IPC](/0086_Linux_IPC)
     - [Semaphore](/0088_Linux_IPC_Semaphore)
     - [Tools](/0087_Linux_IPC_SharedMemory)
@@ -15,6 +21,9 @@
     - [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
     - [快照](/0293_Linux_Backup_Snapshot)
     - [tar 备份](/0292_Linux_Backup_tar)
+  - Boot
+    - [GRUB](/0360_Linux_Boot_GRUB)
+    - [UEFI 与 BIOS](/0359_Linux_Boot_UEFI)
   - Build
     - [源码编译](/0208_Linux_Build_Source)
   - Container
@@ -369,4 +378,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0136201130</sub></kbd>
+<kbd><sub>@0143031130</sub></kbd>

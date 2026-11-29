@@ -2494,6 +2494,78 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Source",
+      "group": 3,
+      "title": "内核源码树与版本",
+      "url": "https://junxnone.github.io/linux/#/0353_Linux_Kernel_Source",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Config",
+      "group": 3,
+      "title": "内核配置 menuconfig",
+      "url": "https://junxnone.github.io/linux/#/0354_Linux_Kernel_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Build",
+      "group": 3,
+      "title": "编译与安装内核",
+      "url": "https://junxnone.github.io/linux/#/0355_Linux_Kernel_Build",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Cmdline",
+      "group": 3,
+      "title": "内核启动参数",
+      "url": "https://junxnone.github.io/linux/#/0356_Linux_Kernel_Cmdline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel sysctl",
+      "group": 3,
+      "title": "sysctl 参数",
+      "url": "https://junxnone.github.io/linux/#/0357_Linux_Kernel_sysctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ProcSys",
+      "group": 3,
+      "title": "proc 与 sys 文件系统",
+      "url": "https://junxnone.github.io/linux/#/0358_Linux_Kernel_ProcSys",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot UEFI",
+      "group": 3,
+      "title": "UEFI 与 BIOS",
+      "url": "https://junxnone.github.io/linux/#/0359_Linux_Boot_UEFI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot GRUB",
+      "group": 3,
+      "title": "GRUB",
+      "url": "https://junxnone.github.io/linux/#/0360_Linux_Boot_GRUB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3711,6 +3783,48 @@
       "source": "linux Security",
       "target": "linux Security auditd",
       "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Source",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Config",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Build",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Cmdline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel sysctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ProcSys",
+      "value": 3,
       "visible": true,
       "expand": true
     },
