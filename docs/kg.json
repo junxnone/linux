@@ -1540,6 +1540,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Ubuntu Download wget",
+      "group": 3,
+      "title": "wget",
+      "url": "https://junxnone.github.io/linux/#/0241_Ubuntu_Download_wget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2618,6 +2627,13 @@
     {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download curl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Ubuntu Download",
+      "target": "linux Ubuntu Download wget",
       "value": 3,
       "visible": true,
       "expand": true

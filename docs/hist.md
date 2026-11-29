@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-11-30 00:23&nbsp;&nbsp; [wget](/0241_Ubuntu_Download_wget)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:wget
 - 2026-11-30 00:23&nbsp;&nbsp; [curl](/0240_Ubuntu_Download_curl)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:curl
 - 2026-11-30 00:23&nbsp;&nbsp; [sftp](/0239_Tools_Remote_sftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sftp
 - 2026-11-30 00:23&nbsp;&nbsp; [NFS](/0238_Tools_Remote_NFS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:NFS
@@ -245,6 +246,8 @@
 
 #### **Updated**
 
+- 2026-11-30 00:23&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 00:23&nbsp;&nbsp; [wget](/0241_Ubuntu_Download_wget)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:wget
 - 2026-11-30 00:23&nbsp;&nbsp; [curl](/0240_Ubuntu_Download_curl)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:curl
 - 2026-11-30 00:23&nbsp;&nbsp; [sftp](/0239_Tools_Remote_sftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sftp
 - 2026-11-30 00:23&nbsp;&nbsp; [NFS](/0238_Tools_Remote_NFS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:NFS
@@ -254,7 +257,6 @@
 - 2026-11-30 00:23&nbsp;&nbsp; [Vim 配置](/0234_Tools_Text_Vi_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:Config
 - 2026-11-30 00:23&nbsp;&nbsp; [nano](/0233_Tools_Text_nano)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:nano
 - 2026-11-30 00:22&nbsp;&nbsp; [jq](/0232_Tools_Text_jq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:jq
-- 2026-11-30 00:18&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:18&nbsp;&nbsp; [diff 与 patch](/0231_Tools_Text_diff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:diff
 - 2026-11-30 00:18&nbsp;&nbsp; [tee](/0230_Tools_Text_tee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:tee
 - 2026-11-30 00:18&nbsp;&nbsp; [uniq wc](/0229_Tools_Text_uniq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:uniq
