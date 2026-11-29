@@ -63,6 +63,7 @@
       - [Vi 常用插件](/0017_Tools_Text_Vi_Plugins)
       - [Vi 用例](/0018_Tools_Text_Vi_UseCase)
       - [ctags](/0003_Tools_ctags)
+      - [Vim 配置](/0234_Tools_Text_Vi_Config)
     - [awk](/0052_Tools_Text_awk)
     - [grep 文本过滤工具](/0025_Tools_Text_grep)
     - [sed 文件流编辑器](/0027_Tools_Text_sed)
@@ -73,6 +74,8 @@
     - [cut paste join](/0228_Tools_Text_Columns)
     - [正则表达式](/0227_Tools_Text_Regex)
     - [diff 与 patch](/0231_Tools_Text_diff)
+    - [jq](/0232_Tools_Text_jq)
+    - [nano](/0233_Tools_Text_nano)
     - [tee](/0230_Tools_Text_tee)
     - [uniq wc](/0229_Tools_Text_uniq)
   - [文本对比工具](/0054_Tools_TextCompare)
@@ -189,6 +192,8 @@
   - [远程管理工具](/0075_Tools_Remote)
     - [ssh 远程管理工具](/0011_Tools_Remote_ssh)
       - [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
+      - [ssh config 与跳板机](/0235_Tools_Remote_ssh_Config)
+      - [ssh 端口转发](/0236_Tools_Remote_ssh_Forward)
       - [ssh 密钥](/0188_Tools_Remote_ssh_Key)
     - [scp](/0010_Tools_Remote_scp)
     - [rsync](/0044_Tools_Remote_rsync)
@@ -198,6 +203,9 @@
     - [samba](/0046_Tools_Remote_Samba)
     - [syncthing](/0029_Tools_Remote_syncthing)
     - [VNC Tools](/0103_Tools_Remote_vncserver)
+    - [NFS](/0238_Tools_Remote_NFS)
+    - [screen](/0237_Tools_Remote_screen)
+    - [sftp](/0239_Tools_Remote_sftp)
   - [多媒体工具](/0076_Tools_Media)
     - [ffmpeg 多媒体工具](/0002_Tools_Media_ffmpeg)
     - [MediaInfo](/0053_Tools_Media_mediainfo)
@@ -241,4 +249,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0019141130</sub></kbd>
+<kbd><sub>@0023551130</sub></kbd>

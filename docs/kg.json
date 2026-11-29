@@ -1486,6 +1486,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Text jq",
+      "group": 3,
+      "title": "jq",
+      "url": "https://junxnone.github.io/linux/#/0232_Tools_Text_jq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text nano",
+      "group": 3,
+      "title": "nano",
+      "url": "https://junxnone.github.io/linux/#/0233_Tools_Text_nano",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote screen",
+      "group": 3,
+      "title": "screen",
+      "url": "https://junxnone.github.io/linux/#/0237_Tools_Remote_screen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote NFS",
+      "group": 3,
+      "title": "NFS",
+      "url": "https://junxnone.github.io/linux/#/0238_Tools_Remote_NFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote sftp",
+      "group": 3,
+      "title": "sftp",
+      "url": "https://junxnone.github.io/linux/#/0239_Tools_Remote_sftp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1751,6 +1796,33 @@
       "group": 4,
       "title": "ShellCheck",
       "url": "https://junxnone.github.io/linux/#/0221_Tools_Shell_Script_ShellCheck",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Vi Config",
+      "group": 4,
+      "title": "Vim 配置",
+      "url": "https://junxnone.github.io/linux/#/0234_Tools_Text_Vi_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Config",
+      "group": 4,
+      "title": "ssh config 与跳板机",
+      "url": "https://junxnone.github.io/linux/#/0235_Tools_Remote_ssh_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Forward",
+      "group": 4,
+      "title": "ssh 端口转发",
+      "url": "https://junxnone.github.io/linux/#/0236_Tools_Remote_ssh_Forward",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -2682,6 +2754,27 @@
       "expand": true
     },
     {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote screen",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote NFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote sftp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Media",
       "target": "linux Tools Media ffmpeg",
       "value": 3,
@@ -2880,6 +2973,20 @@
     {
       "source": "linux Tools Text",
       "target": "linux Tools Text diff",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text jq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text nano",
       "value": 3,
       "visible": true,
       "expand": true
@@ -3200,6 +3307,20 @@
       "expand": true
     },
     {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Config",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Forward",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools File Archiver",
       "target": "linux Tools File Archiver 7z",
       "value": 4,
@@ -3216,6 +3337,13 @@
     {
       "source": "linux Tools Text Vi",
       "target": "linux Tools Text Vi UseCase",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text Vi",
+      "target": "linux Tools Text Vi Config",
       "value": 4,
       "visible": true,
       "expand": true
