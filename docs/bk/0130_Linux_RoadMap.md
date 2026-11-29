@@ -3,13 +3,17 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-27T08:02:45Z`                               |
+| Updated @ | `2026-11-29T15:45:38Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
 -----
 
 # [Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)
+
+> 硬件与系统相关条目（命令行工具、内存与 NUMA、perf、UEFI、启动与硬件接口）与 [硬件
+> RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap)
+> 互相引用；带链接的条目指向该系列文章。
 
 ## 1 入门
 
@@ -308,10 +312,14 @@
   - 硬件信息
       - [x] [OS 工具总览](/0122_Tools_OS)
       - [x] [硬件信息](/0068_Tools_OS_HardwareInfo)
-      - [ ] lscpu lsmem lsblk
-      - [ ] lspci lsusb
-      - [ ] dmidecode
-      - [ ] sensors 温度
+      - [x] [lscpu lsmem
+        lsblk](https://junxnone.github.io/xwiki/#/0401_Hardware_Info_Lscpu)
+      - [x] [lspci
+        lsusb](https://junxnone.github.io/xwiki/#/0401_Hardware_Info_Lscpu)
+      - [x]
+        [dmidecode](https://junxnone.github.io/xwiki/#/0400_Hardware_Info)
+      - [x] [sensors
+        温度](https://junxnone.github.io/xwiki/#/0452_Hardware_Practice_PowerThermal)
   - 桌面与外设
       - [x] [桌面总览](/0057_Desktop)
       - [x] [GNOME](/0118_Desktop_GNOME)
@@ -372,8 +380,10 @@
       - [ ] CPU 使用率分解 us sy wa
       - [ ] 上下文切换
       - [ ] 运行队列与调度延迟
-      - [ ] CPU 频率与功耗 turbostat
-      - [ ] CPU 缓存与 perf 计数器
+      - [x] [CPU 频率与功耗
+        turbostat](https://junxnone.github.io/xwiki/#/0399_Hardware_PMUs_Turbostat)
+      - [x] [CPU 缓存与 perf
+        计数器](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
   - 内存
       - [x] [Memory 指标](/0125_Tools_OS_Memory)
       - [ ] free 与 available
@@ -383,18 +393,21 @@
       - [ ] valgrind
       - [ ] OOM 分析
       - [ ] cgroup 内存限制
-      - [ ] 内存带宽测试
+      - [x]
+        [内存带宽测试](https://junxnone.github.io/xwiki/#/0407_Hardware_Perf_STREAM)
   - 磁盘与 I/O
       - [ ] iostat 详解
       - [ ] iotop
       - [ ] blktrace
       - [ ] 文件系统缓存与 drop\_caches
-      - [ ] fio
+      - [x]
+        [fio](https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites)
   - 网络
       - [x] [网络性能工具](/0106_Tools_Networks_PerformanceTools)
       - [ ] ss 详解
       - [ ] sar 网络指标
-      - [ ] iperf
+      - [x]
+        [iperf](https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites)
       - [ ] tcpdump 排错
       - [ ] 丢包与重传分析
   - 基准测试
@@ -404,9 +417,12 @@
       - [ ] Phoronix Test Suite
       - [ ] 基准测试的注意事项
   - 剖析
-      - [ ] perf stat
-      - [ ] perf record 与 report
-      - [ ] perf top
+      - [x] [perf
+        stat](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
+      - [x] [perf record 与
+        report](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
+      - [x] [perf
+        top](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
       - [ ] 火焰图
       - [ ] off-CPU 分析
       - [ ] Intel VTune
@@ -438,7 +454,8 @@
       - [ ] proc 与 sys 文件系统
   - 启动流程
       - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
-      - [ ] UEFI 与 BIOS
+      - [x] [UEFI 与
+        BIOS](https://junxnone.github.io/xwiki/#/0343_X_BIOS_UEFI)
       - [ ] GRUB
       - [ ] initramfs
       - [ ] init 与 systemd
@@ -459,7 +476,8 @@
       - [ ] CFS 与 EEVDF
       - [ ] 实时调度 FIFO RR DEADLINE
       - [ ] 抢占模型
-      - [ ] CPU 亲和与 NUMA 调度
+      - [x] [CPU 亲和与 NUMA
+        调度](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
       - [ ] cgroup CPU 控制
   - 中断与时间
       - [ ] 硬中断与软中断
@@ -468,14 +486,17 @@
       - [ ] hrtimer
   - 内存管理
       - [x] [增加 Swap](/0083_Ubuntu_IncreaseSwap)
-      - [ ] 虚拟内存与页表
+      - [x]
+        [虚拟内存与页表](https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory)
       - [ ] 缺页异常
       - [ ] 伙伴系统与 slab
       - [ ] 页缓存
       - [ ] 内存回收与 kswapd
       - [ ] 交换与 zswap
-      - [ ] 大页与透明大页
-      - [ ] NUMA
+      - [x]
+        [大页与透明大页](https://junxnone.github.io/xwiki/#/0375_Hardware_Memory_HugePage)
+      - [x]
+        [NUMA](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
       - [ ] mmap 与 brk
       - [ ] OOM killer
   - 文件系统与存储
@@ -506,7 +527,8 @@
   - 同步与并发
       - [ ] 自旋锁与互斥锁
       - [ ] RCU
-      - [ ] 原子操作与内存屏障
+      - [x]
+        [原子操作与内存屏障](https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics)
       - [ ] 死锁与 lockdep
   - 容器基础
       - [ ] namespace
@@ -520,7 +542,8 @@
   - 追踪基础设施
       - [ ] tracepoint
       - [ ] ftrace 原理
-      - [ ] perf events
+      - [x] [perf
+        events](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
       - [ ] eBPF 原理
 
 ## 6 驱动与内核开发
@@ -552,12 +575,16 @@
   - 硬件接口
       - [ ] 中断处理
       - [ ] DMA
-      - [ ] I2C
-      - [ ] SPI
+      - [x]
+        [I2C](https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect)
+      - [x]
+        [SPI](https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect)
       - [ ] GPIO
-      - [ ] PCIe
+      - [x]
+        [PCIe](https://junxnone.github.io/xwiki/#/0342_Hardware_PCIe)
       - [ ] USB 驱动
-      - [ ] 电源管理
+      - [x]
+        [电源管理](https://junxnone.github.io/xwiki/#/0415_Hardware_CPU_PowerMgmt)
       - [ ] 固件加载
   - 多媒体与显示
       - [ ] V4L2 框架
