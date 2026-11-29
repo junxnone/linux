@@ -51,6 +51,7 @@
       - [脚本基础](/0214_Tools_Shell_Script_Basic)
       - [条件判断](/0215_Tools_Shell_Script_Condition)
       - [函数](/0217_Tools_Shell_Script_Function)
+      - [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
       - [循环](/0216_Tools_Shell_Script_Loop)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
@@ -227,4 +228,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0013551130</sub></kbd>
+<kbd><sub>@0014061130</sub></kbd>

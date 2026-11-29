@@ -1630,6 +1630,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Script Getopts",
+      "group": 4,
+      "title": "参数与 getopts",
+      "url": "https://junxnone.github.io/linux/#/0218_Tools_Shell_Script_Getopts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Networks Proxy dev sidecar",
       "group": 5,
       "title": "dev-sidecar",
