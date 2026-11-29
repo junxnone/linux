@@ -541,6 +541,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Distro",
+      "group": 2,
+      "title": "发行版",
+      "url": "https://junxnone.github.io/linux/#/0191_Linux_Distro",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1207,6 +1216,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Distro DebianVsRedHat",
+      "group": 3,
+      "title": "Debian 与 RedHat",
+      "url": "https://junxnone.github.io/linux/#/0192_Linux_Distro_DebianVsRedHat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux License GPL",
+      "group": 3,
+      "title": "GPL",
+      "url": "https://junxnone.github.io/linux/#/0193_Linux_License_GPL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install VM",
+      "group": 3,
+      "title": "虚拟机安装",
+      "url": "https://junxnone.github.io/linux/#/0194_Linux_Install_VM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install WSL",
+      "group": 3,
+      "title": "WSL",
+      "url": "https://junxnone.github.io/linux/#/0195_Linux_Install_WSL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install DualBoot",
+      "group": 3,
+      "title": "双系统",
+      "url": "https://junxnone.github.io/linux/#/0196_Linux_Install_DualBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install BootUSB",
+      "group": 3,
+      "title": "启动盘制作",
+      "url": "https://junxnone.github.io/linux/#/0197_Linux_Install_BootUSB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1832,6 +1895,13 @@
     {
       "source": "linux Linux",
       "target": "linux Linux systemd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux Distro",
       "value": 2,
       "visible": true,
       "expand": true
@@ -2637,6 +2707,13 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell Pipe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro DebianVsRedHat",
       "value": 3,
       "visible": true,
       "expand": true

@@ -11,6 +11,15 @@
   - [VNC System](/0105_Linux_VNC)
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
+  - [发行版](/0191_Linux_Distro)
+    - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
+  - Install
+    - [启动盘制作](/0197_Linux_Install_BootUSB)
+    - [双系统](/0196_Linux_Install_DualBoot)
+    - [虚拟机安装](/0194_Linux_Install_VM)
+    - [WSL](/0195_Linux_Install_WSL)
+  - License
+    - [GPL](/0193_Linux_License_GPL)
   - [权限](/0184_Linux_Permission)
   - [systemd](/0187_Linux_systemd)
 - [File System](/0064_FileSystem)
@@ -194,4 +203,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2351071129</sub></kbd>
+<kbd><sub>@0004541130</sub></kbd>
