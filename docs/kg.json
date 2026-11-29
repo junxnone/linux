@@ -550,6 +550,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux FHS",
+      "group": 2,
+      "title": "FHS",
+      "url": "https://junxnone.github.io/linux/#/0199_Linux_FHS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Path",
+      "group": 2,
+      "title": "路径",
+      "url": "https://junxnone.github.io/linux/#/0200_Linux_Path",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1270,6 +1288,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Terminal",
+      "group": 3,
+      "title": "终端与 Shell",
+      "url": "https://junxnone.github.io/linux/#/0198_Tools_Shell_Terminal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1902,6 +1929,20 @@
     {
       "source": "linux Linux",
       "target": "linux Linux Distro",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux FHS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux Path",
       "value": 2,
       "visible": true,
       "expand": true
@@ -2707,6 +2748,13 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell Pipe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Terminal",
       "value": 3,
       "visible": true,
       "expand": true

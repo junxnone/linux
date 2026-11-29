@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-11-30 00:04&nbsp;&nbsp; [路径](/0200_Linux_Path)&nbsp;&nbsp; :bookmark:Linux :bookmark:Path
+- 2026-11-30 00:04&nbsp;&nbsp; [FHS](/0199_Linux_FHS)&nbsp;&nbsp; :bookmark:Linux :bookmark:FHS
+- 2026-11-30 00:04&nbsp;&nbsp; [终端与 Shell](/0198_Tools_Shell_Terminal)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Terminal
 - 2026-11-30 00:04&nbsp;&nbsp; [启动盘制作](/0197_Linux_Install_BootUSB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:BootUSB
 - 2026-11-30 00:04&nbsp;&nbsp; [双系统](/0196_Linux_Install_DualBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:DualBoot
 - 2026-11-30 00:04&nbsp;&nbsp; [WSL](/0195_Linux_Install_WSL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:WSL
@@ -202,6 +205,10 @@
 
 #### **Updated**
 
+- 2026-11-30 00:04&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 00:04&nbsp;&nbsp; [路径](/0200_Linux_Path)&nbsp;&nbsp; :bookmark:Linux :bookmark:Path
+- 2026-11-30 00:04&nbsp;&nbsp; [FHS](/0199_Linux_FHS)&nbsp;&nbsp; :bookmark:Linux :bookmark:FHS
+- 2026-11-30 00:04&nbsp;&nbsp; [终端与 Shell](/0198_Tools_Shell_Terminal)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Terminal
 - 2026-11-30 00:04&nbsp;&nbsp; [启动盘制作](/0197_Linux_Install_BootUSB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:BootUSB
 - 2026-11-30 00:04&nbsp;&nbsp; [双系统](/0196_Linux_Install_DualBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:DualBoot
 - 2026-11-30 00:04&nbsp;&nbsp; [WSL](/0195_Linux_Install_WSL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:WSL
@@ -209,7 +216,6 @@
 - 2026-11-30 00:04&nbsp;&nbsp; [GPL](/0193_Linux_License_GPL)&nbsp;&nbsp; :bookmark:Linux :bookmark:License :bookmark:GPL
 - 2026-11-30 00:04&nbsp;&nbsp; [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:DebianVsRedHat
 - 2026-11-30 00:04&nbsp;&nbsp; [发行版](/0191_Linux_Distro)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro
-- 2026-11-29 23:50&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-29 23:50&nbsp;&nbsp; [ip](/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
 - 2026-11-29 23:50&nbsp;&nbsp; [tar](/0189_Tools_File_tar)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:tar
 - 2026-11-29 23:50&nbsp;&nbsp; [ssh 密钥](/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key

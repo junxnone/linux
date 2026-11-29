@@ -13,6 +13,7 @@
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
   - [发行版](/0191_Linux_Distro)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
+  - [FHS](/0199_Linux_FHS)
   - Install
     - [启动盘制作](/0197_Linux_Install_BootUSB)
     - [双系统](/0196_Linux_Install_DualBoot)
@@ -20,6 +21,7 @@
     - [WSL](/0195_Linux_Install_WSL)
   - License
     - [GPL](/0193_Linux_License_GPL)
+  - [路径](/0200_Linux_Path)
   - [权限](/0184_Linux_Permission)
   - [systemd](/0187_Linux_systemd)
 - [File System](/0064_FileSystem)
@@ -36,6 +38,7 @@
     - [xargs](/0022_Tools_xargs)
     - [管道](/0185_Tools_Shell_Pipe)
     - [重定向](/0183_Tools_Shell_Redirect)
+    - [终端与 Shell](/0198_Tools_Shell_Terminal)
   - [文本编辑](/0078_Tools_Text)
     - [Vi](/0039_Tools_Text_Vi)
       - [Vi 常用插件](/0017_Tools_Text_Vi_Plugins)
@@ -203,4 +206,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0004541130</sub></kbd>
+<kbd><sub>@0005181130</sub></kbd>
