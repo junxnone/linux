@@ -308,6 +308,8 @@
     - [cal 日历小工具](/0007_Tools_cal)
     - [date - 时间管理工具](/0024_Tools_date)
   - Perf
+    - [火焰图](/0340_Tools_Perf_FlameGraph)
+    - [off-CPU 分析](/0341_Tools_Perf_OffCPU)
     - [blktrace](/0325_Tools_Perf_blktrace)
     - [perf record 与 report](/0338_Tools_Perf_perfrecord)
     - [perf stat](/0337_Tools_Perf_perfstat)
@@ -354,4 +356,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0127491130</sub></kbd>
+<kbd><sub>@0128071130</sub></kbd>

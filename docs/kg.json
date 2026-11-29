@@ -2377,6 +2377,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Perf FlameGraph",
+      "group": 3,
+      "title": "火焰图",
+      "url": "https://junxnone.github.io/linux/#/0340_Tools_Perf_FlameGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf OffCPU",
+      "group": 3,
+      "title": "off-CPU 分析",
+      "url": "https://junxnone.github.io/linux/#/0341_Tools_Perf_OffCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
