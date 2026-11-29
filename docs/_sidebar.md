@@ -11,6 +11,8 @@
   - [VNC System](/0105_Linux_VNC)
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
+  - [权限](/0184_Linux_Permission)
+  - [systemd](/0187_Linux_systemd)
 - [File System](/0064_FileSystem)
   - [文件系统格式](/0081_FileSystem_Format)
 - [Driver](/0005_Driver)
@@ -23,6 +25,8 @@
     - [history 命令行历史管理](/0049_Tools_history)
     - [script 记录终端执行命令历史](/0006_Tools_script)
     - [xargs](/0022_Tools_xargs)
+    - [管道](/0185_Tools_Shell_Pipe)
+    - [重定向](/0183_Tools_Shell_Redirect)
   - [文本编辑](/0078_Tools_Text)
     - [Vi](/0039_Tools_Text_Vi)
       - [Vi 常用插件](/0017_Tools_Text_Vi_Plugins)
@@ -45,6 +49,7 @@
     - [rename](/0050_Tools_File_rename)
     - [压缩解压](/0020_Tools_File_Archiver)
       - [7z](/0128_Tools_File_Archiver_7z)
+    - [tar](/0189_Tools_File_tar)
   - [进程管理工具](/0032_Tools_Process)
     - [top](/0009_Tools_Process_top)
     - [kill 停止进程](/0019_Tools_Process_kill)
@@ -76,6 +81,7 @@
     - [write](/0116_Tools_OS_write)
     - [watch](/0098_Tools_OS_watch)
     - [xset](/0008_Tools_OS_xset)
+    - [systemctl](/0186_Tools_OS_systemctl)
   - [Networks](/0060_Tools_Networks)
     - [网络性能测试工具](/0106_Tools_Networks_PerformanceTools)
     - [查看端口](/0056_Tools_Networks_Port)
@@ -132,9 +138,11 @@
       - [proxychains](/0140_Tools_Networks_Proxy_proxychains)
       - dev
         - [dev-sidecar](/0138_Tools_Networks_Proxy_dev_sidecar)
+    - [ip](/0190_Tools_Networks_ip)
   - [远程管理工具](/0075_Tools_Remote)
     - [ssh 远程管理工具](/0011_Tools_Remote_ssh)
       - [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
+      - [ssh 密钥](/0188_Tools_Remote_ssh_Key)
     - [scp](/0010_Tools_Remote_scp)
     - [rsync](/0044_Tools_Remote_rsync)
     - [tmux](/0051_Tools_Remote_tmux)
@@ -186,4 +194,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2346211129</sub></kbd>
+<kbd><sub>@2350571129</sub></kbd>

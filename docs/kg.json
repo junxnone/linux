@@ -523,6 +523,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Permission",
+      "group": 2,
+      "title": "权限",
+      "url": "https://junxnone.github.io/linux/#/0184_Linux_Permission",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd",
+      "group": 2,
+      "title": "systemd",
+      "url": "https://junxnone.github.io/linux/#/0187_Linux_systemd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1144,6 +1162,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Redirect",
+      "group": 3,
+      "title": "重定向",
+      "url": "https://junxnone.github.io/linux/#/0183_Tools_Shell_Redirect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Pipe",
+      "group": 3,
+      "title": "管道",
+      "url": "https://junxnone.github.io/linux/#/0185_Tools_Shell_Pipe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS systemctl",
+      "group": 3,
+      "title": "systemctl",
+      "url": "https://junxnone.github.io/linux/#/0186_Tools_OS_systemctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File tar",
+      "group": 3,
+      "title": "tar",
+      "url": "https://junxnone.github.io/linux/#/0189_Tools_File_tar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks ip",
+      "group": 3,
+      "title": "ip",
+      "url": "https://junxnone.github.io/linux/#/0190_Tools_Networks_ip",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1310,6 +1373,15 @@
       "group": 4,
       "title": "Protocol",
       "url": "https://junxnone.github.io/linux/#/0182_Tools_Networks_Proxy_Protocol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Key",
+      "group": 4,
+      "title": "ssh 密钥",
+      "url": "https://junxnone.github.io/linux/#/0188_Tools_Remote_ssh_Key",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -1751,6 +1823,20 @@
       "expand": true
     },
     {
+      "source": "linux Linux",
+      "target": "linux Linux Permission",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux systemd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Desktop",
       "target": "linux Desktop CentOS",
       "value": 2,
@@ -2143,6 +2229,13 @@
       "expand": true
     },
     {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks ip",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Remote",
       "target": "linux Tools Remote scp",
       "value": 3,
@@ -2257,6 +2350,13 @@
     {
       "source": "linux Tools File",
       "target": "linux Tools File rename",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File tar",
       "value": 3,
       "visible": true,
       "expand": true
@@ -2514,6 +2614,13 @@
       "expand": true
     },
     {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS systemctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell hotkey",
       "value": 3,
@@ -2521,8 +2628,29 @@
       "expand": true
     },
     {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Redirect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Pipe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Remote ssh",
       "target": "linux Tools Remote ssh WorkUnStable",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Key",
       "value": 4,
       "visible": true,
       "expand": true
