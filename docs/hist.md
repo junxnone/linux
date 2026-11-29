@@ -266,6 +266,7 @@
 
 #### **Updated**
 
+- 2026-11-30 00:35&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:35&nbsp;&nbsp; [ext4 xfs btrfs](/0261_FileSystem_Types)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Types
 - 2026-11-30 00:35&nbsp;&nbsp; [mount 与 fstab](/0260_Tools_OS_mount)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mount
 - 2026-11-30 00:35&nbsp;&nbsp; [fdisk parted](/0259_Tools_OS_fdisk)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:fdisk
@@ -276,7 +277,6 @@
 - 2026-11-30 00:34&nbsp;&nbsp; [unit 文件编写](/0254_Linux_systemd_Unit)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Unit
 - 2026-11-30 00:34&nbsp;&nbsp; [systemd timer](/0253_Tools_TaskSchedule_SystemdTimer)&nbsp;&nbsp; :bookmark:Tools :bookmark:TaskSchedule :bookmark:SystemdTimer
 - 2026-11-30 00:34&nbsp;&nbsp; [lsof](/0252_Tools_Process_lsof)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:lsof
-- 2026-11-30 00:29&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:29&nbsp;&nbsp; [nohup 与 disown](/0251_Tools_Process_nohup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:nohup
 - 2026-11-30 00:28&nbsp;&nbsp; [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Zombie
 - 2026-11-30 00:28&nbsp;&nbsp; [信号详解](/0249_Tools_Process_Signal)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Signal
