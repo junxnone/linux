@@ -195,6 +195,7 @@
 
 #### **Updated**
 
+- 2026-11-29 23:50&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-29 23:50&nbsp;&nbsp; [ip](/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
 - 2026-11-29 23:50&nbsp;&nbsp; [tar](/0189_Tools_File_tar)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:tar
 - 2026-11-29 23:50&nbsp;&nbsp; [ssh 密钥](/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key
@@ -203,7 +204,6 @@
 - 2026-11-29 23:50&nbsp;&nbsp; [管道](/0185_Tools_Shell_Pipe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Pipe
 - 2026-11-29 23:50&nbsp;&nbsp; [权限](/0184_Linux_Permission)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission
 - 2026-11-29 23:50&nbsp;&nbsp; [重定向](/0183_Tools_Shell_Redirect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Redirect
-- 2026-11-29 23:45&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-27 09:32&nbsp;&nbsp; [Linux](/0001_Linux)&nbsp;&nbsp; :bookmark:Linux
 - 2026-11-26 18:28&nbsp;&nbsp; [ShadowSocks](/0067_Tools_Networks_Proxy_shadowsocks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:shadowsocks
 - 2026-11-26 18:28&nbsp;&nbsp; [V2Ray](/0066_Tools_Networks_Proxy_V2Ray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray
