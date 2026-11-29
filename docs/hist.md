@@ -246,12 +246,12 @@
 
 #### **Updated**
 
+- 2026-11-30 00:24&nbsp;&nbsp; [screen](/0237_Tools_Remote_screen)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:screen
 - 2026-11-30 00:23&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:23&nbsp;&nbsp; [wget](/0241_Ubuntu_Download_wget)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:wget
 - 2026-11-30 00:23&nbsp;&nbsp; [curl](/0240_Ubuntu_Download_curl)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:curl
 - 2026-11-30 00:23&nbsp;&nbsp; [sftp](/0239_Tools_Remote_sftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sftp
 - 2026-11-30 00:23&nbsp;&nbsp; [NFS](/0238_Tools_Remote_NFS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:NFS
-- 2026-11-30 00:23&nbsp;&nbsp; [screen](/0237_Tools_Remote_screen)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:screen
 - 2026-11-30 00:23&nbsp;&nbsp; [ssh 端口转发](/0236_Tools_Remote_ssh_Forward)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Forward
 - 2026-11-30 00:23&nbsp;&nbsp; [ssh config 与跳板机](/0235_Tools_Remote_ssh_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Config
 - 2026-11-30 00:23&nbsp;&nbsp; [Vim 配置](/0234_Tools_Text_Vi_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:Config
