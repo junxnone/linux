@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-11-30 01:35&nbsp;&nbsp; [kdump 与 crash](/0351_Linux_Debug_kdump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kdump
+- 2026-11-30 01:35&nbsp;&nbsp; [gdb 调试](/0350_Linux_Debug_gdb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:gdb
+- 2026-11-30 01:35&nbsp;&nbsp; [core dump](/0349_Linux_Debug_CoreDump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CoreDump
+- 2026-11-30 01:35&nbsp;&nbsp; [BCC 工具集](/0348_Tools_Trace_BCC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:BCC
+- 2026-11-30 01:35&nbsp;&nbsp; [eBPF 与 bpftrace](/0347_Tools_Trace_bpftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:bpftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [uprobe 与 kprobe](/0346_Tools_Trace_Probe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:Probe
+- 2026-11-30 01:35&nbsp;&nbsp; [ftrace 与 trace-cmd](/0345_Tools_Trace_ftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [ltrace](/0344_Tools_Trace_ltrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ltrace
+- 2026-11-30 01:34&nbsp;&nbsp; [strace](/0343_Tools_Trace_strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:strace
+- 2026-11-30 01:34&nbsp;&nbsp; [Intel VTune](/0342_Tools_Perf_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:VTune
 - 2026-11-30 01:27&nbsp;&nbsp; [off-CPU 分析](/0341_Tools_Perf_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:OffCPU
 - 2026-11-30 01:27&nbsp;&nbsp; [火焰图](/0340_Tools_Perf_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:FlameGraph
 - 2026-11-30 01:27&nbsp;&nbsp; [perf top](/0339_Tools_Perf_perftop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perftop
@@ -346,6 +356,16 @@
 
 #### **Updated**
 
+- 2026-11-30 01:35&nbsp;&nbsp; [kdump 与 crash](/0351_Linux_Debug_kdump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kdump
+- 2026-11-30 01:35&nbsp;&nbsp; [gdb 调试](/0350_Linux_Debug_gdb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:gdb
+- 2026-11-30 01:35&nbsp;&nbsp; [core dump](/0349_Linux_Debug_CoreDump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CoreDump
+- 2026-11-30 01:35&nbsp;&nbsp; [BCC 工具集](/0348_Tools_Trace_BCC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:BCC
+- 2026-11-30 01:35&nbsp;&nbsp; [eBPF 与 bpftrace](/0347_Tools_Trace_bpftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:bpftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [uprobe 与 kprobe](/0346_Tools_Trace_Probe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:Probe
+- 2026-11-30 01:35&nbsp;&nbsp; [ftrace 与 trace-cmd](/0345_Tools_Trace_ftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [ltrace](/0344_Tools_Trace_ltrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ltrace
+- 2026-11-30 01:34&nbsp;&nbsp; [strace](/0343_Tools_Trace_strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:strace
+- 2026-11-30 01:34&nbsp;&nbsp; [Intel VTune](/0342_Tools_Perf_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:VTune
 - 2026-11-30 01:27&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 01:27&nbsp;&nbsp; [off-CPU 分析](/0341_Tools_Perf_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:OffCPU
 - 2026-11-30 01:27&nbsp;&nbsp; [火焰图](/0340_Tools_Perf_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:FlameGraph

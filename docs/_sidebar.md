@@ -21,6 +21,10 @@
     - [Docker 基础](/0295_Linux_Container_Docker)
       - [镜像与容器](/0296_Linux_Container_Docker_Image)
       - [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)
+  - Debug
+    - [core dump](/0349_Linux_Debug_CoreDump)
+    - [gdb 调试](/0350_Linux_Debug_gdb)
+    - [kdump 与 crash](/0351_Linux_Debug_kdump)
   - [发行版](/0191_Linux_Distro)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
   - [FHS](/0199_Linux_FHS)
@@ -310,10 +314,18 @@
   - Perf
     - [火焰图](/0340_Tools_Perf_FlameGraph)
     - [off-CPU 分析](/0341_Tools_Perf_OffCPU)
+    - [Intel VTune](/0342_Tools_Perf_VTune)
     - [blktrace](/0325_Tools_Perf_blktrace)
     - [perf record 与 report](/0338_Tools_Perf_perfrecord)
     - [perf stat](/0337_Tools_Perf_perfstat)
     - [perf top](/0339_Tools_Perf_perftop)
+  - Trace
+    - [BCC 工具集](/0348_Tools_Trace_BCC)
+    - [uprobe 与 kprobe](/0346_Tools_Trace_Probe)
+    - [eBPF 与 bpftrace](/0347_Tools_Trace_bpftrace)
+    - [ftrace 与 trace-cmd](/0345_Tools_Trace_ftrace)
+    - [ltrace](/0344_Tools_Trace_ltrace)
+    - [strace](/0343_Tools_Trace_strace)
   - [cmake](/0245_Tools_cmake)
   - [gcc 与 make](/0242_Tools_gcc)
   - [gdb](/0243_Tools_gdb)
@@ -356,4 +368,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0128071130</sub></kbd>
+<kbd><sub>@0136001130</sub></kbd>

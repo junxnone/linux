@@ -2395,6 +2395,96 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Perf VTune",
+      "group": 3,
+      "title": "Intel VTune",
+      "url": "https://junxnone.github.io/linux/#/0342_Tools_Perf_VTune",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace strace",
+      "group": 3,
+      "title": "strace",
+      "url": "https://junxnone.github.io/linux/#/0343_Tools_Trace_strace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace ltrace",
+      "group": 3,
+      "title": "ltrace",
+      "url": "https://junxnone.github.io/linux/#/0344_Tools_Trace_ltrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace ftrace",
+      "group": 3,
+      "title": "ftrace 与 trace-cmd",
+      "url": "https://junxnone.github.io/linux/#/0345_Tools_Trace_ftrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace Probe",
+      "group": 3,
+      "title": "uprobe 与 kprobe",
+      "url": "https://junxnone.github.io/linux/#/0346_Tools_Trace_Probe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace bpftrace",
+      "group": 3,
+      "title": "eBPF 与 bpftrace",
+      "url": "https://junxnone.github.io/linux/#/0347_Tools_Trace_bpftrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace BCC",
+      "group": 3,
+      "title": "BCC 工具集",
+      "url": "https://junxnone.github.io/linux/#/0348_Tools_Trace_BCC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug CoreDump",
+      "group": 3,
+      "title": "core dump",
+      "url": "https://junxnone.github.io/linux/#/0349_Linux_Debug_CoreDump",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug gdb",
+      "group": 3,
+      "title": "gdb 调试",
+      "url": "https://junxnone.github.io/linux/#/0350_Linux_Debug_gdb",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug kdump",
+      "group": 3,
+      "title": "kdump 与 crash",
+      "url": "https://junxnone.github.io/linux/#/0351_Linux_Debug_kdump",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
