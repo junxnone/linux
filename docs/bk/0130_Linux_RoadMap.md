@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T17:07:00Z`                               |
+| Updated @ | `2026-11-29T17:13:39Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -380,21 +380,21 @@
       - [x] [htop 与 btop](/0310_Tools_Process_btop)
   - CPU
       - [x] [CPU 使用率分解 us sy wa](/0311_Linux_Perf_CPUUsage)
-      - [ ] 上下文切换
-      - [ ] 运行队列与调度延迟
+      - [x] [上下文切换](/0312_Linux_Perf_ContextSwitch)
+      - [x] [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
       - [x] [CPU 频率与功耗
         turbostat](https://junxnone.github.io/xwiki/#/0399_Hardware_PMUs_Turbostat)
       - [x] [CPU 缓存与 perf
         计数器](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
   - 内存
       - [x] [Memory 指标](/0125_Tools_OS_Memory)
-      - [ ] free 与 available
-      - [ ] slabtop
-      - [ ] smem
-      - [ ] 内存泄漏排查
-      - [ ] valgrind
-      - [ ] OOM 分析
-      - [ ] cgroup 内存限制
+      - [x] [free 与 available](/0316_Tools_OS_free)
+      - [x] [slabtop](/0317_Tools_OS_slabtop)
+      - [x] [smem](/0317_Tools_OS_slabtop)
+      - [x] [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
+      - [x] [valgrind](/0319_Tools_valgrind)
+      - [x] [OOM 分析](/0320_Linux_Perf_OOM)
+      - [x] [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
       - [x]
         [内存带宽测试](https://junxnone.github.io/xwiki/#/0407_Hardware_Perf_STREAM)
   - 磁盘与 I/O
