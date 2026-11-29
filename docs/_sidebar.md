@@ -46,6 +46,7 @@
     - [管道](/0185_Tools_Shell_Pipe)
     - [重定向](/0183_Tools_Shell_Redirect)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
+    - [命令替换与变量](/0211_Tools_Shell_Variable)
   - [文本编辑](/0078_Tools_Text)
     - [Vi](/0039_Tools_Text_Vi)
       - [Vi 常用插件](/0017_Tools_Text_Vi_Plugins)
@@ -219,4 +220,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0009461130</sub></kbd>
+<kbd><sub>@0010011130</sub></kbd>

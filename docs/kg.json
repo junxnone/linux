@@ -1369,6 +1369,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Variable",
+      "group": 3,
+      "title": "命令替换与变量",
+      "url": "https://junxnone.github.io/linux/#/0211_Tools_Shell_Variable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2887,6 +2896,13 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell Glob",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Variable",
       "value": 3,
       "visible": true,
       "expand": true
