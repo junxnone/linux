@@ -2584,6 +2584,87 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel UserKernelMode",
+      "group": 3,
+      "title": "用户态与内核态",
+      "url": "https://junxnone.github.io/linux/#/0363_Linux_Kernel_UserKernelMode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Syscall",
+      "group": 3,
+      "title": "系统调用路径",
+      "url": "https://junxnone.github.io/linux/#/0364_Linux_Kernel_Syscall",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel vDSO",
+      "group": 3,
+      "title": "vDSO",
+      "url": "https://junxnone.github.io/linux/#/0365_Linux_Kernel_vDSO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel seccomp",
+      "group": 3,
+      "title": "seccomp",
+      "url": "https://junxnone.github.io/linux/#/0366_Linux_Kernel_seccomp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TaskStruct",
+      "group": 3,
+      "title": "task_struct",
+      "url": "https://junxnone.github.io/linux/#/0367_Linux_Kernel_TaskStruct",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ForkExecClone",
+      "group": 3,
+      "title": "fork exec clone",
+      "url": "https://junxnone.github.io/linux/#/0368_Linux_Kernel_ForkExecClone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Futex",
+      "group": 3,
+      "title": "线程与 futex",
+      "url": "https://junxnone.github.io/linux/#/0369_Linux_Kernel_Futex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Signal",
+      "group": 3,
+      "title": "信号机制",
+      "url": "https://junxnone.github.io/linux/#/0370_Linux_Kernel_Signal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel AddressSpace",
+      "group": 3,
+      "title": "进程的虚拟地址空间",
+      "url": "https://junxnone.github.io/linux/#/0371_Linux_Kernel_AddressSpace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2930,6 +3011,15 @@
       "group": 4,
       "title": "tcpdump 排错",
       "url": "https://junxnone.github.io/linux/#/0331_Tools_Networks_tcpdump_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sched CFS",
+      "group": 4,
+      "title": "CFS 与 EEVDF",
+      "url": "https://junxnone.github.io/linux/#/0372_Linux_Kernel_Sched_CFS",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3842,6 +3932,69 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel ProcSys",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UserKernelMode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Syscall",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel vDSO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel seccomp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TaskStruct",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ForkExecClone",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Futex",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Signal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel AddressSpace",
       "value": 3,
       "visible": true,
       "expand": true
