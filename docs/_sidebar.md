@@ -144,9 +144,11 @@
     - [dpkg](/0206_Tools_OS_dpkg)
     - [fdisk parted](/0259_Tools_OS_fdisk)
     - [journalctl](/0257_Tools_OS_journalctl)
+    - [logrotate](/0276_Tools_OS_logrotate)
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
+    - [rsyslog](/0275_Tools_OS_rsyslog)
     - [SMART](/0263_Tools_OS_smartctl)
     - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
@@ -210,11 +212,14 @@
         - [dev-sidecar](/0138_Tools_Networks_Proxy_dev_sidecar)
     - [DNS 配置与 dig](/0269_Tools_Networks_DNS)
     - [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)
+    - [路由与 NAT](/0272_Tools_Networks_NAT)
     - [NetworkManager 与 netplan](/0268_Tools_Networks_NetworkManager)
+    - [Wireshark](/0274_Tools_Networks_Wireshark)
     - [hosts 与 resolv.conf](/0270_Tools_Networks_hosts)
     - [ip](/0190_Tools_Networks_ip)
     - [ping traceroute mtr](/0267_Tools_Networks_ping)
     - [ss](/0266_Tools_Networks_ss)
+    - [tcpdump](/0273_Tools_Networks_tcpdump)
   - [远程管理工具](/0075_Tools_Remote)
     - [ssh 远程管理工具](/0011_Tools_Remote_ssh)
       - [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
@@ -281,4 +286,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0041481130</sub></kbd>
+<kbd><sub>@0047331130</sub></kbd>

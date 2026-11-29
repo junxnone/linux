@@ -1819,6 +1819,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Networks NAT",
+      "group": 3,
+      "title": "路由与 NAT",
+      "url": "https://junxnone.github.io/linux/#/0272_Tools_Networks_NAT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks tcpdump",
+      "group": 3,
+      "title": "tcpdump",
+      "url": "https://junxnone.github.io/linux/#/0273_Tools_Networks_tcpdump",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks Wireshark",
+      "group": 3,
+      "title": "Wireshark",
+      "url": "https://junxnone.github.io/linux/#/0274_Tools_Networks_Wireshark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS rsyslog",
+      "group": 3,
+      "title": "rsyslog",
+      "url": "https://junxnone.github.io/linux/#/0275_Tools_OS_rsyslog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS logrotate",
+      "group": 3,
+      "title": "logrotate",
+      "url": "https://junxnone.github.io/linux/#/0276_Tools_OS_logrotate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3161,6 +3206,27 @@
       "expand": true
     },
     {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks NAT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks tcpdump",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks Wireshark",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Remote",
       "target": "linux Tools Remote scp",
       "value": 3,
@@ -3688,6 +3754,20 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS smartctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS rsyslog",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS logrotate",
       "value": 3,
       "visible": true,
       "expand": true
