@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T17:20:52Z`                               |
+| Updated @ | `2026-11-29T17:27:43Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -411,13 +411,13 @@
       - [x]
         [iperf](https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites)
       - [x] [tcpdump 排错](/0331_Tools_Networks_tcpdump_Troubleshooting)
-      - [ ] 丢包与重传分析
+      - [x] [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
   - 基准测试
       - [x] [Benchmark](/0129_Tools_Benchmark)
-      - [ ] sysbench
-      - [ ] stress-ng
-      - [ ] Phoronix Test Suite
-      - [ ] 基准测试的注意事项
+      - [x] [sysbench](/0333_Tools_Benchmark_sysbench)
+      - [x] [stress-ng](/0334_Tools_Benchmark_stressng)
+      - [x] [Phoronix Test Suite](/0335_Tools_Benchmark_Phoronix)
+      - [x] [基准测试的注意事项](/0336_Tools_Benchmark_Notes)
   - 剖析
       - [x] [perf
         stat](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
@@ -425,8 +425,8 @@
         report](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
       - [x] [perf
         top](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
-      - [ ] 火焰图
-      - [ ] off-CPU 分析
+      - [x] [火焰图](/0340_Tools_Perf_FlameGraph)
+      - [x] [off-CPU 分析](/0341_Tools_Perf_OffCPU)
       - [ ] Intel VTune
   - 追踪
       - [ ] strace
