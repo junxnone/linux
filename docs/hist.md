@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-11-30 00:18&nbsp;&nbsp; [diff 与 patch](/0231_Tools_Text_diff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:diff
+- 2026-11-30 00:18&nbsp;&nbsp; [tee](/0230_Tools_Text_tee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:tee
+- 2026-11-30 00:18&nbsp;&nbsp; [uniq wc](/0229_Tools_Text_uniq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:uniq
+- 2026-11-30 00:18&nbsp;&nbsp; [cut paste join](/0228_Tools_Text_Columns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Columns
+- 2026-11-30 00:18&nbsp;&nbsp; [正则表达式](/0227_Tools_Text_Regex)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Regex
+- 2026-11-30 00:18&nbsp;&nbsp; [du df](/0226_Tools_File_DiskUsage)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:DiskUsage
+- 2026-11-30 00:18&nbsp;&nbsp; [locate](/0225_Tools_File_locate)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:locate
+- 2026-11-30 00:18&nbsp;&nbsp; [file stat touch](/0224_Tools_File_Stat)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:Stat
+- 2026-11-30 00:17&nbsp;&nbsp; [cat less head tail](/0223_Tools_File_View)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:View
+- 2026-11-30 00:17&nbsp;&nbsp; [cp mv rm mkdir](/0222_Tools_File_CopyMove)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:CopyMove
 - 2026-11-30 00:13&nbsp;&nbsp; [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ShellCheck
 - 2026-11-30 00:13&nbsp;&nbsp; [脚本调试](/0220_Tools_Shell_Script_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Debug
 - 2026-11-30 00:13&nbsp;&nbsp; [错误处理](/0219_Tools_Shell_Script_ErrorHandling)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ErrorHandling
@@ -226,7 +236,17 @@
 
 #### **Updated**
 
-- 2026-11-30 00:14&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 00:18&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 00:18&nbsp;&nbsp; [diff 与 patch](/0231_Tools_Text_diff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:diff
+- 2026-11-30 00:18&nbsp;&nbsp; [tee](/0230_Tools_Text_tee)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:tee
+- 2026-11-30 00:18&nbsp;&nbsp; [uniq wc](/0229_Tools_Text_uniq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:uniq
+- 2026-11-30 00:18&nbsp;&nbsp; [cut paste join](/0228_Tools_Text_Columns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Columns
+- 2026-11-30 00:18&nbsp;&nbsp; [正则表达式](/0227_Tools_Text_Regex)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Regex
+- 2026-11-30 00:18&nbsp;&nbsp; [du df](/0226_Tools_File_DiskUsage)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:DiskUsage
+- 2026-11-30 00:18&nbsp;&nbsp; [locate](/0225_Tools_File_locate)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:locate
+- 2026-11-30 00:18&nbsp;&nbsp; [file stat touch](/0224_Tools_File_Stat)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:Stat
+- 2026-11-30 00:17&nbsp;&nbsp; [cat less head tail](/0223_Tools_File_View)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:View
+- 2026-11-30 00:17&nbsp;&nbsp; [cp mv rm mkdir](/0222_Tools_File_CopyMove)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:CopyMove
 - 2026-11-30 00:13&nbsp;&nbsp; [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ShellCheck
 - 2026-11-30 00:13&nbsp;&nbsp; [脚本调试](/0220_Tools_Shell_Script_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Debug
 - 2026-11-30 00:13&nbsp;&nbsp; [错误处理](/0219_Tools_Shell_Script_ErrorHandling)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ErrorHandling

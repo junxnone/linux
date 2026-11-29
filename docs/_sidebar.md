@@ -70,6 +70,11 @@
     - [tr](/0026_Tools_Text_tr)
     - [json](/0042_Tools_Text_json)
     - [shuf 随机选取工具](/0028_Tools_shuf)
+    - [cut paste join](/0228_Tools_Text_Columns)
+    - [正则表达式](/0227_Tools_Text_Regex)
+    - [diff 与 patch](/0231_Tools_Text_diff)
+    - [tee](/0230_Tools_Text_tee)
+    - [uniq wc](/0229_Tools_Text_uniq)
   - [文本对比工具](/0054_Tools_TextCompare)
     - [meld 文件对比工具](/0004_Tools_TextCompare_meld)
   - [文件管理](/0077_Tools_File)
@@ -80,6 +85,11 @@
     - [rename](/0050_Tools_File_rename)
     - [压缩解压](/0020_Tools_File_Archiver)
       - [7z](/0128_Tools_File_Archiver_7z)
+    - [cp mv rm mkdir](/0222_Tools_File_CopyMove)
+    - [du df](/0226_Tools_File_DiskUsage)
+    - [file stat touch](/0224_Tools_File_Stat)
+    - [cat less head tail](/0223_Tools_File_View)
+    - [locate](/0225_Tools_File_locate)
     - [tar](/0189_Tools_File_tar)
   - [进程管理工具](/0032_Tools_Process)
     - [top](/0009_Tools_Process_top)
@@ -231,4 +241,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0014331130</sub></kbd>
+<kbd><sub>@0019141130</sub></kbd>

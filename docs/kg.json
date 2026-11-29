@@ -1396,6 +1396,96 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools File CopyMove",
+      "group": 3,
+      "title": "cp mv rm mkdir",
+      "url": "https://junxnone.github.io/linux/#/0222_Tools_File_CopyMove",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File View",
+      "group": 3,
+      "title": "cat less head tail",
+      "url": "https://junxnone.github.io/linux/#/0223_Tools_File_View",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File Stat",
+      "group": 3,
+      "title": "file stat touch",
+      "url": "https://junxnone.github.io/linux/#/0224_Tools_File_Stat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File locate",
+      "group": 3,
+      "title": "locate",
+      "url": "https://junxnone.github.io/linux/#/0225_Tools_File_locate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File DiskUsage",
+      "group": 3,
+      "title": "du df",
+      "url": "https://junxnone.github.io/linux/#/0226_Tools_File_DiskUsage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Regex",
+      "group": 3,
+      "title": "正则表达式",
+      "url": "https://junxnone.github.io/linux/#/0227_Tools_Text_Regex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Columns",
+      "group": 3,
+      "title": "cut paste join",
+      "url": "https://junxnone.github.io/linux/#/0228_Tools_Text_Columns",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text uniq",
+      "group": 3,
+      "title": "uniq wc",
+      "url": "https://junxnone.github.io/linux/#/0229_Tools_Text_uniq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text tee",
+      "group": 3,
+      "title": "tee",
+      "url": "https://junxnone.github.io/linux/#/0230_Tools_Text_tee",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text diff",
+      "group": 3,
+      "title": "diff 与 patch",
+      "url": "https://junxnone.github.io/linux/#/0231_Tools_Text_diff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2669,6 +2759,41 @@
       "expand": true
     },
     {
+      "source": "linux Tools File",
+      "target": "linux Tools File CopyMove",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File View",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File Stat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File locate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File DiskUsage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Text",
       "target": "linux Tools TextCompare meld",
       "value": 3,
@@ -2720,6 +2845,41 @@
     {
       "source": "linux Tools Text",
       "target": "linux Tools Text awk",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Regex",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Columns",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text uniq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text tee",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text diff",
       "value": 3,
       "visible": true,
       "expand": true
