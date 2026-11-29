@@ -232,6 +232,7 @@
     - [命令行下载 Google Drive 文件](/0109_Ubuntu_Download_GoogleDriveFilesCMD)
     - [aria2](/0091_Ubuntu_Download_aria2)
     - [magnetW 磁力下载工具](/0055_Ubuntu_Download_magnetW)
+    - [curl](/0240_Ubuntu_Download_curl)
   - [Ubuntu Install Steam](/0063_Ubuntu_InstallSteam)
   - [Ubuntu Issues](/0121_Ubuntu_Issues)
     - [桌面不显示](/0095_Ubuntu_Issues_DesktopDisplay)
@@ -249,4 +250,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0023551130</sub></kbd>
+<kbd><sub>@0024011130</sub></kbd>

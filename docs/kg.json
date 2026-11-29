@@ -1531,6 +1531,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Ubuntu Download curl",
+      "group": 3,
+      "title": "curl",
+      "url": "https://junxnone.github.io/linux/#/0240_Ubuntu_Download_curl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2602,6 +2611,13 @@
     {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download GoogleDriveFilesCMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Ubuntu Download",
+      "target": "linux Ubuntu Download curl",
       "value": 3,
       "visible": true,
       "expand": true
