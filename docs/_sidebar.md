@@ -23,6 +23,7 @@
       - [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)
   - Debug
     - [core dump](/0349_Linux_Debug_CoreDump)
+    - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
     - [gdb 调试](/0350_Linux_Debug_gdb)
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
   - [发行版](/0191_Linux_Distro)
@@ -368,4 +369,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0136001130</sub></kbd>
+<kbd><sub>@0136201130</sub></kbd>

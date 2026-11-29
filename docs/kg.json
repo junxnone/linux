@@ -2485,6 +2485,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Debug Deadlock",
+      "group": 3,
+      "title": "死锁与卡死排查",
+      "url": "https://junxnone.github.io/linux/#/0352_Linux_Debug_Deadlock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
