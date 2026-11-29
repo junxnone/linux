@@ -2233,6 +2233,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf OOM",
+      "group": 3,
+      "title": "OOM 分析",
+      "url": "https://junxnone.github.io/linux/#/0320_Linux_Perf_OOM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CgroupMemory",
+      "group": 3,
+      "title": "cgroup 内存限制",
+      "url": "https://junxnone.github.io/linux/#/0321_Linux_Perf_CgroupMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

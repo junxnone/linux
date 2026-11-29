@@ -37,10 +37,12 @@
     - [基线与对比](/0303_Linux_Perf_Baseline)
     - [CPU 缓存与 perf 计数器](/0315_Linux_Perf_CPUCache)
     - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
+    - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [负载](/0304_Linux_Perf_LoadAverage)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
+    - [OOM 分析](/0320_Linux_Perf_OOM)
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
@@ -333,4 +335,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0113461130</sub></kbd>
+<kbd><sub>@0114061130</sub></kbd>
