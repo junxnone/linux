@@ -33,6 +33,9 @@
   - License
     - [GPL](/0193_Linux_License_GPL)
   - [路径](/0200_Linux_Path)
+  - Perf
+    - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
+    - [USE 方法](/0300_Linux_Perf_USE)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
   - Virtualization
@@ -312,4 +315,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0100441130</sub></kbd>
+<kbd><sub>@0100581130</sub></kbd>

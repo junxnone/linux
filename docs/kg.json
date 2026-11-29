@@ -2053,6 +2053,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf USE",
+      "group": 3,
+      "title": "USE 方法",
+      "url": "https://junxnone.github.io/linux/#/0300_Linux_Perf_USE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf LatencyThroughput",
+      "group": 3,
+      "title": "延迟与吞吐",
+      "url": "https://junxnone.github.io/linux/#/0301_Linux_Perf_LatencyThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
