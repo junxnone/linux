@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T16:09:34Z`
+Updated @| `2026-11-29T16:14:00Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -68,18 +68,18 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [命令替换与变量](/0211_Tools_Shell_Variable)
   - [x] [标准输入输出与重定向](/0183_Tools_Shell_Redirect)
   - [x] [管道](/0185_Tools_Shell_Pipe)
-  - [ ] 别名与函数
-  - [ ] 作业控制与后台运行
+  - [x] [别名与函数](/0212_Tools_Shell_Alias)
+  - [x] [作业控制与后台运行](/0213_Tools_Shell_JobControl)
 - Shell 脚本
   - [x] [script 记录终端](/0006_Tools_script)
-  - [ ] 脚本基础与 shebang
-  - [ ] 条件判断
-  - [ ] 循环
-  - [ ] 函数
-  - [ ] 参数与 getopts
-  - [ ] 错误处理 set -euo pipefail
-  - [ ] 脚本调试 set -x
-  - [ ] ShellCheck
+  - [x] [脚本基础与 shebang](/0214_Tools_Shell_Script_Basic)
+  - [x] [条件判断](/0215_Tools_Shell_Script_Condition)
+  - [x] [循环](/0216_Tools_Shell_Script_Loop)
+  - [x] [函数](/0217_Tools_Shell_Script_Function)
+  - [x] [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
+  - [x] [错误处理 set -euo pipefail](/0219_Tools_Shell_Script_ErrorHandling)
+  - [x] [脚本调试 set -x](/0220_Tools_Shell_Script_Debug)
+  - [x] [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
 - 文件操作
   - [x] [文件工具总览](/0077_Tools_File)
   - [x] [ls](/0023_Tools_File_ls)
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
