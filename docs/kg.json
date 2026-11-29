@@ -1378,6 +1378,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Alias",
+      "group": 3,
+      "title": "别名与函数",
+      "url": "https://junxnone.github.io/linux/#/0212_Tools_Shell_Alias",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell JobControl",
+      "group": 3,
+      "title": "作业控制",
+      "url": "https://junxnone.github.io/linux/#/0213_Tools_Shell_JobControl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1571,6 +1589,42 @@
       "group": 4,
       "title": "pip 与虚拟环境",
       "url": "https://junxnone.github.io/linux/#/0209_Tools_OS_pip_venv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Basic",
+      "group": 4,
+      "title": "脚本基础",
+      "url": "https://junxnone.github.io/linux/#/0214_Tools_Shell_Script_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Condition",
+      "group": 4,
+      "title": "条件判断",
+      "url": "https://junxnone.github.io/linux/#/0215_Tools_Shell_Script_Condition",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Loop",
+      "group": 4,
+      "title": "循环",
+      "url": "https://junxnone.github.io/linux/#/0216_Tools_Shell_Script_Loop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Function",
+      "group": 4,
+      "title": "函数",
+      "url": "https://junxnone.github.io/linux/#/0217_Tools_Shell_Script_Function",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -2903,6 +2957,20 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell Variable",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Alias",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell JobControl",
       "value": 3,
       "visible": true,
       "expand": true

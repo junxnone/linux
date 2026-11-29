@@ -40,11 +40,18 @@
     - [history 命令行历史管理](/0049_Tools_history)
     - [script 记录终端执行命令历史](/0006_Tools_script)
     - [xargs](/0022_Tools_xargs)
+    - [别名与函数](/0212_Tools_Shell_Alias)
     - [环境变量](/0202_Tools_Shell_Env)
     - [通配符与引号](/0210_Tools_Shell_Glob)
     - [帮助系统](/0201_Tools_Shell_Help)
+    - [作业控制](/0213_Tools_Shell_JobControl)
     - [管道](/0185_Tools_Shell_Pipe)
     - [重定向](/0183_Tools_Shell_Redirect)
+    - Script
+      - [脚本基础](/0214_Tools_Shell_Script_Basic)
+      - [条件判断](/0215_Tools_Shell_Script_Condition)
+      - [函数](/0217_Tools_Shell_Script_Function)
+      - [循环](/0216_Tools_Shell_Script_Loop)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
   - [文本编辑](/0078_Tools_Text)
@@ -220,4 +227,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0010011130</sub></kbd>
+<kbd><sub>@0013551130</sub></kbd>

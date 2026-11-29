@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-11-30 00:13&nbsp;&nbsp; [函数](/0217_Tools_Shell_Script_Function)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Function
+- 2026-11-30 00:13&nbsp;&nbsp; [循环](/0216_Tools_Shell_Script_Loop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Loop
+- 2026-11-30 00:13&nbsp;&nbsp; [条件判断](/0215_Tools_Shell_Script_Condition)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Condition
+- 2026-11-30 00:13&nbsp;&nbsp; [脚本基础](/0214_Tools_Shell_Script_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Basic
+- 2026-11-30 00:13&nbsp;&nbsp; [作业控制](/0213_Tools_Shell_JobControl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:JobControl
+- 2026-11-30 00:12&nbsp;&nbsp; [别名与函数](/0212_Tools_Shell_Alias)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Alias
 - 2026-11-30 00:09&nbsp;&nbsp; [命令替换与变量](/0211_Tools_Shell_Variable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Variable
 - 2026-11-30 00:09&nbsp;&nbsp; [通配符与引号](/0210_Tools_Shell_Glob)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Glob
 - 2026-11-30 00:09&nbsp;&nbsp; [pip 与虚拟环境](/0209_Tools_OS_pip_venv)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pip :bookmark:venv
@@ -216,6 +222,12 @@
 
 #### **Updated**
 
+- 2026-11-30 00:13&nbsp;&nbsp; [函数](/0217_Tools_Shell_Script_Function)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Function
+- 2026-11-30 00:13&nbsp;&nbsp; [循环](/0216_Tools_Shell_Script_Loop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Loop
+- 2026-11-30 00:13&nbsp;&nbsp; [条件判断](/0215_Tools_Shell_Script_Condition)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Condition
+- 2026-11-30 00:13&nbsp;&nbsp; [脚本基础](/0214_Tools_Shell_Script_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Basic
+- 2026-11-30 00:13&nbsp;&nbsp; [作业控制](/0213_Tools_Shell_JobControl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:JobControl
+- 2026-11-30 00:12&nbsp;&nbsp; [别名与函数](/0212_Tools_Shell_Alias)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Alias
 - 2026-11-30 00:09&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:09&nbsp;&nbsp; [命令替换与变量](/0211_Tools_Shell_Variable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Variable
 - 2026-11-30 00:09&nbsp;&nbsp; [通配符与引号](/0210_Tools_Shell_Glob)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Glob
