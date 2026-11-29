@@ -613,6 +613,15 @@
       "childLinks": []
     },
     {
+      "id": "linux FileSystem Types",
+      "group": 2,
+      "title": "ext4 xfs btrfs",
+      "url": "https://junxnone.github.io/linux/#/0261_FileSystem_Types",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1639,6 +1648,87 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Process lsof",
+      "group": 3,
+      "title": "lsof",
+      "url": "https://junxnone.github.io/linux/#/0252_Tools_Process_lsof",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools TaskSchedule SystemdTimer",
+      "group": 3,
+      "title": "systemd timer",
+      "url": "https://junxnone.github.io/linux/#/0253_Tools_TaskSchedule_SystemdTimer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Unit",
+      "group": 3,
+      "title": "unit 文件编写",
+      "url": "https://junxnone.github.io/linux/#/0254_Linux_systemd_Unit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Target",
+      "group": 3,
+      "title": "target 与启动级别",
+      "url": "https://junxnone.github.io/linux/#/0255_Linux_systemd_Target",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Autostart",
+      "group": 3,
+      "title": "开机自启",
+      "url": "https://junxnone.github.io/linux/#/0256_Linux_systemd_Autostart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS journalctl",
+      "group": 3,
+      "title": "journalctl",
+      "url": "https://junxnone.github.io/linux/#/0257_Tools_OS_journalctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Troubleshooting",
+      "group": 3,
+      "title": "服务依赖与排错",
+      "url": "https://junxnone.github.io/linux/#/0258_Linux_systemd_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS fdisk",
+      "group": 3,
+      "title": "fdisk parted",
+      "url": "https://junxnone.github.io/linux/#/0259_Tools_OS_fdisk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS mount",
+      "group": 3,
+      "title": "mount 与 fstab",
+      "url": "https://junxnone.github.io/linux/#/0260_Tools_OS_mount",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2624,6 +2714,13 @@
       "expand": true
     },
     {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem Types",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Ubuntu",
       "target": "linux Ubuntu Download",
       "value": 2,
@@ -2827,6 +2924,13 @@
       "expand": true
     },
     {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process lsof",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools TaskSchedule",
       "target": "linux Tools TaskSchedule at",
       "value": 3,
@@ -2850,6 +2954,13 @@
     {
       "source": "linux Tools TaskSchedule",
       "target": "linux Tools TaskSchedule crontab",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools TaskSchedule",
+      "target": "linux Tools TaskSchedule SystemdTimer",
       "value": 3,
       "visible": true,
       "expand": true
@@ -3401,6 +3512,27 @@
       "expand": true
     },
     {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS journalctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS fdisk",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS mount",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell hotkey",
       "value": 3,
@@ -3473,6 +3605,34 @@
     {
       "source": "linux Linux Permission",
       "target": "linux Linux Permission Special",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Unit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Target",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Autostart",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Troubleshooting",
       "value": 3,
       "visible": true,
       "expand": true

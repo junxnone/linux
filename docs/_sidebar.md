@@ -28,8 +28,13 @@
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
   - [systemd](/0187_Linux_systemd)
+    - [开机自启](/0256_Linux_systemd_Autostart)
+    - [target 与启动级别](/0255_Linux_systemd_Target)
+    - [服务依赖与排错](/0258_Linux_systemd_Troubleshooting)
+    - [unit 文件编写](/0254_Linux_systemd_Unit)
 - [File System](/0064_FileSystem)
   - [文件系统格式](/0081_FileSystem_Format)
+  - [ext4 xfs btrfs](/0261_FileSystem_Types)
 - [Driver](/0005_Driver)
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
@@ -102,6 +107,7 @@
     - [信号详解](/0249_Tools_Process_Signal)
     - [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)
     - [htop](/0247_Tools_Process_htop)
+    - [lsof](/0252_Tools_Process_lsof)
     - [nice renice](/0248_Tools_Process_nice)
     - [nohup 与 disown](/0251_Tools_Process_nohup)
     - [ps 与 pstree](/0246_Tools_Process_ps)
@@ -110,6 +116,7 @@
     - [at 定时任务管理工具](/0037_Tools_TaskSchedule_at)
     - [batch 基于 at 任务管理工具](/0038_Tools_TaskSchedule_batch)
     - [jobs](/0047_Tools_TaskSchedule_jobs)
+    - [systemd timer](/0253_Tools_TaskSchedule_SystemdTimer)
   - [OS Tools](/0122_Tools_OS)
     - [Hardware Information  查看工具](/0068_Tools_OS_HardwareInfo)
     - [Memory 监测工具](/0125_Tools_OS_Memory)
@@ -132,6 +139,9 @@
     - [watch](/0098_Tools_OS_watch)
     - [xset](/0008_Tools_OS_xset)
     - [dpkg](/0206_Tools_OS_dpkg)
+    - [fdisk parted](/0259_Tools_OS_fdisk)
+    - [journalctl](/0257_Tools_OS_journalctl)
+    - [mount 与 fstab](/0260_Tools_OS_mount)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
     - [sudo](/0204_Tools_OS_sudo)
@@ -261,4 +271,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0029411130</sub></kbd>
+<kbd><sub>@0035371130</sub></kbd>
