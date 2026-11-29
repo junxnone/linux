@@ -1639,6 +1639,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Script ErrorHandling",
+      "group": 4,
+      "title": "错误处理",
+      "url": "https://junxnone.github.io/linux/#/0219_Tools_Shell_Script_ErrorHandling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Debug",
+      "group": 4,
+      "title": "脚本调试",
+      "url": "https://junxnone.github.io/linux/#/0220_Tools_Shell_Script_Debug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script ShellCheck",
+      "group": 4,
+      "title": "ShellCheck",
+      "url": "https://junxnone.github.io/linux/#/0221_Tools_Shell_Script_ShellCheck",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Networks Proxy dev sidecar",
       "group": 5,
       "title": "dev-sidecar",

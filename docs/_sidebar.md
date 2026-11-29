@@ -50,9 +50,12 @@
     - Script
       - [脚本基础](/0214_Tools_Shell_Script_Basic)
       - [条件判断](/0215_Tools_Shell_Script_Condition)
+      - [脚本调试](/0220_Tools_Shell_Script_Debug)
+      - [错误处理](/0219_Tools_Shell_Script_ErrorHandling)
       - [函数](/0217_Tools_Shell_Script_Function)
       - [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
       - [循环](/0216_Tools_Shell_Script_Loop)
+      - [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
   - [文本编辑](/0078_Tools_Text)
@@ -228,4 +231,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0014061130</sub></kbd>
+<kbd><sub>@0014331130</sub></kbd>
