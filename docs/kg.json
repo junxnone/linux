@@ -2071,6 +2071,87 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf Troubleshooting",
+      "group": 3,
+      "title": "排错流程",
+      "url": "https://junxnone.github.io/linux/#/0302_Linux_Perf_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Baseline",
+      "group": 3,
+      "title": "基线与对比",
+      "url": "https://junxnone.github.io/linux/#/0303_Linux_Perf_Baseline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf LoadAverage",
+      "group": 3,
+      "title": "负载",
+      "url": "https://junxnone.github.io/linux/#/0304_Linux_Perf_LoadAverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf SamplingTracing",
+      "group": 3,
+      "title": "采样与追踪的区别",
+      "url": "https://junxnone.github.io/linux/#/0305_Linux_Perf_SamplingTracing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS uptime",
+      "group": 3,
+      "title": "uptime",
+      "url": "https://junxnone.github.io/linux/#/0306_Tools_OS_uptime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS vmstat",
+      "group": 3,
+      "title": "vmstat",
+      "url": "https://junxnone.github.io/linux/#/0307_Tools_OS_vmstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS mpstat",
+      "group": 3,
+      "title": "mpstat",
+      "url": "https://junxnone.github.io/linux/#/0308_Tools_OS_mpstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS pidstat",
+      "group": 3,
+      "title": "pidstat",
+      "url": "https://junxnone.github.io/linux/#/0309_Tools_OS_pidstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process btop",
+      "group": 3,
+      "title": "htop 与 btop",
+      "url": "https://junxnone.github.io/linux/#/0310_Tools_Process_btop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3361,6 +3442,13 @@
       "expand": true
     },
     {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process btop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools TaskSchedule",
       "target": "linux Tools TaskSchedule at",
       "value": 3,
@@ -4098,6 +4186,34 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS sensors",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS uptime",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS vmstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS mpstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS pidstat",
       "value": 3,
       "visible": true,
       "expand": true

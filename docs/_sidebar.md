@@ -34,7 +34,11 @@
     - [GPL](/0193_Linux_License_GPL)
   - [路径](/0200_Linux_Path)
   - Perf
+    - [基线与对比](/0303_Linux_Perf_Baseline)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
+    - [负载](/0304_Linux_Perf_LoadAverage)
+    - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
+    - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
@@ -128,6 +132,7 @@
     - [chrt 管理进程属性](/0012_Tools_chrt)
     - [信号详解](/0249_Tools_Process_Signal)
     - [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)
+    - [htop 与 btop](/0310_Tools_Process_btop)
     - [htop](/0247_Tools_Process_htop)
     - [lsof](/0252_Tools_Process_lsof)
     - [nice renice](/0248_Tools_Process_nice)
@@ -171,6 +176,8 @@
     - [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)
     - [lspci lsusb](/0282_Tools_OS_lspci)
     - [mount 与 fstab](/0260_Tools_OS_mount)
+    - [mpstat](/0308_Tools_OS_mpstat)
+    - [pidstat](/0309_Tools_OS_pidstat)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
     - [rsyslog](/0275_Tools_OS_rsyslog)
@@ -179,6 +186,8 @@
     - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
     - [时区与 timedatectl](/0279_Tools_OS_timedatectl)
+    - [uptime](/0306_Tools_OS_uptime)
+    - [vmstat](/0307_Tools_OS_vmstat)
     - yum
       - [yum 与 dnf](/0207_Tools_OS_yum_dnf)
   - [Networks](/0060_Tools_Networks)
@@ -315,4 +324,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0101081130</sub></kbd>
+<kbd><sub>@0107121130</sub></kbd>

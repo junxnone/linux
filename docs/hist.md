@@ -4,6 +4,15 @@
 
 #### **Created**
 
+- 2026-11-30 01:06&nbsp;&nbsp; [htop 与 btop](/0310_Tools_Process_btop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:btop
+- 2026-11-30 01:06&nbsp;&nbsp; [pidstat](/0309_Tools_OS_pidstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pidstat
+- 2026-11-30 01:06&nbsp;&nbsp; [mpstat](/0308_Tools_OS_mpstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mpstat
+- 2026-11-30 01:06&nbsp;&nbsp; [vmstat](/0307_Tools_OS_vmstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:vmstat
+- 2026-11-30 01:06&nbsp;&nbsp; [uptime](/0306_Tools_OS_uptime)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:uptime
+- 2026-11-30 01:06&nbsp;&nbsp; [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SamplingTracing
+- 2026-11-30 01:06&nbsp;&nbsp; [负载](/0304_Linux_Perf_LoadAverage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LoadAverage
+- 2026-11-30 01:06&nbsp;&nbsp; [基线与对比](/0303_Linux_Perf_Baseline)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Baseline
+- 2026-11-30 01:06&nbsp;&nbsp; [排错流程](/0302_Linux_Perf_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Troubleshooting
 - 2026-11-30 01:00&nbsp;&nbsp; [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LatencyThroughput
 - 2026-11-30 01:00&nbsp;&nbsp; [USE 方法](/0300_Linux_Perf_USE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:USE
 - 2026-11-30 01:00&nbsp;&nbsp; [libvirt](/0299_Linux_Virtualization_libvirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:libvirt
@@ -306,6 +315,15 @@
 
 #### **Updated**
 
+- 2026-11-30 01:06&nbsp;&nbsp; [htop 与 btop](/0310_Tools_Process_btop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:btop
+- 2026-11-30 01:06&nbsp;&nbsp; [pidstat](/0309_Tools_OS_pidstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pidstat
+- 2026-11-30 01:06&nbsp;&nbsp; [mpstat](/0308_Tools_OS_mpstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mpstat
+- 2026-11-30 01:06&nbsp;&nbsp; [vmstat](/0307_Tools_OS_vmstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:vmstat
+- 2026-11-30 01:06&nbsp;&nbsp; [uptime](/0306_Tools_OS_uptime)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:uptime
+- 2026-11-30 01:06&nbsp;&nbsp; [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SamplingTracing
+- 2026-11-30 01:06&nbsp;&nbsp; [负载](/0304_Linux_Perf_LoadAverage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LoadAverage
+- 2026-11-30 01:06&nbsp;&nbsp; [基线与对比](/0303_Linux_Perf_Baseline)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Baseline
+- 2026-11-30 01:06&nbsp;&nbsp; [排错流程](/0302_Linux_Perf_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Troubleshooting
 - 2026-11-30 01:00&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 01:00&nbsp;&nbsp; [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LatencyThroughput
 - 2026-11-30 01:00&nbsp;&nbsp; [USE 方法](/0300_Linux_Perf_USE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:USE
