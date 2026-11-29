@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-29T17:35:49Z`
+Updated @| `2026-11-29T17:42:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -420,19 +420,19 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Kernel 概览](/0013_Linux_Kernel)
   - [x] [设置默认内核](/0114_Ubuntu_SetDefaultKernel)
   - [x] [内核升级](/0073_Tools_OS_KernelUpgrade)
-  - [ ] 内核源码树结构
-  - [ ] 内核版本与 LTS
-  - [ ] 内核配置 menuconfig
-  - [ ] 编译与安装内核
-  - [ ] 内核启动参数
-  - [ ] sysctl 参数
-  - [ ] proc 与 sys 文件系统
+  - [x] [内核源码树结构](/0353_Linux_Kernel_Source)
+  - [x] [内核版本与 LTS](/0353_Linux_Kernel_Source)
+  - [x] [内核配置 menuconfig](/0354_Linux_Kernel_Config)
+  - [x] [编译与安装内核](/0355_Linux_Kernel_Build)
+  - [x] [内核启动参数](/0356_Linux_Kernel_Cmdline)
+  - [x] [sysctl 参数](/0357_Linux_Kernel_sysctl)
+  - [x] [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
 - 启动流程
   - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
   - [x] [UEFI 与 BIOS](https://junxnone.github.io/xwiki/#/0343_X_BIOS_UEFI)
-  - [ ] GRUB
-  - [ ] initramfs
-  - [ ] init 与 systemd
+  - [x] [GRUB](/0360_Linux_Boot_GRUB)
+  - [x] [initramfs](/0361_Linux_Boot_initramfs)
+  - [x] [init 与 systemd](/0362_Linux_Boot_Init)
 - 系统调用
   - [ ] 用户态与内核态
   - [ ] 系统调用路径
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
