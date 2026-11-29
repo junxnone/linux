@@ -2,7 +2,7 @@
 Title | Tools Remote screen
 -- | --
 Created @ | `2026-11-29T16:23:22Z`
-Updated @| `2026-11-29T16:23:22Z`
+Updated @| `2026-11-29T16:24:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/237)
 
@@ -55,7 +55,7 @@ screen 的所有快捷键都以前缀 `Ctrl+a` 开头，再按功能键：
 | `Ctrl+a` `"` | 窗口列表，选择切换 |
 | `Ctrl+a` `A` | 重命名当前窗口 |
 | `Ctrl+a` `k` | 杀掉当前窗口 |
-| `Ctrl+a` `S` / `|` | 水平 / 垂直分屏 |
+| `Ctrl+a` `S` / `Ctrl+a` `|` | 水平 / 垂直分屏 |
 | `Ctrl+a` `Tab` | 切换分屏区域 |
 | `Ctrl+a` `[` | 进入复制/滚动模式（`Esc` 退出） |
 | `Ctrl+a` `?` | 帮助 |
