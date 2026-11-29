@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T16:18:45Z`                               |
+| Updated @ | `2026-11-29T16:23:49Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -114,13 +114,13 @@
       - [x] [uniq wc](/0229_Tools_Text_uniq)
       - [x] [tee](/0230_Tools_Text_tee)
       - [x] [diff 与 patch](/0231_Tools_Text_diff)
-      - [ ] jq
+      - [x] [jq](/0232_Tools_Text_jq)
   - 编辑器
       - [x] [Vi](/0039_Tools_Text_Vi)
       - [x] [Vi UseCase](/0018_Tools_Text_Vi_UseCase)
       - [x] [Vi Plugins](/0017_Tools_Text_Vi_Plugins)
-      - [ ] nano
-      - [ ] Vim 配置
+      - [x] [nano](/0233_Tools_Text_nano)
+      - [x] [Vim 配置](/0234_Tools_Text_Vi_Config)
   - 文本对比
       - [x] [文本对比总览](/0054_Tools_TextCompare)
       - [x] [meld](/0004_Tools_TextCompare_meld)
@@ -130,18 +130,18 @@
       - [x] [ssh 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
       - [x] [sshd 问题](/0132_Ubuntu_Issues_sshd)
       - [x] [ssh 密钥与免密登录](/0188_Tools_Remote_ssh_Key)
-      - [ ] ssh config 与跳板机
-      - [ ] ssh 端口转发
+      - [x] [ssh config 与跳板机](/0235_Tools_Remote_ssh_Config)
+      - [x] [ssh 端口转发](/0236_Tools_Remote_ssh_Forward)
       - [x] [scp](/0010_Tools_Remote_scp)
       - [x] [rsync](/0044_Tools_Remote_rsync)
       - [x] [tmux](/0051_Tools_Remote_tmux)
       - [x] [tmux Arch](/0111_Tools_Remote_tmux_Arch)
       - [x] [tmux 插件](/0112_Tools_Remote_tmux_plugins)
-      - [ ] screen
+      - [x] [screen](/0237_Tools_Remote_screen)
       - [x] [Samba](/0046_Tools_Remote_Samba)
       - [x] [syncthing](/0029_Tools_Remote_syncthing)
-      - [ ] NFS
-      - [ ] sftp
+      - [x] [NFS](/0238_Tools_Remote_NFS)
+      - [x] [sftp](/0239_Tools_Remote_sftp)
   - 远程桌面
       - [x] [远程桌面](/0058_Ubuntu_RemoteDesktop)
       - [x] [VNC](/0105_Linux_VNC)
@@ -153,8 +153,8 @@
       - [x] [磁力链接](/0055_Ubuntu_Download_magnetW)
       - [x] [Google Drive
         命令行下载](/0109_Ubuntu_Download_GoogleDriveFilesCMD)
-      - [ ] curl
-      - [ ] wget
+      - [x] [curl](/0240_Ubuntu_Download_curl)
+      - [x] [wget](/0241_Ubuntu_Download_wget)
   - 多媒体
       - [x] [多媒体工具总览](/0076_Tools_Media)
       - [x] [ffmpeg](/0002_Tools_Media_ffmpeg)
