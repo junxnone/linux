@@ -11,9 +11,12 @@
   - [VNC System](/0105_Linux_VNC)
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
+  - Build
+    - [源码编译](/0208_Linux_Build_Source)
   - [发行版](/0191_Linux_Distro)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
   - [FHS](/0199_Linux_FHS)
+  - [用户组](/0205_Linux_Group)
   - Install
     - [启动盘制作](/0197_Linux_Install_BootUSB)
     - [双系统](/0196_Linux_Install_DualBoot)
@@ -23,6 +26,7 @@
     - [GPL](/0193_Linux_License_GPL)
   - [路径](/0200_Linux_Path)
   - [权限](/0184_Linux_Permission)
+    - [特殊权限](/0203_Linux_Permission_Special)
   - [systemd](/0187_Linux_systemd)
 - [File System](/0064_FileSystem)
   - [文件系统格式](/0081_FileSystem_Format)
@@ -36,6 +40,9 @@
     - [history 命令行历史管理](/0049_Tools_history)
     - [script 记录终端执行命令历史](/0006_Tools_script)
     - [xargs](/0022_Tools_xargs)
+    - [环境变量](/0202_Tools_Shell_Env)
+    - [通配符与引号](/0210_Tools_Shell_Glob)
+    - [帮助系统](/0201_Tools_Shell_Help)
     - [管道](/0185_Tools_Shell_Pipe)
     - [重定向](/0183_Tools_Shell_Redirect)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
@@ -93,7 +100,13 @@
     - [write](/0116_Tools_OS_write)
     - [watch](/0098_Tools_OS_watch)
     - [xset](/0008_Tools_OS_xset)
+    - [dpkg](/0206_Tools_OS_dpkg)
+    - pip
+      - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
+    - [sudo](/0204_Tools_OS_sudo)
     - [systemctl](/0186_Tools_OS_systemctl)
+    - yum
+      - [yum 与 dnf](/0207_Tools_OS_yum_dnf)
   - [Networks](/0060_Tools_Networks)
     - [网络性能测试工具](/0106_Tools_Networks_PerformanceTools)
     - [查看端口](/0056_Tools_Networks_Port)
@@ -206,4 +219,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0005181130</sub></kbd>
+<kbd><sub>@0009461130</sub></kbd>

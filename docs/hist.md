@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-11-30 00:09&nbsp;&nbsp; [通配符与引号](/0210_Tools_Shell_Glob)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Glob
+- 2026-11-30 00:09&nbsp;&nbsp; [pip 与虚拟环境](/0209_Tools_OS_pip_venv)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pip :bookmark:venv
+- 2026-11-30 00:09&nbsp;&nbsp; [源码编译](/0208_Linux_Build_Source)&nbsp;&nbsp; :bookmark:Linux :bookmark:Build :bookmark:Source
+- 2026-11-30 00:09&nbsp;&nbsp; [yum 与 dnf](/0207_Tools_OS_yum_dnf)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:yum :bookmark:dnf
+- 2026-11-30 00:09&nbsp;&nbsp; [dpkg](/0206_Tools_OS_dpkg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dpkg
+- 2026-11-30 00:08&nbsp;&nbsp; [用户组](/0205_Linux_Group)&nbsp;&nbsp; :bookmark:Linux :bookmark:Group
+- 2026-11-30 00:08&nbsp;&nbsp; [sudo](/0204_Tools_OS_sudo)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:sudo
+- 2026-11-30 00:08&nbsp;&nbsp; [特殊权限](/0203_Linux_Permission_Special)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Special
+- 2026-11-30 00:08&nbsp;&nbsp; [环境变量](/0202_Tools_Shell_Env)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Env
+- 2026-11-30 00:08&nbsp;&nbsp; [帮助系统](/0201_Tools_Shell_Help)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Help
 - 2026-11-30 00:04&nbsp;&nbsp; [路径](/0200_Linux_Path)&nbsp;&nbsp; :bookmark:Linux :bookmark:Path
 - 2026-11-30 00:04&nbsp;&nbsp; [FHS](/0199_Linux_FHS)&nbsp;&nbsp; :bookmark:Linux :bookmark:FHS
 - 2026-11-30 00:04&nbsp;&nbsp; [终端与 Shell](/0198_Tools_Shell_Terminal)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Terminal
@@ -205,6 +215,16 @@
 
 #### **Updated**
 
+- 2026-11-30 00:09&nbsp;&nbsp; [通配符与引号](/0210_Tools_Shell_Glob)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Glob
+- 2026-11-30 00:09&nbsp;&nbsp; [pip 与虚拟环境](/0209_Tools_OS_pip_venv)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:pip :bookmark:venv
+- 2026-11-30 00:09&nbsp;&nbsp; [源码编译](/0208_Linux_Build_Source)&nbsp;&nbsp; :bookmark:Linux :bookmark:Build :bookmark:Source
+- 2026-11-30 00:09&nbsp;&nbsp; [yum 与 dnf](/0207_Tools_OS_yum_dnf)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:yum :bookmark:dnf
+- 2026-11-30 00:09&nbsp;&nbsp; [dpkg](/0206_Tools_OS_dpkg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dpkg
+- 2026-11-30 00:08&nbsp;&nbsp; [用户组](/0205_Linux_Group)&nbsp;&nbsp; :bookmark:Linux :bookmark:Group
+- 2026-11-30 00:08&nbsp;&nbsp; [sudo](/0204_Tools_OS_sudo)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:sudo
+- 2026-11-30 00:08&nbsp;&nbsp; [特殊权限](/0203_Linux_Permission_Special)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Special
+- 2026-11-30 00:08&nbsp;&nbsp; [环境变量](/0202_Tools_Shell_Env)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Env
+- 2026-11-30 00:08&nbsp;&nbsp; [帮助系统](/0201_Tools_Shell_Help)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Help
 - 2026-11-30 00:04&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 00:04&nbsp;&nbsp; [路径](/0200_Linux_Path)&nbsp;&nbsp; :bookmark:Linux :bookmark:Path
 - 2026-11-30 00:04&nbsp;&nbsp; [FHS](/0199_Linux_FHS)&nbsp;&nbsp; :bookmark:Linux :bookmark:FHS

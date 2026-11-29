@@ -568,6 +568,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Group",
+      "group": 2,
+      "title": "用户组",
+      "url": "https://junxnone.github.io/linux/#/0205_Linux_Group",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1297,6 +1306,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Help",
+      "group": 3,
+      "title": "帮助系统",
+      "url": "https://junxnone.github.io/linux/#/0201_Tools_Shell_Help",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Env",
+      "group": 3,
+      "title": "环境变量",
+      "url": "https://junxnone.github.io/linux/#/0202_Tools_Shell_Env",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Permission Special",
+      "group": 3,
+      "title": "特殊权限",
+      "url": "https://junxnone.github.io/linux/#/0203_Linux_Permission_Special",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS sudo",
+      "group": 3,
+      "title": "sudo",
+      "url": "https://junxnone.github.io/linux/#/0204_Tools_OS_sudo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS dpkg",
+      "group": 3,
+      "title": "dpkg",
+      "url": "https://junxnone.github.io/linux/#/0206_Tools_OS_dpkg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Build Source",
+      "group": 3,
+      "title": "源码编译",
+      "url": "https://junxnone.github.io/linux/#/0208_Linux_Build_Source",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Glob",
+      "group": 3,
+      "title": "通配符与引号",
+      "url": "https://junxnone.github.io/linux/#/0210_Tools_Shell_Glob",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1472,6 +1544,24 @@
       "group": 4,
       "title": "ssh 密钥",
       "url": "https://junxnone.github.io/linux/#/0188_Tools_Remote_ssh_Key",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS yum dnf",
+      "group": 4,
+      "title": "yum 与 dnf",
+      "url": "https://junxnone.github.io/linux/#/0207_Tools_OS_yum_dnf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS pip venv",
+      "group": 4,
+      "title": "pip 与虚拟环境",
+      "url": "https://junxnone.github.io/linux/#/0209_Tools_OS_pip_venv",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -1943,6 +2033,13 @@
     {
       "source": "linux Linux",
       "target": "linux Linux Path",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux Group",
       "value": 2,
       "visible": true,
       "expand": true
@@ -2732,6 +2829,20 @@
       "expand": true
     },
     {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS sudo",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dpkg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell hotkey",
       "value": 3,
@@ -2755,6 +2866,34 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell Terminal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Help",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Env",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Glob",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Permission",
+      "target": "linux Linux Permission Special",
       "value": 3,
       "visible": true,
       "expand": true
