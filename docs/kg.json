@@ -2980,6 +2980,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Hardware I2C",
+      "group": 3,
+      "title": "I2C",
+      "url": "https://junxnone.github.io/linux/#/0443_Driver_Hardware_I2C",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware SPI",
+      "group": 3,
+      "title": "SPI",
+      "url": "https://junxnone.github.io/linux/#/0444_Driver_Hardware_SPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware GPIO",
+      "group": 3,
+      "title": "GPIO",
+      "url": "https://junxnone.github.io/linux/#/0445_Driver_Hardware_GPIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware PCIe",
+      "group": 3,
+      "title": "PCIe",
+      "url": "https://junxnone.github.io/linux/#/0446_Driver_Hardware_PCIe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware USB",
+      "group": 3,
+      "title": "USB 驱动",
+      "url": "https://junxnone.github.io/linux/#/0447_Driver_Hardware_USB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware PowerManagement",
+      "group": 3,
+      "title": "电源管理",
+      "url": "https://junxnone.github.io/linux/#/0448_Driver_Hardware_PowerManagement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

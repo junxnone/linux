@@ -158,7 +158,13 @@
     - [poll 与 select](/0433_Driver_Char_poll)
   - Hardware
     - [DMA](/0442_Driver_Hardware_DMA)
+    - [GPIO](/0445_Driver_Hardware_GPIO)
+    - [I2C](/0443_Driver_Hardware_I2C)
     - [中断处理](/0441_Driver_Hardware_IRQ)
+    - [PCIe](/0446_Driver_Hardware_PCIe)
+    - [电源管理](/0448_Driver_Hardware_PowerManagement)
+    - [SPI](/0444_Driver_Hardware_SPI)
+    - [USB 驱动](/0447_Driver_Hardware_USB)
   - Model
     - [ACPI](/0440_Driver_Model_ACPI)
     - [总线 设备 驱动](/0436_Driver_Model_Bus)
@@ -471,4 +477,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1117281130</sub></kbd>
+<kbd><sub>@1122251130</sub></kbd>
