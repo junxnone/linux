@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-30T03:10:57Z`                               |
+| Updated @ | `2026-11-30T03:17:04Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -566,18 +566,18 @@
       - [x] [ioctl](/0431_Driver_Char_ioctl)
       - [x] [copy\_to\_user 与
         copy\_from\_user](/0432_Driver_Char_CopyUser)
-      - [ ] poll 与 select
-      - [ ] mmap 驱动
+      - [x] [poll 与 select](/0433_Driver_Char_poll)
+      - [x] [mmap 驱动](/0434_Driver_Char_mmap)
   - 设备模型
-      - [ ] kobject 与 sysfs
-      - [ ] 总线 设备 驱动
-      - [ ] platform 驱动
-      - [ ] udev 规则
-      - [ ] 设备树
-      - [ ] ACPI
+      - [x] [kobject 与 sysfs](/0435_Driver_Model_kobject)
+      - [x] [总线 设备 驱动](/0436_Driver_Model_Bus)
+      - [x] [platform 驱动](/0437_Driver_Model_Platform)
+      - [x] [udev 规则](/0438_Driver_Model_udev)
+      - [x] [设备树](/0439_Driver_Model_DeviceTree)
+      - [x] [ACPI](/0440_Driver_Model_ACPI)
   - 硬件接口
-      - [ ] 中断处理
-      - [ ] DMA
+      - [x] [中断处理](/0441_Driver_Hardware_IRQ)
+      - [x] [DMA](/0442_Driver_Hardware_DMA)
       - [x]
         [I2C](https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect)
       - [x]
