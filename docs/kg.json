@@ -2890,6 +2890,78 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Char poll",
+      "group": 3,
+      "title": "poll 与 select",
+      "url": "https://junxnone.github.io/linux/#/0433_Driver_Char_poll",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Char mmap",
+      "group": 3,
+      "title": "mmap 驱动",
+      "url": "https://junxnone.github.io/linux/#/0434_Driver_Char_mmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Model kobject",
+      "group": 3,
+      "title": "kobject 与 sysfs",
+      "url": "https://junxnone.github.io/linux/#/0435_Driver_Model_kobject",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Model Bus",
+      "group": 3,
+      "title": "总线 设备 驱动",
+      "url": "https://junxnone.github.io/linux/#/0436_Driver_Model_Bus",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Model Platform",
+      "group": 3,
+      "title": "platform 驱动",
+      "url": "https://junxnone.github.io/linux/#/0437_Driver_Model_Platform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Model udev",
+      "group": 3,
+      "title": "udev 规则",
+      "url": "https://junxnone.github.io/linux/#/0438_Driver_Model_udev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Model ACPI",
+      "group": 3,
+      "title": "ACPI",
+      "url": "https://junxnone.github.io/linux/#/0440_Driver_Model_ACPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware IRQ",
+      "group": 3,
+      "title": "中断处理",
+      "url": "https://junxnone.github.io/linux/#/0441_Driver_Hardware_IRQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
