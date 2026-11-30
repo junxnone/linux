@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-30T03:22:21Z`
+Updated @| `2026-11-30T03:28:02Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -552,16 +552,16 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [固件加载](/0449_Driver_Hardware_Firmware)
 - 多媒体与显示
   - [x] [V4L2 框架](/0450_Driver_Media_V4L2)
-  - [ ] V4L2 相机驱动
-  - [ ] ISP 驱动
-  - [ ] DRM 与 KMS
-  - [ ] ALSA 音频
-  - [ ] framebuffer
+  - [x] [V4L2 相机驱动](/0451_Driver_Media_Camera)
+  - [x] [ISP 驱动](/0452_Driver_Media_ISP)
+  - [x] [DRM 与 KMS](/0453_Driver_Media_DRM)
+  - [x] [ALSA 音频](/0454_Driver_Media_ALSA)
+  - [x] [framebuffer](/0455_Driver_Media_Framebuffer)
 - 显卡与加速器
   - [x] [NVIDIA 驱动](/0110_Ubuntu_Issues_NVIDIAGPUDriver)
-  - [ ] Intel GPU i915 与 xe
-  - [ ] Intel Media Driver 与 VA-API
-  - [ ] 计算加速器框架
+  - [x] [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)
+  - [x] [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)
+  - [x] [计算加速器框架](/0458_Driver_GPU_Accel)
 - 内核调试
   - [ ] printk 与 dmesg
   - [ ] dynamic debug
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
