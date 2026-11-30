@@ -417,6 +417,7 @@
 
 #### **Updated**
 
+- 2026-11-30 10:41&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
 - 2026-11-30 10:41&nbsp;&nbsp; [namespace](/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
 - 2026-11-30 10:41&nbsp;&nbsp; [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lockdep
@@ -427,7 +428,6 @@
 - 2026-11-30 10:40&nbsp;&nbsp; [消息队列](/0405_Linux_IPC_MessageQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:MessageQueue
 - 2026-11-30 10:40&nbsp;&nbsp; [管道与 FIFO](/0404_Linux_IPC_Pipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Pipe
 - 2026-11-30 10:40&nbsp;&nbsp; [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
-- 2026-11-30 10:34&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:32&nbsp;&nbsp; [io_uring](/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
 - 2026-11-30 10:31&nbsp;&nbsp; [epoll](/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
 - 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
