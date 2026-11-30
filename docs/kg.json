@@ -3034,6 +3034,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Hardware Firmware",
+      "group": 3,
+      "title": "固件加载",
+      "url": "https://junxnone.github.io/linux/#/0449_Driver_Hardware_Firmware",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Media V4L2",
+      "group": 3,
+      "title": "V4L2 框架",
+      "url": "https://junxnone.github.io/linux/#/0450_Driver_Media_V4L2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

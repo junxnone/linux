@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-11-30 11:22&nbsp;&nbsp; [V4L2 框架](/0450_Driver_Media_V4L2)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:V4L2
+- 2026-11-30 11:22&nbsp;&nbsp; [固件加载](/0449_Driver_Hardware_Firmware)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:Firmware
 - 2026-11-30 11:22&nbsp;&nbsp; [电源管理](/0448_Driver_Hardware_PowerManagement)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PowerManagement
 - 2026-11-30 11:21&nbsp;&nbsp; [USB 驱动](/0447_Driver_Hardware_USB)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:USB
 - 2026-11-30 11:21&nbsp;&nbsp; [PCIe](/0446_Driver_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PCIe
@@ -453,13 +455,15 @@
 
 #### **Updated**
 
+- 2026-11-30 11:22&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:22&nbsp;&nbsp; [V4L2 框架](/0450_Driver_Media_V4L2)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:V4L2
+- 2026-11-30 11:22&nbsp;&nbsp; [固件加载](/0449_Driver_Hardware_Firmware)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:Firmware
 - 2026-11-30 11:22&nbsp;&nbsp; [电源管理](/0448_Driver_Hardware_PowerManagement)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PowerManagement
 - 2026-11-30 11:21&nbsp;&nbsp; [USB 驱动](/0447_Driver_Hardware_USB)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:USB
 - 2026-11-30 11:21&nbsp;&nbsp; [PCIe](/0446_Driver_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PCIe
 - 2026-11-30 11:21&nbsp;&nbsp; [GPIO](/0445_Driver_Hardware_GPIO)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:GPIO
 - 2026-11-30 11:21&nbsp;&nbsp; [SPI](/0444_Driver_Hardware_SPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:SPI
 - 2026-11-30 11:21&nbsp;&nbsp; [I2C](/0443_Driver_Hardware_I2C)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:I2C
-- 2026-11-30 11:17&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:16&nbsp;&nbsp; [DMA](/0442_Driver_Hardware_DMA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:DMA
 - 2026-11-30 11:16&nbsp;&nbsp; [中断处理](/0441_Driver_Hardware_IRQ)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:IRQ
 - 2026-11-30 11:16&nbsp;&nbsp; [ACPI](/0440_Driver_Model_ACPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:ACPI
