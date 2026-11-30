@@ -10,8 +10,10 @@
     - [内核启动参数](/0356_Linux_Kernel_Cmdline)
     - [内核配置 menuconfig](/0354_Linux_Kernel_Config)
     - Container
+      - [capabilities](/0413_Linux_Kernel_Container_Capabilities)
       - [namespace](/0411_Linux_Kernel_Container_Namespace)
       - [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
+      - [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
     - [device mapper](/0397_Linux_Kernel_DeviceMapper)
     - [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
     - [线程与 futex](/0369_Linux_Kernel_Futex)
@@ -43,6 +45,10 @@
       - [抢占模型](/0374_Linux_Kernel_Sched_Preempt)
       - [实时调度 FIFO RR DEADLINE](/0373_Linux_Kernel_Sched_RealTime)
       - [cgroup CPU 控制](/0376_Linux_Kernel_Sched_cgroupCPU)
+    - Security
+      - [内核加固](/0417_Linux_Kernel_Security_Hardening)
+      - [LSM](/0415_Linux_Kernel_Security_LSM)
+      - [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)
     - [信号机制](/0370_Linux_Kernel_Signal)
     - [内核源码树与版本](/0353_Linux_Kernel_Source)
     - Sync
@@ -52,6 +58,8 @@
       - [RCU](/0408_Linux_Kernel_Sync_RCU)
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
+    - Trace
+      - [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
     - [VFS](/0391_Linux_Kernel_VFS)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
@@ -435,4 +443,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1042171130</sub></kbd>
+<kbd><sub>@1049411130</sub></kbd>

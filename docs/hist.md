@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
+- 2026-11-30 10:49&nbsp;&nbsp; [内核加固](/0417_Linux_Kernel_Security_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:Hardening
+- 2026-11-30 10:49&nbsp;&nbsp; [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:MAC
+- 2026-11-30 10:49&nbsp;&nbsp; [LSM](/0415_Linux_Kernel_Security_LSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:LSM
+- 2026-11-30 10:48&nbsp;&nbsp; [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:chroot
+- 2026-11-30 10:48&nbsp;&nbsp; [capabilities](/0413_Linux_Kernel_Container_Capabilities)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Capabilities
 - 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
 - 2026-11-30 10:41&nbsp;&nbsp; [namespace](/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
 - 2026-11-30 10:41&nbsp;&nbsp; [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lockdep
@@ -417,6 +423,12 @@
 
 #### **Updated**
 
+- 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
+- 2026-11-30 10:49&nbsp;&nbsp; [内核加固](/0417_Linux_Kernel_Security_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:Hardening
+- 2026-11-30 10:49&nbsp;&nbsp; [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:MAC
+- 2026-11-30 10:49&nbsp;&nbsp; [LSM](/0415_Linux_Kernel_Security_LSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:LSM
+- 2026-11-30 10:48&nbsp;&nbsp; [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:chroot
+- 2026-11-30 10:48&nbsp;&nbsp; [capabilities](/0413_Linux_Kernel_Container_Capabilities)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Capabilities
 - 2026-11-30 10:41&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
 - 2026-11-30 10:41&nbsp;&nbsp; [namespace](/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
