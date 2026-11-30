@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-11-30 10:49&nbsp;&nbsp; [字符设备 块设备 网络设备](/0422_Driver_Types)&nbsp;&nbsp; :bookmark:Driver :bookmark:Types
+- 2026-11-30 10:49&nbsp;&nbsp; [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:eBPF
 - 2026-11-30 10:49&nbsp;&nbsp; [perf events](/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
 - 2026-11-30 10:49&nbsp;&nbsp; [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:ftrace
 - 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
@@ -425,6 +427,9 @@
 
 #### **Updated**
 
+- 2026-11-30 10:49&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 10:49&nbsp;&nbsp; [字符设备 块设备 网络设备](/0422_Driver_Types)&nbsp;&nbsp; :bookmark:Driver :bookmark:Types
+- 2026-11-30 10:49&nbsp;&nbsp; [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:eBPF
 - 2026-11-30 10:49&nbsp;&nbsp; [perf events](/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
 - 2026-11-30 10:49&nbsp;&nbsp; [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:ftrace
 - 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
@@ -433,7 +438,6 @@
 - 2026-11-30 10:49&nbsp;&nbsp; [LSM](/0415_Linux_Kernel_Security_LSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:LSM
 - 2026-11-30 10:48&nbsp;&nbsp; [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:chroot
 - 2026-11-30 10:48&nbsp;&nbsp; [capabilities](/0413_Linux_Kernel_Container_Capabilities)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Capabilities
-- 2026-11-30 10:41&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
 - 2026-11-30 10:41&nbsp;&nbsp; [namespace](/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
 - 2026-11-30 10:41&nbsp;&nbsp; [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lockdep

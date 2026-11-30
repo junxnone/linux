@@ -721,6 +721,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Types",
+      "group": 2,
+      "title": "字符设备 块设备 网络设备",
+      "url": "https://junxnone.github.io/linux/#/0422_Driver_Types",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -3457,6 +3466,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Trace eBPF",
+      "group": 4,
+      "title": "eBPF 原理",
+      "url": "https://junxnone.github.io/linux/#/0421_Linux_Kernel_Trace_eBPF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Networks Proxy dev sidecar",
       "group": 5,
       "title": "dev-sidecar",
@@ -3930,6 +3948,13 @@
     {
       "source": "linux Linux",
       "target": "linux Linux Group",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Driver",
+      "target": "linux Driver Types",
       "value": 2,
       "visible": true,
       "expand": true
