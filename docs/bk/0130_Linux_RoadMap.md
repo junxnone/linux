@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-30T02:49:47Z`                               |
+| Updated @ | `2026-11-30T03:10:57Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -553,18 +553,19 @@
   - 驱动概览
       - [x] [Driver 概览](/0005_Driver)
       - [x] [字符设备 块设备 网络设备](/0422_Driver_Types)
-      - [ ] 用户态驱动
+      - [x] [用户态驱动](/0423_Driver_Userspace)
   - 内核模块
-      - [ ] 最小内核模块
-      - [ ] insmod rmmod modprobe
-      - [ ] 模块参数
-      - [ ] 模块依赖与导出符号
-      - [ ] DKMS
+      - [x] [最小内核模块](/0424_Driver_Module_Hello)
+      - [x] [insmod rmmod modprobe](/0425_Driver_Module_Tools)
+      - [x] [模块参数](/0426_Driver_Module_Param)
+      - [x] [模块依赖与导出符号](/0427_Driver_Module_Symbol)
+      - [x] [DKMS](/0428_Driver_Module_DKMS)
   - 字符设备
-      - [ ] file\_operations
-      - [ ] cdev 与设备号
-      - [ ] ioctl
-      - [ ] copy\_to\_user 与 copy\_from\_user
+      - [x] [file\_operations](/0429_Driver_Char_FileOperations)
+      - [x] [cdev 与设备号](/0430_Driver_Char_cdev)
+      - [x] [ioctl](/0431_Driver_Char_ioctl)
+      - [x] [copy\_to\_user 与
+        copy\_from\_user](/0432_Driver_Char_CopyUser)
       - [ ] poll 与 select
       - [ ] mmap 驱动
   - 设备模型
