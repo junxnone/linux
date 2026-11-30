@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-30T03:31:36Z`
+Updated @| `2026-11-30T03:39:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -567,21 +567,22 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [dynamic debug](/0460_Driver_Debug_DynamicDebug)
   - [x] [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)
   - [x] [oops 与 panic 分析](/0462_Driver_Debug_Oops)
-  - [ ] kgdb
-  - [ ] QEMU 调试内核
-  - [ ] KASAN 与 lockdep
+  - [x] [kgdb](/0463_Driver_Debug_kgdb)
+  - [x] [QEMU 调试内核](/0464_Driver_Debug_QEMU)
+  - [x] [KASAN 与 lockdep](/0465_Driver_Debug_KASAN)
 - 内核开发流程
-  - [ ] 代码风格 checkpatch
-  - [ ] git 与补丁
-  - [ ] 邮件列表与 send-email
-  - [ ] kselftest
-  - [ ] Rust for Linux
+  - [x] [代码风格 checkpatch](/0466_Driver_Dev_CodeStyle)
+  - [x] [git 与补丁](/0467_Driver_Dev_Patch)
+  - [x] [邮件列表与 send-email](/0468_Driver_Dev_Mailing)
+  - [x] [kselftest](/0469_Driver_Dev_kselftest)
+  - [x] [Rust for Linux](/0470_Driver_Dev_Rust)
 - 嵌入式构建
   - [x] [Yocto](/0084_Linux_Yocto)
   - [x] [Yocto 静态 IP](/0085_Linux_Yocto_SetStaticIP)
-  - [ ] Buildroot
-  - [ ] U-Boot
-  - [ ] BSP
+  - [x] [Buildroot](/0471_Linux_Embedded_Buildroot)
+  - [x] [U-Boot](/0472_Linux_Embedded_UBoot)
+  - [x] [BSP](/0473_Linux_Embedded_BSP)
+
 
 
 
