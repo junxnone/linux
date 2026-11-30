@@ -3124,6 +3124,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Debug printk",
+      "group": 3,
+      "title": "printk 与 dmesg",
+      "url": "https://junxnone.github.io/linux/#/0459_Driver_Debug_printk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Debug DynamicDebug",
+      "group": 3,
+      "title": "dynamic debug",
+      "url": "https://junxnone.github.io/linux/#/0460_Driver_Debug_DynamicDebug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Debug kprobe",
+      "group": 3,
+      "title": "kprobe 与 ftrace",
+      "url": "https://junxnone.github.io/linux/#/0461_Driver_Debug_kprobe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Debug Oops",
+      "group": 3,
+      "title": "oops 与 panic 分析",
+      "url": "https://junxnone.github.io/linux/#/0462_Driver_Debug_Oops",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

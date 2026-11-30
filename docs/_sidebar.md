@@ -156,6 +156,11 @@
     - [ioctl](/0431_Driver_Char_ioctl)
     - [mmap 驱动](/0434_Driver_Char_mmap)
     - [poll 与 select](/0433_Driver_Char_poll)
+  - Debug
+    - [dynamic debug](/0460_Driver_Debug_DynamicDebug)
+    - [oops 与 panic 分析](/0462_Driver_Debug_Oops)
+    - [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)
+    - [printk 与 dmesg](/0459_Driver_Debug_printk)
   - GPU
     - [计算加速器框架](/0458_Driver_GPU_Accel)
     - [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)
@@ -489,4 +494,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1128301130</sub></kbd>
+<kbd><sub>@1132021130</sub></kbd>

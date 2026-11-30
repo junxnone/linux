@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
+- 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe
+- 2026-11-30 11:31&nbsp;&nbsp; [dynamic debug](/0460_Driver_Debug_DynamicDebug)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:DynamicDebug
+- 2026-11-30 11:31&nbsp;&nbsp; [printk 与 dmesg](/0459_Driver_Debug_printk)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:printk
 - 2026-11-30 11:27&nbsp;&nbsp; [计算加速器框架](/0458_Driver_GPU_Accel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Accel
 - 2026-11-30 11:27&nbsp;&nbsp; [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:VAAPI
 - 2026-11-30 11:27&nbsp;&nbsp; [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Intel
@@ -463,7 +467,11 @@
 
 #### **Updated**
 
-- 2026-11-30 11:28&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:31&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
+- 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe
+- 2026-11-30 11:31&nbsp;&nbsp; [dynamic debug](/0460_Driver_Debug_DynamicDebug)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:DynamicDebug
+- 2026-11-30 11:31&nbsp;&nbsp; [printk 与 dmesg](/0459_Driver_Debug_printk)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:printk
 - 2026-11-30 11:27&nbsp;&nbsp; [计算加速器框架](/0458_Driver_GPU_Accel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Accel
 - 2026-11-30 11:27&nbsp;&nbsp; [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:VAAPI
 - 2026-11-30 11:27&nbsp;&nbsp; [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Intel
