@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-30T03:28:02Z`                               |
+| Updated @ | `2026-11-30T03:31:36Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -602,10 +602,10 @@
       - [x] [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)
       - [x] [计算加速器框架](/0458_Driver_GPU_Accel)
   - 内核调试
-      - [ ] printk 与 dmesg
-      - [ ] dynamic debug
-      - [ ] kprobe 与 ftrace
-      - [ ] oops 与 panic 分析
+      - [x] [printk 与 dmesg](/0459_Driver_Debug_printk)
+      - [x] [dynamic debug](/0460_Driver_Debug_DynamicDebug)
+      - [x] [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)
+      - [x] [oops 与 panic 分析](/0462_Driver_Debug_Oops)
       - [ ] kgdb
       - [ ] QEMU 调试内核
       - [ ] KASAN 与 lockdep
