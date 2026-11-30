@@ -397,6 +397,7 @@
 
 #### **Updated**
 
+- 2026-11-30 10:24&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:22&nbsp;&nbsp; [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:InodeDentry
 - 2026-11-30 10:22&nbsp;&nbsp; [VFS](/0391_Linux_Kernel_VFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VFS
 - 2026-11-30 10:22&nbsp;&nbsp; [OOM killer](/0390_Linux_Kernel_Memory_OOMKiller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:OOMKiller
@@ -407,7 +408,6 @@
 - 2026-11-30 10:21&nbsp;&nbsp; [内存回收与 kswapd](/0385_Linux_Kernel_Memory_Reclaim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:Reclaim
 - 2026-11-30 10:21&nbsp;&nbsp; [页缓存](/0384_Linux_Kernel_Memory_PageCache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:PageCache
 - 2026-11-30 10:21&nbsp;&nbsp; [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:BuddySlab
-- 2026-11-30 10:15&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:15&nbsp;&nbsp; [缺页异常](/0382_Linux_Kernel_Memory_PageFault)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:PageFault
 - 2026-11-30 10:15&nbsp;&nbsp; [虚拟内存与页表](/0381_Linux_Kernel_Memory_VirtualMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:VirtualMemory
 - 2026-11-30 10:15&nbsp;&nbsp; [hrtimer](/0380_Linux_Kernel_hrtimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:hrtimer
