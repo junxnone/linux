@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-29T17:50:41Z`                               |
+| Updated @ | `2026-11-30T02:15:33Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -476,21 +476,21 @@
       - [x] [chrt](/0012_Tools_chrt)
       - [x] [taskset](/0034_Tools_Process_taskset)
       - [x] [CFS 与 EEVDF](/0372_Linux_Kernel_Sched_CFS)
-      - [ ] 实时调度 FIFO RR DEADLINE
-      - [ ] 抢占模型
+      - [x] [实时调度 FIFO RR DEADLINE](/0373_Linux_Kernel_Sched_RealTime)
+      - [x] [抢占模型](/0374_Linux_Kernel_Sched_Preempt)
       - [x] [CPU 亲和与 NUMA
         调度](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
-      - [ ] cgroup CPU 控制
+      - [x] [cgroup CPU 控制](/0376_Linux_Kernel_Sched_cgroupCPU)
   - 中断与时间
-      - [ ] 硬中断与软中断
-      - [ ] tasklet 与 workqueue
-      - [ ] 时钟与定时器
-      - [ ] hrtimer
+      - [x] [硬中断与软中断](/0377_Linux_Kernel_IRQ)
+      - [x] [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
+      - [x] [时钟与定时器](/0379_Linux_Kernel_Clock)
+      - [x] [hrtimer](/0380_Linux_Kernel_hrtimer)
   - 内存管理
       - [x] [增加 Swap](/0083_Ubuntu_IncreaseSwap)
       - [x]
         [虚拟内存与页表](https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory)
-      - [ ] 缺页异常
+      - [x] [缺页异常](/0382_Linux_Kernel_Memory_PageFault)
       - [ ] 伙伴系统与 slab
       - [ ] 页缓存
       - [ ] 内存回收与 kswapd
