@@ -11,9 +11,18 @@
     - [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
     - [线程与 futex](/0369_Linux_Kernel_Futex)
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
+    - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
     - Memory
+      - [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
+      - [大页与透明大页](/0387_Linux_Kernel_Memory_HugePage)
+      - [NUMA](/0388_Linux_Kernel_Memory_NUMA)
+      - [OOM killer](/0390_Linux_Kernel_Memory_OOMKiller)
+      - [页缓存](/0384_Linux_Kernel_Memory_PageCache)
       - [缺页异常](/0382_Linux_Kernel_Memory_PageFault)
+      - [内存回收与 kswapd](/0385_Linux_Kernel_Memory_Reclaim)
       - [虚拟内存与页表](/0381_Linux_Kernel_Memory_VirtualMemory)
+      - [mmap 与 brk](/0389_Linux_Kernel_Memory_mmap)
+      - [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
     - Sched
       - [CPU 亲和与 NUMA 调度](/0375_Linux_Kernel_Sched_Affinity)
@@ -26,6 +35,7 @@
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
+    - [VFS](/0391_Linux_Kernel_VFS)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
     - [hrtimer](/0380_Linux_Kernel_hrtimer)
     - [seccomp](/0366_Linux_Kernel_seccomp)
@@ -402,4 +412,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1015561130</sub></kbd>
+<kbd><sub>@1022531130</sub></kbd>

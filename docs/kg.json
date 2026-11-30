@@ -2701,6 +2701,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel VFS",
+      "group": 3,
+      "title": "VFS",
+      "url": "https://junxnone.github.io/linux/#/0391_Linux_Kernel_VFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel InodeDentry",
+      "group": 3,
+      "title": "inode 与 dentry",
+      "url": "https://junxnone.github.io/linux/#/0392_Linux_Kernel_InodeDentry",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3110,6 +3128,78 @@
       "group": 4,
       "title": "缺页异常",
       "url": "https://junxnone.github.io/linux/#/0382_Linux_Kernel_Memory_PageFault",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory BuddySlab",
+      "group": 4,
+      "title": "伙伴系统与 slab",
+      "url": "https://junxnone.github.io/linux/#/0383_Linux_Kernel_Memory_BuddySlab",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory PageCache",
+      "group": 4,
+      "title": "页缓存",
+      "url": "https://junxnone.github.io/linux/#/0384_Linux_Kernel_Memory_PageCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory Reclaim",
+      "group": 4,
+      "title": "内存回收与 kswapd",
+      "url": "https://junxnone.github.io/linux/#/0385_Linux_Kernel_Memory_Reclaim",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory zswap",
+      "group": 4,
+      "title": "交换与 zswap",
+      "url": "https://junxnone.github.io/linux/#/0386_Linux_Kernel_Memory_zswap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory HugePage",
+      "group": 4,
+      "title": "大页与透明大页",
+      "url": "https://junxnone.github.io/linux/#/0387_Linux_Kernel_Memory_HugePage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory NUMA",
+      "group": 4,
+      "title": "NUMA",
+      "url": "https://junxnone.github.io/linux/#/0388_Linux_Kernel_Memory_NUMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory mmap",
+      "group": 4,
+      "title": "mmap 与 brk",
+      "url": "https://junxnone.github.io/linux/#/0389_Linux_Kernel_Memory_mmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory OOMKiller",
+      "group": 4,
+      "title": "OOM killer",
+      "url": "https://junxnone.github.io/linux/#/0390_Linux_Kernel_Memory_OOMKiller",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4113,6 +4203,20 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel hrtimer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel VFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel InodeDentry",
       "value": 3,
       "visible": true,
       "expand": true
