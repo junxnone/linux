@@ -59,7 +59,9 @@
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
     - Trace
+      - [perf events](/0420_Linux_Kernel_Trace_PerfEvents)
       - [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)
+      - [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
     - [VFS](/0391_Linux_Kernel_VFS)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
@@ -443,4 +445,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1049411130</sub></kbd>
+<kbd><sub>@1049591130</sub></kbd>

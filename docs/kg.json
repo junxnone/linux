@@ -3439,6 +3439,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Trace ftrace",
+      "group": 4,
+      "title": "ftrace 原理",
+      "url": "https://junxnone.github.io/linux/#/0419_Linux_Kernel_Trace_ftrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Trace PerfEvents",
+      "group": 4,
+      "title": "perf events",
+      "url": "https://junxnone.github.io/linux/#/0420_Linux_Kernel_Trace_PerfEvents",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Networks Proxy dev sidecar",
       "group": 5,
       "title": "dev-sidecar",

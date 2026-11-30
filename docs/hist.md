@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-11-30 10:49&nbsp;&nbsp; [perf events](/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
+- 2026-11-30 10:49&nbsp;&nbsp; [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:ftrace
 - 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
 - 2026-11-30 10:49&nbsp;&nbsp; [内核加固](/0417_Linux_Kernel_Security_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:Hardening
 - 2026-11-30 10:49&nbsp;&nbsp; [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:MAC
@@ -423,6 +425,8 @@
 
 #### **Updated**
 
+- 2026-11-30 10:49&nbsp;&nbsp; [perf events](/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
+- 2026-11-30 10:49&nbsp;&nbsp; [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:ftrace
 - 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
 - 2026-11-30 10:49&nbsp;&nbsp; [内核加固](/0417_Linux_Kernel_Security_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:Hardening
 - 2026-11-30 10:49&nbsp;&nbsp; [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:MAC
