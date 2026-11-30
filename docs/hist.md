@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-11-30 11:39&nbsp;&nbsp; [BSP](/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
 - 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
 - 2026-11-30 11:38&nbsp;&nbsp; [Rust for Linux](/0470_Driver_Dev_Rust)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Rust
@@ -477,6 +478,8 @@
 
 #### **Updated**
 
+- 2026-11-30 11:39&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:39&nbsp;&nbsp; [BSP](/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
 - 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
 - 2026-11-30 11:38&nbsp;&nbsp; [Rust for Linux](/0470_Driver_Dev_Rust)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Rust
@@ -487,7 +490,6 @@
 - 2026-11-30 11:38&nbsp;&nbsp; [KASAN 与 lockdep](/0465_Driver_Debug_KASAN)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:KASAN
 - 2026-11-30 11:38&nbsp;&nbsp; [QEMU 调试内核](/0464_Driver_Debug_QEMU)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:QEMU
 - 2026-11-30 11:38&nbsp;&nbsp; [kgdb](/0463_Driver_Debug_kgdb)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kgdb
-- 2026-11-30 11:31&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
 - 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe
 - 2026-11-30 11:31&nbsp;&nbsp; [dynamic debug](/0460_Driver_Debug_DynamicDebug)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:DynamicDebug

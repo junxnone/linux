@@ -3250,6 +3250,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Embedded BSP",
+      "group": 3,
+      "title": "BSP",
+      "url": "https://junxnone.github.io/linux/#/0473_Linux_Embedded_BSP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

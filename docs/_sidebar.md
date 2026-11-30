@@ -106,6 +106,7 @@
   - [发行版](/0191_Linux_Distro)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
   - Embedded
+    - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
     - [U-Boot](/0472_Linux_Embedded_UBoot)
   - [FHS](/0199_Linux_FHS)
@@ -506,4 +507,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1139361130</sub></kbd>
+<kbd><sub>@1139561130</sub></kbd>
