@@ -2944,6 +2944,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Model DeviceTree",
+      "group": 3,
+      "title": "设备树",
+      "url": "https://junxnone.github.io/linux/#/0439_Driver_Model_DeviceTree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Driver Model ACPI",
       "group": 3,
       "title": "ACPI",
@@ -2957,6 +2966,15 @@
       "group": 3,
       "title": "中断处理",
       "url": "https://junxnone.github.io/linux/#/0441_Driver_Hardware_IRQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Hardware DMA",
+      "group": 3,
+      "title": "DMA",
+      "url": "https://junxnone.github.io/linux/#/0442_Driver_Hardware_DMA",
       "visible": true,
       "expand": true,
       "childLinks": []

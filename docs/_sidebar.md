@@ -157,10 +157,12 @@
     - [mmap 驱动](/0434_Driver_Char_mmap)
     - [poll 与 select](/0433_Driver_Char_poll)
   - Hardware
+    - [DMA](/0442_Driver_Hardware_DMA)
     - [中断处理](/0441_Driver_Hardware_IRQ)
   - Model
     - [ACPI](/0440_Driver_Model_ACPI)
     - [总线 设备 驱动](/0436_Driver_Model_Bus)
+    - [设备树](/0439_Driver_Model_DeviceTree)
     - [platform 驱动](/0437_Driver_Model_Platform)
     - [kobject 与 sysfs](/0435_Driver_Model_kobject)
     - [udev 规则](/0438_Driver_Model_udev)
@@ -469,4 +471,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1117121130</sub></kbd>
+<kbd><sub>@1117281130</sub></kbd>

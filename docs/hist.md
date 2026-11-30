@@ -4,8 +4,10 @@
 
 #### **Created**
 
+- 2026-11-30 11:16&nbsp;&nbsp; [DMA](/0442_Driver_Hardware_DMA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:DMA
 - 2026-11-30 11:16&nbsp;&nbsp; [中断处理](/0441_Driver_Hardware_IRQ)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:IRQ
 - 2026-11-30 11:16&nbsp;&nbsp; [ACPI](/0440_Driver_Model_ACPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:ACPI
+- 2026-11-30 11:16&nbsp;&nbsp; [设备树](/0439_Driver_Model_DeviceTree)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:DeviceTree
 - 2026-11-30 11:16&nbsp;&nbsp; [udev 规则](/0438_Driver_Model_udev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:udev
 - 2026-11-30 11:16&nbsp;&nbsp; [platform 驱动](/0437_Driver_Model_Platform)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Platform
 - 2026-11-30 11:16&nbsp;&nbsp; [总线 设备 驱动](/0436_Driver_Model_Bus)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Bus
@@ -445,15 +447,17 @@
 
 #### **Updated**
 
+- 2026-11-30 11:17&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:16&nbsp;&nbsp; [DMA](/0442_Driver_Hardware_DMA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:DMA
 - 2026-11-30 11:16&nbsp;&nbsp; [中断处理](/0441_Driver_Hardware_IRQ)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:IRQ
 - 2026-11-30 11:16&nbsp;&nbsp; [ACPI](/0440_Driver_Model_ACPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:ACPI
+- 2026-11-30 11:16&nbsp;&nbsp; [设备树](/0439_Driver_Model_DeviceTree)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:DeviceTree
 - 2026-11-30 11:16&nbsp;&nbsp; [udev 规则](/0438_Driver_Model_udev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:udev
 - 2026-11-30 11:16&nbsp;&nbsp; [platform 驱动](/0437_Driver_Model_Platform)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Platform
 - 2026-11-30 11:16&nbsp;&nbsp; [总线 设备 驱动](/0436_Driver_Model_Bus)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Bus
 - 2026-11-30 11:16&nbsp;&nbsp; [kobject 与 sysfs](/0435_Driver_Model_kobject)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:kobject
 - 2026-11-30 11:16&nbsp;&nbsp; [mmap 驱动](/0434_Driver_Char_mmap)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:mmap
 - 2026-11-30 11:16&nbsp;&nbsp; [poll 与 select](/0433_Driver_Char_poll)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:poll
-- 2026-11-30 11:10&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:10&nbsp;&nbsp; [copy_to_user 与 copy_from_user](/0432_Driver_Char_CopyUser)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:CopyUser
 - 2026-11-30 11:10&nbsp;&nbsp; [ioctl](/0431_Driver_Char_ioctl)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:ioctl
 - 2026-11-30 11:10&nbsp;&nbsp; [cdev 与设备号](/0430_Driver_Char_cdev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:cdev
