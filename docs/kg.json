@@ -730,6 +730,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Userspace",
+      "group": 2,
+      "title": "用户态驱动",
+      "url": "https://junxnone.github.io/linux/#/0423_Driver_Userspace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -2800,6 +2809,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Module Hello",
+      "group": 3,
+      "title": "最小内核模块",
+      "url": "https://junxnone.github.io/linux/#/0424_Driver_Module_Hello",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Module Tools",
+      "group": 3,
+      "title": "insmod rmmod modprobe",
+      "url": "https://junxnone.github.io/linux/#/0425_Driver_Module_Tools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Module Param",
+      "group": 3,
+      "title": "模块参数",
+      "url": "https://junxnone.github.io/linux/#/0426_Driver_Module_Param",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Module Symbol",
+      "group": 3,
+      "title": "模块依赖与导出符号",
+      "url": "https://junxnone.github.io/linux/#/0427_Driver_Module_Symbol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Module DKMS",
+      "group": 3,
+      "title": "DKMS",
+      "url": "https://junxnone.github.io/linux/#/0428_Driver_Module_DKMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Char FileOperations",
+      "group": 3,
+      "title": "file_operations",
+      "url": "https://junxnone.github.io/linux/#/0429_Driver_Char_FileOperations",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3955,6 +4018,13 @@
     {
       "source": "linux Driver",
       "target": "linux Driver Types",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Driver",
+      "target": "linux Driver Userspace",
       "value": 2,
       "visible": true,
       "expand": true

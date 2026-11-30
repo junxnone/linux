@@ -149,7 +149,16 @@
   - [RAID](/0262_FileSystem_RAID)
   - [ext4 xfs btrfs](/0261_FileSystem_Types)
 - [Driver](/0005_Driver)
+  - Char
+    - [file_operations](/0429_Driver_Char_FileOperations)
+  - Module
+    - [DKMS](/0428_Driver_Module_DKMS)
+    - [最小内核模块](/0424_Driver_Module_Hello)
+    - [模块参数](/0426_Driver_Module_Param)
+    - [模块依赖与导出符号](/0427_Driver_Module_Symbol)
+    - [insmod rmmod modprobe](/0425_Driver_Module_Tools)
   - [字符设备 块设备 网络设备](/0422_Driver_Types)
+  - [用户态驱动](/0423_Driver_Userspace)
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
   - [ACL](/0287_Security_ACL)
@@ -447,4 +456,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1050121130</sub></kbd>
+<kbd><sub>@1111011130</sub></kbd>
