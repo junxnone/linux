@@ -478,7 +478,7 @@
 
 #### **Updated**
 
-- 2026-11-30 11:39&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 12:48&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:39&nbsp;&nbsp; [BSP](/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
 - 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
