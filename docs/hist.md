@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-11-30 10:32&nbsp;&nbsp; [io_uring](/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
+- 2026-11-30 10:31&nbsp;&nbsp; [epoll](/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
 - 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
 - 2026-11-30 10:31&nbsp;&nbsp; [socket 与 TCP](/0399_Linux_Kernel_Network_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:Socket
 - 2026-11-30 10:31&nbsp;&nbsp; [sk_buff](/0398_Linux_Kernel_Network_SKB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:SKB
@@ -405,6 +407,8 @@
 
 #### **Updated**
 
+- 2026-11-30 10:32&nbsp;&nbsp; [io_uring](/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
+- 2026-11-30 10:31&nbsp;&nbsp; [epoll](/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
 - 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
 - 2026-11-30 10:31&nbsp;&nbsp; [socket 与 TCP](/0399_Linux_Kernel_Network_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:Socket
 - 2026-11-30 10:31&nbsp;&nbsp; [sk_buff](/0398_Linux_Kernel_Network_SKB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:SKB
