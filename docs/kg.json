@@ -2863,6 +2863,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Char cdev",
+      "group": 3,
+      "title": "cdev 与设备号",
+      "url": "https://junxnone.github.io/linux/#/0430_Driver_Char_cdev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Char ioctl",
+      "group": 3,
+      "title": "ioctl",
+      "url": "https://junxnone.github.io/linux/#/0431_Driver_Char_ioctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Char CopyUser",
+      "group": 3,
+      "title": "copy_to_user 与 copy_from_user",
+      "url": "https://junxnone.github.io/linux/#/0432_Driver_Char_CopyUser",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

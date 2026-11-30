@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-11-30 11:10&nbsp;&nbsp; [copy_to_user 与 copy_from_user](/0432_Driver_Char_CopyUser)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:CopyUser
+- 2026-11-30 11:10&nbsp;&nbsp; [ioctl](/0431_Driver_Char_ioctl)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:ioctl
+- 2026-11-30 11:10&nbsp;&nbsp; [cdev 与设备号](/0430_Driver_Char_cdev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:cdev
 - 2026-11-30 11:10&nbsp;&nbsp; [file_operations](/0429_Driver_Char_FileOperations)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:FileOperations
 - 2026-11-30 11:10&nbsp;&nbsp; [DKMS](/0428_Driver_Module_DKMS)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:DKMS
 - 2026-11-30 11:10&nbsp;&nbsp; [模块依赖与导出符号](/0427_Driver_Module_Symbol)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Symbol
@@ -434,6 +437,10 @@
 
 #### **Updated**
 
+- 2026-11-30 11:10&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:10&nbsp;&nbsp; [copy_to_user 与 copy_from_user](/0432_Driver_Char_CopyUser)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:CopyUser
+- 2026-11-30 11:10&nbsp;&nbsp; [ioctl](/0431_Driver_Char_ioctl)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:ioctl
+- 2026-11-30 11:10&nbsp;&nbsp; [cdev 与设备号](/0430_Driver_Char_cdev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:cdev
 - 2026-11-30 11:10&nbsp;&nbsp; [file_operations](/0429_Driver_Char_FileOperations)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:FileOperations
 - 2026-11-30 11:10&nbsp;&nbsp; [DKMS](/0428_Driver_Module_DKMS)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:DKMS
 - 2026-11-30 11:10&nbsp;&nbsp; [模块依赖与导出符号](/0427_Driver_Module_Symbol)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Symbol
@@ -441,7 +448,6 @@
 - 2026-11-30 11:10&nbsp;&nbsp; [insmod rmmod modprobe](/0425_Driver_Module_Tools)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Tools
 - 2026-11-30 11:10&nbsp;&nbsp; [最小内核模块](/0424_Driver_Module_Hello)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Hello
 - 2026-11-30 11:10&nbsp;&nbsp; [用户态驱动](/0423_Driver_Userspace)&nbsp;&nbsp; :bookmark:Driver :bookmark:Userspace
-- 2026-11-30 10:49&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:49&nbsp;&nbsp; [字符设备 块设备 网络设备](/0422_Driver_Types)&nbsp;&nbsp; :bookmark:Driver :bookmark:Types
 - 2026-11-30 10:49&nbsp;&nbsp; [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:eBPF
 - 2026-11-30 10:49&nbsp;&nbsp; [perf events](/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
