@@ -3,7 +3,7 @@
 | Title     | Linux RoadMap                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2024-06-21T18:04:04Z`                               |
-| Updated @ | `2026-11-30T03:17:04Z`                               |
+| Updated @ | `2026-11-30T03:22:21Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/130) |
 
@@ -582,15 +582,15 @@
         [I2C](https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect)
       - [x]
         [SPI](https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect)
-      - [ ] GPIO
+      - [x] [GPIO](/0445_Driver_Hardware_GPIO)
       - [x]
         [PCIe](https://junxnone.github.io/xwiki/#/0342_Hardware_PCIe)
-      - [ ] USB 驱动
+      - [x] [USB 驱动](/0447_Driver_Hardware_USB)
       - [x]
         [电源管理](https://junxnone.github.io/xwiki/#/0415_Hardware_CPU_PowerMgmt)
-      - [ ] 固件加载
+      - [x] [固件加载](/0449_Driver_Hardware_Firmware)
   - 多媒体与显示
-      - [ ] V4L2 框架
+      - [x] [V4L2 框架](/0450_Driver_Media_V4L2)
       - [ ] V4L2 相机驱动
       - [ ] ISP 驱动
       - [ ] DRM 与 KMS
