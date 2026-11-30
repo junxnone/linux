@@ -2764,6 +2764,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux IPC Pipe",
+      "group": 3,
+      "title": "管道与 FIFO",
+      "url": "https://junxnone.github.io/linux/#/0404_Linux_IPC_Pipe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC MessageQueue",
+      "group": 3,
+      "title": "消息队列",
+      "url": "https://junxnone.github.io/linux/#/0405_Linux_IPC_MessageQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC UnixSocket",
+      "group": 3,
+      "title": "Unix domain socket",
+      "url": "https://junxnone.github.io/linux/#/0406_Linux_IPC_UnixSocket",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3290,6 +3317,42 @@
       "group": 4,
       "title": "io_uring",
       "url": "https://junxnone.github.io/linux/#/0402_Linux_Kernel_Network_iouring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Network NAPI",
+      "group": 4,
+      "title": "网络设备与 NAPI",
+      "url": "https://junxnone.github.io/linux/#/0403_Linux_Kernel_Network_NAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sync Lock",
+      "group": 4,
+      "title": "自旋锁与互斥锁",
+      "url": "https://junxnone.github.io/linux/#/0407_Linux_Kernel_Sync_Lock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sync RCU",
+      "group": 4,
+      "title": "RCU",
+      "url": "https://junxnone.github.io/linux/#/0408_Linux_Kernel_Sync_RCU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sync Atomic",
+      "group": 4,
+      "title": "原子操作与内存屏障",
+      "url": "https://junxnone.github.io/linux/#/0409_Linux_Kernel_Sync_Atomic",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -4916,6 +4979,27 @@
     {
       "source": "linux Linux IPC",
       "target": "linux Linux IPC Semaphore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC Pipe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC MessageQueue",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC UnixSocket",
       "value": 3,
       "visible": true,
       "expand": true

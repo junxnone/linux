@@ -27,6 +27,7 @@
       - [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
     - [NVMe](/0396_Linux_Kernel_NVMe)
     - Network
+      - [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)
       - [sk_buff](/0398_Linux_Kernel_Network_SKB)
       - [socket 与 TCP](/0399_Linux_Kernel_Network_Socket)
       - [epoll](/0401_Linux_Kernel_Network_epoll)
@@ -41,6 +42,10 @@
       - [cgroup CPU 控制](/0376_Linux_Kernel_Sched_cgroupCPU)
     - [信号机制](/0370_Linux_Kernel_Signal)
     - [内核源码树与版本](/0353_Linux_Kernel_Source)
+    - Sync
+      - [原子操作与内存屏障](/0409_Linux_Kernel_Sync_Atomic)
+      - [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)
+      - [RCU](/0408_Linux_Kernel_Sync_RCU)
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
@@ -55,6 +60,9 @@
   - [IPC](/0086_Linux_IPC)
     - [Semaphore](/0088_Linux_IPC_Semaphore)
     - [Tools](/0087_Linux_IPC_SharedMemory)
+    - [消息队列](/0405_Linux_IPC_MessageQueue)
+    - [管道与 FIFO](/0404_Linux_IPC_Pipe)
+    - [Unix domain socket](/0406_Linux_IPC_UnixSocket)
   - [LVM](/0131_Linux_LVM)
   - [Linux bashrc](/0102_Linux_bashrc)
   - [VNC System](/0105_Linux_VNC)
@@ -423,4 +431,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1035051130</sub></kbd>
+<kbd><sub>@1041431130</sub></kbd>

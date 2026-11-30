@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-11-30 10:41&nbsp;&nbsp; [原子操作与内存屏障](/0409_Linux_Kernel_Sync_Atomic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Atomic
+- 2026-11-30 10:41&nbsp;&nbsp; [RCU](/0408_Linux_Kernel_Sync_RCU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:RCU
+- 2026-11-30 10:41&nbsp;&nbsp; [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lock
+- 2026-11-30 10:40&nbsp;&nbsp; [Unix domain socket](/0406_Linux_IPC_UnixSocket)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:UnixSocket
+- 2026-11-30 10:40&nbsp;&nbsp; [消息队列](/0405_Linux_IPC_MessageQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:MessageQueue
+- 2026-11-30 10:40&nbsp;&nbsp; [管道与 FIFO](/0404_Linux_IPC_Pipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Pipe
+- 2026-11-30 10:40&nbsp;&nbsp; [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
 - 2026-11-30 10:32&nbsp;&nbsp; [io_uring](/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
 - 2026-11-30 10:31&nbsp;&nbsp; [epoll](/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
 - 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
@@ -407,6 +414,13 @@
 
 #### **Updated**
 
+- 2026-11-30 10:41&nbsp;&nbsp; [原子操作与内存屏障](/0409_Linux_Kernel_Sync_Atomic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Atomic
+- 2026-11-30 10:41&nbsp;&nbsp; [RCU](/0408_Linux_Kernel_Sync_RCU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:RCU
+- 2026-11-30 10:41&nbsp;&nbsp; [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lock
+- 2026-11-30 10:40&nbsp;&nbsp; [Unix domain socket](/0406_Linux_IPC_UnixSocket)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:UnixSocket
+- 2026-11-30 10:40&nbsp;&nbsp; [消息队列](/0405_Linux_IPC_MessageQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:MessageQueue
+- 2026-11-30 10:40&nbsp;&nbsp; [管道与 FIFO](/0404_Linux_IPC_Pipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Pipe
+- 2026-11-30 10:40&nbsp;&nbsp; [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
 - 2026-11-30 10:34&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 10:32&nbsp;&nbsp; [io_uring](/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
 - 2026-11-30 10:31&nbsp;&nbsp; [epoll](/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
