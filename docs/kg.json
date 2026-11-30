@@ -498,8 +498,8 @@
     {
       "id": "linux Linux RoadMap",
       "group": 2,
-      "title": "[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)",
-      "url": "https://junxnone.github.io/linux/#/",
+      "title": "RoadMap",
+      "url": "https://junxnone.github.io/linux/#/0130_Linux_RoadMap",
       "visible": true,
       "expand": true,
       "childLinks": []
