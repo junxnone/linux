@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-30T02:15:33Z`
+Updated @| `2026-11-30T02:24:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -461,19 +461,19 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [增加 Swap](/0083_Ubuntu_IncreaseSwap)
   - [x] [虚拟内存与页表](https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory)
   - [x] [缺页异常](/0382_Linux_Kernel_Memory_PageFault)
-  - [ ] 伙伴系统与 slab
-  - [ ] 页缓存
-  - [ ] 内存回收与 kswapd
-  - [ ] 交换与 zswap
+  - [x] [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
+  - [x] [页缓存](/0384_Linux_Kernel_Memory_PageCache)
+  - [x] [内存回收与 kswapd](/0385_Linux_Kernel_Memory_Reclaim)
+  - [x] [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
   - [x] [大页与透明大页](https://junxnone.github.io/xwiki/#/0375_Hardware_Memory_HugePage)
   - [x] [NUMA](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
-  - [ ] mmap 与 brk
-  - [ ] OOM killer
+  - [x] [mmap 与 brk](/0389_Linux_Kernel_Memory_mmap)
+  - [x] [OOM killer](/0390_Linux_Kernel_Memory_OOMKiller)
 - 文件系统与存储
   - [x] [File System](/0064_FileSystem)
   - [x] [LVM](/0131_Linux_LVM)
-  - [ ] VFS
-  - [ ] inode 与 dentry
+  - [x] [VFS](/0391_Linux_Kernel_VFS)
+  - [x] [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
   - [ ] 页缓存与写回
   - [ ] ext4 实现
   - [ ] 块层与 I/O 调度
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
