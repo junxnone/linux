@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
+- 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
+- 2026-11-30 11:38&nbsp;&nbsp; [Rust for Linux](/0470_Driver_Dev_Rust)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Rust
+- 2026-11-30 11:38&nbsp;&nbsp; [kselftest](/0469_Driver_Dev_kselftest)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:kselftest
+- 2026-11-30 11:38&nbsp;&nbsp; [邮件列表与 send-email](/0468_Driver_Dev_Mailing)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Mailing
+- 2026-11-30 11:38&nbsp;&nbsp; [git 与补丁](/0467_Driver_Dev_Patch)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Patch
+- 2026-11-30 11:38&nbsp;&nbsp; [代码风格 checkpatch](/0466_Driver_Dev_CodeStyle)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:CodeStyle
+- 2026-11-30 11:38&nbsp;&nbsp; [KASAN 与 lockdep](/0465_Driver_Debug_KASAN)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:KASAN
+- 2026-11-30 11:38&nbsp;&nbsp; [QEMU 调试内核](/0464_Driver_Debug_QEMU)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:QEMU
+- 2026-11-30 11:38&nbsp;&nbsp; [kgdb](/0463_Driver_Debug_kgdb)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kgdb
 - 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
 - 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe
 - 2026-11-30 11:31&nbsp;&nbsp; [dynamic debug](/0460_Driver_Debug_DynamicDebug)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:DynamicDebug
@@ -467,6 +477,16 @@
 
 #### **Updated**
 
+- 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
+- 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
+- 2026-11-30 11:38&nbsp;&nbsp; [Rust for Linux](/0470_Driver_Dev_Rust)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Rust
+- 2026-11-30 11:38&nbsp;&nbsp; [kselftest](/0469_Driver_Dev_kselftest)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:kselftest
+- 2026-11-30 11:38&nbsp;&nbsp; [邮件列表与 send-email](/0468_Driver_Dev_Mailing)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Mailing
+- 2026-11-30 11:38&nbsp;&nbsp; [git 与补丁](/0467_Driver_Dev_Patch)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Patch
+- 2026-11-30 11:38&nbsp;&nbsp; [代码风格 checkpatch](/0466_Driver_Dev_CodeStyle)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:CodeStyle
+- 2026-11-30 11:38&nbsp;&nbsp; [KASAN 与 lockdep](/0465_Driver_Debug_KASAN)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:KASAN
+- 2026-11-30 11:38&nbsp;&nbsp; [QEMU 调试内核](/0464_Driver_Debug_QEMU)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:QEMU
+- 2026-11-30 11:38&nbsp;&nbsp; [kgdb](/0463_Driver_Debug_kgdb)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kgdb
 - 2026-11-30 11:31&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
 - 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe

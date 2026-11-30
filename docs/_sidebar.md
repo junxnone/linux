@@ -105,6 +105,9 @@
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
   - [发行版](/0191_Linux_Distro)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
+  - Embedded
+    - [Buildroot](/0471_Linux_Embedded_Buildroot)
+    - [U-Boot](/0472_Linux_Embedded_UBoot)
   - [FHS](/0199_Linux_FHS)
   - [用户组](/0205_Linux_Group)
   - Install
@@ -158,9 +161,18 @@
     - [poll 与 select](/0433_Driver_Char_poll)
   - Debug
     - [dynamic debug](/0460_Driver_Debug_DynamicDebug)
+    - [KASAN 与 lockdep](/0465_Driver_Debug_KASAN)
     - [oops 与 panic 分析](/0462_Driver_Debug_Oops)
+    - [QEMU 调试内核](/0464_Driver_Debug_QEMU)
+    - [kgdb](/0463_Driver_Debug_kgdb)
     - [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)
     - [printk 与 dmesg](/0459_Driver_Debug_printk)
+  - Dev
+    - [代码风格 checkpatch](/0466_Driver_Dev_CodeStyle)
+    - [邮件列表与 send-email](/0468_Driver_Dev_Mailing)
+    - [git 与补丁](/0467_Driver_Dev_Patch)
+    - [Rust for Linux](/0470_Driver_Dev_Rust)
+    - [kselftest](/0469_Driver_Dev_kselftest)
   - GPU
     - [计算加速器框架](/0458_Driver_GPU_Accel)
     - [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)
@@ -494,4 +506,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1132021130</sub></kbd>
+<kbd><sub>@1139361130</sub></kbd>

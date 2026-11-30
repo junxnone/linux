@@ -3160,6 +3160,96 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Debug kgdb",
+      "group": 3,
+      "title": "kgdb",
+      "url": "https://junxnone.github.io/linux/#/0463_Driver_Debug_kgdb",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Debug QEMU",
+      "group": 3,
+      "title": "QEMU 调试内核",
+      "url": "https://junxnone.github.io/linux/#/0464_Driver_Debug_QEMU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Debug KASAN",
+      "group": 3,
+      "title": "KASAN 与 lockdep",
+      "url": "https://junxnone.github.io/linux/#/0465_Driver_Debug_KASAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev CodeStyle",
+      "group": 3,
+      "title": "代码风格 checkpatch",
+      "url": "https://junxnone.github.io/linux/#/0466_Driver_Dev_CodeStyle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev Patch",
+      "group": 3,
+      "title": "git 与补丁",
+      "url": "https://junxnone.github.io/linux/#/0467_Driver_Dev_Patch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev Mailing",
+      "group": 3,
+      "title": "邮件列表与 send-email",
+      "url": "https://junxnone.github.io/linux/#/0468_Driver_Dev_Mailing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev kselftest",
+      "group": 3,
+      "title": "kselftest",
+      "url": "https://junxnone.github.io/linux/#/0469_Driver_Dev_kselftest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev Rust",
+      "group": 3,
+      "title": "Rust for Linux",
+      "url": "https://junxnone.github.io/linux/#/0470_Driver_Dev_Rust",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded Buildroot",
+      "group": 3,
+      "title": "Buildroot",
+      "url": "https://junxnone.github.io/linux/#/0471_Linux_Embedded_Buildroot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded UBoot",
+      "group": 3,
+      "title": "U-Boot",
+      "url": "https://junxnone.github.io/linux/#/0472_Linux_Embedded_UBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
