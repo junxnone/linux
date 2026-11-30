@@ -2665,6 +2665,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel IRQ",
+      "group": 3,
+      "title": "硬中断与软中断",
+      "url": "https://junxnone.github.io/linux/#/0377_Linux_Kernel_IRQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Workqueue",
+      "group": 3,
+      "title": "tasklet 与 workqueue",
+      "url": "https://junxnone.github.io/linux/#/0378_Linux_Kernel_Workqueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Clock",
+      "group": 3,
+      "title": "时钟与定时器",
+      "url": "https://junxnone.github.io/linux/#/0379_Linux_Kernel_Clock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel hrtimer",
+      "group": 3,
+      "title": "hrtimer",
+      "url": "https://junxnone.github.io/linux/#/0380_Linux_Kernel_hrtimer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -3020,6 +3056,60 @@
       "group": 4,
       "title": "CFS 与 EEVDF",
       "url": "https://junxnone.github.io/linux/#/0372_Linux_Kernel_Sched_CFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sched RealTime",
+      "group": 4,
+      "title": "实时调度 FIFO RR DEADLINE",
+      "url": "https://junxnone.github.io/linux/#/0373_Linux_Kernel_Sched_RealTime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sched Preempt",
+      "group": 4,
+      "title": "抢占模型",
+      "url": "https://junxnone.github.io/linux/#/0374_Linux_Kernel_Sched_Preempt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sched Affinity",
+      "group": 4,
+      "title": "CPU 亲和与 NUMA 调度",
+      "url": "https://junxnone.github.io/linux/#/0375_Linux_Kernel_Sched_Affinity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sched cgroupCPU",
+      "group": 4,
+      "title": "cgroup CPU 控制",
+      "url": "https://junxnone.github.io/linux/#/0376_Linux_Kernel_Sched_cgroupCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory VirtualMemory",
+      "group": 4,
+      "title": "虚拟内存与页表",
+      "url": "https://junxnone.github.io/linux/#/0381_Linux_Kernel_Memory_VirtualMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memory PageFault",
+      "group": 4,
+      "title": "缺页异常",
+      "url": "https://junxnone.github.io/linux/#/0382_Linux_Kernel_Memory_PageFault",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3995,6 +4085,34 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel AddressSpace",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel IRQ",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Workqueue",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Clock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel hrtimer",
       "value": 3,
       "visible": true,
       "expand": true
