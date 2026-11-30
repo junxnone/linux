@@ -156,6 +156,10 @@
     - [ioctl](/0431_Driver_Char_ioctl)
     - [mmap 驱动](/0434_Driver_Char_mmap)
     - [poll 与 select](/0433_Driver_Char_poll)
+  - GPU
+    - [计算加速器框架](/0458_Driver_GPU_Accel)
+    - [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)
+    - [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)
   - Hardware
     - [DMA](/0442_Driver_Hardware_DMA)
     - [固件加载](/0449_Driver_Hardware_Firmware)
@@ -167,6 +171,11 @@
     - [SPI](/0444_Driver_Hardware_SPI)
     - [USB 驱动](/0447_Driver_Hardware_USB)
   - Media
+    - [ALSA 音频](/0454_Driver_Media_ALSA)
+    - [V4L2 相机驱动](/0451_Driver_Media_Camera)
+    - [DRM 与 KMS](/0453_Driver_Media_DRM)
+    - [framebuffer](/0455_Driver_Media_Framebuffer)
+    - [ISP 驱动](/0452_Driver_Media_ISP)
     - [V4L2 框架](/0450_Driver_Media_V4L2)
   - Model
     - [ACPI](/0440_Driver_Model_ACPI)
@@ -480,4 +489,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1122451130</sub></kbd>
+<kbd><sub>@1128201130</sub></kbd>

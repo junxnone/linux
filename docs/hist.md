@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-11-30 11:27&nbsp;&nbsp; [计算加速器框架](/0458_Driver_GPU_Accel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Accel
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:VAAPI
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Intel
+- 2026-11-30 11:27&nbsp;&nbsp; [framebuffer](/0455_Driver_Media_Framebuffer)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Framebuffer
+- 2026-11-30 11:27&nbsp;&nbsp; [ALSA 音频](/0454_Driver_Media_ALSA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ALSA
+- 2026-11-30 11:27&nbsp;&nbsp; [DRM 与 KMS](/0453_Driver_Media_DRM)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:DRM
+- 2026-11-30 11:27&nbsp;&nbsp; [ISP 驱动](/0452_Driver_Media_ISP)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ISP
+- 2026-11-30 11:27&nbsp;&nbsp; [V4L2 相机驱动](/0451_Driver_Media_Camera)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Camera
 - 2026-11-30 11:22&nbsp;&nbsp; [V4L2 框架](/0450_Driver_Media_V4L2)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:V4L2
 - 2026-11-30 11:22&nbsp;&nbsp; [固件加载](/0449_Driver_Hardware_Firmware)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:Firmware
 - 2026-11-30 11:22&nbsp;&nbsp; [电源管理](/0448_Driver_Hardware_PowerManagement)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PowerManagement
@@ -455,6 +463,14 @@
 
 #### **Updated**
 
+- 2026-11-30 11:27&nbsp;&nbsp; [计算加速器框架](/0458_Driver_GPU_Accel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Accel
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel Media Driver 与 VA-API](/0457_Driver_GPU_VAAPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:VAAPI
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel GPU i915 与 xe](/0456_Driver_GPU_Intel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Intel
+- 2026-11-30 11:27&nbsp;&nbsp; [framebuffer](/0455_Driver_Media_Framebuffer)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Framebuffer
+- 2026-11-30 11:27&nbsp;&nbsp; [ALSA 音频](/0454_Driver_Media_ALSA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ALSA
+- 2026-11-30 11:27&nbsp;&nbsp; [DRM 与 KMS](/0453_Driver_Media_DRM)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:DRM
+- 2026-11-30 11:27&nbsp;&nbsp; [ISP 驱动](/0452_Driver_Media_ISP)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ISP
+- 2026-11-30 11:27&nbsp;&nbsp; [V4L2 相机驱动](/0451_Driver_Media_Camera)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Camera
 - 2026-11-30 11:22&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:22&nbsp;&nbsp; [V4L2 框架](/0450_Driver_Media_V4L2)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:V4L2
 - 2026-11-30 11:22&nbsp;&nbsp; [固件加载](/0449_Driver_Hardware_Firmware)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:Firmware

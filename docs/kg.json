@@ -3052,6 +3052,78 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Media Camera",
+      "group": 3,
+      "title": "V4L2 相机驱动",
+      "url": "https://junxnone.github.io/linux/#/0451_Driver_Media_Camera",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Media ISP",
+      "group": 3,
+      "title": "ISP 驱动",
+      "url": "https://junxnone.github.io/linux/#/0452_Driver_Media_ISP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Media DRM",
+      "group": 3,
+      "title": "DRM 与 KMS",
+      "url": "https://junxnone.github.io/linux/#/0453_Driver_Media_DRM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Media ALSA",
+      "group": 3,
+      "title": "ALSA 音频",
+      "url": "https://junxnone.github.io/linux/#/0454_Driver_Media_ALSA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Media Framebuffer",
+      "group": 3,
+      "title": "framebuffer",
+      "url": "https://junxnone.github.io/linux/#/0455_Driver_Media_Framebuffer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver GPU Intel",
+      "group": 3,
+      "title": "Intel GPU i915 与 xe",
+      "url": "https://junxnone.github.io/linux/#/0456_Driver_GPU_Intel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver GPU VAAPI",
+      "group": 3,
+      "title": "Intel Media Driver 与 VA-API",
+      "url": "https://junxnone.github.io/linux/#/0457_Driver_GPU_VAAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver GPU Accel",
+      "group": 3,
+      "title": "计算加速器框架",
+      "url": "https://junxnone.github.io/linux/#/0458_Driver_GPU_Accel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
