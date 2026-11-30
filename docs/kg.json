@@ -3358,6 +3358,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Sync Lockdep",
+      "group": 4,
+      "title": "死锁与 lockdep",
+      "url": "https://junxnone.github.io/linux/#/0410_Linux_Kernel_Sync_Lockdep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Container Namespace",
+      "group": 4,
+      "title": "namespace",
+      "url": "https://junxnone.github.io/linux/#/0411_Linux_Kernel_Container_Namespace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Container cgroupv2",
+      "group": 4,
+      "title": "cgroup v2",
+      "url": "https://junxnone.github.io/linux/#/0412_Linux_Kernel_Container_cgroupv2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Networks Proxy dev sidecar",
       "group": 5,
       "title": "dev-sidecar",
