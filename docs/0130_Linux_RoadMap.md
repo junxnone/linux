@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-30T02:34:12Z`
+Updated @| `2026-11-30T02:41:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -485,23 +485,23 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
   - [x] [epoll](/0401_Linux_Kernel_Network_epoll)
   - [x] [io_uring](/0402_Linux_Kernel_Network_iouring)
-  - [ ] 网络设备与 NAPI
+  - [x] [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)
 - IPC
   - [x] [IPC 总览](/0086_Linux_IPC)
   - [x] [POSIX 与 System V](/0082_Linux_POSIX与SystemV)
   - [x] [共享内存](/0087_Linux_IPC_SharedMemory)
   - [x] [信号量](/0088_Linux_IPC_Semaphore)
-  - [ ] 管道与 FIFO
-  - [ ] 消息队列
-  - [ ] Unix domain socket
+  - [x] [管道与 FIFO](/0404_Linux_IPC_Pipe)
+  - [x] [消息队列](/0405_Linux_IPC_MessageQueue)
+  - [x] [Unix domain socket](/0406_Linux_IPC_UnixSocket)
 - 同步与并发
-  - [ ] 自旋锁与互斥锁
-  - [ ] RCU
+  - [x] [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)
+  - [x] [RCU](/0408_Linux_Kernel_Sync_RCU)
   - [x] [原子操作与内存屏障](https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics)
-  - [ ] 死锁与 lockdep
+  - [x] [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)
 - 容器基础
-  - [ ] namespace
-  - [ ] cgroup v2
+  - [x] [namespace](/0411_Linux_Kernel_Container_Namespace)
+  - [x] [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
   - [ ] capabilities
   - [ ] chroot 与 pivot_root
 - 安全机制
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
