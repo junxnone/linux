@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-30T02:41:44Z`
+Updated @| `2026-11-30T02:49:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -502,23 +502,23 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 - 容器基础
   - [x] [namespace](/0411_Linux_Kernel_Container_Namespace)
   - [x] [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
-  - [ ] capabilities
-  - [ ] chroot 与 pivot_root
+  - [x] [capabilities](/0413_Linux_Kernel_Container_Capabilities)
+  - [x] [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
 - 安全机制
-  - [ ] LSM
-  - [ ] SELinux 与 AppArmor 原理
-  - [ ] 内核加固
+  - [x] [LSM](/0415_Linux_Kernel_Security_LSM)
+  - [x] [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)
+  - [x] [内核加固](/0417_Linux_Kernel_Security_Hardening)
 - 追踪基础设施
-  - [ ] tracepoint
-  - [ ] ftrace 原理
+  - [x] [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)
+  - [x] [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
   - [x] [perf events](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
-  - [ ] eBPF 原理
+  - [x] [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)
 
 ## 6 驱动与内核开发
 
 - 驱动概览
   - [x] [Driver 概览](/0005_Driver)
-  - [ ] 字符设备 块设备 网络设备
+  - [x] [字符设备 块设备 网络设备](/0422_Driver_Types)
   - [ ] 用户态驱动
 - 内核模块
   - [ ] 最小内核模块
@@ -582,6 +582,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] Buildroot
   - [ ] U-Boot
   - [ ] BSP
+
 
 
 
