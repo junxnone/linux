@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy V2Ray Troubleshooting
 -- | --
 Created @ | `2026-11-26T10:22:25Z`
-Updated @| `2026-11-26T10:22:25Z`
+Updated @| `2026-12-01T08:15:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/174)
 
@@ -101,10 +101,15 @@ WebSocket 客户端报 `bad status 400/404` | `path` 对不上，或反向代理
 - 提交问题或贴日志前，先把 UUID、密码、域名、IP 等敏感信息替换掉；
 - 只在符合所在网络管理规定和当地法律法规的前提下使用。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [V2Fly 文档站](https://www.v2fly.org/)
 - [Xray 文档站](https://xtls.github.io/)
 - [BBR - Google](https://github.com/google/bbr)
 - [mtr(8)](https://linux.die.net/man/8/mtr)
+
 
