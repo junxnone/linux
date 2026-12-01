@@ -1011,7 +1011,7 @@
     {
       "id": "linux Tools Networks sar",
       "group": 3,
-      "title": "sar",
+      "title": "sar 查看网络状况",
       "url": "https://junxnone.github.io/linux/#/0048_Tools_Networks_sar",
       "visible": true,
       "expand": true,

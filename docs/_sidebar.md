@@ -304,7 +304,7 @@
       - [ncdu](/0137_Tools_OS_Disk_ncdu)
     - [iostat IO性能监控](/0045_Tools_OS_iostat)
       - [iostat 详解](/0323_Tools_OS_iostat_Detail)
-    - [sar](/0048_Tools_Networks_sar)
+    - [sar 查看网络状况](/0048_Tools_Networks_sar)
       - [sar 网络指标](/0329_Tools_Networks_sar_Network)
     - [netdata web资源监控工具](/0108_Tools_OS_netdata)
     - [log 相关工具](/0127_Tools_OS_log)
@@ -507,4 +507,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1249331130</sub></kbd>
+<kbd><sub>@1555421201</sub></kbd>

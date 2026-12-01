@@ -440,7 +440,7 @@
 - 2019-06-29 16:35&nbsp;&nbsp; [ShadowSocks](/0067_Tools_Networks_Proxy_shadowsocks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:shadowsocks
 - 2019-06-12 13:52&nbsp;&nbsp; [samba](/0046_Tools_Remote_Samba)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:Samba
 - 2019-05-27 10:27&nbsp;&nbsp; [iostat IO性能监控](/0045_Tools_OS_iostat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:iostat
-- 2019-05-09 10:19&nbsp;&nbsp; [sar](/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
+- 2019-05-09 10:19&nbsp;&nbsp; [sar 查看网络状况](/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
 - 2019-05-07 13:19&nbsp;&nbsp; [jobs](/0047_Tools_TaskSchedule_jobs)&nbsp;&nbsp; :bookmark:Tools :bookmark:TaskSchedule :bookmark:jobs
 - 2019-04-30 16:32&nbsp;&nbsp; [硬盘大于 2TB](/0099_Ubuntu_Issues_DiskLargerThan2TB)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:DiskLargerThan2TB
 - 2019-04-21 12:40&nbsp;&nbsp; [前置耳机不工作](/0101_Ubuntu_Issues_FrontHeadPhoneNotWorking)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:FrontHeadPhoneNotWorking
@@ -478,6 +478,12 @@
 
 #### **Updated**
 
+- 2026-12-01 15:55&nbsp;&nbsp; [查看端口](/0056_Tools_Networks_Port)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Port
+- 2026-12-01 15:55&nbsp;&nbsp; [网络性能测试工具](/0106_Tools_Networks_PerformanceTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:PerformanceTools
+- 2026-12-01 15:54&nbsp;&nbsp; [ssh 远程管理工具](/0011_Tools_Remote_ssh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh
+- 2026-12-01 15:54&nbsp;&nbsp; [Linux 系统过载 无法通过 ssh 连接](/0132_Ubuntu_Issues_sshd)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:sshd
+- 2026-12-01 15:54&nbsp;&nbsp; [sar 查看网络状况](/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
+- 2026-12-01 15:54&nbsp;&nbsp; [Networks](/0060_Tools_Networks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks
 - 2026-11-30 12:48&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:39&nbsp;&nbsp; [BSP](/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
@@ -831,7 +837,6 @@
 - 2024-09-24 09:59&nbsp;&nbsp; [netdata web资源监控工具](/0108_Tools_OS_netdata)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:netdata
 - 2024-09-23 22:51&nbsp;&nbsp; [端口占用](/0133_Tools_OS_Port)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:Port
 - 2024-09-23 10:56&nbsp;&nbsp; [OS Tools](/0122_Tools_OS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS
-- 2024-08-27 16:07&nbsp;&nbsp; [Linux 系统过载 无法通过 ssh 连接](/0132_Ubuntu_Issues_sshd)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:sshd
 - 2024-08-19 16:51&nbsp;&nbsp; [Hardware Information  查看工具](/0068_Tools_OS_HardwareInfo)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:HardwareInfo
 - 2024-08-19 16:46&nbsp;&nbsp; [ln 文件链接工具](/0033_Tools_File_ln)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:ln
 - 2024-08-12 08:50&nbsp;&nbsp; [LVM](/0131_Linux_LVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:LVM
@@ -857,7 +862,6 @@
 - 2023-11-06 10:24&nbsp;&nbsp; [Ubuntu Issues](/0121_Ubuntu_Issues)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues
 - 2023-11-02 13:56&nbsp;&nbsp; [updatealternatives 多版本软件管理工具](/0016_Tools_OS_updatealternatives)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:updatealternatives
 - 2023-10-28 14:39&nbsp;&nbsp; [Ubuntu Remote Desktop](/0058_Ubuntu_RemoteDesktop)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:RemoteDesktop
-- 2023-10-13 22:02&nbsp;&nbsp; [查看端口](/0056_Tools_Networks_Port)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Port
 - 2023-09-04 22:14&nbsp;&nbsp; [ldd](/0124_Tools_ldd)&nbsp;&nbsp; :bookmark:Tools :bookmark:ldd
 - 2023-08-16 22:35&nbsp;&nbsp; [tr](/0026_Tools_Text_tr)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:tr
 - 2023-08-01 10:50&nbsp;&nbsp; [VNC Tools](/0103_Tools_Remote_vncserver)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:vncserver
@@ -895,18 +899,15 @@
 - 2022-12-21 23:14&nbsp;&nbsp; [文件管理](/0077_Tools_File)&nbsp;&nbsp; :bookmark:Tools :bookmark:File
 - 2022-12-21 23:06&nbsp;&nbsp; [多媒体工具](/0076_Tools_Media)&nbsp;&nbsp; :bookmark:Tools :bookmark:Media
 - 2022-12-21 23:01&nbsp;&nbsp; [远程管理工具](/0075_Tools_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote
-- 2022-08-23 11:45&nbsp;&nbsp; [Networks](/0060_Tools_Networks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks
 - 2021-12-30 10:51&nbsp;&nbsp; [meld 文件对比工具](/0004_Tools_TextCompare_meld)&nbsp;&nbsp; :bookmark:Tools :bookmark:TextCompare :bookmark:meld
 - 2021-11-09 21:32&nbsp;&nbsp; [Driver](/0005_Driver)&nbsp;&nbsp; :bookmark:Driver
 - 2021-11-04 16:32&nbsp;&nbsp; [script 记录终端执行命令历史](/0006_Tools_script)&nbsp;&nbsp; :bookmark:Tools :bookmark:script
 - 2021-10-21 16:02&nbsp;&nbsp; [xset](/0008_Tools_OS_xset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:xset
 - 2021-10-18 10:45&nbsp;&nbsp; [top](/0009_Tools_Process_top)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:top
-- 2021-10-11 11:46&nbsp;&nbsp; [ssh 远程管理工具](/0011_Tools_Remote_ssh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh
 - 2021-03-02 20:27&nbsp;&nbsp; [Ubuntu Install Steam](/0063_Ubuntu_InstallSteam)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:InstallSteam
 - 2021-01-19 11:09&nbsp;&nbsp; [Semaphore](/0088_Linux_IPC_Semaphore)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Semaphore
 - 2021-01-12 14:59&nbsp;&nbsp; [Tools](/0087_Linux_IPC_SharedMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SharedMemory
 - 2021-01-12 14:17&nbsp;&nbsp; [IPC](/0086_Linux_IPC)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC
-- 2020-12-18 20:02&nbsp;&nbsp; [网络性能测试工具](/0106_Tools_Networks_PerformanceTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:PerformanceTools
 - 2020-10-09 15:16&nbsp;&nbsp; [snap 软件管理工具](/0021_Tools_OS_snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:snap
 - 2020-06-15 14:51&nbsp;&nbsp; [kill 停止进程](/0019_Tools_Process_kill)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:kill
 - 2020-06-06 23:32&nbsp;&nbsp; [aria2](/0091_Ubuntu_Download_aria2)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:aria2
@@ -931,7 +932,6 @@
 - 2019-07-12 17:44&nbsp;&nbsp; [xargs](/0022_Tools_xargs)&nbsp;&nbsp; :bookmark:Tools :bookmark:xargs
 - 2019-07-02 10:39&nbsp;&nbsp; [find](/0043_Tools_File_find)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:find
 - 2019-05-27 10:27&nbsp;&nbsp; [iostat IO性能监控](/0045_Tools_OS_iostat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:iostat
-- 2019-05-09 10:19&nbsp;&nbsp; [sar](/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
 - 2019-05-07 13:19&nbsp;&nbsp; [jobs](/0047_Tools_TaskSchedule_jobs)&nbsp;&nbsp; :bookmark:Tools :bookmark:TaskSchedule :bookmark:jobs
 - 2019-04-30 16:32&nbsp;&nbsp; [硬盘大于 2TB](/0099_Ubuntu_Issues_DiskLargerThan2TB)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:DiskLargerThan2TB
 - 2019-04-21 12:40&nbsp;&nbsp; [前置耳机不工作](/0101_Ubuntu_Issues_FrontHeadPhoneNotWorking)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:FrontHeadPhoneNotWorking
