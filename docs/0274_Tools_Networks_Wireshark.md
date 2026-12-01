@@ -2,7 +2,7 @@
 Title | Tools Networks Wireshark
 -- | --
 Created @ | `2026-11-29T16:46:54Z`
-Updated @| `2026-11-29T16:46:54Z`
+Updated @| `2026-12-01T08:16:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/274)
 
@@ -133,10 +133,15 @@ flowchart TD
 5. **文件很大打开慢**：先用 tcpdump/tshark 按过滤条件裁剪：`tshark -r big.pcap -Y 'ip.addr==1.2.3.4' -w small.pcap`。
 6. **合规与隐私**：只在有授权的网络和设备上抓包，抓到的数据按敏感信息处理。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [tcpdump](0273_Tools_Networks_tcpdump.md)
 - [网络工具总览](0060_Tools_Networks.md)
 - [nmap](0062_Tools_nmap.md)
 - [网络性能工具](0106_Tools_Networks_PerformanceTools.md)
+
 
