@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy TUIC                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:25:52Z`                               |
-| Updated @ | `2026-11-26T10:25:52Z`                               |
+| Updated @ | `2026-12-01T08:15:51Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/179) |
 
@@ -90,6 +90,12 @@ sing-box/mihomo 统一管理时可选 TUIC；追求在丢包网络上跑满带�
 | 协议简单，易于集成到通用平台                  | 外观是 QUIC 而非 HTTP/3 站点，没有 Hysteria 那样的 Web 伪装机制 |
 
 表中左边是优点，右边是缺点。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
