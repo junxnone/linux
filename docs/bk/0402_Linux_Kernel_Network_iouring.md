@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Network iouring                         |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T02:32:00Z`                               |
-| Updated @ | `2026-11-30T02:32:00Z`                               |
+| Updated @ | `2026-12-01T08:17:17Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/402) |
 
@@ -182,6 +182,12 @@ sysctl kernel.io_uring_disabled 2>/dev/null
     [ulimit](0041_Tools_OS_ulimit.md)；新内核用 cgroup 记账。
 6.  **普通文件缓冲 I/O 没更快**：走 io-wq 线程池，本质仍是线程同步执行；收益主要在 `O_DIRECT`、网络与批量场景。
 7.  **能完全取代 epoll 吗**：技术上可以，但生态与稳定性上 epoll 仍是默认；新项目高性能存储/网络服务可优先评估。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8
+内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
