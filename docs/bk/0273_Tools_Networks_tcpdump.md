@@ -3,7 +3,7 @@
 | Title     | Tools Networks tcpdump                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:46:49Z`                               |
-| Updated @ | `2026-11-29T16:46:49Z`                               |
+| Updated @ | `2026-12-01T08:16:42Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/273) |
 
@@ -145,6 +145,12 @@ sudo tcpdump -ni eth0 -w - 'port 80' | ssh host 'wireshark -k -i -'     # 远程
 5.  **`permission denied`**：需要 sudo。
 6.  **包很多但分析困难**：保存为 pcap 用 Wireshark 过滤、统计、跟踪流，见
     [Wireshark](0274_Tools_Networks_Wireshark.md)。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
+Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
