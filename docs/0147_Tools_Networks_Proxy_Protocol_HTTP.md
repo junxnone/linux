@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Protocol HTTP
 -- | --
 Created @ | `2026-11-26T10:13:35Z`
-Updated @| `2026-11-26T10:13:35Z`
+Updated @| `2026-12-01T08:15:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/147)
 
@@ -92,9 +92,14 @@ HTTPS 通过 CONNECT，端到端加密不被破坏 | 只代理 TCP，不支持 U
 
 表中左边是优点，右边是缺点。需要通用的 TCP/UDP 转发时选 SOCKS，需要缓存和过滤时选 HTTP 代理。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [RFC 9110 - HTTP Semantics (CONNECT 方法)](https://www.rfc-editor.org/rfc/rfc9110.html#name-connect)
 - [RFC 7235 - HTTP Authentication](https://www.rfc-editor.org/rfc/rfc7235)
 - [HTTP - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/en_US/config/protocols/http.md)
+
 

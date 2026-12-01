@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol HTTP                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:35Z`                               |
-| Updated @ | `2026-11-26T10:13:35Z`                               |
+| Updated @ | `2026-12-01T08:15:01Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/147) |
 
@@ -103,6 +103,12 @@ export https_proxy=$http_proxy
 | 可与 [Privoxy](0139_Tools_Networks_Proxy_Privoxy) 把 SOCKS 转成 HTTP 代理 | 对非 HTTP 的应用，有的不能通过 CONNECT 连接任意端口（代理通常限制只允许 443） |
 
 表中左边是优点，右边是缺点。需要通用的 TCP/UDP 转发时选 SOCKS，需要缓存和过滤时选 HTTP 代理。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
