@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Comparison                      |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:25:54Z`                               |
-| Updated @ | `2026-11-26T10:25:54Z`                               |
+| Updated @ | `2026-12-01T08:15:55Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/180) |
 
@@ -128,6 +128,12 @@ flowchart TD
   - **客户端和服务端必须同种内核和兼容版本**，新特性（REALITY、Vision、Hysteria2）要确认两端都支持；
   - 凭据（UUID、密码、密钥）**不进仓库**；
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 

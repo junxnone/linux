@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Comparison
 -- | --
 Created @ | `2026-11-26T10:25:54Z`
-Updated @| `2026-11-26T10:25:54Z`
+Updated @| `2026-12-01T08:15:55Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/180)
 
@@ -118,6 +118,10 @@ flowchart TD
 - 凭据（UUID、密码、密钥）**不进仓库**；
 - 只在符合所在网络管理规定和当地法律法规的前提下使用。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [VMess 协议 - V2Fly 开发者文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/developer/protocols/vmess.md)
@@ -128,4 +132,5 @@ flowchart TD
 - [tuic-protocol/tuic](https://github.com/tuic-protocol/tuic)
 - [sing-box](https://github.com/SagerNet/sing-box)
 - [mihomo](https://github.com/MetaCubeX/mihomo)
+
 
