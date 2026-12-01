@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol Blackhole              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:42Z`                               |
-| Updated @ | `2026-11-26T10:13:42Z`                               |
+| Updated @ | `2026-12-01T08:03:40Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/150) |
 
@@ -78,6 +78,65 @@ flowchart LR
 | `response: http` 能给出明确的失败反馈 | 屏蔽列表需要维护，误屏蔽会导致站点异常（如同域名的正常资源）                                                    |
 
 表中左边是优点，右边是缺点。
+
+## 典型用途与配置
+
+Blackhole 需要和**路由**配合：路由规则把"要拦截的流量"指向 Blackhole 出站。
+
+``` json
+{
+  "outbounds": [
+    { "protocol": "freedom", "tag": "direct" },
+    { "protocol": "blackhole", "tag": "block" }
+  ],
+  "routing": {
+    "rules": [
+      { "type": "field", "domain": ["geosite:category-ads-all"], "outboundTag": "block" },
+      { "type": "field", "ip": ["geoip:private"], "outboundTag": "block" },
+      { "type": "field", "protocol": ["bittorrent"], "outboundTag": "block" }
+    ]
+  }
+}
+```
+
+三条规则分别是：屏蔽广告域名、禁止访问私有地址段（防止被利用访问内网）、禁止 BT 流量。要使用 `protocol` 匹配需要在入站开启
+`sniffing`。
+
+| 用途              | 做法                                      |
+| --------------- | --------------------------------------- |
+| 屏蔽广告和追踪域名       | `domain` 规则指向 block                     |
+| 禁止访问内网 / 保留地址   | `ip: geoip:private` 指向 block（保护服务器所在内网） |
+| 禁止 BT / 特定协议    | 入站 sniffing + `protocol: bittorrent`    |
+| 禁用某个端口或目标       | `port` / `ip` 规则指向 block                |
+| 让"不应该出现的流量"明确失败 | 作为兜底规则，避免被默认出站放行                        |
+
+表中第一列是用途，第二列是做法。
+
+## 响应方式
+
+`settings.response.type` 决定被拦截的连接怎么收场：
+
+  - `none`（默认）：**直接关闭连接**，客户端通常看到连接被重置或超时；
+  - `http`：返回一个 HTTP 403 响应后关闭，浏览器能看到明确的"被拒绝"页面而不是转圈等待。
+
+对网页访问，用 `http` 能让广告请求更快失败，页面加载更快；对其他协议，`none` 即可。
+
+## 验证规则是否生效
+
+``` bash
+curl -x socks5://127.0.0.1:1080 https://ads.example.com -v   # 被拦截的域名：应立即失败或收到 403
+journalctl -u v2ray -f                                         # 访问日志中该请求的出站 tag 应为 block
+```
+
+排错要点：
+
+  - 规则**按顺序匹配**，靠前的规则先生效，把 block 规则放在放行规则之前；
+  - 域名没匹配上时，检查是否需要 `sniffing` 才能拿到域名（出站前客户端只给了 IP）；
+  - 看日志里每条请求的 **outboundTag**，确认走的是 block 而不是 direct。
+
+路由规则的整体写法见 [V2Ray 路由](/0164_Tools_Networks_Proxy_V2Ray_Routing)，DNS 与嗅探见
+[DNS 配置](/0165_Tools_Networks_Proxy_V2Ray_DNS) 与
+[Sniffing](/0166_Tools_Networks_Proxy_V2Ray_Sniffing)。
 
 ## Reference
 
