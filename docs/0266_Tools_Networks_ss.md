@@ -2,7 +2,7 @@
 Title | Tools Networks ss
 -- | --
 Created @ | `2026-11-29T16:40:47Z`
-Updated @| `2026-11-29T16:40:47Z`
+Updated @| `2026-12-01T08:16:17Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/266)
 
@@ -138,9 +138,14 @@ ss -tlnp | grep ':8080'                                         # 端口被谁�
 5. **端口显示为服务名**：加 `-n`。
 6. **`ss` 和防火墙的关系**：ss 只显示监听与连接，是否能被外部访问还要看 [防火墙](0271_Tools_Networks_Firewall.md)。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [网络工具总览](0060_Tools_Networks.md)
 - [nmap](0062_Tools_nmap.md)
 - [ip](0190_Tools_Networks_ip.md)
+
 
