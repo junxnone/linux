@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy proxychains
 -- | --
 Created @ | `2026-11-26T09:26:11Z`
-Updated @| `2026-11-26T09:26:11Z`
+Updated @| `2026-12-01T08:14:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/140)
 
@@ -118,9 +118,14 @@ Privoxy | 把 SOCKS5 转成 HTTP 代理，给"只支持 HTTP 代理"的程序用
 - 只在符合所在网络管理规定和当地法律法规的前提下使用。
 - 代理链上的任一节点都能看到经过它的明文流量，敏感数据请使用 HTTPS/SSH 等加密协议。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [proxychains-ng - Github](https://github.com/rofl0r/proxychains-ng)
 - [proxychains-ng README](https://github.com/rofl0r/proxychains-ng/blob/master/README)
 - [proxychains.conf 示例](https://github.com/rofl0r/proxychains-ng/blob/master/src/proxychains.conf)
+
 
