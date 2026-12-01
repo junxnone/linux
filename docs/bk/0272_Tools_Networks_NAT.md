@@ -3,7 +3,7 @@
 | Title     | Tools Networks NAT                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:46:44Z`                               |
-| Updated @ | `2026-12-01T08:16:39Z`                               |
+| Updated @ | `2026-12-01T12:17:29Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/272) |
 
@@ -176,6 +176,132 @@ cat /proc/sys/net/ipv4/ip_forward                     # 转发是否开启
 本文属于 xwiki [网络
 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「3
 网络层（NAT 与防火墙）」章节，同系列的其他文章和规划见该 RoadMap。
+
+## conntrack 调优：表满与容量估算
+
+NAT 与有状态防火墙依赖 conntrack 表，**表满会直接丢包**（内核日志里有 `nf_conntrack: table full,
+dropping packet`）。常用参数：
+
+``` bash
+sysctl net.netfilter.nf_conntrack_max            # 表的最大条目数
+sysctl net.netfilter.nf_conntrack_count          # 当前条目数（看利用率）
+cat /sys/module/nf_conntrack/parameters/hashsize # 哈希桶数量
+sysctl net.netfilter.nf_conntrack_tcp_timeout_established     # 已建立 TCP 连接的保留时间（默认 5 天 = 432000 秒）
+sysctl net.netfilter.nf_conntrack_tcp_timeout_time_wait       # TIME_WAIT 的保留时间（默认 120 秒）
+sysctl net.netfilter.nf_conntrack_udp_timeout                 # UDP 的保留时间
+```
+
+容量估算可以用并发连接数乘上平均保留时间：
+
+$$ N\_{\\text{entries}} \\approx R\_{\\text{new}} \\times
+T\_{\\text{hold}} $$
+
+其中：
+
+  - $N\_{\\text{entries}}$：表里同时存在的条目数，应小于 `nf_conntrack_max`（并留 30% 余量）；
+  - $R\_{\\text{new}}$：每秒新建连接数；
+  - $T\_{\\text{hold}}$：条目的平均保留时间（秒），由各协议状态的超时决定，如大量短连接主要被 TIME\_WAIT 的
+    120 秒占用。
+
+例：每秒新建 5000 个连接，主要处于 TIME\_WAIT（120 秒），需要约 $5000\\times120=60$
+万条；每条在内核中约占 300 字节量级内存，所以 60 万条约占 180 MB，调整时同时要考虑内存。
+
+``` bash
+sudo sysctl -w net.netfilter.nf_conntrack_max=1048576
+echo 262144 | sudo tee /sys/module/nf_conntrack/parameters/hashsize     # 哈希桶通常取 max 的 1/4 左右
+sudo sysctl -w net.netfilter.nf_conntrack_tcp_timeout_established=86400  # 缩短到 1 天
+```
+
+超时设得过短会让长时间空闲但仍有效的连接被提前清除（如数据库长连接），需要结合应用的保活设置。
+
+## 源端口耗尽
+
+一台 NAT 网关用同一个公网 IP 访问同一个目标 `IP:端口` 时，区分连接的只剩**源端口**。可用的临时端口约 6 万个：
+
+$$ C\_{\\max} \\approx P\_{\\text{ports}} \\times N\_{\\text{ips}} $$
+
+其中：
+
+  - $C\_{\\max}$：同一目标（相同目的 IP 和端口）上能同时存在的最大 NAT 连接数；
+  - $P\_{\\text{ports}}$：每个公网 IP 可用的源端口数，约 $65535-1024$，实际受
+    `ip_local_port_range` 限制（默认约 28000）；
+  - $N\_{\\text{ips}}$：SNAT 使用的公网 IP 数量。
+
+大量内网用户访问同一个热门服务时可能耗尽端口，表现为部分连接超时。对策：增加 SNAT 地址池（`-j SNAT
+--to-source 203.0.113.5-203.0.113.8`）、缩短连接保留时间、使用连接复用（HTTP keep-alive）。
+
+## 发夹 NAT（hairpin）
+
+内网客户端用**公网地址**访问内网服务器（经 DNAT
+映射）时，默认会失败：服务器收到的源地址是内网客户端本身，会直接回复给客户端，不经过网关，客户端发现回包的源地址和它请求的目的地址对不上而丢弃。解决：对"内网到内网"的
+DNAT 流量再做一次 SNAT：
+
+``` bash
+sudo iptables -t nat -A PREROUTING  -d 203.0.113.5 -p tcp --dport 8080 -j DNAT --to-destination 192.168.10.20:80
+sudo iptables -t nat -A POSTROUTING -s 192.168.10.0/24 -d 192.168.10.20 -p tcp --dport 80 -j MASQUERADE
+```
+
+更简单的做法是用**分离 DNS**：内网解析到内网地址，不绕公网。
+
+## 完整的 nftables NAT 脚本
+
+``` nft
+table inet filter {
+    chain forward {
+        type filter hook forward priority 0; policy drop;
+        ct state established,related accept
+        iifname "eth1" oifname "eth0" accept
+    }
+}
+table ip nat {
+    chain prerouting {
+        type nat hook prerouting priority -100;
+        iifname "eth0" tcp dport 8080 dnat to 192.168.10.20:80
+    }
+    chain postrouting {
+        type nat hook postrouting priority 100;
+        oifname "eth0" ip saddr 192.168.10.0/24 masquerade
+    }
+}
+```
+
+保存为 `/etc/nftables.conf` 后 `sudo nft -f /etc/nftables.conf` 加载，并 `sudo
+systemctl enable nftables` 使其开机生效；`nft list ruleset` 查看完整规则；`nft -c -f
+文件` 先做语法检查。
+
+## 观察 conntrack 事件
+
+``` bash
+sudo conntrack -E                              # 实时打印连接的新建、更新、销毁事件
+sudo conntrack -L -p tcp --state ESTABLISHED | head
+sudo conntrack -L | awk '{print $1}' | sort | uniq -c        # 按协议统计条目数
+sudo conntrack -S                              # 统计：insert_failed、drop 等计数（非零要重点关注）
+```
+
+`conntrack -S` 里 `insert_failed` 持续增长常见于同一个 5 元组并发建立冲突（NAT 端口冲突）；`drop`
+增长说明表满。
+
+## NAT 类型与 NAT 穿透
+
+按外部看到的映射行为，传统上把 NAT 分为：
+
+| 类型                   | 行为                                     | 对 P2P 的影响         |
+| -------------------- | -------------------------------------- | ----------------- |
+| 全锥（Full Cone）        | 同一内部地址端口固定映射到同一外部地址端口，任何外部主机都可以通过该映射访问 | 最容易穿透             |
+| 受限锥（Restricted Cone） | 只有内部主机曾发过包的外部**IP**才能回包                | 需要先发包打洞           |
+| 端口受限锥                | 内部主机曾发过包的外部 **IP 和端口**才能回包             | 打洞难度更大            |
+| 对称（Symmetric）        | 每个不同的目的地使用不同的外部端口                      | 无法简单打洞，需要 TURN 中继 |
+
+表中三列：类型、行为、对 P2P 的影响。Linux 的 MASQUERADE 默认接近端口受限锥或对称（取决于是否改写源端口）。WebRTC
+等应用用 **STUN / TURN / ICE** 探测 NAT 类型并选择直连或中继，具体见 [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 中规划的
+NAT 穿透文章。
+
+## IPv6 与 NAT
+
+IPv6 地址充足，通常**不做 NAT**，而用防火墙控制访问：内网主机有全局地址，用有状态防火墙只放行已建立的连接。需要地址转换时有
+NPTv6（前缀转换，一对一映射、不改端口），Linux 通过 nftables 的 `snat prefix to` / `dnat
+prefix to` 支持。
 
 ## 相关文章
 
