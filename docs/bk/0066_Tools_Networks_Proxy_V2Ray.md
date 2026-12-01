@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy V2Ray                          |
 | --------- | --------------------------------------------------- |
 | Created @ | `2019-07-03T15:39:39Z`                              |
-| Updated @ | `2026-11-26T10:28:05Z`                              |
+| Updated @ | `2026-12-01T08:14:20Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/66) |
 
@@ -344,6 +344,12 @@ Shadowsocks，需要分流和更多传输方式选 V2Ray。
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
   - 配置里的 UUID、服务器地址属于敏感信息，不要提交到公开仓库。
   - 服务端和客户端的系统时间要同步（开启 NTP），VMess 对时间偏差敏感。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
