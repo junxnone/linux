@@ -3,7 +3,7 @@
 | Title     | Tools Networks ip                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T15:50:24Z`                               |
-| Updated @ | `2026-11-29T15:50:24Z`                               |
+| Updated @ | `2026-12-01T08:14:08Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/190) |
 
@@ -110,6 +110,12 @@ ip route get 1.1.1.1 | head -1  # 出口网卡和源 IP
 3.  **多个默认路由**：存在多条 default 时按 metric 小者优先，`ip route` 中看 `metric`。
 4.  **IPv6 与 IPv4 分开查看**：用 `-4` / `-6` 区分。
 5.  **容器/虚拟网卡较多**：用 `ip -br link` 或 `ip -br addr` 配合 grep 过滤。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
+Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
