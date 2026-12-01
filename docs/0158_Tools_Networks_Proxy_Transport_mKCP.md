@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Transport mKCP
 -- | --
 Created @ | `2026-11-26T10:16:31Z`
-Updated @| `2026-11-26T10:16:31Z`
+Updated @| `2026-12-01T08:15:12Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/158)
 
@@ -89,9 +89,14 @@ flowchart LR
 
 表中左边是优点，右边是缺点。**注意**：设置过大的带宽容量会造成大量重传，影响同一网络下的其他业务。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [mKCP - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/config/transport/mkcp.md)
 - [mKCP 协议 - V2Fly 开发者文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/developer/protocols/mkcp.md)
 - [KCP - A Fast and Reliable ARQ Protocol](https://github.com/skywind3000/kcp)
+
 

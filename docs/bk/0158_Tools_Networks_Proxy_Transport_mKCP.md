@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Transport mKCP                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:16:31Z`                               |
-| Updated @ | `2026-11-26T10:16:31Z`                               |
+| Updated @ | `2026-12-01T08:15:12Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/158) |
 
@@ -100,6 +100,12 @@ WireGuard 协议）。这些只改变数据包头部的外观，两端必须一�
 | 可选的 seed 混淆和头部伪装        | 不能被 Nginx、CDN 等 HTTP 网关转发   |
 
 表中左边是优点，右边是缺点。**注意**：设置过大的带宽容量会造成大量重传，影响同一网络下的其他业务。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
