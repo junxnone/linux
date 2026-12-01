@@ -3,7 +3,7 @@
 | Title     | Tools Remote ssh Config                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:23:11Z`                               |
-| Updated @ | `2026-11-29T16:23:11Z`                               |
+| Updated @ | `2026-12-01T08:16:06Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/235) |
 
@@ -159,6 +159,12 @@ ssh -v build                     # 查看连接细节
     `IdentitiesOnly yes`。
 4.  **跳板机上无 Shell 权限**：`ProxyJump` 只需要它允许 TCP 转发，不需要 Shell。
 5.  **主机密钥变更警告**：确认确实是服务器重装后，再 `ssh-keygen -R host`。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「5
+应用层协议（SSH 与远程）」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
