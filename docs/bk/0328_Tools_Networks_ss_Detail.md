@@ -3,7 +3,7 @@
 | Title     | Tools Networks ss Detail                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T17:20:27Z`                               |
-| Updated @ | `2026-11-29T17:20:27Z`                               |
+| Updated @ | `2026-12-01T08:16:49Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/328) |
 
@@ -205,6 +205,12 @@ sudo sysctl -w net.core.default_qdisc=fq
 5.  **想看 UDP**：`ss -uan -m`，UDP 无连接状态，关注 `Recv-Q` 与 `skmem` 的 `d`（丢包）。
 6.  **容器内看不到宿主机的连接**：网络命名空间隔离，见
     [namespace](0411_Linux_Kernel_Container_Namespace.md)。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
+Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
