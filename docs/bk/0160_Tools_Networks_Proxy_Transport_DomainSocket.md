@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Transport DomainSocket          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:16:35Z`                               |
-| Updated @ | `2026-11-26T10:16:35Z`                               |
+| Updated @ | `2026-12-01T08:03:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/160) |
 
@@ -84,6 +84,60 @@ HTTP/2，未来这里的 DomainSocket 传输可能被弃用。
 | 适合 Nginx 与代理同机部署      | 配置比端口监听略复杂，排错要看文件权限           |
 
 表中左边是优点，右边是缺点。
+
+## 与 Nginx 配合
+
+Nginx 前置、V2Ray 在本机用 Domain Socket 监听，两者之间不走 TCP 端口：
+
+``` nginx
+location /ws {
+    proxy_pass http://unix:/dev/shm/v2ray.sock;     # 指向 V2Ray 创建的 socket 文件
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+}
+```
+
+``` json
+{
+  "inbounds": [{
+    "listen": "/dev/shm/v2ray.sock,0666",
+    "protocol": "vmess",
+    "streamSettings": { "network": "ws", "wsSettings": { "path": "/ws" } }
+  }]
+}
+```
+
+`listen` 里 `,0666` 表示创建 socket 文件时的权限（让 Nginx 的运行用户有权访问）。Nginx 和 V2Ray
+通常以不同用户运行，权限不对是最常见的问题。
+
+## 性能和安全
+
+| 特点            | 说明                                                   |
+| ------------- | ---------------------------------------------------- |
+| 绕过 TCP/IP 协议栈 | 同机通信不经过网络层，省去 TCP 握手、校验和、拥塞控制，延迟更低、CPU 占用更少          |
+| 不占用端口         | 不会和其他服务争端口，也不会被端口扫描扫到                                |
+| 权限由文件系统控制     | 只有对 socket 文件有权限的用户能连接，比绑定 `127.0.0.1` 更不容易被本机其他程序访问 |
+| 只能同机通信        | 不能跨主机，对外还是需要 TCP/TLS 等传输                             |
+
+表中第一列是特点，第二列是说明。放在 `/dev/shm`（内存文件系统）里的 socket 文件重启后会消失，这是预期行为。
+
+## 抽象套接字（Linux 专有）
+
+路径以 `@` 开头表示抽象 socket（如 `@v2ray`），**不会在文件系统里创建文件**，没有权限和残留文件的问题；字段
+`abstract: true` 的写法见具体版本文档。缺点是不能用文件权限做访问控制，且仅 Linux 支持。
+
+## 常见问题
+
+| 现象                           | 原因 / 处理                                                                |
+| ---------------------------- | ---------------------------------------------------------------------- |
+| Nginx 报 `Permission denied`  | socket 文件权限不够；用 `,0666`，或让 Nginx 与 V2Ray 在同一用户 / 组下，或设置目录权限            |
+| 重启后 `address already in use` | 上一次异常退出残留了 socket 文件；启动前先 `rm` 掉，或用 systemd 的 `RuntimeDirectory=` 管理目录 |
+| `No such file or directory`  | 路径所在目录不存在（如 `/run/v2ray` 需先创建）                                         |
+| 想看有没有连接                      | `ss -xlnp`（`-x` 是 Unix 域 socket），见 [ss](/0266_Tools_Networks_ss)       |
+
+表中第一列是现象，第二列是原因和处理。socket 的更多背景见 [Unix Socket
+IPC](/0406_Linux_IPC_UnixSocket)。
 
 ## Reference
 
