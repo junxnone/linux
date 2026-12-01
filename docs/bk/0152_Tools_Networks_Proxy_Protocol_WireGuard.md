@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol WireGuard              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:47Z`                               |
-| Updated @ | `2026-11-26T10:13:47Z`                               |
+| Updated @ | `2026-12-01T08:15:05Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/152) |
 
@@ -99,6 +99,12 @@ Xray 出站配置示例（字段名以所用版本的文档为准）：
 | 适合组网、点对点互联                 | 不是代理，没有按域名分流等功能             |
 
 表中左边是优点，右边是缺点。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
