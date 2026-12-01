@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol Shadowsocks            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:10:42Z`                               |
-| Updated @ | `2026-11-26T10:10:42Z`                               |
+| Updated @ | `2026-12-01T08:14:51Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/144) |
 
@@ -98,6 +98,12 @@ WebSocket + TLS（v2ray-plugin）。配置里用 `plugin` 和 `plugin_opts` 指�
 
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
   - 密钥是整条链路的唯一凭据，应使用足够长的随机值。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
