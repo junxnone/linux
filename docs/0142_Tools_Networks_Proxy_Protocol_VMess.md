@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Protocol VMess
 -- | --
 Created @ | `2026-11-26T10:10:38Z`
-Updated @| `2026-11-26T10:10:38Z`
+Updated @| `2026-12-01T08:14:43Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/142)
 
@@ -111,9 +111,14 @@ MD5 认证 | 用 MD5 + AES-128-CFB 加密协议头，不能保证头部自身的
 - 只在符合所在网络管理规定和当地法律法规的前提下使用。
 - UUID 等同于账号密码，不要提交到公开仓库。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [VMess 协议 - V2Fly 开发者文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/developer/protocols/vmess.md)
 - [VMess - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/config/protocols/vmess.md)
 - [V2Fly](https://www.v2fly.org/)
+
 
