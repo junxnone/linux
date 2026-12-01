@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Transport QUIC                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:16:33Z`                               |
-| Updated @ | `2026-11-26T10:16:33Z`                               |
+| Updated @ | `2026-12-01T08:03:58Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/159) |
 
@@ -89,6 +89,71 @@ sequenceDiagram
 | 没有 TCP 的"TLS in TCP"问题        | 新版本的 V2Fly/Xray 对 QUIC 传输的维护和推荐程度各不相同，使用前请确认所用版本是否仍支持 |
 
 表中左边是优点，右边是缺点。需要基于 QUIC 的高速代理时，也可以考虑 Hysteria、TUIC 等专门的协议（见相应文章）。
+
+## 部署要点
+
+QUIC 基于 **UDP**，部署时和 TCP 类传输有几处不同：
+
+  - **防火墙要放行 UDP 端口**：只放行 TCP 的 443 不够，需要 `udp dport 443`（`ufw
+    allow 443/udp`）；云厂商安全组同样要开 UDP；
+  - **MTU 与分片**：QUIC 报文要避免 IP 分片，常见做法是把 UDP 载荷控制在约 1200 字节以内；链路 MTU
+    较小（如隧道、PPPoE）时要留意；
+  - **NAT 与保活**：UDP 没有连接状态，NAT 表项空闲一段时间就会过期；长时间无流量的会话要靠心跳保活；
+  - **部分网络对 UDP 做 QoS 或限速**：同样的链路 UDP 常被限速甚至丢弃，表现为"TCP 很快、QUIC 很慢"。
+
+<!-- end list -->
+
+``` bash
+sudo ss -ulnp | grep 443                         # 服务端 UDP 是否在监听
+sudo tcpdump -i eth0 'udp port 443' -c 20        # 客户端的 UDP 包有没有到达
+iperf3 -u -c server -b 50M                       # 测试链路的 UDP 丢包率和抖动
+```
+
+## 为什么能抗丢包
+
+``` mermaid
+flowchart LR
+    subgraph T["TCP + HTTP/2"]
+        t1["流 1"] --> tc["一条 TCP 连接<br/>一个丢包 → 所有流等待重传"]
+        t2["流 2"] --> tc
+    end
+    subgraph Q["QUIC"]
+        q1["流 1"] --> qc["一条 QUIC 连接 (UDP)<br/>丢包只影响所在的流"]
+        q2["流 2"] --> qc
+    end
+```
+
+图中：
+
+  - 左边的 TCP 把所有流放在同一个有序字节流里，丢一个包整个连接要等重传，这就是**队头阻塞**；
+  - 右边的 QUIC 在传输层就区分流，每个流独立重传和排序，**一个流丢包不会拖慢其他流**；
+  - 另外 QUIC 把传输层和 TLS 1.3 握手合并，首次连接约 **1 个 RTT**，之前连过的服务器支持
+    **0-RTT**；连接用 **Connection ID** 标识，换网络（WiFi ↔
+    4G）时连接可以**迁移**而不中断。
+
+## 与相近传输的对比
+
+| 传输                                                                                                  | 基于   | 拥塞控制                | 特点                            |
+| --------------------------------------------------------------------------------------------------- | ---- | ------------------- | ----------------------------- |
+| QUIC（V2Ray 内置）                                                                                      | UDP  | 标准算法                | 内置加密，抗丢包，需要放行 UDP             |
+| [mKCP](/0158_Tools_Networks_Proxy_Transport_mKCP)                                                   | UDP  | 激进重传（牺牲带宽换延迟）       | 弱网下延迟低，但流量开销大、特征明显            |
+| [Hysteria](/0178_Tools_Networks_Proxy_Hysteria) / [TUIC](/0179_Tools_Networks_Proxy_TUIC)           | QUIC | 可自定义（如 Brutal 固定速率） | 为代理场景优化的 QUIC 实现，高丢包高延迟链路上吞吐好 |
+| [TCP](/0154_Tools_Networks_Proxy_Transport_TCP) / [gRPC](/0157_Tools_Networks_Proxy_Transport_gRPC) | TCP  | 内核提供                | 兼容性最好，丢包时队头阻塞                 |
+
+表中四列：传输、基于什么协议、拥塞控制、特点。
+
+## 常见问题
+
+| 现象        | 常见原因                             |
+| --------- | -------------------------------- |
+| 完全连不上     | UDP 端口没放行（防火墙、安全组）；运营商屏蔽 UDP 443 |
+| 很慢 / 经常卡顿 | 链路对 UDP 限速；MTU 过大导致分片丢包          |
+| 时好时坏      | NAT 超时、UDP QoS；尝试更换端口，或开启保活      |
+| 延迟高但带宽低   | 受丢包影响导致重传多，检查 `iperf3 -u` 的丢包率   |
+
+表中第一列是现象，第二列是常见原因。网络协议层面的 UDP 与 QUIC 原理见 [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)
+的传输层章节。
 
 ## Reference
 
