@@ -3,7 +3,7 @@
 | Title     | Tools Networks NAT                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:46:44Z`                               |
-| Updated @ | `2026-11-29T16:46:44Z`                               |
+| Updated @ | `2026-12-01T08:16:39Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/272) |
 
@@ -170,6 +170,12 @@ cat /proc/sys/net/ipv4/ip_forward                     # 转发是否开启
 5.  **从内网访问自己的公网映射失败**：发夹 NAT（hairpin）问题，需要额外 SNAT 规则。
 6.  **MTU 问题**：隧道/PPPoE 环境中部分网站打不开，调整 MSS：`iptables -t mangle -A FORWARD
     -p tcp --tcp-flags SYN,RST SYN -j TCPMSS --clamp-mss-to-pmtu`。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「3
+网络层（NAT 与防火墙）」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
