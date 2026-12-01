@@ -2,7 +2,7 @@
 Title | Tools Remote ssh Key
 -- | --
 Created @ | `2026-11-29T15:50:20Z`
-Updated @| `2026-11-29T15:50:20Z`
+Updated @| `2026-12-01T08:04:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/188)
 
@@ -105,4 +105,65 @@ sudo journalctl -u ssh -e              # 服务端日志（或 /var/log/auth.log
 - [sshd 问题](0132_Ubuntu_Issues_sshd.md)
 - [scp](0010_Tools_Remote_scp.md)、[rsync](0044_Tools_Remote_rsync.md)
 - [权限](0184_Linux_Permission.md)
+
+## 密钥类型怎么选
+
+类型 | 生成命令 | 特点
+-- | -- | --
+Ed25519（推荐） | `ssh-keygen -t ed25519` | 密钥短、签名快、安全性好；OpenSSH 6.5（2014）起支持
+RSA | `ssh-keygen -t rsa -b 4096` | 兼容性最好，旧系统和设备仍可使用；建议至少 3072 位，常用 4096
+ECDSA | `ssh-keygen -t ecdsa -b 521` | 比 RSA 短，但实现依赖的曲线参数有争议，较少推荐
+DSA | — | 已被废弃，新版 OpenSSH 默认禁用，不要使用
+
+表中三列：类型、生成命令、特点。生成时**建议设置口令（passphrase）**，这样私钥文件泄露也不能直接使用，配合 [ssh-agent](#ssh-agent) 避免每次输入。
+
+## authorized_keys 的选项
+
+服务端 `~/.ssh/authorized_keys` 每行是一个公钥，行首可以加**选项限制这把钥匙能做什么**：
+
+```text
+from="10.0.0.0/8",no-port-forwarding,no-agent-forwarding,command="/usr/local/bin/backup.sh" ssh-ed25519 AAAA... backup@host
+```
+
+选项 | 作用
+-- | --
+`from="地址模式"` | 只允许来自指定地址 / 网段的连接使用这把钥匙
+`command="命令"` | 用这把钥匙登录时**只能执行指定命令**（用于自动备份、受限账号）
+`no-port-forwarding` | 禁止端口转发
+`no-agent-forwarding` | 禁止转发 agent
+`no-pty` | 不分配终端
+`restrict` | 一次性禁用所有高级功能（新版 OpenSSH），再按需开启
+
+表中第一列是选项，第二列是作用。自动化任务用的密钥应当尽量收紧权限，避免被盗用后能做任意事情。
+
+## 多个密钥与 IdentitiesOnly
+
+有多把密钥时，`ssh` 会依次尝试所有已知的密钥，尝试次数过多会触发服务端 `MaxAuthTries` 限制而被拒绝。在 `~/.ssh/config` 里指定每个主机用哪把：
+
+```text
+Host github.com
+    IdentityFile ~/.ssh/id_ed25519_github
+    IdentitiesOnly yes          # 只用 IdentityFile 指定的钥匙，不去试 agent 里的其他钥匙
+```
+
+配置文件详见 [SSH 配置](/0235_Tools_Remote_ssh_Config)。
+
+## 安全注意
+
+- **私钥不要共享，不要提交到代码库**；一台机器一把密钥，便于单独撤销；
+- **agent 转发（`ssh -A`）要谨慎**：登录的远端机器上的 root 用户可以借用你的 agent 去访问其他机器，只在可信的跳板机上使用，更好的做法是 `ProxyJump`；
+- **密钥轮换**：定期更换，离职或设备丢失时从所有 `authorized_keys` 里删除对应公钥；
+- **指纹确认**：首次连接时核对服务器主机密钥指纹，避免中间人，见 [ssh 概览](/0011_Tools_Remote_ssh)；
+- 需要集中管理大量服务器时，可以使用 **SSH 证书**（`ssh-keygen -s`）由 CA 签发有有效期的证书，而不是分发大量公钥。
+
+## 相关排错补充
+
+```bash
+ssh -vvv -i ~/.ssh/id_ed25519 user@host            # 看使用了哪把钥匙、服务端为何拒绝
+ssh-keygen -lf ~/.ssh/id_ed25519.pub               # 查看公钥指纹
+sudo journalctl -u ssh -n 50                       # 服务端日志里会写明拒绝原因（权限、密钥格式等）
+```
+
+服务端日志里常见的 `Authentication refused: bad ownership or modes` 就是 `~/.ssh` 或 `authorized_keys` 的权限 / 属主不对。
+
 
