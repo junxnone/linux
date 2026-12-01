@@ -3,7 +3,7 @@
 | Title     | Tools Networks Firewall                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:41:11Z`                               |
-| Updated @ | `2026-12-01T08:16:35Z`                               |
+| Updated @ | `2026-12-01T12:18:55Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/271) |
 
@@ -215,6 +215,118 @@ sudo ufw status numbered
 本文属于 xwiki [网络
 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「3
 网络层（NAT 与防火墙）」章节，同系列的其他文章和规划见该 RoadMap。
+
+## 有状态防火墙：conntrack 与连接状态
+
+现代防火墙大多是**有状态**的：内核用连接跟踪（conntrack）记住每条连接，规则只需要放行"新建连接"，回包自动放行。常见状态：
+
+| 状态            | 含义                                |
+| ------------- | --------------------------------- |
+| `NEW`         | 连接的第一个包（如 TCP SYN）                |
+| `ESTABLISHED` | 已看到双向流量的连接                        |
+| `RELATED`     | 与已有连接相关的新连接（如 FTP 数据连接、ICMP 错误报文） |
+| `INVALID`     | 无法归入任何连接的异常包（序号错乱、没有握手的 ACK 等）    |
+| `UNTRACKED`   | 被 `raw` 表标记为不跟踪的包                 |
+
+表中两列：状态名与含义。典型的"白名单"规则骨架：
+
+``` bash
+sudo iptables -P INPUT DROP                                                   # 默认拒绝
+sudo iptables -A INPUT -i lo -j ACCEPT                                        # 本地回环
+sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT   # 回包放行
+sudo iptables -A INPUT -m conntrack --ctstate INVALID -j DROP                 # 异常包丢弃
+sudo iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW -j ACCEPT # 只放行新建的 SSH
+```
+
+规则顺序很重要：**ESTABLISHED 放在最前**，大部分包在第一条就命中，能明显降低 CPU 开销。
+
+## 限速与防暴力破解
+
+``` bash
+# 限制 SSH 新建连接：每分钟最多 6 次，超过的丢弃
+sudo iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW -m recent --set --name ssh
+sudo iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW -m recent --update --seconds 60 --hitcount 6 --name ssh -j DROP
+# 限制 ICMP echo 的速率
+sudo iptables -A INPUT -p icmp --icmp-type echo-request -m limit --limit 5/second --limit-burst 10 -j ACCEPT
+sudo iptables -A INPUT -p icmp --icmp-type echo-request -j DROP
+```
+
+`limit` 用令牌桶：`--limit` 是令牌产生速率，`--limit-burst`
+是桶容量（允许的突发）。更完整的暴力破解防护可以配合
+`fail2ban`，它读取日志后自动往防火墙里加封禁规则。
+
+等价的 nftables 写法：
+
+``` nft
+table inet filter {
+    set blocked { type ipv4_addr; flags timeout; }
+    chain input {
+        type filter hook input priority 0; policy drop;
+        ct state established,related accept
+        ct state invalid drop
+        iif lo accept
+        tcp dport 22 ct state new limit rate 6/minute accept
+        ip saddr @blocked drop
+    }
+}
+```
+
+``` bash
+sudo nft add element inet filter blocked '{ 203.0.113.7 timeout 1h }'   # 临时封禁一个地址，一小时后自动解除
+```
+
+`set` 是 nftables 相比 iptables 的优势之一：成千上万个地址放进集合后，匹配是哈希查找，不会像 iptables
+逐条规则线性扫描。iptables 里对应的工具是 `ipset`。
+
+## 日志与调试
+
+``` bash
+# 记录并丢弃（先 LOG 再 DROP；限速避免刷满日志）
+sudo iptables -A INPUT -m limit --limit 5/min -j LOG --log-prefix "FW-DROP: " --log-level 4
+sudo iptables -A INPUT -j DROP
+journalctl -k | grep "FW-DROP"
+# 查看每条规则命中的包数与字节数
+sudo iptables -L -n -v --line-numbers
+sudo nft list ruleset -a            # -a 显示规则句柄，便于 nft delete rule ... handle N
+# 规则追踪（nftables）：看一个包经过了哪些链、命中了哪条规则
+sudo nft add rule inet filter input meta nftrace set 1
+sudo nft monitor trace
+```
+
+规则不生效时的排查顺序：`-v` 看计数是否在增长（没增长说明没匹配到）→ 检查规则顺序（前面是否有更宽的 ACCEPT / DROP）→
+检查表和链的挂载点与优先级 → 用 `nft monitor trace` 或
+[tcpdump](/0273_Tools_Networks_tcpdump) 确认包是否到达。
+
+## 容器与防火墙的相互影响
+
+  - Docker 会自己往 iptables 的 `nat` 表和 `DOCKER`
+    链里写规则，发布端口（`-p 8080:80`）**会绕过 ufw 的
+    INPUT 规则**，因为包走的是 FORWARD 链；要限制访问，需要把规则放在 `DOCKER-USER` 链；
+  - Kubernetes 的 kube-proxy 在 iptables / IPVS
+    模式下会生成大量规则，不要手动清空（`iptables
+    -F`）；
+  - 清空规则前一定先把默认策略改回 ACCEPT，否则远程会话会立刻断开；改规则时在远程机器上先用 `at` / `sleep &&
+    iptables-restore` 设置一个**自动回滚**。
+
+<!-- end list -->
+
+``` bash
+# 安全的远程改规则：先备份，再设 5 分钟后自动恢复，确认无误后取消回滚
+sudo iptables-save > /root/rules.bak
+echo 'iptables-restore < /root/rules.bak' | sudo at now + 5 minutes
+# ... 修改规则并验证 ... 然后取消：atrm <job_id>
+```
+
+## 持久化
+
+  - ufw：规则自动持久化；
+  - iptables：`iptables-save > /etc/iptables/rules.v4`，配合
+    `iptables-persistent` / `netfilter-persistent` 开机加载；
+  - nftables：写到 `/etc/nftables.conf` 并 `systemctl enable nftables`；
+  - firewalld：加 `--permanent` 后 `firewall-cmd --reload`。
+
+不要混用多种前端管理同一台机器的规则：ufw、firewalld、手写 iptables/nft 会互相覆盖或叠加，排查时用 `nft list
+ruleset` 看到的才是最终生效的完整规则。
 
 ## 相关文章
 
