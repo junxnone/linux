@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Hysteria
 -- | --
 Created @ | `2026-11-26T10:25:50Z`
-Updated @| `2026-11-26T10:25:50Z`
+Updated @| `2026-12-01T08:15:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/178)
 
@@ -110,6 +110,10 @@ TCP/UDP 都支持，UDP 用数据报，延迟低 | 用户态 QUIC 的 CPU 开销
 
 表中左边是优点，右边是缺点。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [Hysteria 2 协议规范](https://github.com/apernet/hysteria/blob/master/PROTOCOL.md)
@@ -118,4 +122,5 @@ TCP/UDP 都支持，UDP 用数据报，延迟低 | 用户态 QUIC 的 CPU 开销
 - [RFC 9000 - QUIC](https://www.rfc-editor.org/rfc/rfc9000)
 - [RFC 9114 - HTTP/3](https://www.rfc-editor.org/rfc/rfc9114)
 - [RFC 9221 - QUIC Unreliable Datagram Extension](https://www.rfc-editor.org/rfc/rfc9221)
+
 
