@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol Socks                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:33Z`                               |
-| Updated @ | `2026-11-26T10:13:33Z`                               |
+| Updated @ | `2026-12-01T08:14:58Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/146) |
 
@@ -130,6 +130,12 @@ UDP 中继地址；之后客户端把每个 UDP 数据报加上 SOCKS5 UDP 头�
 
 表中左边是优点，右边是缺点。典型用法是：SOCKS5 只在本机回环地址上作为入口，真正跨网络的一段由
 VMess、VLESS、Shadowsocks 等加密协议承担。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 

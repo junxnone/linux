@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Protocol Socks
 -- | --
 Created @ | `2026-11-26T10:13:33Z`
-Updated @| `2026-11-26T10:13:33Z`
+Updated @| `2026-12-01T08:14:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/146)
 
@@ -109,10 +109,15 @@ SOCKS5 通过 UDP ASSOCIATE 代理 UDP：客户端先用 TCP 连接发 `UDP ASSO
 
 表中左边是优点，右边是缺点。典型用法是：SOCKS5 只在本机回环地址上作为入口，真正跨网络的一段由 VMess、VLESS、Shadowsocks 等加密协议承担。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [RFC 1928 - SOCKS Protocol Version 5](https://datatracker.ietf.org/doc/html/rfc1928)
 - [RFC 1929 - Username/Password Authentication for SOCKS V5](https://datatracker.ietf.org/doc/html/rfc1929)
 - [SOCKS4 协议 - socks4.protocol](http://ftp.icm.edu.pl/packages/socks/socks4/SOCKS4.protocol)
 - [Socks - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/config/protocols/socks.md)
+
 
