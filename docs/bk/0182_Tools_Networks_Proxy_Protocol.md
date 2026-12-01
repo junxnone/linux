@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:27:16Z`                               |
-| Updated @ | `2026-11-26T10:27:16Z`                               |
+| Updated @ | `2026-12-01T08:16:02Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/182) |
 
@@ -121,6 +121,12 @@ flowchart TB
 
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
   - 协议的细节和字段随核心版本（V2Fly 与 Xray）变化，以所用版本的官方文档为准。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
