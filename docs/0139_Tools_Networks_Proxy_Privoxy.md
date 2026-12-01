@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Privoxy
 -- | --
 Created @ | `2026-11-26T09:26:09Z`
-Updated @| `2026-11-26T09:26:09Z`
+Updated @| `2026-12-01T08:14:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/139)
 
@@ -96,9 +96,14 @@ Privoxy 的另一个核心功能是对 HTTP 请求和响应做过滤和改写，
 - Privoxy 本身不提供认证，不适合直接暴露在公网。
 - 只在符合所在网络管理规定和当地法律法规的前提下使用。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [Privoxy 官网](https://www.privoxy.org/)
 - [Privoxy 用户手册](https://www.privoxy.org/user-manual/index.html)
 - [Privoxy 配置 - forward 指令](https://www.privoxy.org/user-manual/config.html#FORWARDING)
+
 
