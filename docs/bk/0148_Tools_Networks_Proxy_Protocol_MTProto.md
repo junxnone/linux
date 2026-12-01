@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol MTProto                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:38Z`                               |
-| Updated @ | `2026-11-26T10:13:38Z`                               |
+| Updated @ | `2026-12-01T08:03:54Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/148) |
 
@@ -71,6 +71,56 @@ SOCKS5）并通过 V2Ray/Xray 的其他协议转发。
 | 传输层有混淆，伪 TLS 模式可以伪装握手   | 协议是 Telegram 私有的，文档和实现的演进由 Telegram 主导 |
 
 表中左边是优点，右边是缺点。
+
+## MTProxy 的部署方式
+
+MTProxy 是 Telegram 官方开源的代理服务（C 实现），让客户端通过代理连接 Telegram。典型部署流程：
+
+``` bash
+# 获取 Telegram 的代理配置（服务器列表与密钥）
+curl -s https://core.telegram.org/getProxySecret -o proxy-secret
+curl -s https://core.telegram.org/getProxyConfig -o proxy-multi.conf
+# 生成 16 字节（32 位十六进制）的用户密钥
+head -c 16 /dev/urandom | xxd -ps
+# 运行（-H 对外端口，-S 用户密钥，--aes-pwd 指定上面下载的 secret 文件）
+./mtproto-proxy -u nobody -p 8888 -H 443 -S <secret> --aes-pwd proxy-secret proxy-multi.conf -M 1
+```
+
+客户端使用链接添加：`tg://proxy?server=<IP>&port=443&secret=<secret>`。官方还会提供推广频道的
+`-P` 参数，具体参数以官方仓库说明为准。
+
+## 密钥（secret）的三种形式
+
+| 形式                     | 说明                                          |
+| ---------------------- | ------------------------------------------- |
+| 普通密钥（32 位十六进制）         | 经典 MTProto 混淆，流量特征较明显，较易被识别                 |
+| `dd` 前缀 + 密钥           | **安全模式**（随机填充）：在包长度上加随机填充，抵抗基于包长的识别         |
+| `ee` 前缀 + 密钥 + 域名的十六进制 | **FakeTLS**：伪装成对该域名的 TLS 握手，外观更像普通 HTTPS 流量 |
+
+表中第一列是形式，第二列是说明。链接里的 `secret=` 要带上对应前缀；客户端也需要支持这种模式。
+
+## 与通用代理的区别
+
+  - MTProxy **只服务于 Telegram 客户端**，不能当作通用的 SOCKS/HTTP 代理；
+  - 通用代理（VMess、VLESS、Trojan 等）+ 路由可以处理所有应用的流量，Telegram 只是其中之一；
+  - 在 V2Ray / Xray 里，MTProto 协议是历史功能，**新版本中已被弱化或移除**，需要 Telegram
+    代理时多使用独立的 MTProxy 或用通用代理承载 Telegram 流量；
+  - 安全上，MTProto 的加密设计属于 Telegram 自己的体系，是否合适取决于你的使用场景，不要把它和通用的 TLS
+    安全模型混为一谈。
+
+## 排查
+
+``` bash
+sudo ss -tlnp | grep 443                    # 代理是否在监听
+curl -s https://core.telegram.org/getProxyConfig | head      # 能不能拉到配置
+```
+
+  - **客户端显示连接中但不通**：检查服务器防火墙是否放行该端口、密钥格式（有没有加 `dd`/`ee`
+    前缀）、服务器时间是否准确（MTProxy 对时间敏感，建议开启 NTP）；
+  - **刚部署就被封**：普通密钥特征明显，换成 `ee` FakeTLS 并选择常见的真实域名；
+  - 配置文件要定期更新（官方建议每天拉取一次 `getProxyConfig`）。
+
+通用代理协议的对比见 [协议总览](/0182_Tools_Networks_Proxy_Protocol)。
 
 ## Reference
 
