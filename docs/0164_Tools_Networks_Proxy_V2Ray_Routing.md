@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy V2Ray Routing
 -- | --
 Created @ | `2026-11-26T10:19:54Z`
-Updated @| `2026-11-26T10:19:54Z`
+Updated @| `2026-12-01T08:15:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/164)
 
@@ -115,9 +115,14 @@ flowchart TD
 
 表中左边是优点，右边是缺点。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [Routing - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/en_US/config/routing.md)
 - [Routing - Xray 文档](https://github.com/XTLS/Xray-docs-next/blob/main/docs/config/routing.md)
 - [domain-list-community](https://github.com/v2fly/domain-list-community)
+
 
