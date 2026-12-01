@@ -2,7 +2,7 @@
 Title | Tools Networks DNS
 -- | --
 Created @ | `2026-11-29T16:41:01Z`
-Updated @| `2026-11-29T16:41:01Z`
+Updated @| `2026-12-01T08:16:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/269)
 
@@ -164,10 +164,15 @@ dig +short example.com | head -1 && curl -sI https://example.com | head -1
 5. **`SERVFAIL`**：上游或权威服务器故障，或 DNSSEC 验证失败。
 6. **域名解析到错误的 IP**：可能被劫持/污染，换用 DoT/DoH，或与权威服务器直接比对。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「5 应用层协议（DNS 与名称解析）」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [hosts 与 resolv.conf](0270_Tools_Networks_hosts.md)
 - [网络工具总览](0060_Tools_Networks.md)
 - [ping traceroute mtr](0267_Tools_Networks_ping.md)
 - [代理总览](0080_Tools_Networks_Proxy.md)
+
 

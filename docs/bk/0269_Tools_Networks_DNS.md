@@ -3,7 +3,7 @@
 | Title     | Tools Networks DNS                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:41:01Z`                               |
-| Updated @ | `2026-11-29T16:41:01Z`                               |
+| Updated @ | `2026-12-01T08:16:28Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/269) |
 
@@ -175,6 +175,12 @@ DNS](0165_Tools_Networks_Proxy_V2Ray_DNS.md)。
 4.  **解析很慢（5 秒）**：第一个 nameserver 不可达，超时后才用第二个；调整顺序，或同时有 IPv6 AAAA 查询问题。
 5.  **`SERVFAIL`**：上游或权威服务器故障，或 DNSSEC 验证失败。
 6.  **域名解析到错误的 IP**：可能被劫持/污染，换用 DoT/DoH，或与权威服务器直接比对。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「5
+应用层协议（DNS 与名称解析）」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
