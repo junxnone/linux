@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Xray                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:25:43Z`                               |
-| Updated @ | `2026-11-26T10:25:43Z`                               |
+| Updated @ | `2026-12-01T08:15:37Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/175) |
 
@@ -96,6 +96,12 @@ xray tls ping example.com                         # 检测 REALITY target
 | 社区面板和客户端支持广                            | 部分特性依赖客户端同样用 Xray 核心    |
 
 表中左边是优点，右边是缺点。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
