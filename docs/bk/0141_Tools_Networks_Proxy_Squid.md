@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Squid                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T09:26:14Z`                               |
-| Updated @ | `2026-11-26T09:26:14Z`                               |
+| Updated @ | `2026-12-01T08:14:39Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/141) |
 
@@ -169,6 +169,12 @@ curl -v -x http://127.0.0.1:3128 https://example.com   # 测试代理
   - 开放给网络前务必配置 ACL，不要允许任意来源使用（"开放代理"会被滥用）。
   - 代理会记录访问日志，涉及用户隐私和合规时要有明确的使用和告知规则。
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
