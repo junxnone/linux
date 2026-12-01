@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-11-30T04:48:49Z`
+Updated @| `2026-12-01T08:14:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -1128,4 +1128,9 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [ ] 发行版大版本升级
   - [ ] 内核升级回滚
   - [ ] 服务器初始化清单
+
+
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
