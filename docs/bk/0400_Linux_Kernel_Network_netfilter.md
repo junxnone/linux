@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Network netfilter                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T02:31:50Z`                               |
-| Updated @ | `2026-11-30T02:31:50Z`                               |
+| Updated @ | `2026-12-01T08:17:10Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/400) |
 
@@ -169,6 +169,12 @@ sudo bpftrace -e 'kprobe:nf_hook_slow { @[comm] = count(); }'          # 谁的�
 5.  **IP 转发不通**：`net.ipv4.ip_forward=1`、FORWARD 策略、回程路由，见 [sysctl
     参数](0357_Linux_Kernel_sysctl.md)。
 6.  **想在丢包时知道哪条规则丢的**：`LOG` 目标（限速防刷屏）或 `TRACE`。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8
+内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
