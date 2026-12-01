@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Transport gRPC
 -- | --
 Created @ | `2026-11-26T10:16:29Z`
-Updated @| `2026-11-26T10:16:29Z`
+Updated @| `2026-12-01T08:03:33Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/157)
 
@@ -71,9 +71,77 @@ location /GunService/Tun {
 
 表中左边是优点，右边是缺点。
 
+## Nginx 完整示例
+
+```nginx
+server {
+    listen 443 ssl http2;
+    server_name example.com;
+    ssl_certificate     /etc/ssl/example.com.crt;
+    ssl_certificate_key /etc/ssl/example.com.key;
+
+    location /GunService/Tun {                      # 路径 = /${serviceName}/Tun
+        client_max_body_size 0;                     # 流式上传不限制大小
+        client_body_timeout 1h;
+        grpc_read_timeout 1h;                       # 长连接，避免被 Nginx 的默认超时（60s）掐断
+        grpc_send_timeout 1h;
+        grpc_pass grpc://127.0.0.1:10000;           # 后端 gRPC 入站（明文，TLS 在 Nginx 终结）
+    }
+}
+```
+
+要点：gRPC 流是**长时间不结束的双向流**，Nginx 的默认读写超时会把它当作"没数据"关掉，所以要调大 `grpc_read_timeout` / `grpc_send_timeout`；`location` 要和 `serviceName` 对应。
+
+## 常用调优字段（Xray 的 `grpcSettings`，是否支持取决于内核版本）
+
+字段 | 含义
+-- | --
+`multiMode` | 多路模式：一个 gRPC 流里承载多个数据块，性能更好；服务端和客户端需一致
+`idle_timeout` | 连接空闲多少秒后发送保活探测
+`health_check_timeout` | 保活探测的超时时间
+`permit_without_stream` | 没有活跃流时是否也发送保活探测
+`initial_windows_size` | HTTP/2 初始流控窗口大小，增大可提高高延迟链路的吞吐
+
+表中第一列是字段，第二列是含义。保活相关的字段用于**对抗中间设备断开空闲连接**，具体取值请按对应内核版本的文档配置。
+
+## 经过 CDN
+
+- CDN 必须**支持并开启 gRPC**（如 Cloudflare 需要在网络设置里打开 gRPC）；
+- 域名要走 CDN 的 HTTPS 回源，回源端口和证书要匹配；
+- 部分 CDN 会对长连接限速或限制单连接时长，表现为"用一段时间后变慢或断线"。
+
+## 排查
+
+```bash
+curl -v --http2 https://example.com/GunService/Tun        # 能协商到 h2，返回 gRPC 相关响应头
+journalctl -u v2ray -f                                     # 服务端日志：是否有连接建立
+sudo tcpdump -i eth0 port 443 -c 20                        # 抓包确认客户端有没有连上来
+```
+
+现象 | 常见原因
+-- | --
+连接被拒绝 / 404 | `serviceName` 与 Nginx `location` 不一致
+连一会儿就断 | Nginx 或 CDN 的超时过短，没有保活
+很慢 | 没开 `multiMode`，或链路延迟高而窗口太小
+CDN 下不通 | CDN 未开启 gRPC 支持
+
+表中第一列是现象，第二列是常见原因。
+
+## 和其他传输的对比
+
+传输 | 多路复用 | 是否可经 CDN | 特点
+-- | -- | -- | --
+[WebSocket](/0155_Tools_Networks_Proxy_Transport_WebSocket) | 无（靠 Mux） | 广泛支持 | 部署最简单，兼容性最好
+[HTTP/2](/0156_Tools_Networks_Proxy_Transport_HTTP2) | 有 | 部分支持 | 需要 TLS，逐渐被 gRPC 取代
+gRPC | 有（内置） | 需 CDN 支持 gRPC | 路径可防探测，外观是标准 gRPC 调用
+[QUIC](/0159_Tools_Networks_Proxy_Transport_QUIC) | 有 | 一般不经 CDN | 基于 UDP，抗丢包
+
+表中四列：传输、是否多路复用、是否可经 CDN、特点。
+
 ## Reference
 
 - [gRPC over HTTP/2 协议](https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md)
 - [gRPC - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/config/transport/grpc.md)
 - [Qv2ray/gun](https://github.com/Qv2ray/gun)
+
 
