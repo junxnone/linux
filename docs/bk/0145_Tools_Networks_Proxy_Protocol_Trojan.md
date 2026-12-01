@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol Trojan                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:10:44Z`                               |
-| Updated @ | `2026-11-26T10:10:44Z`                               |
+| Updated @ | `2026-12-01T08:14:54Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/145) |
 
@@ -122,6 +122,12 @@ CRLF | Payload`，其中 `Length` 是 payload 的长度（2 字节）。
 
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
   - 密码是唯一凭据，应使用足够长的随机串，不要提交到公开仓库。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
