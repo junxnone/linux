@@ -478,6 +478,10 @@
 
 #### **Updated**
 
+- 2026-12-01 20:17&nbsp;&nbsp; [tcpdump](/0273_Tools_Networks_tcpdump)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump
+- 2026-12-01 20:17&nbsp;&nbsp; [路由与 NAT](/0272_Tools_Networks_NAT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NAT
+- 2026-12-01 20:17&nbsp;&nbsp; [DNS 配置与 dig](/0269_Tools_Networks_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DNS
+- 2026-12-01 20:17&nbsp;&nbsp; [ip](/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
 - 2026-12-01 16:17&nbsp;&nbsp; [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
 - 2026-12-01 16:17&nbsp;&nbsp; [io_uring](/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
 - 2026-12-01 16:17&nbsp;&nbsp; [epoll](/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
@@ -489,11 +493,8 @@
 - 2026-12-01 16:16&nbsp;&nbsp; [sar 网络指标](/0329_Tools_Networks_sar_Network)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar :bookmark:Network
 - 2026-12-01 16:16&nbsp;&nbsp; [ss 详解](/0328_Tools_Networks_ss_Detail)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss :bookmark:Detail
 - 2026-12-01 16:16&nbsp;&nbsp; [Wireshark](/0274_Tools_Networks_Wireshark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Wireshark
-- 2026-12-01 16:16&nbsp;&nbsp; [tcpdump](/0273_Tools_Networks_tcpdump)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump
-- 2026-12-01 16:16&nbsp;&nbsp; [路由与 NAT](/0272_Tools_Networks_NAT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NAT
 - 2026-12-01 16:16&nbsp;&nbsp; [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Firewall
 - 2026-12-01 16:16&nbsp;&nbsp; [hosts 与 resolv.conf](/0270_Tools_Networks_hosts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:hosts
-- 2026-12-01 16:16&nbsp;&nbsp; [DNS 配置与 dig](/0269_Tools_Networks_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DNS
 - 2026-12-01 16:16&nbsp;&nbsp; [NetworkManager 与 netplan](/0268_Tools_Networks_NetworkManager)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NetworkManager
 - 2026-12-01 16:16&nbsp;&nbsp; [ping traceroute mtr](/0267_Tools_Networks_ping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ping
 - 2026-12-01 16:16&nbsp;&nbsp; [ss](/0266_Tools_Networks_ss)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss
@@ -529,7 +530,6 @@
 - 2026-12-01 16:14&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-12-01 16:14&nbsp;&nbsp; [Proxy](/0080_Tools_Networks_Proxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy
 - 2026-12-01 16:14&nbsp;&nbsp; [V2Ray](/0066_Tools_Networks_Proxy_V2Ray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray
-- 2026-12-01 16:14&nbsp;&nbsp; [ip](/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
 - 2026-12-01 16:04&nbsp;&nbsp; [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:WorkUnStable
 - 2026-12-01 16:04&nbsp;&nbsp; [ssh 密钥](/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key
 - 2026-12-01 16:04&nbsp;&nbsp; [XTLS](/0162_Tools_Networks_Proxy_Security_XTLS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:XTLS
