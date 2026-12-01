@@ -2,7 +2,7 @@
 Title | Tools Networks sar Network
 -- | --
 Created @ | `2026-11-29T17:20:34Z`
-Updated @| `2026-11-29T17:20:34Z`
+Updated @| `2026-12-01T08:16:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/329)
 
@@ -170,10 +170,15 @@ sar -n DEV -f /var/log/sysstat/sa28 | awk '$2=="eth0"{print $1, $5}' | sort -k2 
 5. **想查看更细的时间粒度**：缩短采集周期，或实时 `sar -n DEV 1`。
 6. **重传率偏高但应用正常**：可能是长距离/无线链路的正常现象，对比基线，见 [基线与对比](0303_Linux_Perf_Baseline.md)。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [sar](0048_Tools_Networks_sar.md)
 - [网络性能工具](0106_Tools_Networks_PerformanceTools.md)
 - [ss 详解](0328_Tools_Networks_ss_Detail.md)
 - [丢包与重传分析](0332_Linux_Perf_PacketLoss.md)
+
 
