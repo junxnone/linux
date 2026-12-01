@@ -3,7 +3,7 @@
 | Title     | Tools Networks DNS                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:41:01Z`                               |
-| Updated @ | `2026-12-01T08:16:28Z`                               |
+| Updated @ | `2026-12-01T12:17:25Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/269) |
 
@@ -181,6 +181,123 @@ DNS](0165_Tools_Networks_Proxy_V2Ray_DNS.md)。
 本文属于 xwiki [网络
 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「5
 应用层协议（DNS 与名称解析）」章节，同系列的其他文章和规划见该 RoadMap。
+
+## UDP、TCP 与 EDNS
+
+DNS 默认走 **UDP 53**，但在这些情况下会改用 **TCP 53**：
+
+  - 响应太大放不进一个 UDP 包（传统限制 512 字节，使用 EDNS0 后协商为 1232 左右的建议值，避免 IP
+    分片）：服务器设置 **TC（Truncated）** 标志，客户端收到后改用 TCP 重试；
+  - 区域传送（AXFR/IXFR）；
+  - DNS over TLS（853 端口）。
+
+<!-- end list -->
+
+``` bash
+dig +tcp example.com                 # 强制 TCP，测试 TCP 53 是否被防火墙拦截
+dig +bufsize=1232 +dnssec example.com    # 指定 EDNS 缓冲区大小，观察是否截断
+dig example.com +noedns              # 关闭 EDNS，排查中间设备破坏 EDNS 的问题
+```
+
+防火墙只放行 UDP 53 而拦截 TCP 53，会让"大响应"（如 DNSSEC、TXT 很多的域名）偶发失败，这是比较隐蔽的一类问题。
+
+## 加密 DNS：DoT 与 DoH
+
+传统 DNS 明文传输，容易被窃听和篡改。
+
+| 方式                  | 端口      | 说明                                                       |
+| ------------------- | ------- | -------------------------------------------------------- |
+| DoT（DNS over TLS）   | 853     | 把 DNS 放进 TLS，系统层面支持好（`systemd-resolved` 的 `DNSOverTLS=`） |
+| DoH（DNS over HTTPS） | 443     | 作为 HTTPS 请求发出，和普通网页流量混在一起，浏览器常内置                         |
+| DoQ（DNS over QUIC）  | 853/UDP | 基于 QUIC，较新                                               |
+
+表中三列：方式、端口、说明。
+
+``` bash
+dig +tls @1.1.1.1 example.com                    # 较新的 dig 支持 DoT
+curl -s -H 'accept: application/dns-json' 'https://cloudflare-dns.com/dns-query?name=example.com&type=A'   # DoH 查询
+resolvectl status | grep -i "DNSOverTLS"
+```
+
+加密只保护"你到解析器"这一段，解析器仍然能看到你查询了什么；也要注意企业网络里的内网域名解析可能因绕过内部 DNS 而失效。
+
+## DNSSEC：校验答案真伪
+
+DNSSEC 给 DNS 记录加上数字签名，递归解析器可以校验答案是否被篡改（它保证**真实性和完整性**，不提供保密性）。
+
+``` bash
+dig +dnssec example.com A              # 响应里带 RRSIG 记录；flags 里有 ad 表示解析器验证通过
+dig +cd example.com                    # +cd：关闭校验，对比 SERVFAIL 是不是由 DNSSEC 校验失败引起
+delv example.com                       # BIND 自带的校验工具，输出 "fully validated"
+```
+
+`SERVFAIL` 但 `dig +cd` 能解析成功，基本可以断定是 **DNSSEC 校验失败**（签名过期、DS
+记录配置错误等），而不是服务器宕机。
+
+## systemd-resolved 的分域解析（split DNS）
+
+公司内网 + 公网 DNS 并存时，可以让不同域走不同服务器：
+
+``` bash
+# 内网域名 corp.example 走公司 DNS，其余走公共 DNS
+sudo resolvectl dns eth0 10.0.0.53
+sudo resolvectl domain eth0 '~corp.example'         # 带 ~ 的是"路由域"：只用于匹配，不当作搜索后缀
+sudo resolvectl dns wlan0 1.1.1.1
+sudo resolvectl domain wlan0 '~.'                   # ~. 表示默认路由，其余域名都走这个接口的 DNS
+resolvectl status                                   # 每个接口的 DNS 与 Domains 一目了然
+resolvectl query git.corp.example                   # 看这次查询走了哪个接口和服务器
+```
+
+VPN 场景经常需要它：VPN 只接管内网域名，不影响普通上网的解析。
+
+## 超时、重试与 resolv.conf 选项
+
+``` text
+# /etc/resolv.conf（或 resolved 的等价配置）
+nameserver 10.0.0.53
+nameserver 10.0.0.54
+search corp.example
+options timeout:1 attempts:2 rotate ndots:2
+```
+
+| 选项           | 含义                                                                               |
+| ------------ | -------------------------------------------------------------------------------- |
+| `timeout:n`  | 每次查询等待多少秒（默认 5）                                                                  |
+| `attempts:n` | 每个服务器重试次数（默认 2）                                                                  |
+| `rotate`     | 在多个 nameserver 之间轮询，分摊负载                                                         |
+| `ndots:n`    | 名字里至少含 n 个点才当作绝对域名先查；否则先依次拼接 `search` 域（容器 / Kubernetes 默认 `ndots:5`，容易造成大量多余查询） |
+
+表中两列：选项和含义。第一个 nameserver 不可达时，每次解析都会先等 `timeout` 才试下一个，所以"解析慢 5 秒"往往是因为
+`timeout` 默认值加上第一个服务器不通。
+
+## 缓存、否定缓存与 TTL
+
+  - **肯定缓存**：记录按 TTL 缓存；
+  - **否定缓存**：`NXDOMAIN`（域名不存在）也会被缓存，时长由 SOA 记录的最后一个字段（minimum / negative
+    TTL）决定，所以"刚建好的新域名短时间解析不到"可能是之前的失败结果还在缓存里；
+  - `dig example.com +noall +answer +ttlunits` 能看到剩余 TTL，多次查询同一解析器时 TTL
+    递减说明命中缓存；
+  - 修改记录前先把 TTL 调小（如 60 秒）并等待旧 TTL 过期，再改记录，可以缩短切换时间。
+
+## 抓包看 DNS
+
+``` bash
+sudo tcpdump -ni any -tttt 'udp port 53'          # 查询和响应的时间间隔就是解析耗时
+sudo tcpdump -ni any -vv 'udp port 53' | head     # -vv 能看到 flags、TTL、答案内容
+```
+
+输出里 `A?` 表示查询 A 记录，`3/0/1` 这样的数字依次是 answer / authority / additional
+记录数，`NXDomain` 表示域名不存在，`ServFail`
+表示服务器失败。重复发出多次相同查询而没有响应，说明上游不可达或被拦截，详见
+[tcpdump](/0273_Tools_Networks_tcpdump)。
+
+## 安全与隐私注意
+
+  - **DNS 劫持 / 污染**：返回错误的 IP；对比不同解析器的结果、使用 DoT/DoH 或 DNSSEC；
+  - **DNS 泄漏**：使用 VPN / 代理时 DNS 请求仍然发往本地解析器，暴露访问的域名；检查代理的 DNS 配置，见
+    [V2Ray DNS](/0165_Tools_Networks_Proxy_V2Ray_DNS)；
+  - **放大攻击**：开放的递归解析器可能被用作 DDoS 反射源，对外服务的 DNS 服务器要限制递归范围（只对内网开放）；
+  - 查询日志含有用户访问习惯，保存和使用要符合隐私要求。
 
 ## 相关文章
 
