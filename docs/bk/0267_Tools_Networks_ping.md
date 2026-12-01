@@ -3,7 +3,7 @@
 | Title     | Tools Networks ping                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:40:51Z`                               |
-| Updated @ | `2026-11-29T16:40:51Z`                               |
+| Updated @ | `2026-12-01T08:16:20Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/267) |
 
@@ -164,6 +164,12 @@ for h in a b c; do ping -c 1 -W 1 "$h" >/dev/null && echo "$h up" || echo "$h do
 4.  **traceroute 大量 `* * *`**：中间设备屏蔽，改用 `-T`/`-I` 模式或 mtr。
 5.  **RTT 很大且抖动**：无线网络、拥塞链路或跨洋路径。
 6.  **测量带宽**：用 [iperf](0330_Tools_Networks_iperf.md)，ping 只反映延迟。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
+Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
