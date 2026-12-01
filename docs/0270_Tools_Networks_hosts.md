@@ -2,7 +2,7 @@
 Title | Tools Networks hosts
 -- | --
 Created @ | `2026-11-29T16:41:06Z`
-Updated @| `2026-11-29T16:41:06Z`
+Updated @| `2026-12-01T08:16:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/270)
 
@@ -131,9 +131,14 @@ cat /etc/hosts | grep -v '^#'        # 当前 hosts 内容
 6. **用 hosts 实现 Web 开发本地域名**：别忘了服务端 Nginx 的 `server_name` 要与之匹配。
 7. **屏蔽大量域名**：hosts 文件过大影响不大，但不支持通配符，批量屏蔽更适合 DNS 层（如 dnsmasq 或 Pi-hole）。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「5 应用层协议（DNS 与名称解析）」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [DNS 配置与 dig](0269_Tools_Networks_DNS.md)
 - [网络工具总览](0060_Tools_Networks.md)
 - [代理总览](0080_Tools_Networks_Proxy.md)
+
 
