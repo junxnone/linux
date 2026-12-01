@@ -2,7 +2,7 @@
 Title | Tools Networks iperf
 -- | --
 Created @ | `2026-11-29T17:20:39Z`
-Updated @| `2026-11-29T17:20:39Z`
+Updated @| `2026-12-01T08:16:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/330)
 
@@ -168,10 +168,15 @@ ping -M do -s 8972 10.0.0.5                        # 验证 9000 MTU 路径是�
 5. **UDP 测试丢包严重**：发送速率超过链路能力，降低 `-b`；或接收端处理不过来（CPU、缓冲）。
 6. **测试流量被 QoS/运营商识别**：测试要在许可的环境下进行，大流量测试需通知网络管理员。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [网络性能工具](0106_Tools_Networks_PerformanceTools.md)
 - [sar 网络指标](0329_Tools_Networks_sar_Network.md)
 - [ss 详解](0328_Tools_Networks_ss_Detail.md)
 - [ping traceroute mtr](0267_Tools_Networks_ping.md)
+
 
