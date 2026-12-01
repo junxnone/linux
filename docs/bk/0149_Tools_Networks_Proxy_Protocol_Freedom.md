@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol Freedom                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:40Z`                               |
-| Updated @ | `2026-11-26T10:13:40Z`                               |
+| Updated @ | `2026-12-01T08:03:51Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/149) |
 
@@ -80,6 +80,57 @@ flowchart LR
 | `domainStrategy` 可控制 DNS 解析行为 | 配置了 `UseIP` 时依赖 DNS 配置，错误的 DNS 会导致连接失败 |
 
 表中左边是优点，右边是缺点。
+
+## domainStrategy：怎么解析域名
+
+Freedom 直连时，如果目标是域名，需要先解析成 IP；`settings.domainStrategy` 决定解析的方式：
+
+| 取值         | 含义                                  |
+| ---------- | ----------------------------------- |
+| `AsIs`（默认） | 不在 V2Ray 里解析，直接让系统（`connect`）去解析    |
+| `UseIP`    | 由 V2Ray 的内置 DNS 解析，IPv4 / IPv6 都可使用 |
+| `UseIPv4`  | 由内置 DNS 解析，只用 IPv4                  |
+| `UseIPv6`  | 由内置 DNS 解析，只用 IPv6                  |
+
+表中第一列是取值，第二列是含义。**服务器没有 IPv6 出口时**，默认的 `AsIs` 可能解析到 AAAA 记录然后连不通；这时设置
+`UseIPv4` 能避免"部分网站打不开"的问题。DNS 的配置见 [V2Ray
+DNS](/0165_Tools_Networks_Proxy_V2Ray_DNS)。
+
+## 其他常用字段
+
+| 字段                          | 含义                                                                                    |
+| --------------------------- | ------------------------------------------------------------------------------------- |
+| `redirect`                  | 把所有出站数据重定向到固定的地址（`ip:port`），像一个端口转发                                                   |
+| `userLevel`                 | 用户等级，对应 `policy` 里的超时与缓冲设置                                                            |
+| `sendThrough`（出站项）          | 指定出站使用哪个本机 IP，多网卡 / 多 IP 的机器可以指定出口                                                    |
+| `fragment`（Xray）            | 把握手包分片发送，用于对抗基于特征的干扰                                                                  |
+| `sockopt`（`streamSettings`） | 底层 socket 选项（`mark`、`interface` 等），详见 [TCP](/0154_Tools_Networks_Proxy_Transport_TCP) |
+
+表中第一列是字段，第二列是含义。`fragment` 等字段是 Xray 的扩展，V2Ray 版本不一定支持。
+
+## 示例：多出口分流
+
+``` json
+{
+  "outbounds": [
+    { "tag": "direct", "protocol": "freedom", "settings": { "domainStrategy": "UseIPv4" } },
+    { "tag": "out-eth1", "protocol": "freedom", "sendThrough": "192.168.10.2" },
+    { "tag": "block", "protocol": "blackhole" }
+  ]
+}
+```
+
+`direct` 用 IPv4 直连，`out-eth1` 从指定的本机地址出去（比如走另一条线路），再用路由规则按域名或 IP
+选择使用哪个出口，见 [V2Ray
+路由](/0164_Tools_Networks_Proxy_V2Ray_Routing)。
+
+## 排查
+
+  - **直连不通**：先在服务器上直接 `curl` 目标，确认问题不在服务器网络；
+  - **部分 IPv6 站点慢 / 不通**：设置 `domainStrategy: UseIPv4`；
+  - **回环问题**：Freedom 出站的流量如果又被透明代理规则拦截，会形成回环，要给出站流量打 `mark` 并在规则里放行，见
+    [透明代理](/0170_Tools_Networks_Proxy_V2Ray_Transparent)；
+  - 日志里确认请求最终命中的出站 tag 是不是 `direct`。
 
 ## Reference
 
