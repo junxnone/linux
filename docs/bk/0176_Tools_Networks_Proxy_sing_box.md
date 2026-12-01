@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy sing-box                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:25:45Z`                               |
-| Updated @ | `2026-11-26T10:25:45Z`                               |
+| Updated @ | `2026-12-01T08:15:41Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/176) |
 
@@ -102,6 +102,12 @@ flowchart LR
 | GPL-3.0 许可，开源                | 许可证对衍生作品的命名有限制                       |
 
 表中左边是优点，右边是缺点。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
