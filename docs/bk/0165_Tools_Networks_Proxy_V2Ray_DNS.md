@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy V2Ray DNS                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:19:56Z`                               |
-| Updated @ | `2026-11-26T10:19:56Z`                               |
+| Updated @ | `2026-12-01T08:15:26Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/165) |
 
@@ -120,6 +120,12 @@ FakeDNS（"假"DNS，v4.35.0+）是一种机制：它对被查询的域名**返�
 | FakeDNS 对透明代理有帮助          | FakeDNS 要求入站启用对应嗅探，且应用若缓存了虚构 IP 可能出问题                          |
 
 表中左边是优点，右边是缺点。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
