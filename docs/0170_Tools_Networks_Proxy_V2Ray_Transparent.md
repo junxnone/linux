@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy V2Ray Transparent
 -- | --
 Created @ | `2026-11-26T10:22:17Z`
-Updated @| `2026-11-26T10:22:17Z`
+Updated @| `2026-12-01T08:15:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/170)
 
@@ -126,9 +126,14 @@ iptables -t mangle -A PREROUTING -p udp -j V2RAY_UDP
 
 表中左边是优点，右边是缺点。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [Dokodemo-door - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/en_US/config/protocols/dokodemo.md)
 - [Linux Kernel - TPROXY 文档](https://www.kernel.org/doc/Documentation/networking/tproxy.txt)
 - [iptables TPROXY 说明 - man iptables-extensions](https://man7.org/linux/man-pages/man8/iptables-extensions.8.html)
+
 

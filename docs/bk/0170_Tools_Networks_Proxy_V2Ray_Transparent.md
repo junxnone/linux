@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy V2Ray Transparent               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:22:17Z`                               |
-| Updated @ | `2026-11-26T10:22:17Z`                               |
+| Updated @ | `2026-12-01T08:15:30Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/170) |
 
@@ -136,6 +136,12 @@ iptables -t mangle -A PREROUTING -p udp -j V2RAY_UDP
 | 可按域名、IP 分流              | 只还原目标地址，要按域名分流必须结合嗅探                    |
 
 表中左边是优点，右边是缺点。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
