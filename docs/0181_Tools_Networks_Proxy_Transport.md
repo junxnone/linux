@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Transport
 -- | --
 Created @ | `2026-11-26T10:26:34Z`
-Updated @| `2026-11-26T10:28:01Z`
+Updated @| `2026-12-01T08:15:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/181)
 
@@ -72,6 +72,10 @@ DomainSocket | Unix 套接字 | 否 | 本机进程间通信，不占用网络缓
 
 表中第一列是传输方式，第二列是实际承载的底层，第三列是对 TLS 的要求，第四列是特点。选择建议：没有特殊需求用 **TCP + TLS**（或 VLESS + REALITY）；需要经过 Nginx 或 CDN 时用 **WebSocket** 或 **gRPC**；网络丢包严重、能接受额外流量时才考虑 **mKCP**；同机进程间转发用 **DomainSocket**。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 传输方式各有专属文章：
@@ -95,5 +99,6 @@ Xray 还引入了 XHTTP、HTTPUpgrade 等新传输，见其官方文档。
 
 - [Transport - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/en_US/config/transport.md)
 - [Transport - Xray 文档](https://github.com/XTLS/Xray-docs-next/blob/main/docs/config/transport.md)
+
 
 
