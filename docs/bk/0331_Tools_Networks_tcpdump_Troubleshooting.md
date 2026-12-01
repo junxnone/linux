@@ -3,7 +3,7 @@
 | Title     | Tools Networks tcpdump Troubleshooting               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T17:20:44Z`                               |
-| Updated @ | `2026-11-29T17:20:44Z`                               |
+| Updated @ | `2026-12-01T08:17:00Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/331) |
 
@@ -172,6 +172,12 @@ sudo tcpdump -ni eth0 -Q in 'tcp port 80'                  # 只看入方向（-
 5.  **在容器里抓**：进入容器网络命名空间 `nsenter -t <pid> -n tcpdump -ni eth0`，见
     [Docker 网络与存储](0297_Linux_Container_Docker_NetworkStorage.md)。
 6.  **抓包导致丢包**：缩小过滤、`-B` 增大缓冲、写到 tmpfs。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
+Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
