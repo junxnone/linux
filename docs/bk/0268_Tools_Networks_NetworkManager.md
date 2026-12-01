@@ -3,7 +3,7 @@
 | Title     | Tools Networks NetworkManager                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:40:56Z`                               |
-| Updated @ | `2026-11-29T16:40:56Z`                               |
+| Updated @ | `2026-12-01T08:16:24Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/268) |
 
@@ -206,6 +206,12 @@ sudo ip link set eth0 down && sudo ip link set eth0 up
 5.  **云主机自动重置配置**：cloud-init 会重写 netplan，需要在 `/etc/cloud/cloud.cfg.d/`
     禁用网络配置。
 6.  **容器/Docker 的网卡不要由 NetworkManager 管理**：设置为 unmanaged。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
+Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
