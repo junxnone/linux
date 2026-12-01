@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy                                |
 | --------- | --------------------------------------------------- |
 | Created @ | `2021-11-15T19:15:17Z`                              |
-| Updated @ | `2026-12-01T08:14:23Z`                              |
+| Updated @ | `2026-12-01T12:19:02Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/80) |
 
@@ -208,6 +208,125 @@ Environment="NO_PROXY=localhost,127.0.0.1"
 
   - [shadowsocks](0067_Tools_Networks_Proxy_shadowsocks)、[V2Ray](0066_Tools_Networks_Proxy_V2Ray)、[Xray](0175_Tools_Networks_Proxy_Xray)、[sing-box](0176_Tools_Networks_Proxy_sing_box)、[Clash](0177_Tools_Networks_Proxy_Clash)、[Hysteria](0178_Tools_Networks_Proxy_Hysteria)、[TUIC](0179_Tools_Networks_Proxy_TUIC)
   - [Privoxy](0139_Tools_Networks_Proxy_Privoxy)、[proxychains](0140_Tools_Networks_Proxy_proxychains)、[Squid](0141_Tools_Networks_Proxy_Squid)、[dev-sidecar](0138_Tools_Networks_Proxy_dev_sidecar)
+
+## HTTP 代理的两种工作方式：CONNECT 与普通转发
+
+理解代理排错，先看客户端和代理之间到底说了什么：
+
+``` bash
+# 访问 http:// 站点：客户端把完整 URL 放在请求行，代理替它去访问
+curl -v -x http://proxy.example.com:8080 http://example.com/
+#   GET http://example.com/ HTTP/1.1
+#   Host: example.com
+
+# 访问 https:// 站点：客户端先发 CONNECT，代理只建立到目标的 TCP 隧道，之后的 TLS 数据原样转发，代理看不到内容
+curl -v -x http://proxy.example.com:8080 https://example.com/
+#   CONNECT example.com:443 HTTP/1.1
+#   → HTTP/1.1 200 Connection established
+```
+
+``` mermaid
+sequenceDiagram
+    participant C as 客户端
+    participant P as 代理 :8080
+    participant S as example.com:443
+    C->>P: CONNECT example.com:443
+    P->>S: TCP 三次握手
+    P-->>C: 200 Connection established
+    C->>S: TLS ClientHello（经隧道原样转发）
+    S-->>C: TLS 握手与加密数据
+```
+
+图中：客户端先让代理建立一条到目标的 TCP 连接（CONNECT），成功后代理只做字节转发；TLS 握手发生在客户端与目标服务器之间，所以
+HTTPS 的内容对普通 HTTP 代理不可见。只有"中间人式"代理（企业 SSL
+检查、抓包软件）才会用自己的证书解密，这需要客户端安装它的根证书。
+
+常见返回码：`407 Proxy Authentication Required`（需要代理认证）、`403
+Forbidden`（策略禁止该目的地或端口，很多代理只允许 CONNECT 到
+443）、`502/504`（代理连不上目标或超时）。
+
+## SOCKS5 的握手与 DNS
+
+SOCKS5 工作在更低层：客户端先协商认证方式，再发送目标地址（**可以是域名**），由代理去解析和连接，UDP 也可以通过 SOCKS5
+转发。因此：
+
+  - `socks5://`：客户端自己解析域名，再把 IP 交给代理；
+  - `socks5h://`：把域名交给代理解析（`h` = hostname），避免 DNS 泄漏，也能访问只有代理端才能解析的内网域名；
+  - 排错用 `curl -v --socks5-hostname 127.0.0.1:1080 https://example.com`。
+
+## 环境变量的细节与陷阱
+
+  - 变量**大小写**：许多程序只认其一，同时设置 `http_proxy` 和 `HTTP_PROXY`；`curl` 在 CGI
+    环境里忽略大写的 `HTTP_PROXY`（安全考虑）；
+  - `no_proxy` 写法：逗号分隔，`.example.com` 匹配所有子域，`10.0.0.0/8` 这类 CIDR
+    并不是所有程序都支持；Go 和 curl 支持，部分老程序不支持，保险做法是同时列出具体域名；
+  - 密码里的特殊字符（`@`、`:`、`/`、`#`）要做 URL 编码，如 `p@ss` 写成 `p%40ss`；
+  - `sudo` 默认会清除环境变量，要保留用 `sudo -E`，或在 `/etc/sudoers` 里设置 `Defaults
+    env_keep += "http_proxy https_proxy no_proxy"`；
+  - systemd 服务不会继承用户 shell 的环境变量，需要在 unit 中配置
+    `Environment="HTTPS_PROXY=http://..."`（Docker 守护进程就是这样配置的）；
+  - 并非所有协议都走 HTTP 代理：`ssh`、`ping`、原生 UDP 程序不读这些变量，ssh 要用 `ProxyCommand`
+    / `ProxyJump`，见 [SSH](/0011_Tools_Networks_SSH)。
+
+<!-- end list -->
+
+``` bash
+# ssh 经 HTTP 代理（CONNECT）或 SOCKS5 连接
+ssh -o ProxyCommand='nc -X connect -x proxy.example.com:8080 %h %p' user@host
+ssh -o ProxyCommand='nc -X 5 -x 127.0.0.1:1080 %h %p' user@host
+```
+
+## 透明代理的原理与回环陷阱
+
+透明代理在网关上拦截流量，客户端无需配置：
+
+``` bash
+# 把本机出站的 80/443 重定向到本地代理端口 12345（排除代理进程自己，避免回环）
+sudo iptables -t nat -N PROXY
+sudo iptables -t nat -A PROXY -d 127.0.0.0/8 -j RETURN
+sudo iptables -t nat -A PROXY -d 10.0.0.0/8 -j RETURN
+sudo iptables -t nat -A PROXY -m owner --uid-owner proxyuser -j RETURN     # 代理自己的流量不再重定向
+sudo iptables -t nat -A PROXY -p tcp -j REDIRECT --to-ports 12345
+sudo iptables -t nat -A OUTPUT -p tcp -j PROXY
+```
+
+要点：必须排除内网地址和代理进程自己的流量，否则代理发出的包又被重定向回代理，形成死循环；透明代理看到的是被 REDIRECT
+改写过的连接，需要通过 `SO_ORIGINAL_DST` 取得原始目的地址；UDP 透明代理需要
+TPROXY。详见 [V2Ray
+Transparent](/0170_Tools_Networks_Proxy_V2Ray_Transparent) 和
+[NAT](/0272_Tools_Networks_NAT)。
+
+## 正向代理、反向代理与隧道的区别
+
+| 类型       | 谁配置它            | 典型用途                                |
+| -------- | --------------- | ----------------------------------- |
+| 正向代理     | 客户端知道并主动使用      | 访问外网、缓存、访问控制、翻墙                     |
+| 反向代理     | 客户端不知道，以为它就是服务器 | 负载均衡、TLS 终结、缓存、WAF（如 Nginx、HAProxy） |
+| 透明代理     | 客户端不知道，网关强制拦截   | 企业审计、流量整形                           |
+| 隧道 / VPN | 在两点之间封装另一层网络    | 组网、安全接入（WireGuard、IPsec、SSH 隧道）     |
+
+表中三列：类型、谁配置它、典型用途。区分的关键是"**谁知道代理存在**"以及"**代理在哪个方向**"。
+
+## 性能与可靠性
+
+  - 代理引入一次额外的 RTT（CONNECT + 目标握手），**连接复用**（HTTP keep-alive、HTTP/2
+    多路复用）对延迟影响很大；
+  - 单连接吞吐受"代理—目标"和"客户端—代理"两段中较差的一段限制；排查慢速先分别测两段：`curl -w
+    '%{time_connect} %{time_starttransfer} %{speed_download}\n' -o
+    /dev/null -s -x ... URL`；
+  - 代理有并发连接数和带宽上限，大量短连接会耗尽代理的文件描述符与端口；
+  - 对可用性要求高的场景，用多个代理 + 健康检查，或使用 PAC 文件（浏览器自动选择代理）让不同域名走不同出口。
+
+<!-- end list -->
+
+``` javascript
+// PAC 文件示例：内网直连，其余走代理，代理不可用时回退直连
+function FindProxyForURL(url, host) {
+    if (isInNet(dnsResolve(host), "10.0.0.0", "255.0.0.0") || dnsDomainIs(host, ".corp.example"))
+        return "DIRECT";
+    return "PROXY proxy.example.com:8080; DIRECT";
+}
+```
 
 ## 所属系列
 
