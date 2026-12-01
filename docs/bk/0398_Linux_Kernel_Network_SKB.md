@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Network SKB                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T02:31:38Z`                               |
-| Updated @ | `2026-11-30T02:31:38Z`                               |
+| Updated @ | `2026-12-01T08:17:03Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/398) |
 
@@ -177,6 +177,12 @@ sudo perf record -e skb:kfree_skb -a -g -- sleep 5 && sudo perf script | head   
     -m`、`/proc/net/sockstat` 的 `mem`。
 6.  **在驱动里处理 skb**：注意引用计数与所有权，**谁最后用谁释放**；错误路径用 `kfree_skb`，正常用
     `consume_skb`。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8
+内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 

@@ -2,7 +2,7 @@
 Title | Linux Kernel Network SKB
 -- | --
 Created @ | `2026-11-30T02:31:38Z`
-Updated @| `2026-11-30T02:31:38Z`
+Updated @| `2026-12-01T08:17:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/398)
 
@@ -149,10 +149,15 @@ sudo perf record -e skb:kfree_skb -a -g -- sleep 5 && sudo perf script | head   
 5. **想看 skb 占多少内存**：`slabtop` 的 `skbuff_head_cache` 与 `kmalloc-*`、`ss -m`、`/proc/net/sockstat` 的 `mem`。
 6. **在驱动里处理 skb**：注意引用计数与所有权，**谁最后用谁释放**；错误路径用 `kfree_skb`，正常用 `consume_skb`。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8 内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [socket 与 TCP](0399_Linux_Kernel_Network_Socket.md)
 - [网络设备与 NAPI](0403_Linux_Kernel_Network_NAPI.md)
 - [netfilter 与 iptables](0400_Linux_Kernel_Network_netfilter.md)
 - [丢包与重传分析](0332_Linux_Perf_PacketLoss.md)
+
 
