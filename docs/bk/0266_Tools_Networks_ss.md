@@ -3,7 +3,7 @@
 | Title     | Tools Networks ss                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-29T16:40:47Z`                               |
-| Updated @ | `2026-12-01T08:16:17Z`                               |
+| Updated @ | `2026-12-01T12:18:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/266) |
 
@@ -153,6 +153,91 @@ wc](0229_Tools_Text_uniq.md)、[awk](0052_Tools_Text_awk.md)；`ss -ti`
 本文属于 xwiki [网络
 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7
 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
+
+## 读懂 `ss -ti` 的内部指标
+
+`ss -ti`（`-i` = internal）会在每条 TCP 连接下面多打印一行内核维护的状态，是不抓包就能判断网络质量的利器：
+
+``` bash
+ss -ti dst 10.0.0.5
+```
+
+``` text
+ESTAB 0 0 10.0.0.2:51000 10.0.0.5:443
+     cubic wscale:7,7 rto:204 rtt:3.2/1.1 ato:40 mss:1448 pmtu:1500 cwnd:10 ssthresh:20 bytes_sent:123456 bytes_retrans:2896 bytes_acked:120560 segs_out:90 segs_in:60 send 36.2Mbps lastsnd:12 lastrcv:10 pacing_rate 72Mbps retrans:0/2 reordering:3 rcv_space:14480
+```
+
+| 字段                            | 含义与判断方法                                                                                          |
+| ----------------------------- | ------------------------------------------------------------------------------------------------ |
+| `cubic`                       | 当前拥塞控制算法（还可能是 `bbr`、`reno`）                                                                      |
+| `rtt:3.2/1.1`                 | 平滑往返时延 / 偏差（毫秒）；偏差大说明抖动大                                                                         |
+| `rto:204`                     | 重传超时（毫秒），随 RTT 估计动态变化；很大说明发生过多次超时                                                                |
+| `cwnd:10`                     | 拥塞窗口（以 MSS 为单位）：发送方一次最多能"在途"多少段                                                                  |
+| `ssthresh`                    | 慢启动阈值；出现丢包后被设为 cwnd 的一半左右                                                                        |
+| `mss` / `pmtu`                | 最大段长度 / 路径 MTU                                                                                   |
+| `bytes_retrans`、`retrans:a/b` | 重传字节数；`a` 为当前待重传段数，`b` 为累计重传段数。累计重传占比越高，丢包越严重                                                    |
+| `send 36.2Mbps`               | 按 cwnd 和 RTT 估算的发送能力：$\\text{send}\\approx \\text{cwnd}\\times \\text{mss}\\times 8/\\text{rtt}$ |
+| `delivery_rate`               | 内核估算的实际交付速率                                                                                      |
+| `reordering`                  | 观察到的乱序程度                                                                                         |
+| `lastsnd` / `lastrcv`         | 距离上次发送 / 接收的毫秒数；用于判断连接是否空闲                                                                       |
+| `unacked`                     | 已发送未被确认的段数（若长期等于 cwnd，说明被拥塞窗口限制）                                                                 |
+| `rcv_space`                   | 接收缓冲自动调节的当前基准                                                                                    |
+
+表中两列：字段与含义。看吞吐问题的思路：`cwnd` 小而 `retrans` 高 → 丢包导致窗口缩小；`cwnd` 大但 `send` 仍低
+→ 看 `rtt`（长肥管道，需要更大缓冲区）；`rwnd_limited` / `sndbuf_limited` 出现并占较大比例 →
+受接收窗口或发送缓冲限制，需要调缓冲区，见 [sysctl 参数](/0357_Linux_Kernel_sysctl)。
+
+``` bash
+ss -tin -o state established '( dport = :443 )'    # -o 同时显示定时器：timer:(keepalive,6min,0)
+ss -tm dst 10.0.0.5                                 # -m 显示套接字内存：skmem:(r0,rb131072,t0,tb87040,f0,w0,o0,bl0,d0)
+```
+
+`skmem` 里 `r` / `rb` 是接收队列已用 / 上限，`t` / `tb` 是发送队列已用 / 上限；`rb`、`tb`
+接近满说明缓冲区是瓶颈。
+
+## 套接字类型与更多过滤
+
+``` bash
+ss -xl                          # Unix 域套接字（监听中）；docker.sock 等就在这里
+ss -ul                          # UDP；ss -uan 看所有 UDP
+ss -wa                          # RAW 套接字（ping 等）
+ss -f inet6 -tln                # 只看 IPv6
+ss -tn 'state established and ( dst 10.0.0.0/8 )'     # 目的在某个网段
+ss -tn 'sport = :443 and state established' | wc -l   # 某服务的在线连接数
+ss -K dst 10.0.0.5 dport = :8080                      # 强制关闭匹配的连接（需要内核支持 SOCK_DESTROY 与 root）
+ss -tlnp --cgroup                                     # 显示套接字所属 cgroup（容器 / 服务）
+ss -e -tn                                             # 扩展信息：uid、inode 等
+```
+
+按进程查：`ss -tnp 'sport = :8080'` 看谁在监听；`ss -tnp | grep pid=1234`
+看某进程的所有连接。
+
+## 持续观察与脚本化
+
+``` bash
+watch -n1 'ss -s'                                     # 每秒刷新汇总
+watch -n1 "ss -tan state established | wc -l"         # 在线连接数变化
+ss -tan | awk 'NR>1{split($4,a,":"); c[a[length(a)]]++} END{for(p in c) print c[p], p}' | sort -rn | head    # 本地端口连接数 Top
+ss -H -tan state syn-recv | wc -l                     # -H 不打印表头，便于脚本；syn-recv 堆积可能是 SYN Flood
+ss -j 2>/dev/null | head                              # 较新版本支持 JSON 输出（-j）
+```
+
+`SYN-RECV` 持续很多：可能遭受半连接攻击，查看 `net.ipv4.tcp_syncookies`；`Recv-Q`
+在监听套接字上表示**全连接队列**当前长度，`Send-Q`
+是队列上限（`backlog`），两者接近时说明应用 `accept()`
+太慢，连接会被丢弃，`nstat -az TcpExtListenOverflows` 可以看到溢出次数。
+
+## 与 nstat、netstat -s 配合
+
+`ss` 看"当前有哪些连接"，`nstat` / `netstat -s` 看"累计发生了什么"：
+
+``` bash
+nstat -az TcpRetransSegs TcpExtListenOverflows TcpExtTCPTimeouts      # 累计重传、监听溢出、超时次数
+nstat -z | grep -i -E "retrans|drop|overflow"
+```
+
+同一时刻对比两次 `nstat` 的差值（或用 `nstat`
+默认的增量模式，它只显示自上次调用以来的变化）就能算出每秒重传段数，用于判断网络质量是否在恶化。
 
 ## 相关文章
 
