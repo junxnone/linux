@@ -2,7 +2,7 @@
 Title | Tools Networks ip
 -- | --
 Created @ | `2026-11-29T15:50:24Z`
-Updated @| `2026-12-01T08:14:08Z`
+Updated @| `2026-12-01T12:17:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/190)
 
@@ -110,11 +110,99 @@ ip route get 1.1.1.1 | head -1  # 出口网卡和源 IP
 
 本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
 
+## 动手实验：用 netns + veth 搭一个迷你网络
+
+网络命名空间（netns）让一台机器里拥有多套互相隔离的网络栈，配合 **veth**（成对的虚拟网线）可以在本机复现路由、NAT、防火墙问题，不需要真实设备。下面搭一个"客户端 — 路由器 — 服务器"三节点：
+
+```mermaid
+flowchart LR
+    C["ns: client<br/>10.0.1.2/24"] ---|"veth c0 ↔ r0"| R["ns: router<br/>r0 10.0.1.1/24<br/>r1 10.0.2.1/24<br/>ip_forward=1"]
+    R ---|"veth r1 ↔ s0"| S["ns: server<br/>10.0.2.2/24"]
+```
+
+图中：三个命名空间用两对 veth 串起来；router 开启转发，client 与 server 把默认网关指向 router，这样 client 访问 server 就要**经过路由器转发**。
+
+```bash
+# 创建三个命名空间
+for n in client router server; do sudo ip netns add $n; done
+# 两对 veth：c0<->r0（client-router），s0<->r1（server-router）
+sudo ip link add c0 type veth peer name r0
+sudo ip link add s0 type veth peer name r1
+sudo ip link set c0 netns client; sudo ip link set r0 netns router
+sudo ip link set s0 netns server; sudo ip link set r1 netns router
+# 配置地址并启用接口
+sudo ip -n client addr add 10.0.1.2/24 dev c0; sudo ip -n client link set c0 up; sudo ip -n client link set lo up
+sudo ip -n router addr add 10.0.1.1/24 dev r0; sudo ip -n router addr add 10.0.2.1/24 dev r1
+sudo ip -n router link set r0 up; sudo ip -n router link set r1 up
+sudo ip -n server addr add 10.0.2.2/24 dev s0; sudo ip -n server link set s0 up; sudo ip -n server link set lo up
+# 默认网关 + 路由器转发
+sudo ip -n client route add default via 10.0.1.1
+sudo ip -n server route add default via 10.0.2.1
+sudo ip netns exec router sysctl -w net.ipv4.ip_forward=1
+# 验证
+sudo ip netns exec client ping -c 2 10.0.2.2
+sudo ip netns exec client traceroute -n 10.0.2.2      # 能看到经过 10.0.1.1
+# 清理
+for n in client router server; do sudo ip netns del $n; done
+```
+
+在这个实验环境里可以练习：在 router 上抓包（`ip netns exec router tcpdump -ni r0`）、加 NAT（见 [路由与 NAT](/0272_Tools_Networks_NAT)）、加防火墙规则（见 [防火墙](/0271_Tools_Networks_Firewall)）、用 `tc netem` 模拟延迟和丢包。`ip -n <ns>` 是 `ip netns exec <ns> ip` 的简写。
+
+## 虚拟设备：网桥、VLAN、bond、隧道
+
+```bash
+# 网桥（二层交换机）
+sudo ip link add br0 type bridge
+sudo ip link set eth1 master br0; sudo ip link set br0 up
+bridge link; bridge fdb show br br0            # 端口列表和 MAC 学习表
+# VLAN 子接口（802.1Q）
+sudo ip link add link eth0 name eth0.100 type vlan id 100
+# 链路聚合 bond
+sudo ip link add bond0 type bond mode 802.3ad
+sudo ip link set eth1 master bond0
+# 隧道：GRE、VXLAN、WireGuard
+sudo ip tunnel add gre1 mode gre remote 203.0.113.2 local 203.0.113.1 ttl 255
+sudo ip link add vxlan100 type vxlan id 100 dstport 4789 remote 203.0.113.2 dev eth0
+```
+
+这些设备的详细概念（VLAN、LACP、MTU）在 [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的链路层章节中规划成文，容器和虚拟机网络也是在这些原语之上搭建的。
+
+## 路由进阶
+
+```bash
+# 等价多路径（ECMP）：两个出口按流量哈希负载均衡
+sudo ip route add default scope global nexthop via 10.0.0.1 dev eth0 weight 1 nexthop via 10.0.1.1 dev eth1 weight 1
+# 黑洞 / 不可达：丢弃发往某网段的包
+sudo ip route add blackhole 192.0.2.0/24
+sudo ip route add unreachable 198.51.100.0/24      # 丢弃并回 ICMP unreachable
+# 为某条路由指定源地址
+sudo ip route add 10.9.0.0/16 via 10.0.0.1 src 10.0.0.5
+# 多路由表与策略路由
+sudo ip route add default via 10.8.0.1 table 100
+sudo ip rule add from 192.168.10.0/24 lookup 100 priority 1000
+ip route show table all | head
+```
+
+要点：`blackhole` 在内核里直接丢包、速度快，适合封堵；策略路由的 `priority` 越小越先匹配；`ip route get <目的> from <源> iif <入接口>` 可以模拟包的转发决策。
+
+## 监控变化与排错
+
+```bash
+ip monitor                         # 实时打印链路、地址、路由、邻居的变化（DHCP 续租、接口抖动一目了然）
+ip -s -s link show eth0            # 重复 -s：显示详细错误分类（CRC、overrun 等）
+ip -d link show br0                # -d 显示设备类型的详细参数
+ip -j -p route                     # 美化后的 JSON
+ethtool -S eth0 | grep -i -E "err|drop|miss"     # 网卡驱动级计数，和 ip -s 互补
+```
+
+接口频繁 up/down、地址被意外删除、路由被改写，都可以先开一个 `ip monitor` 观察是谁在改变配置（再结合 NetworkManager / systemd-networkd 日志）。
+
 ## 相关文章
 
 - [网络工具总览](0060_Tools_Networks.md)
 - [端口](0133_Tools_OS_Port.md)、[端口工具](0056_Tools_Networks_Port.md)
 - [nmap](0062_Tools_nmap.md)
 - [sar](0048_Tools_Networks_sar.md)
+
 
 
