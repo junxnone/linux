@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Network NAPI                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T02:40:39Z`                               |
-| Updated @ | `2026-11-30T02:40:39Z`                               |
+| Updated @ | `2026-12-01T08:17:30Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/403) |
 
@@ -243,6 +243,12 @@ cat /proc/net/dev                                   # 接口计数，见 sar 网
 6.  **想知道某接口用什么驱动**：`ethtool
     -i`、`/sys/class/net/eth0/device/driver`，驱动源码在
     `drivers/net/ethernet/`，见 [内核源码树与版本](0353_Linux_Kernel_Source.md)。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8
+内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
