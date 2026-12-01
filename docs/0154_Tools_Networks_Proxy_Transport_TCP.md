@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Transport TCP
 -- | --
 Created @ | `2026-11-26T10:16:22Z`
-Updated @| `2026-11-26T10:16:22Z`
+Updated @| `2026-12-01T08:03:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/154)
 
@@ -76,8 +76,52 @@ flowchart LR
 
 表中左边是优点，右边是缺点。
 
+## sockopt：TCP 连接参数
+
+`streamSettings.sockopt` 可以调整底层 socket 的选项（所有传输通用，常与 TCP 一起用）：
+
+字段 | 含义
+-- | --
+`tcpFastOpen` | 开启 TCP Fast Open：对已连接过的服务器，在 SYN 包里就携带数据，节省一个 RTT；需要内核支持（Linux 需 `net.ipv4.tcp_fastopen`）
+`tcpKeepAliveInterval` | TCP 保活探测间隔（秒），用于发现和清理"死连接"
+`tcpNoDelay` | 关闭 Nagle 算法，降低小包延迟（部分版本为默认）
+`mark` | 给出站数据包打 `SO_MARK`，配合策略路由 / iptables 避免流量回环（透明代理常用）
+`tproxy` | 透明代理模式（`redirect` / `tproxy`），仅 Linux
+`interface` | 绑定出站网卡
+
+表中第一列是字段，第二列是含义。具体字段名和可用性随 V2Ray / Xray 版本而异，请以所用版本文档为准。
+
+## TCP 本身带来的特性
+
+- **队头阻塞**：TCP 是有序字节流，一个包丢失会阻塞其后所有数据直到重传成功；在丢包率高的网络上，TCP 传输的延迟和吞吐都会明显恶化，这时可以考虑基于 UDP 的 [QUIC](/0159_Tools_Networks_Proxy_Transport_QUIC) / [mKCP](/0158_Tools_Networks_Proxy_Transport_mKCP)；
+- **拥塞控制**：吞吐由服务器所在主机的 TCP 拥塞控制算法决定，Linux 可以选择 `cubic`、`bbr`（`sysctl net.ipv4.tcp_congestion_control`），长距离高延迟链路上 `bbr` 往往更好；
+- **窗口与带宽时延积**：单条 TCP 连接要跑满带宽，窗口需要不小于带宽时延积（带宽 × RTT），否则被窗口限速；
+- **保活**：长时间空闲的连接容易被 NAT 或防火墙清除，开启 `tcpKeepAliveInterval` 或在应用层发心跳。
+
+## 查看连接状态
+
+```bash
+ss -tan state established '( sport = :443 )'     # 服务端 443 上的已建立连接
+ss -ti dst 1.2.3.4                                 # 某个连接的 TCP 内部状态：rtt、cwnd、重传数
+sudo tcpdump -i eth0 'tcp port 443' -c 50          # 抓包看握手和重传
+```
+
+`ss -ti` 输出里的 `rtt`、`cwnd`、`retrans` 能直接看出是丢包还是延迟问题，详见 [ss 详解](/0328_Tools_Networks_ss_Detail) 与 [tcpdump 排错](/0331_Tools_Networks_tcpdump_Troubleshooting)。
+
+## 常见问题
+
+现象 | 可能原因
+-- | --
+连接建立后立刻被关闭 | `acceptProxyProtocol` 开了但对端没有发送 PROXY protocol
+HTTP 伪装两端不通 | 入站和出站的 `request` / `response` 配置不一致
+速度上不去 | 窗口小或 RTT 高、丢包重传多；尝试 `bbr`、增大缓冲区、改用多路复用或 UDP 类传输
+服务重启后端口占用 | 上一次连接处于 `TIME_WAIT`，见 [Socket](https://junxnone.github.io/xwiki/#/0109_Programing_Socket)
+
+表中第一列是现象，第二列是可能原因。TCP 协议本身（握手、状态机、拥塞控制）的系列文章见 [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap)。
+
 ## Reference
 
 - [TCP - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/config/transport/tcp.md)
 - [PROXY protocol 规范 - HAProxy](https://www.haproxy.org/download/2.2/doc/proxy-protocol.txt)
+
 
