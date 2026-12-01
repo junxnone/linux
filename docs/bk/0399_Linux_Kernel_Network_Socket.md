@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Network Socket                          |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-30T02:31:44Z`                               |
-| Updated @ | `2026-11-30T02:31:44Z`                               |
+| Updated @ | `2026-12-01T08:17:07Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/399) |
 
@@ -192,6 +192,12 @@ sudo bpftrace -e 'tracepoint:sock:inet_sock_set_state { printf("%s %d→%d\n", c
 5.  **延迟高但带宽低**：Nagle + 延迟 ACK 交互，设 `TCP_NODELAY`；缓冲区膨胀（bufferbloat）用
     `fq_codel`。
 6.  **端口耗尽**（`Cannot assign requested address`）：本地临时端口不足，扩大范围、复用连接。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8
+内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## 相关文章
 
