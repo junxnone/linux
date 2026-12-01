@@ -2,7 +2,7 @@
 Title | Linux Kernel Network epoll
 -- | --
 Created @ | `2026-11-30T02:31:55Z`
-Updated @| `2026-11-30T02:31:55Z`
+Updated @| `2026-12-01T08:17:14Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/401)
 
@@ -152,10 +152,15 @@ ulimit -n                                     # fd 上限，见 ulimit 文章
 5. **和 `io_uring` 的区别**：epoll 告诉你"**可以读了**"，你再发起 `read`（两次系统调用）；io_uring 直接**提交读操作**并等完成，可批量，见 [io_uring](0402_Linux_Kernel_Network_iouring.md)。
 6. **Windows/macOS 的对应**：IOCP、kqueue；跨平台库（libuv、libevent、Boost.Asio）封装差异。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「8 内核网络栈」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [io_uring](0402_Linux_Kernel_Network_iouring.md)
 - [socket 与 TCP](0399_Linux_Kernel_Network_Socket.md)
 - [strace](0343_Tools_Trace_strace.md)
 - [ulimit](0041_Tools_OS_ulimit.md)
+
 
