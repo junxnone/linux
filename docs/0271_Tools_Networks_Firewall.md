@@ -2,7 +2,7 @@
 Title | Tools Networks Firewall
 -- | --
 Created @ | `2026-11-29T16:41:11Z`
-Updated @| `2026-11-29T16:41:11Z`
+Updated @| `2026-12-01T08:16:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/271)
 
@@ -195,10 +195,15 @@ sudo ufw status numbered
 5. **DROP 与 REJECT 的选择**：对外网用 DROP 增加扫描成本；对内网用 REJECT 便于排障。
 6. **误把自己锁在外面**：通过控制台/带外管理登录恢复。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「3 网络层（NAT 与防火墙）」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [Security 总览](0123_Security.md)
 - [nmap](0062_Tools_nmap.md)、[端口](0133_Tools_OS_Port.md)
 - [ss](0266_Tools_Networks_ss.md)
 - [系统加固](0290_Security_Hardening.md)
+
 
