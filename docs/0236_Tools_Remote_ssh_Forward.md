@@ -2,7 +2,7 @@
 Title | Tools Remote ssh Forward
 -- | --
 Created @ | `2026-11-29T16:23:17Z`
-Updated @| `2026-11-29T16:23:17Z`
+Updated @| `2026-12-01T08:16:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/236)
 
@@ -130,9 +130,14 @@ Host jump
 4. **远程端口只能本机访问**：服务端未开 `GatewayPorts`。
 5. **想转发 UDP**：ssh 只转发 TCP，UDP 需借助 `socat` 等转换。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「5 应用层协议（SSH 与远程）」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## 相关文章
 
 - [ssh](0011_Tools_Remote_ssh.md)
 - [端口](0133_Tools_OS_Port.md)
 - [ssh config 与跳板机](0235_Tools_Remote_ssh_Config.md)
+
 
