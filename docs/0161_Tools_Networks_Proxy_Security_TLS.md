@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Security TLS
 -- | --
 Created @ | `2026-11-26T10:17:43Z`
-Updated @| `2026-11-26T10:17:43Z`
+Updated @| `2026-12-01T08:15:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/161)
 
@@ -98,6 +98,10 @@ sequenceDiagram
 
 表中左边是优点，右边是缺点。无需域名和证书的替代方案是 REALITY。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [RFC 8446 - The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/rfc/rfc8446)
@@ -105,4 +109,5 @@ sequenceDiagram
 - [Transport - V2Fly 配置文档](https://github.com/v2fly/v2fly-github-io/blob/master/docs/en_US/config/transport.md)
 - [uTLS](https://github.com/refraction-networking/utls)
 - [Let's Encrypt](https://letsencrypt.org/)
+
 
