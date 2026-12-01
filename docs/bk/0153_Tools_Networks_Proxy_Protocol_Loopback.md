@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol Loopback               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:13:49Z`                               |
-| Updated @ | `2026-11-26T10:13:49Z`                               |
+| Updated @ | `2026-12-01T08:03:44Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/153) |
 
@@ -80,6 +80,51 @@ flowchart LR
 | 可以在回环时重新开启嗅探               | 新增的概念，各版本（v2fly、Xray）支持和字段略有差异 |
 
 表中左边是优点，右边是缺点。普通的分流需求（直连、代理、屏蔽）用不到它，只有在多级分流、负载均衡这类进阶场景才考虑。
+
+## 示例：二次路由
+
+典型场景：入站 A 收到流量后先交给某个出站做"预处理"（比如解开一层封装），再让路由模块对解开后的流量**重新选路**。Loopback
+出站把流量送回路由模块，并通过 `inboundTag` 标明"这批流量按哪个入站的身份重新路由"。
+
+``` json
+{
+  "outbounds": [
+    { "protocol": "loopback", "tag": "to-router", "settings": { "inboundTag": "from-loopback" } },
+    { "protocol": "freedom", "tag": "direct" },
+    { "protocol": "vmess", "tag": "proxy" }
+  ],
+  "routing": {
+    "rules": [
+      { "type": "field", "inboundTag": ["entry"], "outboundTag": "to-router" },
+      { "type": "field", "inboundTag": ["from-loopback"], "domain": ["geosite:cn"], "outboundTag": "direct" },
+      { "type": "field", "inboundTag": ["from-loopback"], "outboundTag": "proxy" }
+    ]
+  }
+}
+```
+
+流程：来自入站 `entry` 的流量 → 命中第一条规则 → 送进 Loopback 出站 → 以 `from-loopback`
+这个"虚拟入站"重新进入路由 → 按后两条规则分流。这样可以把"入口选择"和"分流策略"拆成两层。
+
+## 注意事项
+
+  - **避免死循环**：Loopback 的 `inboundTag` 对应的规则里**不能再把流量指回同一个 Loopback
+    出站**，否则流量会无限回环；
+  - `inboundTag` 必须是**路由里存在的标签**，这是区分"重新路由前后"的唯一依据；
+  - 日志里会出现"同一个连接被路由两次"，排查时要看两次分别命中的规则；
+  - 这是较少用的高级功能，大多数分流场景直接用路由规则即可，不需要 Loopback。
+
+## 排查
+
+``` bash
+journalctl -u v2ray -f          # 开 loglevel debug：能看到每次路由命中的规则和出站 tag
+```
+
+  - 流量没有被二次分流：确认第一条规则确实命中，且 `inboundTag` 与 Loopback 设置一致；
+  - CPU 突然升高、连接数暴增：怀疑规则形成回环，检查是否有规则让 `from-loopback` 再次指向 `to-router`。
+
+路由规则详见 [V2Ray 路由](/0164_Tools_Networks_Proxy_V2Ray_Routing)，出站协议总览见
+[协议总览](/0182_Tools_Networks_Proxy_Protocol)。
 
 ## Reference
 
