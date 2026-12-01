@@ -2,7 +2,7 @@
 Title | Tools Networks Proxy Clash
 -- | --
 Created @ | `2026-11-26T10:25:48Z`
-Updated @| `2026-11-26T10:25:48Z`
+Updated @| `2026-12-01T08:15:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/177)
 
@@ -92,9 +92,14 @@ mihomo 的功能（来自其 README）包括：
 
 表中左边是优点，右边是缺点。
 
+## 所属系列
+
+本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9 代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
+
 ## Reference
 
 - [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
 - [mihomo 文档](https://wiki.metacubex.one/)
 - [metacubexd 面板](https://github.com/MetaCubeX/metacubexd)
+
 
