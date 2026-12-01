@@ -3,7 +3,7 @@
 | Title     | Tools Networks Proxy Protocol VLESS                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-11-26T10:10:40Z`                               |
-| Updated @ | `2026-11-26T10:10:40Z`                               |
+| Updated @ | `2026-12-01T08:14:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/143) |
 
@@ -106,6 +106,12 @@ flowchart LR
 
   - 只在符合所在网络管理规定和当地法律法规的前提下使用。
   - UUID 等同于账号凭据，不要提交到公开仓库。
+
+## 所属系列
+
+本文属于 xwiki [网络
+RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「9
+代理与隧道」章节，同系列的其他文章和规划见该 RoadMap。
 
 ## Reference
 
