@@ -1,22 +1,15 @@
 -----
 
-| Title         | Tools Process kill                                  |
-| ------------- | --------------------------------------------------- |
-| Created @     | `2020-06-15T06:51:39Z`                              |
-| Last Modify @ | `2022-12-21T14:54:00Z`                              |
-| Labels        | \`\`                                                |
-| Edit @        | [here](https://github.com/junxnone/linux/issues/19) |
+| Title     | Tools Process kill                                  |
+| --------- | --------------------------------------------------- |
+| Created @ | `2020-06-15T06:51:39Z`                              |
+| Updated @ | `2026-12-02T12:48:22Z`                              |
+| Labels    | \`\`                                                |
+| Edit @    | [here](https://github.com/junxnone/linux/issues/19) |
 
 -----
 
 # kill 停止进程
-
-## Reference
-
-  - [`kill` 与 `kill -9`
-    的区别](https://blog.csdn.net/yushouxiang2014/article/details/82876405)
-
-## Brief
 
     sudo kill PID
     sudo kill -9 PID #强制杀死该进程
@@ -38,3 +31,8 @@
 58) SIGRTMAX-6  59) SIGRTMAX-5  60) SIGRTMAX-4  61) SIGRTMAX-3  62) SIGRTMAX-2
 63) SIGRTMAX-1  64) SIGRTMAX
 ```
+
+## Reference
+
+  - [`kill` 与 `kill -9`
+    的区别](https://blog.csdn.net/yushouxiang2014/article/details/82876405)
