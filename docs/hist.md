@@ -478,6 +478,7 @@
 
 #### **Updated**
 
+- 2026-12-02 17:35&nbsp;&nbsp; [Vi 用例](/0018_Tools_Text_Vi_UseCase)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:UseCase
 - 2026-12-01 20:19&nbsp;&nbsp; [Proxy](/0080_Tools_Networks_Proxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy
 - 2026-12-01 20:18&nbsp;&nbsp; [ss](/0266_Tools_Networks_ss)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss
 - 2026-12-01 20:18&nbsp;&nbsp; [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Firewall
@@ -911,7 +912,6 @@
 - 2020-10-09 15:16&nbsp;&nbsp; [snap 软件管理工具](/0021_Tools_OS_snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:snap
 - 2020-06-15 14:51&nbsp;&nbsp; [kill 停止进程](/0019_Tools_Process_kill)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:kill
 - 2020-06-06 23:32&nbsp;&nbsp; [aria2](/0091_Ubuntu_Download_aria2)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:aria2
-- 2020-06-06 16:04&nbsp;&nbsp; [Vi 用例](/0018_Tools_Text_Vi_UseCase)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:UseCase
 - 2020-06-06 15:54&nbsp;&nbsp; [Vi 常用插件](/0017_Tools_Text_Vi_Plugins)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:Plugins
 - 2020-05-14 16:27&nbsp;&nbsp; [Download](/0014_Ubuntu_Download)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download
 - 2020-04-13 18:12&nbsp;&nbsp; [命令行下载 Google Drive 文件](/0109_Ubuntu_Download_GoogleDriveFilesCMD)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:GoogleDriveFilesCMD
