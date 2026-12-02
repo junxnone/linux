@@ -2,7 +2,7 @@
 Title | Tools Text Vi UseCase
 -- | --
 Created @ | `2020-06-06T08:04:47Z`
-Last Modify @| `2022-12-21T15:22:28Z`
+Updated @| `2026-12-02T09:35:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/18)
 
@@ -10,8 +10,6 @@ Edit @| [here](https://github.com/junxnone/linux/issues/18)
 
 # Vi 用例
 
-## Reference
-- [vim基础命令，查找和替换](https://www.cnblogs.com/woshimrf/p/vim.html)
 
 ## 简单使用
 
@@ -44,3 +42,8 @@ paste 多行 出现缩进 | `:set paste`
 设置鼠标粘贴 | `：set mouse-=a`
 设置隐藏字符可见 | `: set list`/`: set nolist`
 设置终端背景色 [终端相关] | `编辑->配置文件首选项->配置文件->编辑->颜色`
+
+
+## Reference
+- [vim基础命令，查找和替换](https://www.cnblogs.com/woshimrf/p/vim.html)
+
