@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
+- 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
+- 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
+- 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
+- 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
+- 2026-12-06 11:58&nbsp;&nbsp; [user namespace](/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
 - 2026-12-06 11:56&nbsp;&nbsp; [mutex 与 rwsem 实现](/0767_Linux_Kernel_MutexRwsem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MutexRwsem
 - 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
 - 2026-12-06 11:56&nbsp;&nbsp; [completion 与 wait queue](/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
@@ -771,6 +777,12 @@
 
 #### **Updated**
 
+- 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
+- 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
+- 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
+- 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
+- 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
+- 2026-12-06 11:58&nbsp;&nbsp; [user namespace](/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
 - 2026-12-06 11:56&nbsp;&nbsp; [mutex 与 rwsem 实现](/0767_Linux_Kernel_MutexRwsem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MutexRwsem
 - 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
 - 2026-12-06 11:56&nbsp;&nbsp; [completion 与 wait queue](/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
