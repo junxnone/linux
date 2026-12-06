@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
+- 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
+- 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
+- 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
+- 2026-12-06 12:30&nbsp;&nbsp; [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
 - 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
 - 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
 - 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
@@ -847,6 +852,11 @@
 
 #### **Updated**
 
+- 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
+- 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
+- 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
+- 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
+- 2026-12-06 12:30&nbsp;&nbsp; [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
 - 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
 - 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
 - 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop

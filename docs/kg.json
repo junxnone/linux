@@ -6499,6 +6499,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver V4L2M2M",
+      "group": 3,
+      "title": "V4L2 M2M 编解码",
+      "url": "https://junxnone.github.io/linux/#/0844_Linux_Driver_V4L2M2M",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver MediaController",
+      "group": 3,
+      "title": "Media Controller",
+      "url": "https://junxnone.github.io/linux/#/0845_Linux_Driver_MediaController",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ASoC",
+      "group": 3,
+      "title": "ASoC 音频",
+      "url": "https://junxnone.github.io/linux/#/0846_Linux_Driver_ASoC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver HDMICEC",
+      "group": 3,
+      "title": "HDMI 与 CEC",
+      "url": "https://junxnone.github.io/linux/#/0847_Linux_Driver_HDMICEC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Touchscreen",
+      "group": 3,
+      "title": "触摸屏驱动",
+      "url": "https://junxnone.github.io/linux/#/0848_Linux_Driver_Touchscreen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

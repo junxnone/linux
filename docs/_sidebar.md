@@ -237,6 +237,7 @@
     - [openSUSE](/0479_Linux_Distro_openSUSE)
   - Driver
     - [1-Wire](/0835_Linux_Driver_1Wire)
+    - [ASoC 音频](/0846_Linux_Driver_ASoC)
     - [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)
     - [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)
     - [CAN 总线](/0834_Linux_Driver_CAN)
@@ -247,6 +248,7 @@
     - [设备树 overlay](/0822_Linux_Driver_DTOverlay)
     - [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)
     - [异步通知 fasync](/0811_Linux_Driver_Fasync)
+    - [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)
     - [ADC 与 IIO 子系统](/0826_Linux_Driver_IIO)
     - [IOMMU 驱动](/0821_Linux_Driver_IOMMU)
     - [input 子系统](/0829_Linux_Driver_Input)
@@ -257,6 +259,7 @@
     - [LED 子系统](/0830_Linux_Driver_LED)
     - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
     - [MTD 与 Flash](/0832_Linux_Driver_MTD)
+    - [Media Controller](/0845_Linux_Driver_MediaController)
     - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
     - [PWM](/0825_Linux_Driver_PWM)
@@ -267,7 +270,9 @@
     - [reset 控制器](/0820_Linux_Driver_Reset)
     - [SD 与 MMC](/0833_Linux_Driver_SDMMC)
     - [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)
+    - [触摸屏驱动](/0848_Linux_Driver_Touchscreen)
     - [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)
+    - [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)
     - [等待队列](/0806_Linux_Driver_WaitQueue)
     - [watchdog](/0828_Linux_Driver_Watchdog)
     - [devres 托管资源](/0814_Linux_Driver_devres)
@@ -890,4 +895,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1230261206</sub></kbd>
+<kbd><sub>@1230581206</sub></kbd>
