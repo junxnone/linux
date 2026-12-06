@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 11:38&nbsp;&nbsp; [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SyscallFilter
 - 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
 - 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
@@ -716,6 +717,7 @@
 
 #### **Updated**
 
+- 2026-12-06 11:38&nbsp;&nbsp; [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SyscallFilter
 - 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
 - 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize

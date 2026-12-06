@@ -64,6 +64,7 @@
       - [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)
       - [RCU](/0408_Linux_Kernel_Sync_RCU)
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
+    - [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
     - Trace
       - [perf events](/0420_Linux_Kernel_Trace_PerfEvents)
@@ -755,4 +756,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1138341206</sub></kbd>
+<kbd><sub>@1138481206</sub></kbd>

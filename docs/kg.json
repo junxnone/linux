@@ -5320,6 +5320,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel SyscallFilter",
+      "group": 3,
+      "title": "系统调用过滤与 audit",
+      "url": "https://junxnone.github.io/linux/#/0712_Linux_Kernel_SyscallFilter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7333,6 +7342,13 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel AddSyscall",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel SyscallFilter",
       "value": 3,
       "visible": true,
       "expand": true
