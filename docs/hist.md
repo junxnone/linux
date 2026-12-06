@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 11:23&nbsp;&nbsp; [dstat](/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
+- 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
 - 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
 - 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
 - 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
@@ -645,6 +647,8 @@
 
 #### **Updated**
 
+- 2026-12-06 11:23&nbsp;&nbsp; [dstat](/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
+- 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
 - 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
 - 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
 - 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression

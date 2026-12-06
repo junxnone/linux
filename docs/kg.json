@@ -4681,6 +4681,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools OS nmon",
+      "group": 3,
+      "title": "nmon",
+      "url": "https://junxnone.github.io/linux/#/0641_Tools_OS_nmon",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS dstat",
+      "group": 3,
+      "title": "dstat",
+      "url": "https://junxnone.github.io/linux/#/0642_Tools_OS_dstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7898,6 +7916,20 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS glances",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS nmon",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dstat",
       "value": 3,
       "visible": true,
       "expand": true

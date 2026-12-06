@@ -456,6 +456,7 @@
     - [dmesg](/0277_Tools_OS_dmesg)
     - [dmidecode](/0283_Tools_OS_dmidecode)
     - [dpkg](/0206_Tools_OS_dpkg)
+    - [dstat](/0642_Tools_OS_dstat)
     - [fdisk parted](/0259_Tools_OS_fdisk)
     - [free 与 available](/0316_Tools_OS_free)
     - [glances](/0640_Tools_OS_glances)
@@ -470,6 +471,7 @@
     - [主机名与 machinectl](/0592_Tools_OS_machinectl)
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - [mpstat](/0308_Tools_OS_mpstat)
+    - [nmon](/0641_Tools_OS_nmon)
     - [pidstat](/0309_Tools_OS_pidstat)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
@@ -683,4 +685,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1123461206</sub></kbd>
+<kbd><sub>@1124011206</sub></kbd>
