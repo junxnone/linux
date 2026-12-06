@@ -3745,6 +3745,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Text Neovim",
+      "group": 3,
+      "title": "Neovim",
+      "url": "https://junxnone.github.io/linux/#/0535_Tools_Text_Neovim",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text VSCodeRemote",
+      "group": 3,
+      "title": "VS Code Remote SSH",
+      "url": "https://junxnone.github.io/linux/#/0536_Tools_Text_VSCodeRemote",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text EditorConfig",
+      "group": 3,
+      "title": "EditorConfig",
+      "url": "https://junxnone.github.io/linux/#/0537_Tools_Text_EditorConfig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote mosh",
+      "group": 3,
+      "title": "mosh",
+      "url": "https://junxnone.github.io/linux/#/0538_Tools_Remote_mosh",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote autossh",
+      "group": 3,
+      "title": "autossh",
+      "url": "https://junxnone.github.io/linux/#/0539_Tools_Remote_autossh",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -4478,6 +4523,24 @@
       "group": 4,
       "title": "并行执行 parallel",
       "url": "https://junxnone.github.io/linux/#/0518_Tools_Shell_Script_Parallel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Agent",
+      "group": 4,
+      "title": "ssh-agent 与 agent 转发",
+      "url": "https://junxnone.github.io/linux/#/0540_Tools_Remote_ssh_Agent",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Cert",
+      "group": 4,
+      "title": "ssh 证书认证",
+      "url": "https://junxnone.github.io/linux/#/0541_Tools_Remote_ssh_Cert",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -5885,6 +5948,20 @@
       "expand": true
     },
     {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote mosh",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote autossh",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Media",
       "target": "linux Tools Media ffmpeg",
       "value": 3,
@@ -6209,6 +6286,27 @@
     {
       "source": "linux Tools Text",
       "target": "linux Tools Text Emacs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Neovim",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text VSCodeRemote",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text EditorConfig",
       "value": 3,
       "visible": true,
       "expand": true
@@ -6881,6 +6979,20 @@
     {
       "source": "linux Tools Remote ssh",
       "target": "linux Tools Remote ssh Forward",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Agent",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Cert",
       "value": 4,
       "visible": true,
       "expand": true

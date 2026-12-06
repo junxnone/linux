@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
+- 2026-12-06 11:01&nbsp;&nbsp; [autossh](/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
+- 2026-12-06 11:01&nbsp;&nbsp; [mosh](/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
+- 2026-12-06 11:01&nbsp;&nbsp; [EditorConfig](/0537_Tools_Text_EditorConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:EditorConfig
+- 2026-12-06 11:01&nbsp;&nbsp; [VS Code Remote SSH](/0536_Tools_Text_VSCodeRemote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:VSCodeRemote
+- 2026-12-06 11:00&nbsp;&nbsp; [Neovim](/0535_Tools_Text_Neovim)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Neovim
 - 2026-12-06 11:00&nbsp;&nbsp; [Emacs](/0534_Tools_Text_Emacs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Emacs
 - 2026-12-06 11:00&nbsp;&nbsp; [sed 与 awk 实战案例](/0533_Tools_Text_Cases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Cases
 - 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
@@ -539,6 +546,13 @@
 
 #### **Updated**
 
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
+- 2026-12-06 11:01&nbsp;&nbsp; [autossh](/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
+- 2026-12-06 11:01&nbsp;&nbsp; [mosh](/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
+- 2026-12-06 11:01&nbsp;&nbsp; [EditorConfig](/0537_Tools_Text_EditorConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:EditorConfig
+- 2026-12-06 11:01&nbsp;&nbsp; [VS Code Remote SSH](/0536_Tools_Text_VSCodeRemote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:VSCodeRemote
+- 2026-12-06 11:00&nbsp;&nbsp; [Neovim](/0535_Tools_Text_Neovim)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Neovim
 - 2026-12-06 11:00&nbsp;&nbsp; [Emacs](/0534_Tools_Text_Emacs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Emacs
 - 2026-12-06 11:00&nbsp;&nbsp; [sed 与 awk 实战案例](/0533_Tools_Text_Cases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Cases
 - 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv

@@ -305,9 +305,12 @@
     - [shuf 随机选取工具](/0028_Tools_shuf)
     - [sed 与 awk 实战案例](/0533_Tools_Text_Cases)
     - [cut paste join](/0228_Tools_Text_Columns)
+    - [EditorConfig](/0537_Tools_Text_EditorConfig)
     - [Emacs](/0534_Tools_Text_Emacs)
+    - [Neovim](/0535_Tools_Text_Neovim)
     - [正则进阶 PCRE](/0528_Tools_Text_PCRE)
     - [正则表达式](/0227_Tools_Text_Regex)
+    - [VS Code Remote SSH](/0536_Tools_Text_VSCodeRemote)
     - [column 与 printf](/0527_Tools_Text_column)
     - [csvkit](/0530_Tools_Text_csvkit)
     - [diff 与 patch](/0231_Tools_Text_diff)
@@ -485,6 +488,8 @@
   - [远程管理工具](/0075_Tools_Remote)
     - [ssh 远程管理工具](/0011_Tools_Remote_ssh)
       - [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)
+      - [ssh-agent 与 agent 转发](/0540_Tools_Remote_ssh_Agent)
+      - [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)
       - [ssh config 与跳板机](/0235_Tools_Remote_ssh_Config)
       - [ssh 端口转发](/0236_Tools_Remote_ssh_Forward)
       - [ssh 密钥](/0188_Tools_Remote_ssh_Key)
@@ -497,6 +502,8 @@
     - [syncthing](/0029_Tools_Remote_syncthing)
     - [VNC Tools](/0103_Tools_Remote_vncserver)
     - [NFS](/0238_Tools_Remote_NFS)
+    - [autossh](/0539_Tools_Remote_autossh)
+    - [mosh](/0538_Tools_Remote_mosh)
     - [screen](/0237_Tools_Remote_screen)
     - [sftp](/0239_Tools_Remote_sftp)
   - [多媒体工具](/0076_Tools_Media)
@@ -571,4 +578,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1101121206</sub></kbd>
+<kbd><sub>@1102011206</sub></kbd>
