@@ -3727,6 +3727,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Text Cases",
+      "group": 3,
+      "title": "sed 与 awk 实战案例",
+      "url": "https://junxnone.github.io/linux/#/0533_Tools_Text_Cases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Emacs",
+      "group": 3,
+      "title": "Emacs",
+      "url": "https://junxnone.github.io/linux/#/0534_Tools_Text_Emacs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6177,6 +6195,20 @@
     {
       "source": "linux Tools Text",
       "target": "linux Tools Text iconv",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Cases",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Emacs",
       "value": 3,
       "visible": true,
       "expand": true

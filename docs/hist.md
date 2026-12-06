@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 11:00&nbsp;&nbsp; [Emacs](/0534_Tools_Text_Emacs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Emacs
+- 2026-12-06 11:00&nbsp;&nbsp; [sed 与 awk 实战案例](/0533_Tools_Text_Cases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Cases
 - 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
 - 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
 - 2026-12-06 11:00&nbsp;&nbsp; [csvkit](/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit
@@ -537,6 +539,8 @@
 
 #### **Updated**
 
+- 2026-12-06 11:00&nbsp;&nbsp; [Emacs](/0534_Tools_Text_Emacs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Emacs
+- 2026-12-06 11:00&nbsp;&nbsp; [sed 与 awk 实战案例](/0533_Tools_Text_Cases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Cases
 - 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
 - 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
 - 2026-12-06 11:00&nbsp;&nbsp; [csvkit](/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit

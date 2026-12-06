@@ -303,7 +303,9 @@
     - [tr](/0026_Tools_Text_tr)
     - [json](/0042_Tools_Text_json)
     - [shuf 随机选取工具](/0028_Tools_shuf)
+    - [sed 与 awk 实战案例](/0533_Tools_Text_Cases)
     - [cut paste join](/0228_Tools_Text_Columns)
+    - [Emacs](/0534_Tools_Text_Emacs)
     - [正则进阶 PCRE](/0528_Tools_Text_PCRE)
     - [正则表达式](/0227_Tools_Text_Regex)
     - [column 与 printf](/0527_Tools_Text_column)
@@ -569,4 +571,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1100551206</sub></kbd>
+<kbd><sub>@1101121206</sub></kbd>
