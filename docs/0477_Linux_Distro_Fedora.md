@@ -2,7 +2,7 @@
 Title | Linux Distro Fedora
 -- | --
 Created @ | `2026-12-06T02:43:28Z`
-Updated @| `2026-12-06T02:43:28Z`
+Updated @| `2026-12-06T02:44:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/477)
 
@@ -23,7 +23,7 @@ flowchart LR
 图中：
 
 - Fedora 是新特性的试验场；稳定后进入 CentOS Stream，再成为 RHEL 的下一个小版本。
-- Rocky、Alma 是从 RHEL 源码重建的免费兼容发行版，见 [Rocky Linux 与 AlmaLinux]({{Linux Distro RockyAlma}})。
+- Rocky、Alma 是从 RHEL 源码重建的免费兼容发行版，见 [Rocky Linux 与 AlmaLinux](0481_Linux_Distro_RockyAlma.md)。
 
 ## 主要差异
 
@@ -58,5 +58,6 @@ cat /etc/redhat-release
 
 - [Fedora 官网](https://fedoraproject.org/)
 - [Red Hat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
+
 
 
