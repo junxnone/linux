@@ -3889,6 +3889,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Misc time",
+      "group": 3,
+      "title": "time 与 timeout",
+      "url": "https://junxnone.github.io/linux/#/0553_Tools_Misc_time",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Misc expect",
+      "group": 3,
+      "title": "expect",
+      "url": "https://junxnone.github.io/linux/#/0554_Tools_Misc_expect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Misc seq",
+      "group": 3,
+      "title": "seq 与 yes",
+      "url": "https://junxnone.github.io/linux/#/0555_Tools_Misc_seq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Misc numfmt",
+      "group": 3,
+      "title": "numfmt",
+      "url": "https://junxnone.github.io/linux/#/0556_Tools_Misc_numfmt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

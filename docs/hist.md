@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:05&nbsp;&nbsp; [numfmt](/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
+- 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
+- 2026-12-06 11:05&nbsp;&nbsp; [expect](/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
+- 2026-12-06 11:05&nbsp;&nbsp; [time 与 timeout](/0553_Tools_Misc_time)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:time
 - 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
 - 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
 - 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
@@ -557,6 +561,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:05&nbsp;&nbsp; [numfmt](/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
+- 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
+- 2026-12-06 11:05&nbsp;&nbsp; [expect](/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
+- 2026-12-06 11:05&nbsp;&nbsp; [time 与 timeout](/0553_Tools_Misc_time)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:time
 - 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
 - 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
 - 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile

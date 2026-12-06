@@ -533,6 +533,11 @@
     - [ccache](/0547_Tools_Dev_ccache)
     - [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)
     - [pkg-config](/0546_Tools_Dev_pkgconfig)
+  - Misc
+    - [expect](/0554_Tools_Misc_expect)
+    - [numfmt](/0556_Tools_Misc_numfmt)
+    - [seq 与 yes](/0555_Tools_Misc_seq)
+    - [time 与 timeout](/0553_Tools_Misc_time)
   - Perf
     - [火焰图](/0340_Tools_Perf_FlameGraph)
     - [off-CPU 分析](/0341_Tools_Perf_OffCPU)
@@ -590,4 +595,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1105221206</sub></kbd>
+<kbd><sub>@1105551206</sub></kbd>
