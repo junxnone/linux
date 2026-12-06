@@ -3421,6 +3421,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Permission Troubleshooting",
+      "group": 3,
+      "title": "权限排错思路",
+      "url": "https://junxnone.github.io/linux/#/0492_Linux_Permission_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Permission umaskLab",
+      "group": 3,
+      "title": "umask 与默认权限实验",
+      "url": "https://junxnone.github.io/linux/#/0493_Linux_Permission_umaskLab",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux User suVsSudo",
+      "group": 3,
+      "title": "su 与 sudo 的区别",
+      "url": "https://junxnone.github.io/linux/#/0494_Linux_User_suVsSudo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6221,6 +6248,20 @@
     {
       "source": "linux Linux Permission",
       "target": "linux Linux Permission chattr",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Permission",
+      "target": "linux Linux Permission Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Permission",
+      "target": "linux Linux Permission umaskLab",
       "value": 3,
       "visible": true,
       "expand": true

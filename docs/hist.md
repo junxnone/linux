@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 10:48&nbsp;&nbsp; [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:suVsSudo
+- 2026-12-06 10:48&nbsp;&nbsp; [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:umaskLab
+- 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
 - 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
 - 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
 - 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
@@ -496,6 +499,9 @@
 
 #### **Updated**
 
+- 2026-12-06 10:48&nbsp;&nbsp; [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:suVsSudo
+- 2026-12-06 10:48&nbsp;&nbsp; [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:umaskLab
+- 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
 - 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
 - 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
 - 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale

@@ -156,7 +156,11 @@
     - [USE 方法](/0300_Linux_Perf_USE)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
+    - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
     - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
+    - [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)
+  - User
+    - [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)
   - Virtualization
     - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
     - [libvirt](/0299_Linux_Virtualization_libvirt)
@@ -526,4 +530,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1048161206</sub></kbd>
+<kbd><sub>@1048381206</sub></kbd>
