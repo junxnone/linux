@@ -103,6 +103,7 @@
     - [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
     - [页缓存与写回](/0393_Linux_Kernel_Writeback)
+    - [XFS 实现](/0743_Linux_Kernel_XFS)
     - [ext4 实现](/0394_Linux_Kernel_ext4)
     - [hrtimer](/0380_Linux_Kernel_hrtimer)
     - [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)
@@ -785,4 +786,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1150581206</sub></kbd>
+<kbd><sub>@1151111206</sub></kbd>
