@@ -235,6 +235,9 @@
     - [Rocky Linux 与 AlmaLinux](/0481_Linux_Distro_RockyAlma)
     - [国产发行版 openEuler 与 Deepin](/0482_Linux_Distro_openEulerDeepin)
     - [openSUSE](/0479_Linux_Distro_openSUSE)
+  - Driver
+    - [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)
+    - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
@@ -409,7 +412,10 @@
     - [kprobe 与 ftrace](/0461_Driver_Debug_kprobe)
     - [printk 与 dmesg](/0459_Driver_Debug_printk)
   - Dev
+    - [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)
     - [代码风格 checkpatch](/0466_Driver_Dev_CodeStyle)
+    - [驱动开发环境搭建](/0800_Driver_Dev_Environment)
+    - [Linux 驱动学习路线](/0801_Driver_Dev_Learning)
     - [邮件列表与 send-email](/0468_Driver_Dev_Mailing)
     - [git 与补丁](/0467_Driver_Dev_Patch)
     - [Rust for Linux](/0470_Driver_Dev_Rust)
@@ -845,4 +851,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1205581206</sub></kbd>
+<kbd><sub>@1208341206</sub></kbd>

@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
+- 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
+- 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
+- 2026-12-06 12:07&nbsp;&nbsp; [Linux 驱动学习路线](/0801_Driver_Dev_Learning)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Learning
+- 2026-12-06 12:07&nbsp;&nbsp; [驱动开发环境搭建](/0800_Driver_Dev_Environment)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Environment
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
 - 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
@@ -803,6 +808,11 @@
 
 #### **Updated**
 
+- 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
+- 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
+- 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
+- 2026-12-06 12:07&nbsp;&nbsp; [Linux 驱动学习路线](/0801_Driver_Dev_Learning)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Learning
+- 2026-12-06 12:07&nbsp;&nbsp; [驱动开发环境搭建](/0800_Driver_Dev_Environment)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Environment
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
 - 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal

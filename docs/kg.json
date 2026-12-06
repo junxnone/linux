@@ -6103,6 +6103,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Driver Dev Environment",
+      "group": 3,
+      "title": "驱动开发环境搭建",
+      "url": "https://junxnone.github.io/linux/#/0800_Driver_Dev_Environment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev Learning",
+      "group": 3,
+      "title": "Linux 驱动学习路线",
+      "url": "https://junxnone.github.io/linux/#/0801_Driver_Dev_Learning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev APIStability",
+      "group": 3,
+      "title": "内核 API 稳定性与兼容",
+      "url": "https://junxnone.github.io/linux/#/0802_Driver_Dev_APIStability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver KernelAlloc",
+      "group": 3,
+      "title": "内核内存分配 API",
+      "url": "https://junxnone.github.io/linux/#/0803_Linux_Driver_KernelAlloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ListHash",
+      "group": 3,
+      "title": "内核链表与哈希表",
+      "url": "https://junxnone.github.io/linux/#/0804_Linux_Driver_ListHash",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
