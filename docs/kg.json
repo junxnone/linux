@@ -5392,6 +5392,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel PELT",
+      "group": 3,
+      "title": "PELT 负载跟踪",
+      "url": "https://junxnone.github.io/linux/#/0720_Linux_Kernel_PELT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel SchedDomain",
+      "group": 3,
+      "title": "调度域与负载均衡",
+      "url": "https://junxnone.github.io/linux/#/0721_Linux_Kernel_SchedDomain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel SchedExt",
+      "group": 3,
+      "title": "sched_ext 可扩展调度",
+      "url": "https://junxnone.github.io/linux/#/0722_Linux_Kernel_SchedExt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel EAS",
+      "group": 3,
+      "title": "能效调度 EAS",
+      "url": "https://junxnone.github.io/linux/#/0723_Linux_Kernel_EAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Schedstat",
+      "group": 3,
+      "title": "调度统计 schedstat",
+      "url": "https://junxnone.github.io/linux/#/0724_Linux_Kernel_Schedstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7461,6 +7506,41 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel ForkCost",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PELT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel SchedDomain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel SchedExt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel EAS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Schedstat",
       "value": 3,
       "visible": true,
       "expand": true

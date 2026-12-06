@@ -18,6 +18,7 @@
       - [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
     - [协程与用户态线程](/0718_Linux_Kernel_Coroutine)
     - [device mapper](/0397_Linux_Kernel_DeviceMapper)
+    - [能效调度 EAS](/0723_Linux_Kernel_EAS)
     - [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)
     - [进程创建的开销](/0719_Linux_Kernel_ForkCost)
     - [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
@@ -46,6 +47,7 @@
       - [epoll](/0401_Linux_Kernel_Network_epoll)
       - [io_uring](/0402_Linux_Kernel_Network_iouring)
       - [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
+    - [PELT 负载跟踪](/0720_Linux_Kernel_PELT)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
     - [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
     - [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
@@ -56,6 +58,9 @@
       - [抢占模型](/0374_Linux_Kernel_Sched_Preempt)
       - [实时调度 FIFO RR DEADLINE](/0373_Linux_Kernel_Sched_RealTime)
       - [cgroup CPU 控制](/0376_Linux_Kernel_Sched_cgroupCPU)
+    - [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)
+    - [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)
+    - [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)
     - Security
       - [内核加固](/0417_Linux_Kernel_Security_Hardening)
       - [LSM](/0415_Linux_Kernel_Security_LSM)
@@ -763,4 +768,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1139531206</sub></kbd>
+<kbd><sub>@1145021206</sub></kbd>

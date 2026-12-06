@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
+- 2026-12-06 11:44&nbsp;&nbsp; [能效调度 EAS](/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
+- 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
+- 2026-12-06 11:44&nbsp;&nbsp; [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedDomain
+- 2026-12-06 11:44&nbsp;&nbsp; [PELT 负载跟踪](/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
 - 2026-12-06 11:39&nbsp;&nbsp; [进程创建的开销](/0719_Linux_Kernel_ForkCost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkCost
 - 2026-12-06 11:39&nbsp;&nbsp; [协程与用户态线程](/0718_Linux_Kernel_Coroutine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Coroutine
 - 2026-12-06 11:39&nbsp;&nbsp; [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ELFLoad
@@ -724,6 +729,11 @@
 
 #### **Updated**
 
+- 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
+- 2026-12-06 11:44&nbsp;&nbsp; [能效调度 EAS](/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
+- 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
+- 2026-12-06 11:44&nbsp;&nbsp; [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedDomain
+- 2026-12-06 11:44&nbsp;&nbsp; [PELT 负载跟踪](/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
 - 2026-12-06 11:39&nbsp;&nbsp; [进程创建的开销](/0719_Linux_Kernel_ForkCost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkCost
 - 2026-12-06 11:39&nbsp;&nbsp; [协程与用户态线程](/0718_Linux_Kernel_Coroutine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Coroutine
 - 2026-12-06 11:39&nbsp;&nbsp; [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ELFLoad
