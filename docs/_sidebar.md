@@ -535,6 +535,7 @@
     - [pkg-config](/0546_Tools_Dev_pkgconfig)
   - Misc
     - [expect](/0554_Tools_Misc_expect)
+    - [ts 与 moreutils](/0557_Tools_Misc_moreutils)
     - [numfmt](/0556_Tools_Misc_numfmt)
     - [seq 与 yes](/0555_Tools_Misc_seq)
     - [time 与 timeout](/0553_Tools_Misc_time)
@@ -595,4 +596,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1105551206</sub></kbd>
+<kbd><sub>@1106081206</sub></kbd>

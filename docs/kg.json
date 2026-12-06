@@ -3925,6 +3925,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Misc moreutils",
+      "group": 3,
+      "title": "ts 与 moreutils",
+      "url": "https://junxnone.github.io/linux/#/0557_Tools_Misc_moreutils",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

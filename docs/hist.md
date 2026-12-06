@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 11:05&nbsp;&nbsp; [ts 与 moreutils](/0557_Tools_Misc_moreutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:moreutils
 - 2026-12-06 11:05&nbsp;&nbsp; [numfmt](/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
 - 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
 - 2026-12-06 11:05&nbsp;&nbsp; [expect](/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
@@ -561,6 +562,7 @@
 
 #### **Updated**
 
+- 2026-12-06 11:05&nbsp;&nbsp; [ts 与 moreutils](/0557_Tools_Misc_moreutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:moreutils
 - 2026-12-06 11:05&nbsp;&nbsp; [numfmt](/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
 - 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
 - 2026-12-06 11:05&nbsp;&nbsp; [expect](/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
