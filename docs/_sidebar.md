@@ -176,6 +176,7 @@
     - [conntrack 排查](/0666_Linux_Perf_Conntrack)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
     - [DAMON 访问监控](/0655_Linux_Perf_DAMON)
+    - [DPDK 简介](/0667_Linux_Perf_DPDK)
     - [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)
     - [内存碎片分析](/0651_Linux_Perf_Fragmentation)
     - [CPU governor 调优](/0646_Linux_Perf_Governor)
@@ -188,6 +189,7 @@
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)
     - [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)
+    - [网卡中断绑定](/0668_Linux_Perf_NICIRQ)
     - [网卡多队列 RSS RPS RFS](/0663_Linux_Perf_NICQueues)
     - [NVMe 调优](/0656_Linux_Perf_NVMe)
     - [OOM 分析](/0320_Linux_Perf_OOM)
@@ -211,6 +213,7 @@
     - [io_uring 性能](/0661_Linux_Perf_iouring)
     - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
     - [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)
+    - [pgbench](/0669_Linux_Perf_pgbench)
     - [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
@@ -709,4 +712,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1129251206</sub></kbd>
+<kbd><sub>@1129491206</sub></kbd>

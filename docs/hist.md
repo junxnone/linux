@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
+- 2026-12-06 11:29&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
+- 2026-12-06 11:29&nbsp;&nbsp; [DPDK 简介](/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
 - 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
 - 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
 - 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload
@@ -671,6 +674,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
+- 2026-12-06 11:29&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
+- 2026-12-06 11:29&nbsp;&nbsp; [DPDK 简介](/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
 - 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
 - 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
 - 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload

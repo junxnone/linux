@@ -4915,6 +4915,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf DPDK",
+      "group": 3,
+      "title": "DPDK 简介",
+      "url": "https://junxnone.github.io/linux/#/0667_Linux_Perf_DPDK",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf NICIRQ",
+      "group": 3,
+      "title": "网卡中断绑定",
+      "url": "https://junxnone.github.io/linux/#/0668_Linux_Perf_NICIRQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf pgbench",
+      "group": 3,
+      "title": "pgbench",
+      "url": "https://junxnone.github.io/linux/#/0669_Linux_Perf_pgbench",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
