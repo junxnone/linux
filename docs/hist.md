@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
+- 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
+- 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
 - 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
@@ -740,6 +743,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
+- 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
+- 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
 - 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM

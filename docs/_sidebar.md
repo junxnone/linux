@@ -31,8 +31,10 @@
     - [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
     - [KSM 内存合并](/0733_Linux_Kernel_KSM)
+    - [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
     - [MGLRU](/0732_Linux_Kernel_MGLRU)
+    - [内存热插拔](/0738_Linux_Kernel_MemHotplug)
     - Memory
       - [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
       - [大页与透明大页](/0387_Linux_Kernel_Memory_HugePage)
@@ -100,6 +102,7 @@
     - [页缓存与写回](/0393_Linux_Kernel_Writeback)
     - [ext4 实现](/0394_Linux_Kernel_ext4)
     - [hrtimer](/0380_Linux_Kernel_hrtimer)
+    - [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)
     - [ptrace 原理](/0710_Linux_Kernel_ptrace)
     - [seccomp](/0366_Linux_Kernel_seccomp)
     - [sysctl 参数](/0357_Linux_Kernel_sysctl)
@@ -779,4 +782,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1150111206</sub></kbd>
+<kbd><sub>@1150351206</sub></kbd>

@@ -5536,6 +5536,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Kmalloc",
+      "group": 3,
+      "title": "vmalloc 与 kmalloc",
+      "url": "https://junxnone.github.io/linux/#/0736_Linux_Kernel_Kmalloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ioremap",
+      "group": 3,
+      "title": "ioremap 与 MMIO",
+      "url": "https://junxnone.github.io/linux/#/0737_Linux_Kernel_ioremap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel MemHotplug",
+      "group": 3,
+      "title": "内存热插拔",
+      "url": "https://junxnone.github.io/linux/#/0738_Linux_Kernel_MemHotplug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7717,6 +7744,27 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel CMA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Kmalloc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ioremap",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel MemHotplug",
       "value": 3,
       "visible": true,
       "expand": true
