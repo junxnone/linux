@@ -7,6 +7,7 @@
     - [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
     - [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
     - [编译与安装内核](/0355_Linux_Kernel_Build)
+    - [CMA 连续内存](/0735_Linux_Kernel_CMA)
     - [时钟与定时器](/0379_Linux_Kernel_Clock)
     - [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)
     - [内核启动参数](/0356_Linux_Kernel_Cmdline)
@@ -21,6 +22,7 @@
     - [device mapper](/0397_Linux_Kernel_DeviceMapper)
     - [能效调度 EAS](/0723_Linux_Kernel_EAS)
     - [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)
+    - [folio 与大页面](/0731_Linux_Kernel_Folio)
     - [进程创建的开销](/0719_Linux_Kernel_ForkCost)
     - [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
     - [线程与 futex](/0369_Linux_Kernel_Futex)
@@ -28,7 +30,9 @@
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
     - [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
+    - [KSM 内存合并](/0733_Linux_Kernel_KSM)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
+    - [MGLRU](/0732_Linux_Kernel_MGLRU)
     - Memory
       - [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
       - [大页与透明大页](/0387_Linux_Kernel_Memory_HugePage)
@@ -51,6 +55,7 @@
       - [io_uring](/0402_Linux_Kernel_Network_iouring)
       - [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
     - [PELT 负载跟踪](/0720_Linux_Kernel_PELT)
+    - [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
     - [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
     - [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
@@ -88,6 +93,7 @@
       - [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)
       - [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
+    - [userfaultfd](/0734_Linux_Kernel_Userfaultfd)
     - [VFS](/0391_Linux_Kernel_VFS)
     - [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
@@ -773,4 +779,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1145461206</sub></kbd>
+<kbd><sub>@1150111206</sub></kbd>

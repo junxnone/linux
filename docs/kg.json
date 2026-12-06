@@ -5482,6 +5482,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel PageTable5",
+      "group": 3,
+      "title": "五级页表与地址转换",
+      "url": "https://junxnone.github.io/linux/#/0730_Linux_Kernel_PageTable5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Folio",
+      "group": 3,
+      "title": "folio 与大页面",
+      "url": "https://junxnone.github.io/linux/#/0731_Linux_Kernel_Folio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel MGLRU",
+      "group": 3,
+      "title": "MGLRU",
+      "url": "https://junxnone.github.io/linux/#/0732_Linux_Kernel_MGLRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel KSM",
+      "group": 3,
+      "title": "KSM 内存合并",
+      "url": "https://junxnone.github.io/linux/#/0733_Linux_Kernel_KSM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Userfaultfd",
+      "group": 3,
+      "title": "userfaultfd",
+      "url": "https://junxnone.github.io/linux/#/0734_Linux_Kernel_Userfaultfd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel CMA",
+      "group": 3,
+      "title": "CMA 连续内存",
+      "url": "https://junxnone.github.io/linux/#/0735_Linux_Kernel_CMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7621,6 +7675,48 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel TSC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PageTable5",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Folio",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel MGLRU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel KSM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Userfaultfd",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel CMA",
       "value": 3,
       "visible": true,
       "expand": true

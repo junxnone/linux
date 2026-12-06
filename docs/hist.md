@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
+- 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
+- 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
+- 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
+- 2026-12-06 11:49&nbsp;&nbsp; [folio 与大页面](/0731_Linux_Kernel_Folio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Folio
+- 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
 - 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
@@ -734,6 +740,12 @@
 
 #### **Updated**
 
+- 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
+- 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
+- 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
+- 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
+- 2026-12-06 11:49&nbsp;&nbsp; [folio 与大页面](/0731_Linux_Kernel_Folio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Folio
+- 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
 - 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
