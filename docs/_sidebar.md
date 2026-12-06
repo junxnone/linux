@@ -84,10 +84,13 @@
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
   - Backup
+    - [3-2-1 备份策略](/0609_Linux_Backup_321Rule)
+    - [数据库备份与恢复](/0610_Linux_Backup_Database)
     - [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
     - [快照](/0293_Linux_Backup_Snapshot)
     - [borg](/0607_Linux_Backup_borg)
     - [restic](/0606_Linux_Backup_restic)
+    - [rsnapshot](/0608_Linux_Backup_rsnapshot)
     - [tar 备份](/0292_Linux_Backup_tar)
   - Basic
     - [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)
@@ -648,4 +651,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1115551206</sub></kbd>
+<kbd><sub>@1116161206</sub></kbd>

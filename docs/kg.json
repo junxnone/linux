@@ -4384,6 +4384,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Backup rsnapshot",
+      "group": 3,
+      "title": "rsnapshot",
+      "url": "https://junxnone.github.io/linux/#/0608_Linux_Backup_rsnapshot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup 321Rule",
+      "group": 3,
+      "title": "3-2-1 备份策略",
+      "url": "https://junxnone.github.io/linux/#/0609_Linux_Backup_321Rule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup Database",
+      "group": 3,
+      "title": "数据库备份与恢复",
+      "url": "https://junxnone.github.io/linux/#/0610_Linux_Backup_Database",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
