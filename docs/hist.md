@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
+- 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
+- 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
+- 2026-12-06 11:18&nbsp;&nbsp; [Redis](/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
+- 2026-12-06 11:18&nbsp;&nbsp; [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
+- 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
+- 2026-12-06 11:18&nbsp;&nbsp; [Apache](/0619_Linux_Deploy_Apache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Apache
 - 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
 - 2026-12-06 11:18&nbsp;&nbsp; [Kubernetes 入门](/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
 - 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant
@@ -623,6 +630,13 @@
 
 #### **Updated**
 
+- 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
+- 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
+- 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
+- 2026-12-06 11:18&nbsp;&nbsp; [Redis](/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
+- 2026-12-06 11:18&nbsp;&nbsp; [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
+- 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
+- 2026-12-06 11:18&nbsp;&nbsp; [Apache](/0619_Linux_Deploy_Apache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Apache
 - 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
 - 2026-12-06 11:18&nbsp;&nbsp; [Kubernetes 入门](/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
 - 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant

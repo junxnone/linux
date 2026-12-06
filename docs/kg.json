@@ -4483,6 +4483,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Deploy Apache",
+      "group": 3,
+      "title": "Apache",
+      "url": "https://junxnone.github.io/linux/#/0619_Linux_Deploy_Apache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Deploy PostgreSQL",
+      "group": 3,
+      "title": "PostgreSQL 运维",
+      "url": "https://junxnone.github.io/linux/#/0620_Linux_Deploy_PostgreSQL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Deploy MySQL",
+      "group": 3,
+      "title": "MySQL 与 MariaDB",
+      "url": "https://junxnone.github.io/linux/#/0621_Linux_Deploy_MySQL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Deploy Redis",
+      "group": 3,
+      "title": "Redis",
+      "url": "https://junxnone.github.io/linux/#/0622_Linux_Deploy_Redis",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Deploy Postfix",
+      "group": 3,
+      "title": "Postfix 邮件服务",
+      "url": "https://junxnone.github.io/linux/#/0623_Linux_Deploy_Postfix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Deploy OpenLDAP",
+      "group": 3,
+      "title": "OpenLDAP",
+      "url": "https://junxnone.github.io/linux/#/0624_Linux_Deploy_OpenLDAP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Deploy Gitea",
+      "group": 3,
+      "title": "Gitea 自建 Git 服务",
+      "url": "https://junxnone.github.io/linux/#/0625_Linux_Deploy_Gitea",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

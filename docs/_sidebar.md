@@ -122,6 +122,14 @@
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
     - [gdb 调试](/0350_Linux_Debug_gdb)
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
+  - Deploy
+    - [Apache](/0619_Linux_Deploy_Apache)
+    - [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)
+    - [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)
+    - [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)
+    - [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)
+    - [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)
+    - [Redis](/0622_Linux_Deploy_Redis)
   - [发行版](/0191_Linux_Distro)
     - [Alpine Linux](/0480_Linux_Distro_Alpine)
     - [Arch Linux](/0478_Linux_Distro_Arch)
@@ -659,4 +667,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1118541206</sub></kbd>
+<kbd><sub>@1119441206</sub></kbd>
