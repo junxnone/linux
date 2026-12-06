@@ -874,6 +874,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Security GPG",
+      "group": 2,
+      "title": "GPG 加密与签名",
+      "url": "https://junxnone.github.io/linux/#/0602_Security_GPG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security lynis",
+      "group": 2,
+      "title": "lynis 安全审计",
+      "url": "https://junxnone.github.io/linux/#/0603_Security_lynis",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security OpenSCAP",
+      "group": 2,
+      "title": "OpenSCAP 合规扫描",
+      "url": "https://junxnone.github.io/linux/#/0604_Security_OpenSCAP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security rkhunter",
+      "group": 2,
+      "title": "rkhunter 与 chkrootkit",
+      "url": "https://junxnone.github.io/linux/#/0605_Security_rkhunter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -4330,6 +4366,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Backup restic",
+      "group": 3,
+      "title": "restic",
+      "url": "https://junxnone.github.io/linux/#/0606_Linux_Backup_restic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6070,6 +6115,34 @@
     {
       "source": "linux Security",
       "target": "linux Security LetsEncrypt",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security GPG",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security lynis",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security OpenSCAP",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security rkhunter",
       "value": 2,
       "visible": true,
       "expand": true

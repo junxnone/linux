@@ -86,6 +86,7 @@
   - Backup
     - [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
     - [快照](/0293_Linux_Backup_Snapshot)
+    - [restic](/0606_Linux_Backup_restic)
     - [tar 备份](/0292_Linux_Backup_tar)
   - Basic
     - [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)
@@ -263,14 +264,18 @@
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
   - [ACL](/0287_Security_ACL)
+  - [GPG 加密与签名](/0602_Security_GPG)
   - [系统加固](/0290_Security_Hardening)
   - [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)
+  - [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)
   - [SELinux 与 AppArmor](/0288_Security_SELinux)
   - SSH
     - [SSH 安全加固](/0599_Security_SSH_Hardening)
   - [auditd](/0291_Security_auditd)
   - [fail2ban](/0289_Security_fail2ban)
+  - [lynis 安全审计](/0603_Security_lynis)
   - [openssl 与证书](/0600_Security_openssl)
+  - [rkhunter 与 chkrootkit](/0605_Security_rkhunter)
 - [Linux Logs](/0136_Logs)
 - [Linux Tools](/0059_Tools)
   - [Shell](/0134_Tools_Shell)
@@ -642,4 +647,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1114581206</sub></kbd>
+<kbd><sub>@1115381206</sub></kbd>

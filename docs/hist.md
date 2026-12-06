@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 11:15&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
+- 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
+- 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
+- 2026-12-06 11:14&nbsp;&nbsp; [lynis 安全审计](/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
+- 2026-12-06 11:14&nbsp;&nbsp; [GPG 加密与签名](/0602_Security_GPG)&nbsp;&nbsp; :bookmark:Security :bookmark:GPG
 - 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
 - 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
 - 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
@@ -606,6 +611,11 @@
 
 #### **Updated**
 
+- 2026-12-06 11:15&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
+- 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
+- 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
+- 2026-12-06 11:14&nbsp;&nbsp; [lynis 安全审计](/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
+- 2026-12-06 11:14&nbsp;&nbsp; [GPG 加密与签名](/0602_Security_GPG)&nbsp;&nbsp; :bookmark:Security :bookmark:GPG
 - 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
 - 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
 - 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
