@@ -173,6 +173,7 @@
     - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
     - [容量规划](/0637_Linux_Perf_Capacity)
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
+    - [conntrack 排查](/0666_Linux_Perf_Conntrack)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
     - [DAMON 访问监控](/0655_Linux_Perf_DAMON)
     - [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)
@@ -187,8 +188,10 @@
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)
     - [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)
+    - [网卡多队列 RSS RPS RFS](/0663_Linux_Perf_NICQueues)
     - [NVMe 调优](/0656_Linux_Perf_NVMe)
     - [OOM 分析](/0320_Linux_Perf_OOM)
+    - [TSO GSO GRO 卸载](/0664_Linux_Perf_Offload)
     - [PSI 压力指标](/0643_Linux_Perf_PSI)
     - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
     - [文件系统缓存与 drop_caches](/0326_Linux_Perf_PageCache)
@@ -198,10 +201,12 @@
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [SMT 超线程影响](/0644_Linux_Perf_SMT)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
+    - [TCP 调优与 BBR](/0662_Linux_Perf_TCPBBR)
     - [THP 与 HugePages 调优](/0652_Linux_Perf_THP)
     - [性能工具全景图](/0635_Linux_Perf_ToolsMap)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
+    - [XDP 入门](/0665_Linux_Perf_XDP)
     - [fsync 与数据持久性](/0659_Linux_Perf_fsync)
     - [io_uring 性能](/0661_Linux_Perf_iouring)
     - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
@@ -704,4 +709,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1128501206</sub></kbd>
+<kbd><sub>@1129251206</sub></kbd>

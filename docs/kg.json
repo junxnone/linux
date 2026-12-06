@@ -4870,6 +4870,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf TCPBBR",
+      "group": 3,
+      "title": "TCP 调优与 BBR",
+      "url": "https://junxnone.github.io/linux/#/0662_Linux_Perf_TCPBBR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf NICQueues",
+      "group": 3,
+      "title": "网卡多队列 RSS RPS RFS",
+      "url": "https://junxnone.github.io/linux/#/0663_Linux_Perf_NICQueues",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Offload",
+      "group": 3,
+      "title": "TSO GSO GRO 卸载",
+      "url": "https://junxnone.github.io/linux/#/0664_Linux_Perf_Offload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf XDP",
+      "group": 3,
+      "title": "XDP 入门",
+      "url": "https://junxnone.github.io/linux/#/0665_Linux_Perf_XDP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Conntrack",
+      "group": 3,
+      "title": "conntrack 排查",
+      "url": "https://junxnone.github.io/linux/#/0666_Linux_Perf_Conntrack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
