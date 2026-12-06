@@ -4762,6 +4762,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf numactl",
+      "group": 3,
+      "title": "numactl 与 NUMA 调优",
+      "url": "https://junxnone.github.io/linux/#/0650_Linux_Perf_numactl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Fragmentation",
+      "group": 3,
+      "title": "内存碎片分析",
+      "url": "https://junxnone.github.io/linux/#/0651_Linux_Perf_Fragmentation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

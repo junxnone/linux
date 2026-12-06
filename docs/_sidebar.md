@@ -175,6 +175,7 @@
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
     - [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)
+    - [内存碎片分析](/0651_Linux_Perf_Fragmentation)
     - [CPU governor 调优](/0646_Linux_Perf_Governor)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)
@@ -196,6 +197,7 @@
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
     - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
+    - [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
     - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
@@ -692,4 +694,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1124511206</sub></kbd>
+<kbd><sub>@1125051206</sub></kbd>
