@@ -304,12 +304,18 @@
     - [json](/0042_Tools_Text_json)
     - [shuf 随机选取工具](/0028_Tools_shuf)
     - [cut paste join](/0228_Tools_Text_Columns)
+    - [正则进阶 PCRE](/0528_Tools_Text_PCRE)
     - [正则表达式](/0227_Tools_Text_Regex)
+    - [column 与 printf](/0527_Tools_Text_column)
+    - [csvkit](/0530_Tools_Text_csvkit)
     - [diff 与 patch](/0231_Tools_Text_diff)
+    - [iconv 编码转换](/0532_Tools_Text_iconv)
     - [jq](/0232_Tools_Text_jq)
     - [nano](/0233_Tools_Text_nano)
+    - [perl 一行式](/0531_Tools_Text_perl)
     - [tee](/0230_Tools_Text_tee)
     - [uniq wc](/0229_Tools_Text_uniq)
+    - [yq 与 xmlstarlet](/0529_Tools_Text_yq)
   - [文本对比工具](/0054_Tools_TextCompare)
     - [meld 文件对比工具](/0004_Tools_TextCompare_meld)
   - [文件管理](/0077_Tools_File)
@@ -563,4 +569,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1057181206</sub></kbd>
+<kbd><sub>@1100551206</sub></kbd>

@@ -3673,6 +3673,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Text column",
+      "group": 3,
+      "title": "column 与 printf",
+      "url": "https://junxnone.github.io/linux/#/0527_Tools_Text_column",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text PCRE",
+      "group": 3,
+      "title": "正则进阶 PCRE",
+      "url": "https://junxnone.github.io/linux/#/0528_Tools_Text_PCRE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text yq",
+      "group": 3,
+      "title": "yq 与 xmlstarlet",
+      "url": "https://junxnone.github.io/linux/#/0529_Tools_Text_yq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text csvkit",
+      "group": 3,
+      "title": "csvkit",
+      "url": "https://junxnone.github.io/linux/#/0530_Tools_Text_csvkit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text perl",
+      "group": 3,
+      "title": "perl 一行式",
+      "url": "https://junxnone.github.io/linux/#/0531_Tools_Text_perl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text iconv",
+      "group": 3,
+      "title": "iconv 编码转换",
+      "url": "https://junxnone.github.io/linux/#/0532_Tools_Text_iconv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6081,6 +6135,48 @@
     {
       "source": "linux Tools Text",
       "target": "linux Tools Text nano",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text column",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text PCRE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text yq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text csvkit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text perl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text iconv",
       "value": 3,
       "visible": true,
       "expand": true

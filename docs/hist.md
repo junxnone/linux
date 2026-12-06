@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
+- 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
+- 2026-12-06 11:00&nbsp;&nbsp; [csvkit](/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit
+- 2026-12-06 11:00&nbsp;&nbsp; [yq 与 xmlstarlet](/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
+- 2026-12-06 11:00&nbsp;&nbsp; [正则进阶 PCRE](/0528_Tools_Text_PCRE)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:PCRE
+- 2026-12-06 10:59&nbsp;&nbsp; [column 与 printf](/0527_Tools_Text_column)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:column
 - 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
 - 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
 - 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
@@ -531,6 +537,12 @@
 
 #### **Updated**
 
+- 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
+- 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
+- 2026-12-06 11:00&nbsp;&nbsp; [csvkit](/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit
+- 2026-12-06 11:00&nbsp;&nbsp; [yq 与 xmlstarlet](/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
+- 2026-12-06 11:00&nbsp;&nbsp; [正则进阶 PCRE](/0528_Tools_Text_PCRE)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:PCRE
+- 2026-12-06 10:59&nbsp;&nbsp; [column 与 printf](/0527_Tools_Text_column)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:column
 - 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
 - 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
 - 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
