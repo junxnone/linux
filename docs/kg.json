@@ -4177,6 +4177,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Networks HAProxy",
+      "group": 3,
+      "title": "HAProxy",
+      "url": "https://junxnone.github.io/linux/#/0585_Tools_Networks_HAProxy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks Netns",
+      "group": 3,
+      "title": "网络命名空间实验",
+      "url": "https://junxnone.github.io/linux/#/0586_Tools_Networks_Netns",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS journald",
+      "group": 3,
+      "title": "journald 配置与持久化",
+      "url": "https://junxnone.github.io/linux/#/0587_Tools_OS_journald",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS LogCentral",
+      "group": 3,
+      "title": "集中日志 Loki 与 ELK",
+      "url": "https://junxnone.github.io/linux/#/0588_Tools_OS_LogCentral",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS LogAudit",
+      "group": 3,
+      "title": "日志审计与留存策略",
+      "url": "https://junxnone.github.io/linux/#/0589_Tools_OS_LogAudit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS hwclock",
+      "group": 3,
+      "title": "hwclock 硬件时钟",
+      "url": "https://junxnone.github.io/linux/#/0590_Tools_OS_hwclock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6405,6 +6459,20 @@
       "expand": true
     },
     {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks HAProxy",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks Netns",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Remote",
       "target": "linux Tools Remote scp",
       "value": 3,
@@ -7247,6 +7315,34 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS iotop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS journald",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS LogCentral",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS LogAudit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS hwclock",
       "value": 3,
       "visible": true,
       "expand": true

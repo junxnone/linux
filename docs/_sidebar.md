@@ -405,14 +405,18 @@
     - [write](/0116_Tools_OS_write)
     - [watch](/0098_Tools_OS_watch)
     - [xset](/0008_Tools_OS_xset)
+    - [日志审计与留存策略](/0589_Tools_OS_LogAudit)
+    - [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)
     - [NTP 与 chrony](/0280_Tools_OS_chrony)
     - [dmesg](/0277_Tools_OS_dmesg)
     - [dmidecode](/0283_Tools_OS_dmidecode)
     - [dpkg](/0206_Tools_OS_dpkg)
     - [fdisk parted](/0259_Tools_OS_fdisk)
     - [free 与 available](/0316_Tools_OS_free)
+    - [hwclock 硬件时钟](/0590_Tools_OS_hwclock)
     - [iotop](/0324_Tools_OS_iotop)
     - [journalctl](/0257_Tools_OS_journalctl)
+    - [journald 配置与持久化](/0587_Tools_OS_journald)
     - [last 与 lastb](/0278_Tools_OS_last)
     - [logrotate](/0276_Tools_OS_logrotate)
     - [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)
@@ -494,7 +498,9 @@
     - [DHCP 与 dnsmasq](/0583_Tools_Networks_DHCPdnsmasq)
     - [DNS 配置与 dig](/0269_Tools_Networks_DNS)
     - [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)
+    - [HAProxy](/0585_Tools_Networks_HAProxy)
     - [路由与 NAT](/0272_Tools_Networks_NAT)
+    - [网络命名空间实验](/0586_Tools_Networks_Netns)
     - [NetworkManager 与 netplan](/0268_Tools_Networks_NetworkManager)
     - [Nginx 反向代理](/0584_Tools_Networks_Nginx)
     - [OpenVPN](/0581_Tools_Networks_OpenVPN)
@@ -624,4 +630,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1112061206</sub></kbd>
+<kbd><sub>@1112521206</sub></kbd>
