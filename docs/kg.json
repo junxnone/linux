@@ -5599,6 +5599,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel FUSE",
+      "group": 3,
+      "title": "FUSE",
+      "url": "https://junxnone.github.io/linux/#/0744_Linux_Kernel_FUSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel OverlayFS",
+      "group": 3,
+      "title": "OverlayFS 实现",
+      "url": "https://junxnone.github.io/linux/#/0745_Linux_Kernel_OverlayFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7829,6 +7847,20 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel XFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel FUSE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel OverlayFS",
       "value": 3,
       "visible": true,
       "expand": true
