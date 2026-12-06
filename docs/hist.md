@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
+- 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
+- 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
 - 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
 - 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
@@ -863,6 +866,9 @@
 
 #### **Updated**
 
+- 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
+- 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
+- 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
 - 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
 - 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG

@@ -6643,6 +6643,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Debug FaultInject",
+      "group": 3,
+      "title": "故障注入 fault injection",
+      "url": "https://junxnone.github.io/linux/#/0860_Linux_Debug_FaultInject",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug Syzkaller",
+      "group": 3,
+      "title": "syzkaller 模糊测试",
+      "url": "https://junxnone.github.io/linux/#/0861_Linux_Debug_Syzkaller",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug SparseCoccinelle",
+      "group": 3,
+      "title": "sparse 与 Coccinelle",
+      "url": "https://junxnone.github.io/linux/#/0862_Linux_Debug_SparseCoccinelle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

@@ -213,9 +213,12 @@
     - [core dump](/0349_Linux_Debug_CoreDump)
     - [crash 工具实战](/0856_Linux_Debug_CrashTool)
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
+    - [故障注入 fault injection](/0860_Linux_Debug_FaultInject)
     - [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)
     - [内核 oops 速读](/0690_Linux_Debug_OopsRead)
+    - [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)
     - [Magic SysRq](/0686_Linux_Debug_SysRq)
+    - [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)
     - [coredumpctl](/0688_Linux_Debug_coredumpctl)
     - [gdb 调试](/0350_Linux_Debug_gdb)
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
@@ -906,4 +909,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1235191206</sub></kbd>
+<kbd><sub>@1235411206</sub></kbd>
