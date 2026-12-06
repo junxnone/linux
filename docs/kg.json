@@ -6148,6 +6148,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver Kthread",
+      "group": 3,
+      "title": "kthread 内核线程",
+      "url": "https://junxnone.github.io/linux/#/0805_Linux_Driver_Kthread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver WaitQueue",
+      "group": 3,
+      "title": "等待队列",
+      "url": "https://junxnone.github.io/linux/#/0806_Linux_Driver_WaitQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver KernelTimer",
+      "group": 3,
+      "title": "内核定时器",
+      "url": "https://junxnone.github.io/linux/#/0807_Linux_Driver_KernelTimer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

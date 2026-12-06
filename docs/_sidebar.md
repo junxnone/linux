@@ -237,7 +237,10 @@
     - [openSUSE](/0479_Linux_Distro_openSUSE)
   - Driver
     - [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)
+    - [内核定时器](/0807_Linux_Driver_KernelTimer)
+    - [kthread 内核线程](/0805_Linux_Driver_Kthread)
     - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
+    - [等待队列](/0806_Linux_Driver_WaitQueue)
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
@@ -851,4 +854,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1208341206</sub></kbd>
+<kbd><sub>@1208521206</sub></kbd>

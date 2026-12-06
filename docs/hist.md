@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
+- 2026-12-06 12:08&nbsp;&nbsp; [等待队列](/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
+- 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
 - 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
 - 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
@@ -808,6 +811,9 @@
 
 #### **Updated**
 
+- 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
+- 2026-12-06 12:08&nbsp;&nbsp; [等待队列](/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
+- 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
 - 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
 - 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
