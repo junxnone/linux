@@ -4,6 +4,14 @@
 
 #### **Created**
 
+- 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
+- 2026-12-06 11:32&nbsp;&nbsp; [Magic SysRq](/0686_Linux_Debug_SysRq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SysRq
+- 2026-12-06 11:32&nbsp;&nbsp; [perf trace](/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
+- 2026-12-06 11:32&nbsp;&nbsp; [Tracee 与 Falco](/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
+- 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
+- 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
+- 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
+- 2026-12-06 11:31&nbsp;&nbsp; [LTTng](/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
 - 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
 - 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
@@ -684,6 +692,14 @@
 
 #### **Updated**
 
+- 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
+- 2026-12-06 11:32&nbsp;&nbsp; [Magic SysRq](/0686_Linux_Debug_SysRq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SysRq
+- 2026-12-06 11:32&nbsp;&nbsp; [perf trace](/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
+- 2026-12-06 11:32&nbsp;&nbsp; [Tracee 与 Falco](/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
+- 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
+- 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
+- 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
+- 2026-12-06 11:31&nbsp;&nbsp; [LTTng](/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
 - 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
 - 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind

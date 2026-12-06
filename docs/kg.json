@@ -910,6 +910,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Security Falco",
+      "group": 2,
+      "title": "Tracee 与 Falco",
+      "url": "https://junxnone.github.io/linux/#/0684_Security_Falco",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -5032,6 +5041,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Trace LTTng",
+      "group": 3,
+      "title": "LTTng",
+      "url": "https://junxnone.github.io/linux/#/0680_Tools_Trace_LTTng",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace SystemTap",
+      "group": 3,
+      "title": "SystemTap",
+      "url": "https://junxnone.github.io/linux/#/0681_Tools_Trace_SystemTap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Trace USDT",
+      "group": 3,
+      "title": "USDT 探针",
+      "url": "https://junxnone.github.io/linux/#/0682_Linux_Trace_USDT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace KernelShark",
+      "group": 3,
+      "title": "KernelShark",
+      "url": "https://junxnone.github.io/linux/#/0683_Tools_Trace_KernelShark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf trace",
+      "group": 3,
+      "title": "perf trace",
+      "url": "https://junxnone.github.io/linux/#/0685_Tools_Perf_trace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug SysRq",
+      "group": 3,
+      "title": "Magic SysRq",
+      "url": "https://junxnone.github.io/linux/#/0686_Linux_Debug_SysRq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug pstore",
+      "group": 3,
+      "title": "pstore 与 ramoops",
+      "url": "https://junxnone.github.io/linux/#/0687_Linux_Debug_pstore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6800,6 +6872,13 @@
     {
       "source": "linux Security",
       "target": "linux Security rkhunter",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Falco",
       "value": 2,
       "visible": true,
       "expand": true

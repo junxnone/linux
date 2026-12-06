@@ -120,8 +120,10 @@
   - Debug
     - [core dump](/0349_Linux_Debug_CoreDump)
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
+    - [Magic SysRq](/0686_Linux_Debug_SysRq)
     - [gdb 调试](/0350_Linux_Debug_gdb)
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
+    - [pstore 与 ramoops](/0687_Linux_Debug_pstore)
   - Deploy
     - [Apache](/0619_Linux_Deploy_Apache)
     - [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)
@@ -239,6 +241,8 @@
     - [软件包签名与校验](/0505_Linux_Software_Signing)
     - [pacman](/0499_Linux_Software_pacman)
     - [zypper](/0500_Linux_Software_zypper)
+  - Trace
+    - [USDT 探针](/0682_Linux_Trace_USDT)
   - User
     - [锁定与删除用户](/0497_Linux_User_LockDelete)
     - [passwd 与 shadow 文件](/0495_Linux_User_Shadow)
@@ -335,6 +339,7 @@
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
   - [ACL](/0287_Security_ACL)
+  - [Tracee 与 Falco](/0684_Security_Falco)
   - [GPG 加密与签名](/0602_Security_GPG)
   - [系统加固](/0290_Security_Hardening)
   - [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)
@@ -667,9 +672,13 @@
     - [perf record 与 report](/0338_Tools_Perf_perfrecord)
     - [perf stat](/0337_Tools_Perf_perfstat)
     - [perf top](/0339_Tools_Perf_perftop)
+    - [perf trace](/0685_Tools_Perf_trace)
   - Trace
     - [BCC 工具集](/0348_Tools_Trace_BCC)
+    - [KernelShark](/0683_Tools_Trace_KernelShark)
+    - [LTTng](/0680_Tools_Trace_LTTng)
     - [uprobe 与 kprobe](/0346_Tools_Trace_Probe)
+    - [SystemTap](/0681_Tools_Trace_SystemTap)
     - [eBPF 与 bpftrace](/0347_Tools_Trace_bpftrace)
     - [ftrace 与 trace-cmd](/0345_Tools_Trace_ftrace)
     - [ltrace](/0344_Tools_Trace_ltrace)
@@ -722,4 +731,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1131041206</sub></kbd>
+<kbd><sub>@1133021206</sub></kbd>
