@@ -6175,6 +6175,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver Kallsyms",
+      "group": 3,
+      "title": "内核符号 kallsyms",
+      "url": "https://junxnone.github.io/linux/#/0808_Linux_Driver_Kallsyms",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ModuleLoad",
+      "group": 3,
+      "title": "模块加载流程",
+      "url": "https://junxnone.github.io/linux/#/0809_Linux_Driver_ModuleLoad",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver BlockingIO",
+      "group": 3,
+      "title": "阻塞与非阻塞 IO",
+      "url": "https://junxnone.github.io/linux/#/0810_Linux_Driver_BlockingIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Fasync",
+      "group": 3,
+      "title": "异步通知 fasync",
+      "url": "https://junxnone.github.io/linux/#/0811_Linux_Driver_Fasync",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
