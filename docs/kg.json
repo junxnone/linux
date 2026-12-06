@@ -739,6 +739,15 @@
       "childLinks": []
     },
     {
+      "id": "linux FileSystem ZFS",
+      "group": 2,
+      "title": "ZFS 基础",
+      "url": "https://junxnone.github.io/linux/#/0568_FileSystem_ZFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -3997,6 +4006,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux systemd User",
+      "group": 3,
+      "title": "用户级 service",
+      "url": "https://junxnone.github.io/linux/#/0565_Linux_systemd_User",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Networkd",
+      "group": 3,
+      "title": "systemd-networkd 与 resolved",
+      "url": "https://junxnone.github.io/linux/#/0566_Linux_systemd_Networkd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux FileSystem Btrfs Snapshot",
+      "group": 3,
+      "title": "Btrfs 子卷与快照",
+      "url": "https://junxnone.github.io/linux/#/0567_FileSystem_Btrfs_Snapshot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -5499,6 +5535,13 @@
     {
       "source": "linux FileSystem",
       "target": "linux FileSystem Quota",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem ZFS",
       "value": 2,
       "visible": true,
       "expand": true
@@ -7179,6 +7222,20 @@
     {
       "source": "linux Linux systemd",
       "target": "linux Linux systemd Analyze",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd User",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Networkd",
       "value": 3,
       "visible": true,
       "expand": true
