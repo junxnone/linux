@@ -6373,6 +6373,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver LED",
+      "group": 3,
+      "title": "LED 子系统",
+      "url": "https://junxnone.github.io/linux/#/0830_Linux_Driver_LED",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

@@ -250,6 +250,7 @@
     - [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)
     - [内核定时器](/0807_Linux_Driver_KernelTimer)
     - [kthread 内核线程](/0805_Linux_Driver_Kthread)
+    - [LED 子系统](/0830_Linux_Driver_LED)
     - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
     - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
@@ -876,4 +877,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1226431206</sub></kbd>
+<kbd><sub>@1226501206</sub></kbd>

@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
 - 2026-12-06 12:26&nbsp;&nbsp; [RTC](/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
@@ -833,6 +834,7 @@
 
 #### **Updated**
 
+- 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
 - 2026-12-06 12:26&nbsp;&nbsp; [RTC](/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
