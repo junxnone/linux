@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
+- 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
+- 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
+- 2026-12-06 11:14&nbsp;&nbsp; [声音 PipeWire 与 PulseAudio](/0598_Desktop_Audio)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Audio
 - 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
 - 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
 - 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
@@ -602,6 +606,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
+- 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
+- 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
+- 2026-12-06 11:14&nbsp;&nbsp; [声音 PipeWire 与 PulseAudio](/0598_Desktop_Audio)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Audio
 - 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
 - 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
 - 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5

@@ -264,9 +264,13 @@
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
   - [ACL](/0287_Security_ACL)
   - [系统加固](/0290_Security_Hardening)
+  - [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)
   - [SELinux 与 AppArmor](/0288_Security_SELinux)
+  - SSH
+    - [SSH 安全加固](/0599_Security_SSH_Hardening)
   - [auditd](/0291_Security_auditd)
   - [fail2ban](/0289_Security_fail2ban)
+  - [openssl 与证书](/0600_Security_openssl)
 - [Linux Logs](/0136_Logs)
 - [Linux Tools](/0059_Tools)
   - [Shell](/0134_Tools_Shell)
@@ -627,6 +631,7 @@
   - [GNOME](/0118_Desktop_GNOME)
   - [KDE](/0117_Desktop_KDE)
   - [CentOS 安装桌面](/0107_Desktop_CentOS)
+  - [声音 PipeWire 与 PulseAudio](/0598_Desktop_Audio)
   - [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)
   - [打印 CUPS](/0594_Desktop_CUPS)
   - [显示管理器](/0286_Desktop_DisplayManager)
@@ -637,4 +642,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1114311206</sub></kbd>
+<kbd><sub>@1114581206</sub></kbd>
