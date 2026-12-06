@@ -17,6 +17,7 @@
       - [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
       - [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
     - [device mapper](/0397_Linux_Kernel_DeviceMapper)
+    - [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)
     - [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
     - [线程与 futex](/0369_Linux_Kernel_Futex)
     - [glibc 封装与 syscall 函数](/0713_Linux_Kernel_GlibcSyscall)
@@ -760,4 +761,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1139181206</sub></kbd>
+<kbd><sub>@1139281206</sub></kbd>

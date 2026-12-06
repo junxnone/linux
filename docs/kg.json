@@ -5365,6 +5365,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel ELFLoad",
+      "group": 3,
+      "title": "ELF 加载与动态链接",
+      "url": "https://junxnone.github.io/linux/#/0717_Linux_Kernel_ELFLoad",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7413,6 +7422,13 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel TLS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ELFLoad",
       "value": 3,
       "visible": true,
       "expand": true
