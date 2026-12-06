@@ -88,9 +88,12 @@
     - [快照](/0293_Linux_Backup_Snapshot)
     - [tar 备份](/0292_Linux_Backup_tar)
   - Basic
+    - [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)
     - [Linux 常用术语](/0475_Linux_Basic_Glossary)
     - [Linux 学习路线](/0476_Linux_Basic_LearningPath)
+    - [locale 与字符编码](/0489_Linux_Basic_Locale)
     - [Unix 哲学与一切皆文件](/0474_Linux_Basic_Philosophy)
+    - [终端模拟器与字体](/0488_Linux_Basic_Terminal)
   - Boot
     - [GRUB](/0360_Linux_Boot_GRUB)
     - [init 与 systemd](/0362_Linux_Boot_Init)
@@ -153,6 +156,7 @@
     - [USE 方法](/0300_Linux_Perf_USE)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
+    - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
   - Virtualization
     - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
     - [libvirt](/0299_Linux_Virtualization_libvirt)
@@ -522,4 +526,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1047481206</sub></kbd>
+<kbd><sub>@1048161206</sub></kbd>

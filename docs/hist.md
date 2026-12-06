@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
+- 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
+- 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
+- 2026-12-06 10:47&nbsp;&nbsp; [终端模拟器与字体](/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
 - 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
 - 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
 - 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
@@ -492,6 +496,10 @@
 
 #### **Updated**
 
+- 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
+- 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
+- 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
+- 2026-12-06 10:47&nbsp;&nbsp; [终端模拟器与字体](/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
 - 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
 - 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
 - 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer

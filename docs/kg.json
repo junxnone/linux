@@ -3385,6 +3385,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Basic Terminal",
+      "group": 3,
+      "title": "终端模拟器与字体",
+      "url": "https://junxnone.github.io/linux/#/0488_Linux_Basic_Terminal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Basic Locale",
+      "group": 3,
+      "title": "locale 与字符编码",
+      "url": "https://junxnone.github.io/linux/#/0489_Linux_Basic_Locale",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Basic ConfigFiles",
+      "group": 3,
+      "title": "常用目录与配置文件速查",
+      "url": "https://junxnone.github.io/linux/#/0490_Linux_Basic_ConfigFiles",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Permission chattr",
+      "group": 3,
+      "title": "chattr 与 lsattr",
+      "url": "https://junxnone.github.io/linux/#/0491_Linux_Permission_chattr",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6178,6 +6214,13 @@
     {
       "source": "linux Linux Permission",
       "target": "linux Linux Permission Special",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Permission",
+      "target": "linux Linux Permission chattr",
       "value": 3,
       "visible": true,
       "expand": true
