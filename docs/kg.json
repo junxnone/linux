@@ -4942,6 +4942,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf wrk",
+      "group": 3,
+      "title": "wrk 与 HTTP 压测",
+      "url": "https://junxnone.github.io/linux/#/0670_Linux_Perf_wrk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf redisbench",
+      "group": 3,
+      "title": "redis-benchmark",
+      "url": "https://junxnone.github.io/linux/#/0671_Linux_Perf_redisbench",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

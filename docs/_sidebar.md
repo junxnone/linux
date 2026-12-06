@@ -214,6 +214,8 @@
     - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
     - [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)
     - [pgbench](/0669_Linux_Perf_pgbench)
+    - [redis-benchmark](/0671_Linux_Perf_redisbench)
+    - [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)
     - [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
@@ -712,4 +714,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1129491206</sub></kbd>
+<kbd><sub>@1130061206</sub></kbd>
