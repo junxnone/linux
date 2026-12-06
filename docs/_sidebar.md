@@ -137,6 +137,8 @@
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
     - [页缓存与写回](/0393_Linux_Kernel_Writeback)
     - [XFS 实现](/0743_Linux_Kernel_XFS)
+    - [cpufreq 框架](/0795_Linux_Kernel_cpufreq)
+    - [cpuidle 框架](/0796_Linux_Kernel_cpuidle)
     - [ext4 实现](/0394_Linux_Kernel_ext4)
     - [hrtimer](/0380_Linux_Kernel_hrtimer)
     - [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)
@@ -145,6 +147,7 @@
     - [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)
     - [seccomp](/0366_Linux_Kernel_seccomp)
     - [sysctl 参数](/0357_Linux_Kernel_sysctl)
+    - [thermal 框架](/0797_Linux_Kernel_thermal)
     - [vDSO](/0365_Linux_Kernel_vDSO)
   - [IPC](/0086_Linux_IPC)
     - [Semaphore](/0088_Linux_IPC_Semaphore)
@@ -331,6 +334,8 @@
   - RT
     - [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)
     - [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)
+    - [实时系统调优](/0793_Linux_RT_Tuning)
+    - [Xenomai 与双内核](/0794_Linux_RT_Xenomai)
   - Software
     - [构建 deb 包](/0502_Linux_Software_BuildDeb)
     - [构建 rpm 包](/0503_Linux_Software_BuildRPM)
@@ -838,4 +843,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1205031206</sub></kbd>
+<kbd><sub>@1205381206</sub></kbd>

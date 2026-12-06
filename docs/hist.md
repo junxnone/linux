@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
+- 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
+- 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
+- 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
+- 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
 - 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
 - 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
 - 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
@@ -796,6 +801,11 @@
 
 #### **Updated**
 
+- 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
+- 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
+- 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
+- 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
+- 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
 - 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
 - 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
 - 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested

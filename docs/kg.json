@@ -6040,6 +6040,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux RT Tuning",
+      "group": 3,
+      "title": "实时系统调优",
+      "url": "https://junxnone.github.io/linux/#/0793_Linux_RT_Tuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT Xenomai",
+      "group": 3,
+      "title": "Xenomai 与双内核",
+      "url": "https://junxnone.github.io/linux/#/0794_Linux_RT_Xenomai",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel cpufreq",
+      "group": 3,
+      "title": "cpufreq 框架",
+      "url": "https://junxnone.github.io/linux/#/0795_Linux_Kernel_cpufreq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel cpuidle",
+      "group": 3,
+      "title": "cpuidle 框架",
+      "url": "https://junxnone.github.io/linux/#/0796_Linux_Kernel_cpuidle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel thermal",
+      "group": 3,
+      "title": "thermal 框架",
+      "url": "https://junxnone.github.io/linux/#/0797_Linux_Kernel_thermal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8515,6 +8560,27 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel BPFMaps",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel cpufreq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel cpuidle",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel thermal",
       "value": 3,
       "visible": true,
       "expand": true
