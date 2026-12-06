@@ -5869,6 +5869,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Landlock",
+      "group": 3,
+      "title": "Landlock",
+      "url": "https://junxnone.github.io/linux/#/0774_Linux_Kernel_Landlock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Keyring",
+      "group": 3,
+      "title": "内核 keyring",
+      "url": "https://junxnone.github.io/linux/#/0775_Linux_Kernel_Keyring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Lockdown",
+      "group": 3,
+      "title": "lockdown 模式",
+      "url": "https://junxnone.github.io/linux/#/0776_Linux_Kernel_Lockdown",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TPM",
+      "group": 3,
+      "title": "TPM 与度量启动",
+      "url": "https://junxnone.github.io/linux/#/0777_Linux_Kernel_TPM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8274,6 +8310,34 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel IMAEVM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Landlock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Keyring",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Lockdown",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TPM",
       "value": 3,
       "visible": true,
       "expand": true

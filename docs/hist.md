@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
+- 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
+- 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
+- 2026-12-06 11:59&nbsp;&nbsp; [Landlock](/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
 - 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
 - 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
 - 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
@@ -777,6 +781,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
+- 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
+- 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
+- 2026-12-06 11:59&nbsp;&nbsp; [Landlock](/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
 - 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
 - 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
 - 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI

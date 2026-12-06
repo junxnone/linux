@@ -42,10 +42,13 @@
     - [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)
     - [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)
     - [KSM 内存合并](/0733_Linux_Kernel_KSM)
+    - [内核 keyring](/0775_Linux_Kernel_Keyring)
     - [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
     - [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)
+    - [Landlock](/0774_Linux_Kernel_Landlock)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
     - [无锁队列](/0766_Linux_Kernel_LockFree)
+    - [lockdown 模式](/0776_Linux_Kernel_Lockdown)
     - [MGLRU](/0732_Linux_Kernel_MGLRU)
     - [内存热插拔](/0738_Linux_Kernel_MemHotplug)
     - [memcg 实现](/0740_Linux_Kernel_Memcg)
@@ -108,6 +111,7 @@
     - [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)
     - [TCP 状态机](/0751_Linux_Kernel_TCPState)
     - [线程本地存储 TLS](/0716_Linux_Kernel_TLS)
+    - [TPM 与度量启动](/0777_Linux_Kernel_TPM)
     - [时间戳与 TSC](/0729_Linux_Kernel_TSC)
     - [进程状态机](/0714_Linux_Kernel_TaskState)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
@@ -817,4 +821,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1159441206</sub></kbd>
+<kbd><sub>@1200161206</sub></kbd>
