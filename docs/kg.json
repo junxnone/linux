@@ -3259,6 +3259,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Basic Philosophy",
+      "group": 3,
+      "title": "Unix 哲学与一切皆文件",
+      "url": "https://junxnone.github.io/linux/#/0474_Linux_Basic_Philosophy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Basic Glossary",
+      "group": 3,
+      "title": "Linux 常用术语",
+      "url": "https://junxnone.github.io/linux/#/0475_Linux_Basic_Glossary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Basic LearningPath",
+      "group": 3,
+      "title": "Linux 学习路线",
+      "url": "https://junxnone.github.io/linux/#/0476_Linux_Basic_LearningPath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro Fedora",
+      "group": 3,
+      "title": "Fedora 与 RHEL",
+      "url": "https://junxnone.github.io/linux/#/0477_Linux_Distro_Fedora",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro Arch",
+      "group": 3,
+      "title": "Arch Linux",
+      "url": "https://junxnone.github.io/linux/#/0478_Linux_Distro_Arch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6087,6 +6132,20 @@
     {
       "source": "linux Linux Distro",
       "target": "linux Linux Distro DebianVsRedHat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro Fedora",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro Arch",
       "value": 3,
       "visible": true,
       "expand": true

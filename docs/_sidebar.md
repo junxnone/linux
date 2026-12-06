@@ -87,6 +87,10 @@
     - [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
     - [快照](/0293_Linux_Backup_Snapshot)
     - [tar 备份](/0292_Linux_Backup_tar)
+  - Basic
+    - [Linux 常用术语](/0475_Linux_Basic_Glossary)
+    - [Linux 学习路线](/0476_Linux_Basic_LearningPath)
+    - [Unix 哲学与一切皆文件](/0474_Linux_Basic_Philosophy)
   - Boot
     - [GRUB](/0360_Linux_Boot_GRUB)
     - [init 与 systemd](/0362_Linux_Boot_Init)
@@ -104,7 +108,9 @@
     - [gdb 调试](/0350_Linux_Debug_gdb)
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
   - [发行版](/0191_Linux_Distro)
+    - [Arch Linux](/0478_Linux_Distro_Arch)
     - [Debian 与 RedHat](/0192_Linux_Distro_DebianVsRedHat)
+    - [Fedora 与 RHEL](/0477_Linux_Distro_Fedora)
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
@@ -507,4 +513,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@2049111202</sub></kbd>
+<kbd><sub>@1044031206</sub></kbd>
