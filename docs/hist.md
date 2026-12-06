@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 12:27&nbsp;&nbsp; [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BluetoothDrv
+- 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
 - 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
 - 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
@@ -839,6 +841,8 @@
 
 #### **Updated**
 
+- 2026-12-06 12:27&nbsp;&nbsp; [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BluetoothDrv
+- 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
 - 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
 - 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC

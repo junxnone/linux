@@ -238,6 +238,7 @@
   - Driver
     - [1-Wire](/0835_Linux_Driver_1Wire)
     - [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)
+    - [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)
     - [CAN 总线](/0834_Linux_Driver_CAN)
     - [完整字符设备实战](/0813_Linux_Driver_CharDemo)
     - [class 与 device](/0815_Linux_Driver_ClassDevice)
@@ -264,6 +265,7 @@
     - [regulator 子系统](/0819_Linux_Driver_Regulator)
     - [reset 控制器](/0820_Linux_Driver_Reset)
     - [SD 与 MMC](/0833_Linux_Driver_SDMMC)
+    - [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)
     - [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)
     - [等待队列](/0806_Linux_Driver_WaitQueue)
     - [watchdog](/0828_Linux_Driver_Watchdog)
@@ -882,4 +884,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1227291206</sub></kbd>
+<kbd><sub>@1228271206</sub></kbd>

@@ -6427,6 +6427,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver Thunderbolt",
+      "group": 3,
+      "title": "Thunderbolt 与 USB4",
+      "url": "https://junxnone.github.io/linux/#/0836_Linux_Driver_Thunderbolt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver BluetoothDrv",
+      "group": 3,
+      "title": "蓝牙驱动",
+      "url": "https://junxnone.github.io/linux/#/0837_Linux_Driver_BluetoothDrv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
