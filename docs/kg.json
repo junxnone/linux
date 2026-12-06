@@ -4960,6 +4960,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf MLC",
+      "group": 3,
+      "title": "MLC 内存延迟",
+      "url": "https://junxnone.github.io/linux/#/0672_Linux_Perf_MLC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf GeekbenchSPEC",
+      "group": 3,
+      "title": "Geekbench 与 SPEC CPU",
+      "url": "https://junxnone.github.io/linux/#/0673_Linux_Perf_GeekbenchSPEC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf pyspy",
+      "group": 3,
+      "title": "py-spy 与 Python 剖析",
+      "url": "https://junxnone.github.io/linux/#/0674_Linux_Perf_pyspy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf asyncprofiler",
+      "group": 3,
+      "title": "Java 剖析 async-profiler",
+      "url": "https://junxnone.github.io/linux/#/0675_Linux_Perf_asyncprofiler",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf perfc2c",
+      "group": 3,
+      "title": "perf c2c 伪共享",
+      "url": "https://junxnone.github.io/linux/#/0676_Linux_Perf_perfc2c",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf callgrind",
+      "group": 3,
+      "title": "callgrind 与 kcachegrind",
+      "url": "https://junxnone.github.io/linux/#/0677_Linux_Perf_callgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

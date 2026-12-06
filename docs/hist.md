@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
+- 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
+- 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
+- 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
+- 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
+- 2026-12-06 11:29&nbsp;&nbsp; [MLC 内存延迟](/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
 - 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
 - 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
@@ -676,6 +682,12 @@
 
 #### **Updated**
 
+- 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
+- 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
+- 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
+- 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
+- 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
+- 2026-12-06 11:29&nbsp;&nbsp; [MLC 内存延迟](/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
 - 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
 - 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
