@@ -302,8 +302,14 @@
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
+    - [BusyBox](/0877_Linux_Embedded_BusyBox)
+    - [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)
     - [OpenWrt](/0871_Linux_Embedded_OpenWrt)
+    - [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)
+    - [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)
+    - [交叉编译工具链](/0872_Linux_Embedded_Toolchain)
     - [U-Boot](/0472_Linux_Embedded_UBoot)
+    - [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)
     - [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)
   - [FHS](/0199_Linux_FHS)
   - [用户组](/0205_Linux_Group)
@@ -919,4 +925,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1240321206</sub></kbd>
+<kbd><sub>@1241111206</sub></kbd>

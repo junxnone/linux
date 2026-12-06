@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
+- 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
+- 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
+- 2026-12-06 12:40&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
+- 2026-12-06 12:40&nbsp;&nbsp; [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
+- 2026-12-06 12:40&nbsp;&nbsp; [交叉编译工具链](/0872_Linux_Embedded_Toolchain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Toolchain
 - 2026-12-06 12:40&nbsp;&nbsp; [OpenWrt](/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
 - 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
 - 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
@@ -875,6 +881,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
+- 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
+- 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
+- 2026-12-06 12:40&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
+- 2026-12-06 12:40&nbsp;&nbsp; [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
+- 2026-12-06 12:40&nbsp;&nbsp; [交叉编译工具链](/0872_Linux_Embedded_Toolchain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Toolchain
 - 2026-12-06 12:40&nbsp;&nbsp; [OpenWrt](/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
 - 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
 - 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch

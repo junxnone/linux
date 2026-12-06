@@ -6751,6 +6751,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Embedded Toolchain",
+      "group": 3,
+      "title": "交叉编译工具链",
+      "url": "https://junxnone.github.io/linux/#/0872_Linux_Embedded_Toolchain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded SquashfsRO",
+      "group": 3,
+      "title": "squashfs 与只读根文件系统",
+      "url": "https://junxnone.github.io/linux/#/0873_Linux_Embedded_SquashfsRO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded OTA",
+      "group": 3,
+      "title": "OTA 升级 RAUC 与 SWUpdate",
+      "url": "https://junxnone.github.io/linux/#/0874_Linux_Embedded_OTA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded VerifiedBoot",
+      "group": 3,
+      "title": "Verified Boot",
+      "url": "https://junxnone.github.io/linux/#/0875_Linux_Embedded_VerifiedBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded RaspiKernel",
+      "group": 3,
+      "title": "Raspberry Pi 内核",
+      "url": "https://junxnone.github.io/linux/#/0876_Linux_Embedded_RaspiKernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded BusyBox",
+      "group": 3,
+      "title": "BusyBox",
+      "url": "https://junxnone.github.io/linux/#/0877_Linux_Embedded_BusyBox",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
