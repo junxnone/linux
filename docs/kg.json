@@ -7021,6 +7021,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Cloud LVS",
+      "group": 3,
+      "title": "LVS",
+      "url": "https://junxnone.github.io/linux/#/0902_Linux_Cloud_LVS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud HAProxyHA",
+      "group": 3,
+      "title": "HAProxy 高可用",
+      "url": "https://junxnone.github.io/linux/#/0903_Linux_Cloud_HAProxyHA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Ceph",
+      "group": 3,
+      "title": "Ceph 入门",
+      "url": "https://junxnone.github.io/linux/#/0905_Linux_Cloud_Ceph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7772,6 +7799,15 @@
       "group": 4,
       "title": "ssh 证书认证",
       "url": "https://junxnone.github.io/linux/#/0541_Tools_Remote_ssh_Cert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Nginx LB",
+      "group": 4,
+      "title": "Nginx 负载均衡",
+      "url": "https://junxnone.github.io/linux/#/0904_Linux_Cloud_Nginx_LB",
       "visible": true,
       "expand": true,
       "childLinks": []

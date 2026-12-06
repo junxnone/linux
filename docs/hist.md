@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
+- 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
+- 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
+- 2026-12-06 12:56&nbsp;&nbsp; [LVS](/0902_Linux_Cloud_LVS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:LVS
 - 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
@@ -905,6 +909,10 @@
 
 #### **Updated**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
+- 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
+- 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
+- 2026-12-06 12:56&nbsp;&nbsp; [LVS](/0902_Linux_Cloud_LVS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:LVS
 - 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
