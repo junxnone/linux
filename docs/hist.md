@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
+- 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
+- 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
+- 2026-12-06 10:52&nbsp;&nbsp; [fish](/0507_Tools_Shell_fish)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fish
 - 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
 - 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
 - 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
@@ -511,6 +515,10 @@
 
 #### **Updated**
 
+- 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
+- 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
+- 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
+- 2026-12-06 10:52&nbsp;&nbsp; [fish](/0507_Tools_Shell_fish)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fish
 - 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
 - 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
 - 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo

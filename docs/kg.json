@@ -3556,6 +3556,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell fish",
+      "group": 3,
+      "title": "fish",
+      "url": "https://junxnone.github.io/linux/#/0507_Tools_Shell_fish",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Prompt",
+      "group": 3,
+      "title": "提示符 PS1 与 starship",
+      "url": "https://junxnone.github.io/linux/#/0508_Tools_Shell_Prompt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Completion",
+      "group": 3,
+      "title": "命令补全机制",
+      "url": "https://junxnone.github.io/linux/#/0509_Tools_Shell_Completion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell fzf",
+      "group": 3,
+      "title": "fzf 与 zoxide",
+      "url": "https://junxnone.github.io/linux/#/0510_Tools_Shell_fzf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6349,6 +6385,34 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell zsh",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell fish",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Prompt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Completion",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell fzf",
       "value": 3,
       "visible": true,
       "expand": true

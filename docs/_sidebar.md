@@ -260,11 +260,13 @@
     - [script 记录终端执行命令历史](/0006_Tools_script)
     - [xargs](/0022_Tools_xargs)
     - [别名与函数](/0212_Tools_Shell_Alias)
+    - [命令补全机制](/0509_Tools_Shell_Completion)
     - [环境变量](/0202_Tools_Shell_Env)
     - [通配符与引号](/0210_Tools_Shell_Glob)
     - [帮助系统](/0201_Tools_Shell_Help)
     - [作业控制](/0213_Tools_Shell_JobControl)
     - [管道](/0185_Tools_Shell_Pipe)
+    - [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)
     - [重定向](/0183_Tools_Shell_Redirect)
     - Script
       - [脚本基础](/0214_Tools_Shell_Script_Basic)
@@ -277,6 +279,8 @@
       - [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
+    - [fish](/0507_Tools_Shell_fish)
+    - [fzf 与 zoxide](/0510_Tools_Shell_fzf)
     - [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)
   - [文本编辑](/0078_Tools_Text)
     - [Vi](/0039_Tools_Text_Vi)
@@ -543,4 +547,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1052221206</sub></kbd>
+<kbd><sub>@1052551206</sub></kbd>
