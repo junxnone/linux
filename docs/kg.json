@@ -3934,6 +3934,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Process pgrep",
+      "group": 3,
+      "title": "pgrep 与 pkill",
+      "url": "https://junxnone.github.io/linux/#/0558_Tools_Process_pgrep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process Proc",
+      "group": 3,
+      "title": "proc 进程信息解读",
+      "url": "https://junxnone.github.io/linux/#/0559_Tools_Process_Proc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process State",
+      "group": 3,
+      "title": "进程状态 D 与 Z",
+      "url": "https://junxnone.github.io/linux/#/0560_Tools_Process_State",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Run",
+      "group": 3,
+      "title": "systemd-run 与 scope",
+      "url": "https://junxnone.github.io/linux/#/0561_Linux_systemd_Run",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Socket",
+      "group": 3,
+      "title": "systemd socket 激活",
+      "url": "https://junxnone.github.io/linux/#/0562_Linux_systemd_Socket",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Hardening",
+      "group": 3,
+      "title": "systemd 服务沙箱加固",
+      "url": "https://junxnone.github.io/linux/#/0563_Linux_systemd_Hardening",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Analyze",
+      "group": 3,
+      "title": "systemd-analyze",
+      "url": "https://junxnone.github.io/linux/#/0564_Linux_systemd_Analyze",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -5875,6 +5938,27 @@
       "expand": true
     },
     {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process pgrep",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process Proc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process State",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools TaskSchedule",
       "target": "linux Tools TaskSchedule at",
       "value": 3,
@@ -7067,6 +7151,34 @@
     {
       "source": "linux Linux systemd",
       "target": "linux Linux systemd Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Run",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Socket",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Hardening",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Analyze",
       "value": 3,
       "visible": true,
       "expand": true

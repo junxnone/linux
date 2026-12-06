@@ -177,7 +177,11 @@
     - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
     - [libvirt](/0299_Linux_Virtualization_libvirt)
   - [systemd](/0187_Linux_systemd)
+    - [systemd-analyze](/0564_Linux_systemd_Analyze)
     - [开机自启](/0256_Linux_systemd_Autostart)
+    - [systemd 服务沙箱加固](/0563_Linux_systemd_Hardening)
+    - [systemd-run 与 scope](/0561_Linux_systemd_Run)
+    - [systemd socket 激活](/0562_Linux_systemd_Socket)
     - [target 与启动级别](/0255_Linux_systemd_Target)
     - [服务依赖与排错](/0258_Linux_systemd_Troubleshooting)
     - [unit 文件编写](/0254_Linux_systemd_Unit)
@@ -350,13 +354,16 @@
     - [kill 停止进程](/0019_Tools_Process_kill)
     - [taskset 设定程序运行在的CPU](/0034_Tools_Process_taskset)
     - [chrt 管理进程属性](/0012_Tools_chrt)
+    - [proc 进程信息解读](/0559_Tools_Process_Proc)
     - [信号详解](/0249_Tools_Process_Signal)
+    - [进程状态 D 与 Z](/0560_Tools_Process_State)
     - [僵尸进程与孤儿进程](/0250_Tools_Process_Zombie)
     - [htop 与 btop](/0310_Tools_Process_btop)
     - [htop](/0247_Tools_Process_htop)
     - [lsof](/0252_Tools_Process_lsof)
     - [nice renice](/0248_Tools_Process_nice)
     - [nohup 与 disown](/0251_Tools_Process_nohup)
+    - [pgrep 与 pkill](/0558_Tools_Process_pgrep)
     - [ps 与 pstree](/0246_Tools_Process_ps)
   - [任务管理工具](/0040_Tools_TaskSchedule)
     - [Task 管理工具 crontab](/0071_Tools_TaskSchedule_crontab)
@@ -596,4 +603,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1106081206</sub></kbd>
+<kbd><sub>@1108141206</sub></kbd>
