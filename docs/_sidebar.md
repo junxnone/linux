@@ -200,6 +200,7 @@
     - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
     - [文件系统缓存与 drop_caches](/0326_Linux_Perf_PageCache)
     - [性能问题复盘模板](/0639_Linux_Perf_Postmortem)
+    - [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)
     - [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)
     - [性能回归测试](/0638_Linux_Perf_Regression)
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
@@ -212,6 +213,7 @@
     - [USE 方法](/0300_Linux_Perf_USE)
     - [XDP 入门](/0665_Linux_Perf_XDP)
     - [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)
+    - [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)
     - [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)
     - [fsync 与数据持久性](/0659_Linux_Perf_fsync)
     - [io_uring 性能](/0661_Linux_Perf_iouring)
@@ -720,4 +722,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1130451206</sub></kbd>
+<kbd><sub>@1131041206</sub></kbd>

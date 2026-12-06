@@ -5014,6 +5014,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf Pyroscope",
+      "group": 3,
+      "title": "Pyroscope 持续剖析",
+      "url": "https://junxnone.github.io/linux/#/0678_Linux_Perf_Pyroscope",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf bpftraceCases",
+      "group": 3,
+      "title": "bpftrace 剖析实战",
+      "url": "https://junxnone.github.io/linux/#/0679_Linux_Perf_bpftraceCases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

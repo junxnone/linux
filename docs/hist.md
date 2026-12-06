@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
+- 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
 - 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
 - 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
@@ -682,6 +684,8 @@
 
 #### **Updated**
 
+- 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
+- 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
 - 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
 - 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
