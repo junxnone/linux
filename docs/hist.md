@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
+- 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
 - 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
 - 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
@@ -801,6 +803,8 @@
 
 #### **Updated**
 
+- 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
+- 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
 - 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
 - 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq

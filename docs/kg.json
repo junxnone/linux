@@ -6085,6 +6085,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel RuntimePM",
+      "group": 3,
+      "title": "runtime PM 内核实现",
+      "url": "https://junxnone.github.io/linux/#/0798_Linux_Kernel_RuntimePM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Suspend",
+      "group": 3,
+      "title": "系统睡眠流程",
+      "url": "https://junxnone.github.io/linux/#/0799_Linux_Kernel_Suspend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8581,6 +8599,20 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel thermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel RuntimePM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Suspend",
       "value": 3,
       "visible": true,
       "expand": true

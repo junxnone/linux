@@ -89,6 +89,7 @@
     - [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)
     - [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
     - [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)
+    - [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)
     - Sched
       - [CPU 亲和与 NUMA 调度](/0375_Linux_Kernel_Sched_Affinity)
       - [CFS 与 EEVDF](/0372_Linux_Kernel_Sched_CFS)
@@ -106,6 +107,7 @@
     - [信号机制](/0370_Linux_Kernel_Signal)
     - [内核源码树与版本](/0353_Linux_Kernel_Source)
     - [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)
+    - [系统睡眠流程](/0799_Linux_Kernel_Suspend)
     - Sync
       - [原子操作与内存屏障](/0409_Linux_Kernel_Sync_Atomic)
       - [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)
@@ -843,4 +845,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1205381206</sub></kbd>
+<kbd><sub>@1205581206</sub></kbd>
