@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
+- 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
+- 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
+- 2026-12-06 12:43&nbsp;&nbsp; [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
 - 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
 - 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
 - 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
@@ -881,6 +885,10 @@
 
 #### **Updated**
 
+- 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
+- 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
+- 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
+- 2026-12-06 12:43&nbsp;&nbsp; [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
 - 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
 - 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
 - 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot

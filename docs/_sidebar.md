@@ -261,6 +261,7 @@
     - [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)
     - [设备树 overlay](/0822_Linux_Driver_DTOverlay)
     - [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)
+    - [ethtool 接口](/0879_Linux_Driver_EthtoolOps)
     - [异步通知 fasync](/0811_Linux_Driver_Fasync)
     - [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)
     - [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)
@@ -281,9 +282,11 @@
     - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
     - [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)
+    - [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)
     - [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)
     - [PWM](/0825_Linux_Driver_PWM)
     - [显示面板与背光](/0849_Linux_Driver_PanelBacklight)
+    - [PHY 与 phylib](/0880_Linux_Driver_Phylib)
     - [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)
     - [RTC](/0827_Linux_Driver_RTC)
     - [regmap](/0816_Linux_Driver_Regmap)
@@ -296,6 +299,7 @@
     - [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)
     - [等待队列](/0806_Linux_Driver_WaitQueue)
     - [watchdog](/0828_Linux_Driver_Watchdog)
+    - [XDP 驱动支持](/0881_Linux_Driver_XDP)
     - [AMD amdgpu](/0850_Linux_Driver_amdgpu)
     - [devres 托管资源](/0814_Linux_Driver_devres)
     - [hwmon](/0831_Linux_Driver_hwmon)
@@ -925,4 +929,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1241111206</sub></kbd>
+<kbd><sub>@1244361206</sub></kbd>

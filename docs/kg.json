@@ -6805,6 +6805,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver NetDevNAPI",
+      "group": 3,
+      "title": "net_device 与 NAPI 驱动",
+      "url": "https://junxnone.github.io/linux/#/0878_Linux_Driver_NetDevNAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver EthtoolOps",
+      "group": 3,
+      "title": "ethtool 接口",
+      "url": "https://junxnone.github.io/linux/#/0879_Linux_Driver_EthtoolOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Phylib",
+      "group": 3,
+      "title": "PHY 与 phylib",
+      "url": "https://junxnone.github.io/linux/#/0880_Linux_Driver_Phylib",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver XDP",
+      "group": 3,
+      "title": "XDP 驱动支持",
+      "url": "https://junxnone.github.io/linux/#/0881_Linux_Driver_XDP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
