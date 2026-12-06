@@ -4168,6 +4168,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Networks Nginx",
+      "group": 3,
+      "title": "Nginx 反向代理",
+      "url": "https://junxnone.github.io/linux/#/0584_Tools_Networks_Nginx",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6384,6 +6393,13 @@
     {
       "source": "linux Tools Networks",
       "target": "linux Tools Networks DHCPdnsmasq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks Nginx",
       "value": 3,
       "visible": true,
       "expand": true

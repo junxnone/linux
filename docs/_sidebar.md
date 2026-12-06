@@ -496,6 +496,7 @@
     - [防火墙 ufw iptables nftables](/0271_Tools_Networks_Firewall)
     - [路由与 NAT](/0272_Tools_Networks_NAT)
     - [NetworkManager 与 netplan](/0268_Tools_Networks_NetworkManager)
+    - [Nginx 反向代理](/0584_Tools_Networks_Nginx)
     - [OpenVPN](/0581_Tools_Networks_OpenVPN)
     - [VLAN 配置](/0577_Tools_Networks_VLAN)
     - [Wi-Fi iw 与 wpa_supplicant](/0580_Tools_Networks_WiFi)
@@ -623,4 +624,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1111561206</sub></kbd>
+<kbd><sub>@1112061206</sub></kbd>
