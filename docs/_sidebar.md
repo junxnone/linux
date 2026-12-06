@@ -19,6 +19,7 @@
     - [device mapper](/0397_Linux_Kernel_DeviceMapper)
     - [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
     - [线程与 futex](/0369_Linux_Kernel_Futex)
+    - [glibc 封装与 syscall 函数](/0713_Linux_Kernel_GlibcSyscall)
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
@@ -43,6 +44,7 @@
       - [io_uring](/0402_Linux_Kernel_Network_iouring)
       - [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
+    - [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
     - [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
     - [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)
     - Sched
@@ -65,6 +67,8 @@
       - [RCU](/0408_Linux_Kernel_Sync_RCU)
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
     - [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)
+    - [线程本地存储 TLS](/0716_Linux_Kernel_TLS)
+    - [进程状态机](/0714_Linux_Kernel_TaskState)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
     - Trace
       - [perf events](/0420_Linux_Kernel_Trace_PerfEvents)
@@ -756,4 +760,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1138481206</sub></kbd>
+<kbd><sub>@1139181206</sub></kbd>

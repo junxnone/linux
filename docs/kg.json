@@ -5329,6 +5329,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel GlibcSyscall",
+      "group": 3,
+      "title": "glibc 封装与 syscall 函数",
+      "url": "https://junxnone.github.io/linux/#/0713_Linux_Kernel_GlibcSyscall",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TaskState",
+      "group": 3,
+      "title": "进程状态机",
+      "url": "https://junxnone.github.io/linux/#/0714_Linux_Kernel_TaskState",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ProcessGroup",
+      "group": 3,
+      "title": "进程组与会话",
+      "url": "https://junxnone.github.io/linux/#/0715_Linux_Kernel_ProcessGroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TLS",
+      "group": 3,
+      "title": "线程本地存储 TLS",
+      "url": "https://junxnone.github.io/linux/#/0716_Linux_Kernel_TLS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7349,6 +7385,34 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel SyscallFilter",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel GlibcSyscall",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TaskState",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ProcessGroup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TLS",
       "value": 3,
       "visible": true,
       "expand": true
