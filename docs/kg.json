@@ -3664,6 +3664,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools File shred",
+      "group": 3,
+      "title": "安全删除 shred",
+      "url": "https://junxnone.github.io/linux/#/0526_Tools_File_shred",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -5960,6 +5969,13 @@
     {
       "source": "linux Tools File",
       "target": "linux Tools File mktemp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File shred",
       "value": 3,
       "visible": true,
       "expand": true

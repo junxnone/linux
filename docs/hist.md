@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
 - 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
 - 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
 - 2026-12-06 10:56&nbsp;&nbsp; [rclone](/0523_Tools_File_rclone)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rclone
@@ -530,6 +531,7 @@
 
 #### **Updated**
 
+- 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
 - 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
 - 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
 - 2026-12-06 10:56&nbsp;&nbsp; [rclone](/0523_Tools_File_rclone)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rclone

@@ -331,6 +331,7 @@
     - [locate](/0225_Tools_File_locate)
     - [mktemp 与临时文件](/0525_Tools_File_mktemp)
     - [rclone](/0523_Tools_File_rclone)
+    - [安全删除 shred](/0526_Tools_File_shred)
     - [split 与 csplit](/0524_Tools_File_split)
     - [tar](/0189_Tools_File_tar)
   - [进程管理工具](/0032_Tools_Process)
@@ -562,4 +563,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1057091206</sub></kbd>
+<kbd><sub>@1057181206</sub></kbd>
