@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:39&nbsp;&nbsp; [稳定版回移流程](/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
+- 2026-12-06 12:39&nbsp;&nbsp; [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
+- 2026-12-06 12:39&nbsp;&nbsp; [KUnit](/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
+- 2026-12-06 12:39&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
+- 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
+- 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
 - 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
 - 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
@@ -866,6 +872,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:39&nbsp;&nbsp; [稳定版回移流程](/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
+- 2026-12-06 12:39&nbsp;&nbsp; [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
+- 2026-12-06 12:39&nbsp;&nbsp; [KUnit](/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
+- 2026-12-06 12:39&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
+- 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
+- 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
 - 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
 - 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject

@@ -213,6 +213,7 @@
     - [core dump](/0349_Linux_Debug_CoreDump)
     - [crash 工具实战](/0856_Linux_Debug_CrashTool)
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
+    - [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)
     - [故障注入 fault injection](/0860_Linux_Debug_FaultInject)
     - [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)
     - [内核 oops 速读](/0690_Linux_Debug_OopsRead)
@@ -233,6 +234,12 @@
     - [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)
     - [Redis](/0622_Linux_Deploy_Redis)
     - [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)
+  - Dev
+    - [KUnit](/0866_Linux_Dev_KUnit)
+    - [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)
+    - [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)
+    - [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)
+    - [稳定版回移流程](/0868_Linux_Dev_StableBackport)
   - [发行版](/0191_Linux_Distro)
     - [Alpine Linux](/0480_Linux_Distro_Alpine)
     - [Arch Linux](/0478_Linux_Distro_Arch)
@@ -909,4 +916,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1235411206</sub></kbd>
+<kbd><sub>@1240081206</sub></kbd>

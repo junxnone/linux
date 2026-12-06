@@ -6670,6 +6670,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Debug Earlyprintk",
+      "group": 3,
+      "title": "earlyprintk 与 netconsole",
+      "url": "https://junxnone.github.io/linux/#/0863_Linux_Debug_Earlyprintk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev KernelDoc",
+      "group": 3,
+      "title": "kernel-doc 文档",
+      "url": "https://junxnone.github.io/linux/#/0864_Linux_Dev_KernelDoc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev MaintainersB4",
+      "group": 3,
+      "title": "MAINTAINERS 与 b4",
+      "url": "https://junxnone.github.io/linux/#/0865_Linux_Dev_MaintainersB4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev KUnit",
+      "group": 3,
+      "title": "KUnit",
+      "url": "https://junxnone.github.io/linux/#/0866_Linux_Dev_KUnit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev KernelCI",
+      "group": 3,
+      "title": "KernelCI 与 0-day",
+      "url": "https://junxnone.github.io/linux/#/0867_Linux_Dev_KernelCI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev StableBackport",
+      "group": 3,
+      "title": "稳定版回移流程",
+      "url": "https://junxnone.github.io/linux/#/0868_Linux_Dev_StableBackport",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
