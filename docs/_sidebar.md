@@ -277,6 +277,7 @@
       - [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
       - [循环](/0216_Tools_Shell_Script_Loop)
       - [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
+    - [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
     - [fish](/0507_Tools_Shell_fish)
@@ -547,4 +548,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1052551206</sub></kbd>
+<kbd><sub>@1053031206</sub></kbd>

@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
 - 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
 - 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
 - 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
@@ -515,6 +516,7 @@
 
 #### **Updated**
 
+- 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
 - 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
 - 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
 - 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
