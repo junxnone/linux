@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
+- 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
+- 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
+- 2026-12-06 10:47&nbsp;&nbsp; [国内镜像源配置](/0484_Linux_Install_Mirror)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Mirror
+- 2026-12-06 10:46&nbsp;&nbsp; [磁盘分区方案](/0483_Linux_Install_Partition)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Partition
 - 2026-12-06 10:44&nbsp;&nbsp; [国产发行版 openEuler 与 Deepin](/0482_Linux_Distro_openEulerDeepin)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openEulerDeepin
 - 2026-12-06 10:43&nbsp;&nbsp; [Rocky Linux 与 AlmaLinux](/0481_Linux_Distro_RockyAlma)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:RockyAlma
 - 2026-12-06 10:43&nbsp;&nbsp; [Alpine Linux](/0480_Linux_Distro_Alpine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Alpine
@@ -487,6 +492,11 @@
 
 #### **Updated**
 
+- 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
+- 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
+- 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
+- 2026-12-06 10:47&nbsp;&nbsp; [国内镜像源配置](/0484_Linux_Install_Mirror)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Mirror
+- 2026-12-06 10:46&nbsp;&nbsp; [磁盘分区方案](/0483_Linux_Install_Partition)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Partition
 - 2026-12-06 10:44&nbsp;&nbsp; [国产发行版 openEuler 与 Deepin](/0482_Linux_Distro_openEulerDeepin)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openEulerDeepin
 - 2026-12-06 10:44&nbsp;&nbsp; [Rocky Linux 与 AlmaLinux](/0481_Linux_Distro_RockyAlma)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:RockyAlma
 - 2026-12-06 10:44&nbsp;&nbsp; [Fedora 与 RHEL](/0477_Linux_Distro_Fedora)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Fedora

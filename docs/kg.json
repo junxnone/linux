@@ -3340,6 +3340,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Install Partition",
+      "group": 3,
+      "title": "磁盘分区方案",
+      "url": "https://junxnone.github.io/linux/#/0483_Linux_Install_Partition",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install Mirror",
+      "group": 3,
+      "title": "国内镜像源配置",
+      "url": "https://junxnone.github.io/linux/#/0484_Linux_Install_Mirror",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install CloudServer",
+      "group": 3,
+      "title": "云服务器初始化",
+      "url": "https://junxnone.github.io/linux/#/0485_Linux_Install_CloudServer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install CloudInit",
+      "group": 3,
+      "title": "cloud-init",
+      "url": "https://junxnone.github.io/linux/#/0486_Linux_Install_CloudInit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install Kickstart",
+      "group": 3,
+      "title": "Kickstart 与 preseed 自动安装",
+      "url": "https://junxnone.github.io/linux/#/0487_Linux_Install_Kickstart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

@@ -123,7 +123,12 @@
   - [用户组](/0205_Linux_Group)
   - Install
     - [启动盘制作](/0197_Linux_Install_BootUSB)
+    - [cloud-init](/0486_Linux_Install_CloudInit)
+    - [云服务器初始化](/0485_Linux_Install_CloudServer)
     - [双系统](/0196_Linux_Install_DualBoot)
+    - [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)
+    - [国内镜像源配置](/0484_Linux_Install_Mirror)
+    - [磁盘分区方案](/0483_Linux_Install_Partition)
     - [虚拟机安装](/0194_Linux_Install_VM)
     - [WSL](/0195_Linux_Install_WSL)
   - License
@@ -517,4 +522,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1045111206</sub></kbd>
+<kbd><sub>@1047481206</sub></kbd>
