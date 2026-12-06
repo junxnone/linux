@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
 - 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
 - 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
 - 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
@@ -791,6 +792,7 @@
 
 #### **Updated**
 
+- 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
 - 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
 - 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
 - 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT

@@ -5995,6 +5995,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Virt VFIO",
+      "group": 3,
+      "title": "VFIO 与 IOMMU",
+      "url": "https://junxnone.github.io/linux/#/0788_Linux_Virt_VFIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

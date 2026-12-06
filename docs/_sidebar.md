@@ -347,6 +347,7 @@
   - Virt
     - [VT-x 与 EPT](/0785_Linux_Virt_EPT)
     - [KVM 实现原理](/0784_Linux_Virt_KVMImpl)
+    - [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)
     - [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)
     - [virtio 设备模型](/0786_Linux_Virt_Virtio)
   - Virtualization
@@ -832,4 +833,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1204241206</sub></kbd>
+<kbd><sub>@1204321206</sub></kbd>
