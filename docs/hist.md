@@ -488,11 +488,11 @@
 #### **Updated**
 
 - 2026-12-06 10:44&nbsp;&nbsp; [国产发行版 openEuler 与 Deepin](/0482_Linux_Distro_openEulerDeepin)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openEulerDeepin
-- 2026-12-06 10:43&nbsp;&nbsp; [Rocky Linux 与 AlmaLinux](/0481_Linux_Distro_RockyAlma)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:RockyAlma
+- 2026-12-06 10:44&nbsp;&nbsp; [Rocky Linux 与 AlmaLinux](/0481_Linux_Distro_RockyAlma)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:RockyAlma
+- 2026-12-06 10:44&nbsp;&nbsp; [Fedora 与 RHEL](/0477_Linux_Distro_Fedora)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Fedora
 - 2026-12-06 10:43&nbsp;&nbsp; [Alpine Linux](/0480_Linux_Distro_Alpine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Alpine
 - 2026-12-06 10:43&nbsp;&nbsp; [openSUSE](/0479_Linux_Distro_openSUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openSUSE
 - 2026-12-06 10:43&nbsp;&nbsp; [Arch Linux](/0478_Linux_Distro_Arch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Arch
-- 2026-12-06 10:43&nbsp;&nbsp; [Fedora 与 RHEL](/0477_Linux_Distro_Fedora)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Fedora
 - 2026-12-06 10:43&nbsp;&nbsp; [Linux 学习路线](/0476_Linux_Basic_LearningPath)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:LearningPath
 - 2026-12-06 10:43&nbsp;&nbsp; [Linux 常用术语](/0475_Linux_Basic_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Glossary
 - 2026-12-06 10:43&nbsp;&nbsp; [Unix 哲学与一切皆文件](/0474_Linux_Basic_Philosophy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Philosophy
