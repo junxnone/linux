@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
+- 2026-12-06 11:18&nbsp;&nbsp; [Kubernetes 入门](/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
+- 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant
+- 2026-12-06 11:18&nbsp;&nbsp; [LXC 与 LXD](/0615_Linux_Container_LXC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:LXC
 - 2026-12-06 11:18&nbsp;&nbsp; [containerd 与 nerdctl](/0614_Linux_Container_containerd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:containerd
 - 2026-12-06 11:17&nbsp;&nbsp; [Podman](/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
 - 2026-12-06 11:17&nbsp;&nbsp; [Dockerfile 最佳实践](/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile
@@ -619,6 +623,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
+- 2026-12-06 11:18&nbsp;&nbsp; [Kubernetes 入门](/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
+- 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant
+- 2026-12-06 11:18&nbsp;&nbsp; [LXC 与 LXD](/0615_Linux_Container_LXC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:LXC
 - 2026-12-06 11:18&nbsp;&nbsp; [containerd 与 nerdctl](/0614_Linux_Container_containerd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:containerd
 - 2026-12-06 11:17&nbsp;&nbsp; [Podman](/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
 - 2026-12-06 11:17&nbsp;&nbsp; [Dockerfile 最佳实践](/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile

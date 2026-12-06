@@ -112,8 +112,11 @@
       - [镜像与容器](/0296_Linux_Container_Docker_Image)
       - [Docker 网络与存储](/0297_Linux_Container_Docker_NetworkStorage)
     - [Dockerfile 最佳实践](/0612_Linux_Container_Dockerfile)
+    - [Kubernetes 入门](/0617_Linux_Container_Kubernetes)
+    - [LXC 与 LXD](/0615_Linux_Container_LXC)
     - [Podman](/0613_Linux_Container_Podman)
     - [containerd 与 nerdctl](/0614_Linux_Container_containerd)
+    - [kind 与 minikube](/0618_Linux_Container_kindMinikube)
   - Debug
     - [core dump](/0349_Linux_Debug_CoreDump)
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
@@ -184,6 +187,7 @@
     - [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)
   - Virtualization
     - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
+    - [Vagrant](/0616_Linux_Virtualization_Vagrant)
     - [libvirt](/0299_Linux_Virtualization_libvirt)
   - [systemd](/0187_Linux_systemd)
     - [systemd-analyze](/0564_Linux_systemd_Analyze)
@@ -655,4 +659,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1118271206</sub></kbd>
+<kbd><sub>@1118541206</sub></kbd>

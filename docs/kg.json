@@ -4447,6 +4447,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Container LXC",
+      "group": 3,
+      "title": "LXC 与 LXD",
+      "url": "https://junxnone.github.io/linux/#/0615_Linux_Container_LXC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virtualization Vagrant",
+      "group": 3,
+      "title": "Vagrant",
+      "url": "https://junxnone.github.io/linux/#/0616_Linux_Virtualization_Vagrant",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Kubernetes",
+      "group": 3,
+      "title": "Kubernetes 入门",
+      "url": "https://junxnone.github.io/linux/#/0617_Linux_Container_Kubernetes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container kindMinikube",
+      "group": 3,
+      "title": "kind 与 minikube",
+      "url": "https://junxnone.github.io/linux/#/0618_Linux_Container_kindMinikube",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
