@@ -3448,6 +3448,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux User Shadow",
+      "group": 3,
+      "title": "passwd 与 shadow 文件",
+      "url": "https://junxnone.github.io/linux/#/0495_Linux_User_Shadow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux User chage",
+      "group": 3,
+      "title": "密码策略与 chage",
+      "url": "https://junxnone.github.io/linux/#/0496_Linux_User_chage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux User LockDelete",
+      "group": 3,
+      "title": "锁定与删除用户",
+      "url": "https://junxnone.github.io/linux/#/0497_Linux_User_LockDelete",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

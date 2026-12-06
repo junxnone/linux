@@ -160,6 +160,9 @@
     - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
     - [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)
   - User
+    - [锁定与删除用户](/0497_Linux_User_LockDelete)
+    - [passwd 与 shadow 文件](/0495_Linux_User_Shadow)
+    - [密码策略与 chage](/0496_Linux_User_chage)
     - [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)
   - Virtualization
     - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
@@ -530,4 +533,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1048381206</sub></kbd>
+<kbd><sub>@1049051206</sub></kbd>

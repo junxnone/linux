@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 10:48&nbsp;&nbsp; [锁定与删除用户](/0497_Linux_User_LockDelete)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:LockDelete
+- 2026-12-06 10:48&nbsp;&nbsp; [密码策略与 chage](/0496_Linux_User_chage)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:chage
+- 2026-12-06 10:48&nbsp;&nbsp; [passwd 与 shadow 文件](/0495_Linux_User_Shadow)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:Shadow
 - 2026-12-06 10:48&nbsp;&nbsp; [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:suVsSudo
 - 2026-12-06 10:48&nbsp;&nbsp; [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:umaskLab
 - 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
@@ -499,6 +502,9 @@
 
 #### **Updated**
 
+- 2026-12-06 10:48&nbsp;&nbsp; [锁定与删除用户](/0497_Linux_User_LockDelete)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:LockDelete
+- 2026-12-06 10:48&nbsp;&nbsp; [密码策略与 chage](/0496_Linux_User_chage)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:chage
+- 2026-12-06 10:48&nbsp;&nbsp; [passwd 与 shadow 文件](/0495_Linux_User_Shadow)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:Shadow
 - 2026-12-06 10:48&nbsp;&nbsp; [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:suVsSudo
 - 2026-12-06 10:48&nbsp;&nbsp; [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:umaskLab
 - 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
