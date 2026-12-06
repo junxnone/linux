@@ -180,15 +180,18 @@
     - [内存带宽测试](/0322_Linux_Perf_MemoryBandwidth)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [OOM 分析](/0320_Linux_Perf_OOM)
+    - [PSI 压力指标](/0643_Linux_Perf_PSI)
     - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
     - [文件系统缓存与 drop_caches](/0326_Linux_Perf_PageCache)
     - [性能问题复盘模板](/0639_Linux_Perf_Postmortem)
     - [性能回归测试](/0638_Linux_Perf_Regression)
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
+    - [SMT 超线程影响](/0644_Linux_Perf_SMT)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
     - [性能工具全景图](/0635_Linux_Perf_ToolsMap)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
+    - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
     - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
@@ -685,4 +688,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1124011206</sub></kbd>
+<kbd><sub>@1124231206</sub></kbd>

@@ -4699,6 +4699,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf PSI",
+      "group": 3,
+      "title": "PSI 压力指标",
+      "url": "https://junxnone.github.io/linux/#/0643_Linux_Perf_PSI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf SMT",
+      "group": 3,
+      "title": "SMT 超线程影响",
+      "url": "https://junxnone.github.io/linux/#/0644_Linux_Perf_SMT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf isolcpus",
+      "group": 3,
+      "title": "isolcpus 与 CPU 隔离",
+      "url": "https://junxnone.github.io/linux/#/0645_Linux_Perf_isolcpus",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

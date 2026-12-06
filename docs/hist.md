@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
+- 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
+- 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
 - 2026-12-06 11:23&nbsp;&nbsp; [dstat](/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
 - 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
 - 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
@@ -647,6 +650,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
+- 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
+- 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
 - 2026-12-06 11:23&nbsp;&nbsp; [dstat](/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
 - 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
 - 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
