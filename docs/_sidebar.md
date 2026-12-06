@@ -165,6 +165,7 @@
     - [Flatpak 与 AppImage](/0498_Linux_Software_FlatpakAppImage)
     - [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)
     - [Nix 包管理](/0501_Linux_Software_Nix)
+    - [软件包签名与校验](/0505_Linux_Software_Signing)
     - [pacman](/0499_Linux_Software_pacman)
     - [zypper](/0500_Linux_Software_zypper)
   - User
@@ -276,6 +277,7 @@
       - [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
+    - [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)
   - [文本编辑](/0078_Tools_Text)
     - [Vi](/0039_Tools_Text_Vi)
       - [Vi 常用插件](/0017_Tools_Text_Vi_Plugins)
@@ -541,4 +543,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1052011206</sub></kbd>
+<kbd><sub>@1052221206</sub></kbd>

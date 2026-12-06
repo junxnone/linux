@@ -3538,6 +3538,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Software Signing",
+      "group": 3,
+      "title": "软件包签名与校验",
+      "url": "https://junxnone.github.io/linux/#/0505_Linux_Software_Signing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell zsh",
+      "group": 3,
+      "title": "zsh 与 oh-my-zsh",
+      "url": "https://junxnone.github.io/linux/#/0506_Tools_Shell_zsh",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6324,6 +6342,13 @@
     {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell JobControl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell zsh",
       "value": 3,
       "visible": true,
       "expand": true

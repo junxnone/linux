@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
+- 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
 - 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
@@ -509,6 +511,8 @@
 
 #### **Updated**
 
+- 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
+- 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
 - 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
