@@ -503,9 +503,12 @@
     - [VNC Tools](/0103_Tools_Remote_vncserver)
     - [NFS](/0238_Tools_Remote_NFS)
     - [autossh](/0539_Tools_Remote_autossh)
+    - [lftp](/0543_Tools_Remote_lftp)
     - [mosh](/0538_Tools_Remote_mosh)
     - [screen](/0237_Tools_Remote_screen)
     - [sftp](/0239_Tools_Remote_sftp)
+    - [sshfs](/0542_Tools_Remote_sshfs)
+    - [magic-wormhole](/0544_Tools_Remote_wormhole)
   - [多媒体工具](/0076_Tools_Media)
     - [ffmpeg 多媒体工具](/0002_Tools_Media_ffmpeg)
     - [MediaInfo](/0053_Tools_Media_mediainfo)
@@ -578,4 +581,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1102011206</sub></kbd>
+<kbd><sub>@1102311206</sub></kbd>

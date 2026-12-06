@@ -3790,6 +3790,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Remote sshfs",
+      "group": 3,
+      "title": "sshfs",
+      "url": "https://junxnone.github.io/linux/#/0542_Tools_Remote_sshfs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote lftp",
+      "group": 3,
+      "title": "lftp",
+      "url": "https://junxnone.github.io/linux/#/0543_Tools_Remote_lftp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote wormhole",
+      "group": 3,
+      "title": "magic-wormhole",
+      "url": "https://junxnone.github.io/linux/#/0544_Tools_Remote_wormhole",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -5957,6 +5984,27 @@
     {
       "source": "linux Tools Remote",
       "target": "linux Tools Remote autossh",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote sshfs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote lftp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote wormhole",
       "value": 3,
       "visible": true,
       "expand": true

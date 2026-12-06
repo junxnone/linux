@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
+- 2026-12-06 11:01&nbsp;&nbsp; [lftp](/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
+- 2026-12-06 11:01&nbsp;&nbsp; [sshfs](/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
 - 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
 - 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
 - 2026-12-06 11:01&nbsp;&nbsp; [autossh](/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
@@ -546,6 +549,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
+- 2026-12-06 11:01&nbsp;&nbsp; [lftp](/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
+- 2026-12-06 11:01&nbsp;&nbsp; [sshfs](/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
 - 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
 - 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
 - 2026-12-06 11:01&nbsp;&nbsp; [autossh](/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
