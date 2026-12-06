@@ -236,7 +236,9 @@
     - [国产发行版 openEuler 与 Deepin](/0482_Linux_Distro_openEulerDeepin)
     - [openSUSE](/0479_Linux_Distro_openSUSE)
   - Driver
+    - [1-Wire](/0835_Linux_Driver_1Wire)
     - [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)
+    - [CAN 总线](/0834_Linux_Driver_CAN)
     - [完整字符设备实战](/0813_Linux_Driver_CharDemo)
     - [class 与 device](/0815_Linux_Driver_ClassDevice)
     - [clk 子系统](/0818_Linux_Driver_Clk)
@@ -252,6 +254,7 @@
     - [kthread 内核线程](/0805_Linux_Driver_Kthread)
     - [LED 子系统](/0830_Linux_Driver_LED)
     - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
+    - [MTD 与 Flash](/0832_Linux_Driver_MTD)
     - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
     - [PWM](/0825_Linux_Driver_PWM)
@@ -260,10 +263,12 @@
     - [regmap](/0816_Linux_Driver_Regmap)
     - [regulator 子系统](/0819_Linux_Driver_Regulator)
     - [reset 控制器](/0820_Linux_Driver_Reset)
+    - [SD 与 MMC](/0833_Linux_Driver_SDMMC)
     - [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)
     - [等待队列](/0806_Linux_Driver_WaitQueue)
     - [watchdog](/0828_Linux_Driver_Watchdog)
     - [devres 托管资源](/0814_Linux_Driver_devres)
+    - [hwmon](/0831_Linux_Driver_hwmon)
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
@@ -877,4 +882,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1226501206</sub></kbd>
+<kbd><sub>@1227291206</sub></kbd>

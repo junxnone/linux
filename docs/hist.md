@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
+- 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
+- 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
+- 2026-12-06 12:26&nbsp;&nbsp; [MTD 与 Flash](/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
+- 2026-12-06 12:26&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
 - 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
@@ -834,6 +839,11 @@
 
 #### **Updated**
 
+- 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
+- 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
+- 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
+- 2026-12-06 12:26&nbsp;&nbsp; [MTD 与 Flash](/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
+- 2026-12-06 12:26&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
 - 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog

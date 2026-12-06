@@ -6382,6 +6382,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver hwmon",
+      "group": 3,
+      "title": "hwmon",
+      "url": "https://junxnone.github.io/linux/#/0831_Linux_Driver_hwmon",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver MTD",
+      "group": 3,
+      "title": "MTD 与 Flash",
+      "url": "https://junxnone.github.io/linux/#/0832_Linux_Driver_MTD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver SDMMC",
+      "group": 3,
+      "title": "SD 与 MMC",
+      "url": "https://junxnone.github.io/linux/#/0833_Linux_Driver_SDMMC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver CAN",
+      "group": 3,
+      "title": "CAN 总线",
+      "url": "https://junxnone.github.io/linux/#/0834_Linux_Driver_CAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver 1Wire",
+      "group": 3,
+      "title": "1-Wire",
+      "url": "https://junxnone.github.io/linux/#/0835_Linux_Driver_1Wire",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
