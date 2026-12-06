@@ -2,7 +2,7 @@
 Title | Linux Distro RockyAlma
 -- | --
 Created @ | `2026-12-06T02:43:56Z`
-Updated @| `2026-12-06T02:43:56Z`
+Updated @| `2026-12-06T02:44:30Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/481)
 
@@ -44,11 +44,12 @@ sudo dnf update
 sudo ./migrate2rocky.sh -r
 ```
 
-包管理见 [yum 与 dnf](0207_Tools_OS_yum_dnf.md)；与上游的关系见 [Fedora 与 RHEL]({{Linux Distro Fedora}})。
+包管理见 [yum 与 dnf](0207_Tools_OS_yum_dnf.md)；与上游的关系见 [Fedora 与 RHEL](0477_Linux_Distro_Fedora.md)。
 
 ## Reference
 
 - [Rocky Linux](https://rockylinux.org/)
 - [AlmaLinux](https://almalinux.org/)
+
 
 
