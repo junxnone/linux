@@ -5104,6 +5104,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Debug coredumpctl",
+      "group": 3,
+      "title": "coredumpctl",
+      "url": "https://junxnone.github.io/linux/#/0688_Linux_Debug_coredumpctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug ASan",
+      "group": 3,
+      "title": "AddressSanitizer 崩溃分析",
+      "url": "https://junxnone.github.io/linux/#/0689_Linux_Debug_ASan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
