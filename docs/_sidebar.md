@@ -269,14 +269,21 @@
     - [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)
     - [重定向](/0183_Tools_Shell_Redirect)
     - Script
+      - [数组与关联数组](/0512_Tools_Shell_Script_Array)
       - [脚本基础](/0214_Tools_Shell_Script_Basic)
       - [条件判断](/0215_Tools_Shell_Script_Condition)
       - [脚本调试](/0220_Tools_Shell_Script_Debug)
       - [错误处理](/0219_Tools_Shell_Script_ErrorHandling)
       - [函数](/0217_Tools_Shell_Script_Function)
       - [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
+      - [here document](/0514_Tools_Shell_Script_HereDoc)
       - [循环](/0216_Tools_Shell_Script_Loop)
+      - [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)
+      - [进程替换](/0515_Tools_Shell_Script_ProcSubst)
       - [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
+      - [字符串处理与参数展开](/0513_Tools_Shell_Script_String)
+      - [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)
+      - [trap 与信号处理](/0516_Tools_Shell_Script_Trap)
     - [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)
     - [终端与 Shell](/0198_Tools_Shell_Terminal)
     - [命令替换与变量](/0211_Tools_Shell_Variable)
@@ -548,4 +555,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1053031206</sub></kbd>
+<kbd><sub>@1056131206</sub></kbd>

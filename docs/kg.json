@@ -4276,6 +4276,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Script Array",
+      "group": 4,
+      "title": "数组与关联数组",
+      "url": "https://junxnone.github.io/linux/#/0512_Tools_Shell_Script_Array",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script String",
+      "group": 4,
+      "title": "字符串处理与参数展开",
+      "url": "https://junxnone.github.io/linux/#/0513_Tools_Shell_Script_String",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script HereDoc",
+      "group": 4,
+      "title": "here document",
+      "url": "https://junxnone.github.io/linux/#/0514_Tools_Shell_Script_HereDoc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script ProcSubst",
+      "group": 4,
+      "title": "进程替换",
+      "url": "https://junxnone.github.io/linux/#/0515_Tools_Shell_Script_ProcSubst",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Trap",
+      "group": 4,
+      "title": "trap 与信号处理",
+      "url": "https://junxnone.github.io/linux/#/0516_Tools_Shell_Script_Trap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Template",
+      "group": 4,
+      "title": "脚本最佳实践与模板",
+      "url": "https://junxnone.github.io/linux/#/0517_Tools_Shell_Script_Template",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Parallel",
+      "group": 4,
+      "title": "并行执行 parallel",
+      "url": "https://junxnone.github.io/linux/#/0518_Tools_Shell_Script_Parallel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Networks Proxy dev sidecar",
       "group": 5,
       "title": "dev-sidecar",

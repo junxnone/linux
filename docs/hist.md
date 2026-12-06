@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
+- 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
+- 2026-12-06 10:55&nbsp;&nbsp; [trap 与信号处理](/0516_Tools_Shell_Script_Trap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Trap
+- 2026-12-06 10:55&nbsp;&nbsp; [进程替换](/0515_Tools_Shell_Script_ProcSubst)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ProcSubst
+- 2026-12-06 10:55&nbsp;&nbsp; [here document](/0514_Tools_Shell_Script_HereDoc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:HereDoc
+- 2026-12-06 10:55&nbsp;&nbsp; [字符串处理与参数展开](/0513_Tools_Shell_Script_String)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:String
+- 2026-12-06 10:55&nbsp;&nbsp; [数组与关联数组](/0512_Tools_Shell_Script_Array)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Array
 - 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
 - 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
 - 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
@@ -516,6 +523,13 @@
 
 #### **Updated**
 
+- 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
+- 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
+- 2026-12-06 10:55&nbsp;&nbsp; [trap 与信号处理](/0516_Tools_Shell_Script_Trap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Trap
+- 2026-12-06 10:55&nbsp;&nbsp; [进程替换](/0515_Tools_Shell_Script_ProcSubst)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ProcSubst
+- 2026-12-06 10:55&nbsp;&nbsp; [here document](/0514_Tools_Shell_Script_HereDoc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:HereDoc
+- 2026-12-06 10:55&nbsp;&nbsp; [字符串处理与参数展开](/0513_Tools_Shell_Script_String)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:String
+- 2026-12-06 10:55&nbsp;&nbsp; [数组与关联数组](/0512_Tools_Shell_Script_Array)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Array
 - 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
 - 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
 - 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
