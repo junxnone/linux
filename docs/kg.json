@@ -3619,6 +3619,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools File Links",
+      "group": 3,
+      "title": "硬链接与软链接",
+      "url": "https://junxnone.github.io/linux/#/0521_Tools_File_Links",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File inotify",
+      "group": 3,
+      "title": "inotify 文件监控",
+      "url": "https://junxnone.github.io/linux/#/0522_Tools_File_inotify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File rclone",
+      "group": 3,
+      "title": "rclone",
+      "url": "https://junxnone.github.io/linux/#/0523_Tools_File_rclone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File split",
+      "group": 3,
+      "title": "split 与 csplit",
+      "url": "https://junxnone.github.io/linux/#/0524_Tools_File_split",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File mktemp",
+      "group": 3,
+      "title": "mktemp 与临时文件",
+      "url": "https://junxnone.github.io/linux/#/0525_Tools_File_mktemp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -5880,6 +5925,41 @@
     {
       "source": "linux Tools File",
       "target": "linux Tools File dd",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File Links",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File inotify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File rclone",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File split",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File mktemp",
       "value": 3,
       "visible": true,
       "expand": true
