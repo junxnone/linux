@@ -13,6 +13,7 @@
     - [时钟与定时器](/0379_Linux_Kernel_Clock)
     - [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)
     - [内核启动参数](/0356_Linux_Kernel_Cmdline)
+    - [completion 与 wait queue](/0765_Linux_Kernel_Completion)
     - [内核配置 menuconfig](/0354_Linux_Kernel_Config)
     - [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)
     - Container
@@ -39,6 +40,7 @@
     - [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)
     - [KSM 内存合并](/0733_Linux_Kernel_KSM)
     - [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
+    - [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
     - [MGLRU](/0732_Linux_Kernel_MGLRU)
     - [内存热插拔](/0738_Linux_Kernel_MemHotplug)
@@ -68,6 +70,7 @@
     - [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)
     - [PELT 负载跟踪](/0720_Linux_Kernel_PELT)
     - [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)
+    - [per-CPU 变量](/0763_Linux_Kernel_PerCPU)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
     - [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
     - [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)
@@ -86,6 +89,7 @@
       - [内核加固](/0417_Linux_Kernel_Security_Hardening)
       - [LSM](/0415_Linux_Kernel_Security_LSM)
       - [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)
+    - [seqlock](/0762_Linux_Kernel_Seqlock)
     - [信号机制](/0370_Linux_Kernel_Signal)
     - [内核源码树与版本](/0353_Linux_Kernel_Source)
     - [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)
@@ -132,6 +136,8 @@
     - [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)
     - [消息队列](/0405_Linux_IPC_MessageQueue)
     - [管道与 FIFO](/0404_Linux_IPC_Pipe)
+    - [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)
+    - [共享内存性能对比](/0761_Linux_IPC_ShmPerf)
     - [Unix domain socket](/0406_Linux_IPC_UnixSocket)
   - [LVM](/0131_Linux_LVM)
   - [Linux bashrc](/0102_Linux_bashrc)
@@ -802,4 +808,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1155451206</sub></kbd>
+<kbd><sub>@1156281206</sub></kbd>

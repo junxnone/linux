@@ -5743,6 +5743,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux IPC SCMRights",
+      "group": 3,
+      "title": "socketpair 与 SCM_RIGHTS",
+      "url": "https://junxnone.github.io/linux/#/0760_Linux_IPC_SCMRights",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC ShmPerf",
+      "group": 3,
+      "title": "共享内存性能对比",
+      "url": "https://junxnone.github.io/linux/#/0761_Linux_IPC_ShmPerf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Seqlock",
+      "group": 3,
+      "title": "seqlock",
+      "url": "https://junxnone.github.io/linux/#/0762_Linux_Kernel_Seqlock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel PerCPU",
+      "group": 3,
+      "title": "per-CPU 变量",
+      "url": "https://junxnone.github.io/linux/#/0763_Linux_Kernel_PerCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel LKMM",
+      "group": 3,
+      "title": "内核内存模型 LKMM",
+      "url": "https://junxnone.github.io/linux/#/0764_Linux_Kernel_LKMM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Completion",
+      "group": 3,
+      "title": "completion 与 wait queue",
+      "url": "https://junxnone.github.io/linux/#/0765_Linux_Kernel_Completion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8076,6 +8130,34 @@
       "expand": true
     },
     {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Seqlock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PerCPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel LKMM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Completion",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download magnetW",
       "value": 3,
@@ -8953,6 +9035,20 @@
     {
       "source": "linux Linux IPC",
       "target": "linux Linux IPC DBus",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC SCMRights",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC ShmPerf",
       "value": 3,
       "visible": true,
       "expand": true
