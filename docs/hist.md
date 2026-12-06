@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
+- 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
+- 2026-12-06 12:54&nbsp;&nbsp; [Helm](/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
+- 2026-12-06 12:54&nbsp;&nbsp; [CSI 存储](/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
+- 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
 - 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
@@ -893,6 +899,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
+- 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
+- 2026-12-06 12:54&nbsp;&nbsp; [Helm](/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
+- 2026-12-06 12:54&nbsp;&nbsp; [CSI 存储](/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
+- 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
 - 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata

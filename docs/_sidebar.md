@@ -197,6 +197,12 @@
     - [源码编译](/0208_Linux_Build_Source)
   - Cloud
     - [容器网络模型 CNI](/0771_Linux_Cloud_CNI)
+    - [CSI 存储](/0891_Linux_Cloud_CSI)
+    - [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)
+    - [Helm](/0892_Linux_Cloud_Helm)
+    - [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)
+    - [OpenTelemetry](/0894_Linux_Cloud_OTel)
+    - [Pod 与 Service](/0890_Linux_Cloud_PodService)
   - Container
     - [Docker Compose](/0611_Linux_Container_Compose)
     - [Docker 基础](/0295_Linux_Container_Docker)
@@ -937,4 +943,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1245391206</sub></kbd>
+<kbd><sub>@1255461206</sub></kbd>

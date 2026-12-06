@@ -6913,6 +6913,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Cloud PodService",
+      "group": 3,
+      "title": "Pod 与 Service",
+      "url": "https://junxnone.github.io/linux/#/0890_Linux_Cloud_PodService",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud CSI",
+      "group": 3,
+      "title": "CSI 存储",
+      "url": "https://junxnone.github.io/linux/#/0891_Linux_Cloud_CSI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Helm",
+      "group": 3,
+      "title": "Helm",
+      "url": "https://junxnone.github.io/linux/#/0892_Linux_Cloud_Helm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Harbor",
+      "group": 3,
+      "title": "镜像仓库 Harbor",
+      "url": "https://junxnone.github.io/linux/#/0893_Linux_Cloud_Harbor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud OTel",
+      "group": 3,
+      "title": "OpenTelemetry",
+      "url": "https://junxnone.github.io/linux/#/0894_Linux_Cloud_OTel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Jaeger",
+      "group": 3,
+      "title": "Jaeger 链路追踪",
+      "url": "https://junxnone.github.io/linux/#/0895_Linux_Cloud_Jaeger",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
