@@ -6265,6 +6265,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver Clk",
+      "group": 3,
+      "title": "clk 子系统",
+      "url": "https://junxnone.github.io/linux/#/0818_Linux_Driver_Clk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Regulator",
+      "group": 3,
+      "title": "regulator 子系统",
+      "url": "https://junxnone.github.io/linux/#/0819_Linux_Driver_Regulator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Reset",
+      "group": 3,
+      "title": "reset 控制器",
+      "url": "https://junxnone.github.io/linux/#/0820_Linux_Driver_Reset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver IOMMU",
+      "group": 3,
+      "title": "IOMMU 驱动",
+      "url": "https://junxnone.github.io/linux/#/0821_Linux_Driver_IOMMU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver DTOverlay",
+      "group": 3,
+      "title": "设备树 overlay",
+      "url": "https://junxnone.github.io/linux/#/0822_Linux_Driver_DTOverlay",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver EprobeDefer",
+      "group": 3,
+      "title": "延迟探测 EPROBE_DEFER",
+      "url": "https://junxnone.github.io/linux/#/0823_Linux_Driver_EprobeDefer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

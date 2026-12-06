@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
+- 2026-12-06 12:21&nbsp;&nbsp; [设备树 overlay](/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
+- 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
+- 2026-12-06 12:21&nbsp;&nbsp; [reset 控制器](/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
+- 2026-12-06 12:21&nbsp;&nbsp; [regulator 子系统](/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
+- 2026-12-06 12:21&nbsp;&nbsp; [clk 子系统](/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
 - 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
 - 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
 - 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
@@ -821,6 +827,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
+- 2026-12-06 12:21&nbsp;&nbsp; [设备树 overlay](/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
+- 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
+- 2026-12-06 12:21&nbsp;&nbsp; [reset 控制器](/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
+- 2026-12-06 12:21&nbsp;&nbsp; [regulator 子系统](/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
+- 2026-12-06 12:21&nbsp;&nbsp; [clk 子系统](/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
 - 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
 - 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
 - 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
