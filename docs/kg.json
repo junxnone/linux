@@ -775,6 +775,15 @@
       "childLinks": []
     },
     {
+      "id": "linux FileSystem fsck",
+      "group": 2,
+      "title": "fsck 文件系统修复",
+      "url": "https://junxnone.github.io/linux/#/0572_FileSystem_fsck",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -5590,6 +5599,13 @@
     {
       "source": "linux FileSystem",
       "target": "linux FileSystem Clone",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem fsck",
       "value": 2,
       "visible": true,
       "expand": true

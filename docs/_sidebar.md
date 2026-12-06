@@ -198,6 +198,7 @@
   - [RAID](/0262_FileSystem_RAID)
   - [ext4 xfs btrfs](/0261_FileSystem_Types)
   - [ZFS 基础](/0568_FileSystem_ZFS)
+  - [fsck 文件系统修复](/0572_FileSystem_fsck)
   - [tmpfs 与 ramfs](/0570_FileSystem_tmpfs)
 - [Driver](/0005_Driver)
   - Char
@@ -611,4 +612,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1109021206</sub></kbd>
+<kbd><sub>@1109131206</sub></kbd>
