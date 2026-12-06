@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
+- 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
+- 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
+- 2026-12-06 12:03&nbsp;&nbsp; [KVM 实现原理](/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
 - 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
 - 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
 - 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
@@ -787,6 +791,10 @@
 
 #### **Updated**
 
+- 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
+- 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
+- 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
+- 2026-12-06 12:03&nbsp;&nbsp; [KVM 实现原理](/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
 - 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
 - 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
 - 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling

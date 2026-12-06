@@ -344,6 +344,11 @@
     - [passwd 与 shadow 文件](/0495_Linux_User_Shadow)
     - [密码策略与 chage](/0496_Linux_User_chage)
     - [su 与 sudo 的区别](/0494_Linux_User_suVsSudo)
+  - Virt
+    - [VT-x 与 EPT](/0785_Linux_Virt_EPT)
+    - [KVM 实现原理](/0784_Linux_Virt_KVMImpl)
+    - [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)
+    - [virtio 设备模型](/0786_Linux_Virt_Virtio)
   - Virtualization
     - [KVM 与 QEMU](/0298_Linux_Virtualization_KVM)
     - [Vagrant](/0616_Linux_Virtualization_Vagrant)
@@ -827,4 +832,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1200551206</sub></kbd>
+<kbd><sub>@1204241206</sub></kbd>

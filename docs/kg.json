@@ -5959,6 +5959,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Virt KVMImpl",
+      "group": 3,
+      "title": "KVM 实现原理",
+      "url": "https://junxnone.github.io/linux/#/0784_Linux_Virt_KVMImpl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt EPT",
+      "group": 3,
+      "title": "VT-x 与 EPT",
+      "url": "https://junxnone.github.io/linux/#/0785_Linux_Virt_EPT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt Virtio",
+      "group": 3,
+      "title": "virtio 设备模型",
+      "url": "https://junxnone.github.io/linux/#/0786_Linux_Virt_Virtio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt Vhost",
+      "group": 3,
+      "title": "vhost 与 vhost-user",
+      "url": "https://junxnone.github.io/linux/#/0787_Linux_Virt_Vhost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
