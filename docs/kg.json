@@ -4816,6 +4816,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf NVMe",
+      "group": 3,
+      "title": "NVMe 调优",
+      "url": "https://junxnone.github.io/linux/#/0656_Linux_Perf_NVMe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf IOScheduler",
+      "group": 3,
+      "title": "I/O 调度器选择",
+      "url": "https://junxnone.github.io/linux/#/O 调度器选择](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf MountOpts",
+      "group": 3,
+      "title": "文件系统挂载选项调优",
+      "url": "https://junxnone.github.io/linux/#/0658_Linux_Perf_MountOpts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf fsync",
+      "group": 3,
+      "title": "fsync 与数据持久性",
+      "url": "https://junxnone.github.io/linux/#/0659_Linux_Perf_fsync",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf ioping",
+      "group": 3,
+      "title": "ioping",
+      "url": "https://junxnone.github.io/linux/#/0660_Tools_Perf_ioping",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf iouring",
+      "group": 3,
+      "title": "io_uring 性能",
+      "url": "https://junxnone.github.io/linux/#/0661_Linux_Perf_iouring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

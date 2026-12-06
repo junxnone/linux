@@ -178,6 +178,7 @@
     - [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)
     - [内存碎片分析](/0651_Linux_Perf_Fragmentation)
     - [CPU governor 调优](/0646_Linux_Perf_Governor)
+    - [I/O 调度器选择](/0657_Linux_Perf_IOScheduler)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)
     - [负载](/0304_Linux_Perf_LoadAverage)
@@ -185,6 +186,8 @@
     - [内存带宽测试](/0322_Linux_Perf_MemoryBandwidth)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)
+    - [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)
+    - [NVMe 调优](/0656_Linux_Perf_NVMe)
     - [OOM 分析](/0320_Linux_Perf_OOM)
     - [PSI 压力指标](/0643_Linux_Perf_PSI)
     - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
@@ -199,6 +202,8 @@
     - [性能工具全景图](/0635_Linux_Perf_ToolsMap)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
+    - [fsync 与数据持久性](/0659_Linux_Perf_fsync)
+    - [io_uring 性能](/0661_Linux_Perf_iouring)
     - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
     - [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)
     - [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)
@@ -640,6 +645,7 @@
     - [off-CPU 分析](/0341_Tools_Perf_OffCPU)
     - [Intel VTune](/0342_Tools_Perf_VTune)
     - [blktrace](/0325_Tools_Perf_blktrace)
+    - [ioping](/0660_Tools_Perf_ioping)
     - [perf record 与 report](/0338_Tools_Perf_perfrecord)
     - [perf stat](/0337_Tools_Perf_perfstat)
     - [perf top](/0339_Tools_Perf_perftop)
@@ -698,4 +704,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1125341206</sub></kbd>
+<kbd><sub>@1128501206</sub></kbd>
