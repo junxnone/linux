@@ -5797,6 +5797,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel LockFree",
+      "group": 3,
+      "title": "无锁队列",
+      "url": "https://junxnone.github.io/linux/#/0766_Linux_Kernel_LockFree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel MutexRwsem",
+      "group": 3,
+      "title": "mutex 与 rwsem 实现",
+      "url": "https://junxnone.github.io/linux/#/0767_Linux_Kernel_MutexRwsem",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8153,6 +8171,20 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel Completion",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel LockFree",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel MutexRwsem",
       "value": 3,
       "visible": true,
       "expand": true
