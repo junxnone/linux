@@ -177,8 +177,11 @@
     - [CPU 缓存与 perf 计数器](/0315_Linux_Perf_CPUCache)
     - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
     - [容量规划](/0637_Linux_Perf_Capacity)
+    - [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)
     - [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)
+    - [磁盘 IO 打满案例](/0694_Linux_Perf_CaseDiskIO)
     - [内存泄漏案例](/0693_Linux_Perf_CaseMemLeak)
+    - [网络丢包案例](/0695_Linux_Perf_CasePacketLoss)
     - [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [conntrack 排查](/0666_Linux_Perf_Conntrack)
@@ -737,4 +740,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1133541206</sub></kbd>
+<kbd><sub>@1134191206</sub></kbd>

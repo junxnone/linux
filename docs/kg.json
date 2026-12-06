@@ -5158,6 +5158,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf CaseDiskIO",
+      "group": 3,
+      "title": "磁盘 IO 打满案例",
+      "url": "https://junxnone.github.io/linux/#/0694_Linux_Perf_CaseDiskIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CasePacketLoss",
+      "group": 3,
+      "title": "网络丢包案例",
+      "url": "https://junxnone.github.io/linux/#/0695_Linux_Perf_CasePacketLoss",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CaseBootRescue",
+      "group": 3,
+      "title": "启动失败救援案例",
+      "url": "https://junxnone.github.io/linux/#/0696_Linux_Perf_CaseBootRescue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
