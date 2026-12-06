@@ -3304,6 +3304,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Distro openSUSE",
+      "group": 3,
+      "title": "openSUSE",
+      "url": "https://junxnone.github.io/linux/#/0479_Linux_Distro_openSUSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro Alpine",
+      "group": 3,
+      "title": "Alpine Linux",
+      "url": "https://junxnone.github.io/linux/#/0480_Linux_Distro_Alpine",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro RockyAlma",
+      "group": 3,
+      "title": "Rocky Linux 与 AlmaLinux",
+      "url": "https://junxnone.github.io/linux/#/0481_Linux_Distro_RockyAlma",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro openEulerDeepin",
+      "group": 3,
+      "title": "国产发行版 openEuler 与 Deepin",
+      "url": "https://junxnone.github.io/linux/#/0482_Linux_Distro_openEulerDeepin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6146,6 +6182,34 @@
     {
       "source": "linux Linux Distro",
       "target": "linux Linux Distro Arch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro openSUSE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro Alpine",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro RockyAlma",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro openEulerDeepin",
       "value": 3,
       "visible": true,
       "expand": true
