@@ -324,6 +324,8 @@
     - [du df](/0226_Tools_File_DiskUsage)
     - [file stat touch](/0224_Tools_File_Stat)
     - [cat less head tail](/0223_Tools_File_View)
+    - [dd](/0520_Tools_File_dd)
+    - [fd 与 ripgrep](/0519_Tools_File_fdrg)
     - [locate](/0225_Tools_File_locate)
     - [tar](/0189_Tools_File_tar)
   - [进程管理工具](/0032_Tools_Process)
@@ -555,4 +557,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1056131206</sub></kbd>
+<kbd><sub>@1056301206</sub></kbd>

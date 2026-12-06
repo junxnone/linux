@@ -3601,6 +3601,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools File fdrg",
+      "group": 3,
+      "title": "fd 与 ripgrep",
+      "url": "https://junxnone.github.io/linux/#/0519_Tools_File_fdrg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File dd",
+      "group": 3,
+      "title": "dd",
+      "url": "https://junxnone.github.io/linux/#/0520_Tools_File_dd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -5848,6 +5866,20 @@
     {
       "source": "linux Tools File",
       "target": "linux Tools File DiskUsage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File fdrg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File dd",
       "value": 3,
       "visible": true,
       "expand": true

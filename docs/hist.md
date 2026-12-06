@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 10:56&nbsp;&nbsp; [dd](/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
+- 2026-12-06 10:55&nbsp;&nbsp; [fd 与 ripgrep](/0519_Tools_File_fdrg)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:fdrg
 - 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
 - 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
 - 2026-12-06 10:55&nbsp;&nbsp; [trap 与信号处理](/0516_Tools_Shell_Script_Trap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Trap
@@ -523,6 +525,8 @@
 
 #### **Updated**
 
+- 2026-12-06 10:56&nbsp;&nbsp; [dd](/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
+- 2026-12-06 10:55&nbsp;&nbsp; [fd 与 ripgrep](/0519_Tools_File_fdrg)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:fdrg
 - 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
 - 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
 - 2026-12-06 10:55&nbsp;&nbsp; [trap 与信号处理](/0516_Tools_Shell_Script_Trap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Trap
