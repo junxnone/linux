@@ -171,17 +171,22 @@
     - [基线与对比](/0303_Linux_Perf_Baseline)
     - [CPU 缓存与 perf 计数器](/0315_Linux_Perf_CPUCache)
     - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
+    - [容量规划](/0637_Linux_Perf_Capacity)
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
+    - [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)
     - [负载](/0304_Linux_Perf_LoadAverage)
     - [内存带宽测试](/0322_Linux_Perf_MemoryBandwidth)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [OOM 分析](/0320_Linux_Perf_OOM)
     - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
     - [文件系统缓存与 drop_caches](/0326_Linux_Perf_PageCache)
+    - [性能问题复盘模板](/0639_Linux_Perf_Postmortem)
+    - [性能回归测试](/0638_Linux_Perf_Regression)
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
+    - [性能工具全景图](/0635_Linux_Perf_ToolsMap)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
   - [权限](/0184_Linux_Permission)
@@ -453,6 +458,7 @@
     - [dpkg](/0206_Tools_OS_dpkg)
     - [fdisk parted](/0259_Tools_OS_fdisk)
     - [free 与 available](/0316_Tools_OS_free)
+    - [glances](/0640_Tools_OS_glances)
     - [hwclock 硬件时钟](/0590_Tools_OS_hwclock)
     - [iotop](/0324_Tools_OS_iotop)
     - [journalctl](/0257_Tools_OS_journalctl)
@@ -677,4 +683,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1120561206</sub></kbd>
+<kbd><sub>@1123461206</sub></kbd>

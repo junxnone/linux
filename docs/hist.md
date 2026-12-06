@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
+- 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
+- 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
+- 2026-12-06 11:23&nbsp;&nbsp; [容量规划](/0637_Linux_Perf_Capacity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Capacity
+- 2026-12-06 11:22&nbsp;&nbsp; [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
+- 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
 - 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
 - 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
 - 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
@@ -639,6 +645,12 @@
 
 #### **Updated**
 
+- 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
+- 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
+- 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
+- 2026-12-06 11:23&nbsp;&nbsp; [容量规划](/0637_Linux_Perf_Capacity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Capacity
+- 2026-12-06 11:22&nbsp;&nbsp; [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
+- 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
 - 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
 - 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
 - 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix

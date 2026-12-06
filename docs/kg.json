@@ -4627,6 +4627,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf ToolsMap",
+      "group": 3,
+      "title": "性能工具全景图",
+      "url": "https://junxnone.github.io/linux/#/0635_Linux_Perf_ToolsMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf LittleLaw",
+      "group": 3,
+      "title": "Little 定律与排队论",
+      "url": "https://junxnone.github.io/linux/#/0636_Linux_Perf_LittleLaw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Capacity",
+      "group": 3,
+      "title": "容量规划",
+      "url": "https://junxnone.github.io/linux/#/0637_Linux_Perf_Capacity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Regression",
+      "group": 3,
+      "title": "性能回归测试",
+      "url": "https://junxnone.github.io/linux/#/0638_Linux_Perf_Regression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Postmortem",
+      "group": 3,
+      "title": "性能问题复盘模板",
+      "url": "https://junxnone.github.io/linux/#/0639_Linux_Perf_Postmortem",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS glances",
+      "group": 3,
+      "title": "glances",
+      "url": "https://junxnone.github.io/linux/#/0640_Tools_OS_glances",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7837,6 +7891,13 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS machinectl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS glances",
       "value": 3,
       "visible": true,
       "expand": true
