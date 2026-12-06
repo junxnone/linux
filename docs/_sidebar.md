@@ -526,7 +526,10 @@
     - [date - 时间管理工具](/0024_Tools_date)
   - Dev
     - [readelf objdump nm](/0549_Tools_Dev_Binutils)
+    - [交叉编译](/0550_Tools_Dev_CrossCompile)
     - [Makefile 编写](/0545_Tools_Dev_Makefile)
+    - [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)
+    - [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)
     - [ccache](/0547_Tools_Dev_ccache)
     - [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)
     - [pkg-config](/0546_Tools_Dev_pkgconfig)
@@ -587,4 +590,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1104531206</sub></kbd>
+<kbd><sub>@1105221206</sub></kbd>

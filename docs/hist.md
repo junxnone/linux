@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
+- 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
+- 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
 - 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
 - 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
 - 2026-12-06 11:04&nbsp;&nbsp; [ccache](/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
@@ -554,6 +557,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
+- 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
+- 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
 - 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
 - 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
 - 2026-12-06 11:04&nbsp;&nbsp; [ccache](/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache

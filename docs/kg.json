@@ -3862,6 +3862,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Dev CrossCompile",
+      "group": 3,
+      "title": "交叉编译",
+      "url": "https://junxnone.github.io/linux/#/0550_Tools_Dev_CrossCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Dev SharedLib",
+      "group": 3,
+      "title": "动态库与 LD_LIBRARY_PATH",
+      "url": "https://junxnone.github.io/linux/#/0551_Tools_Dev_SharedLib",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Dev Sanitizer",
+      "group": 3,
+      "title": "Valgrind 与 sanitizer 入门",
+      "url": "https://junxnone.github.io/linux/#/0552_Tools_Dev_Sanitizer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
