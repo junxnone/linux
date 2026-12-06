@@ -198,11 +198,15 @@
   - Cloud
     - [容器网络模型 CNI](/0771_Linux_Cloud_CNI)
     - [CSI 存储](/0891_Linux_Cloud_CSI)
+    - [GitHub Actions](/0898_Linux_Cloud_GHActions)
+    - [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)
     - [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)
     - [Helm](/0892_Linux_Cloud_Helm)
     - [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)
+    - [Jenkins](/0899_Linux_Cloud_Jenkins)
     - [OpenTelemetry](/0894_Linux_Cloud_OTel)
     - [Pod 与 Service](/0890_Linux_Cloud_PodService)
+    - [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)
   - Container
     - [Docker Compose](/0611_Linux_Container_Compose)
     - [Docker 基础](/0295_Linux_Container_Docker)
@@ -943,4 +947,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1255461206</sub></kbd>
+<kbd><sub>@1256091206</sub></kbd>

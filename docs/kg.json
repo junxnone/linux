@@ -6967,6 +6967,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Cloud eBPFObs",
+      "group": 3,
+      "title": "eBPF 可观测 Cilium 与 Pixie",
+      "url": "https://junxnone.github.io/linux/#/0896_Linux_Cloud_eBPFObs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud GitOps",
+      "group": 3,
+      "title": "GitOps ArgoCD",
+      "url": "https://junxnone.github.io/linux/#/0897_Linux_Cloud_GitOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud GHActions",
+      "group": 3,
+      "title": "GitHub Actions",
+      "url": "https://junxnone.github.io/linux/#/0898_Linux_Cloud_GHActions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Jenkins",
+      "group": 3,
+      "title": "Jenkins",
+      "url": "https://junxnone.github.io/linux/#/0899_Linux_Cloud_Jenkins",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

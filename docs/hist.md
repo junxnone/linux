@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
+- 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
+- 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
+- 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
 - 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
 - 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
@@ -899,6 +903,10 @@
 
 #### **Updated**
 
+- 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
+- 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
+- 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
+- 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
 - 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
 - 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
