@@ -243,7 +243,9 @@
     - [设备树 overlay](/0822_Linux_Driver_DTOverlay)
     - [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)
     - [异步通知 fasync](/0811_Linux_Driver_Fasync)
+    - [ADC 与 IIO 子系统](/0826_Linux_Driver_IIO)
     - [IOMMU 驱动](/0821_Linux_Driver_IOMMU)
+    - [input 子系统](/0829_Linux_Driver_Input)
     - [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)
     - [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)
     - [内核定时器](/0807_Linux_Driver_KernelTimer)
@@ -251,11 +253,15 @@
     - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
     - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
+    - [PWM](/0825_Linux_Driver_PWM)
     - [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)
+    - [RTC](/0827_Linux_Driver_RTC)
     - [regmap](/0816_Linux_Driver_Regmap)
     - [regulator 子系统](/0819_Linux_Driver_Regulator)
     - [reset 控制器](/0820_Linux_Driver_Reset)
+    - [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)
     - [等待队列](/0806_Linux_Driver_WaitQueue)
+    - [watchdog](/0828_Linux_Driver_Watchdog)
     - [devres 托管资源](/0814_Linux_Driver_devres)
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
@@ -870,4 +876,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1222251206</sub></kbd>
+<kbd><sub>@1226431206</sub></kbd>

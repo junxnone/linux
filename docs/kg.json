@@ -6319,6 +6319,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver UARTtty",
+      "group": 3,
+      "title": "UART 与 tty 子系统",
+      "url": "https://junxnone.github.io/linux/#/0824_Linux_Driver_UARTtty",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver PWM",
+      "group": 3,
+      "title": "PWM",
+      "url": "https://junxnone.github.io/linux/#/0825_Linux_Driver_PWM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver IIO",
+      "group": 3,
+      "title": "ADC 与 IIO 子系统",
+      "url": "https://junxnone.github.io/linux/#/0826_Linux_Driver_IIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver RTC",
+      "group": 3,
+      "title": "RTC",
+      "url": "https://junxnone.github.io/linux/#/0827_Linux_Driver_RTC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Watchdog",
+      "group": 3,
+      "title": "watchdog",
+      "url": "https://junxnone.github.io/linux/#/0828_Linux_Driver_Watchdog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Input",
+      "group": 3,
+      "title": "input 子系统",
+      "url": "https://junxnone.github.io/linux/#/0829_Linux_Driver_Input",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
