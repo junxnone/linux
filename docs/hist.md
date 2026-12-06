@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
+- 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
+- 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
+- 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
+- 2026-12-06 12:29&nbsp;&nbsp; [memtester](/0839_Tools_OS_memtester)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:memtester
+- 2026-12-06 12:29&nbsp;&nbsp; [lshw](/0838_Tools_OS_lshw)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lshw
 - 2026-12-06 12:27&nbsp;&nbsp; [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BluetoothDrv
 - 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
@@ -841,6 +847,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
+- 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
+- 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
+- 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
+- 2026-12-06 12:29&nbsp;&nbsp; [memtester](/0839_Tools_OS_memtester)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:memtester
+- 2026-12-06 12:29&nbsp;&nbsp; [lshw](/0838_Tools_OS_lshw)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lshw
 - 2026-12-06 12:27&nbsp;&nbsp; [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BluetoothDrv
 - 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire

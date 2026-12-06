@@ -6445,6 +6445,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools OS lshw",
+      "group": 3,
+      "title": "lshw",
+      "url": "https://junxnone.github.io/linux/#/0838_Tools_OS_lshw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS memtester",
+      "group": 3,
+      "title": "memtester",
+      "url": "https://junxnone.github.io/linux/#/0839_Tools_OS_memtester",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS ipmitool",
+      "group": 3,
+      "title": "ipmitool 与 BMC",
+      "url": "https://junxnone.github.io/linux/#/0840_Tools_OS_ipmitool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS powertop",
+      "group": 3,
+      "title": "powertop",
+      "url": "https://junxnone.github.io/linux/#/0841_Tools_OS_powertop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS nvidiasmi",
+      "group": 3,
+      "title": "nvidia-smi 与 nvtop",
+      "url": "https://junxnone.github.io/linux/#/0842_Tools_OS_nvidiasmi",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver DMABUF",
+      "group": 3,
+      "title": "DMA-BUF 与零拷贝",
+      "url": "https://junxnone.github.io/linux/#/0843_Linux_Driver_DMABUF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -10264,6 +10318,41 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS dstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS lshw",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS memtester",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS ipmitool",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS powertop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS nvidiasmi",
       "value": 3,
       "visible": true,
       "expand": true

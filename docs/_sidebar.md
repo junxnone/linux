@@ -243,6 +243,7 @@
     - [完整字符设备实战](/0813_Linux_Driver_CharDemo)
     - [class 与 device](/0815_Linux_Driver_ClassDevice)
     - [clk 子系统](/0818_Linux_Driver_Clk)
+    - [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)
     - [设备树 overlay](/0822_Linux_Driver_DTOverlay)
     - [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)
     - [异步通知 fasync](/0811_Linux_Driver_Fasync)
@@ -656,19 +657,24 @@
     - [glances](/0640_Tools_OS_glances)
     - [hwclock 硬件时钟](/0590_Tools_OS_hwclock)
     - [iotop](/0324_Tools_OS_iotop)
+    - [ipmitool 与 BMC](/0840_Tools_OS_ipmitool)
     - [journalctl](/0257_Tools_OS_journalctl)
     - [journald 配置与持久化](/0587_Tools_OS_journald)
     - [last 与 lastb](/0278_Tools_OS_last)
     - [logrotate](/0276_Tools_OS_logrotate)
     - [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)
+    - [lshw](/0838_Tools_OS_lshw)
     - [lspci lsusb](/0282_Tools_OS_lspci)
     - [主机名与 machinectl](/0592_Tools_OS_machinectl)
+    - [memtester](/0839_Tools_OS_memtester)
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - [mpstat](/0308_Tools_OS_mpstat)
     - [nmon](/0641_Tools_OS_nmon)
+    - [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)
     - [pidstat](/0309_Tools_OS_pidstat)
     - pip
       - [pip 与虚拟环境](/0209_Tools_OS_pip_venv)
+    - [powertop](/0841_Tools_OS_powertop)
     - [rsyslog](/0275_Tools_OS_rsyslog)
     - [sensors](/0284_Tools_OS_sensors)
     - [slabtop 与 smem](/0317_Tools_OS_slabtop)
@@ -884,4 +890,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1228271206</sub></kbd>
+<kbd><sub>@1230261206</sub></kbd>
