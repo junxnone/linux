@@ -6553,6 +6553,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver amdgpu",
+      "group": 3,
+      "title": "AMD amdgpu",
+      "url": "https://junxnone.github.io/linux/#/0850_Linux_Driver_amdgpu",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver MesaVulkan",
+      "group": 3,
+      "title": "Mesa 与 Vulkan",
+      "url": "https://junxnone.github.io/linux/#/0851_Linux_Driver_MesaVulkan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver OpenCLLevelZero",
+      "group": 3,
+      "title": "OpenCL 与 Level Zero",
+      "url": "https://junxnone.github.io/linux/#/0852_Linux_Driver_OpenCLLevelZero",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver GPUCgroup",
+      "group": 3,
+      "title": "GPU 调度与 cgroup",
+      "url": "https://junxnone.github.io/linux/#/0853_Linux_Driver_GPUCgroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver NPUOpenVINO",
+      "group": 3,
+      "title": "NPU 与 OpenVINO",
+      "url": "https://junxnone.github.io/linux/#/0854_Linux_Driver_NPUOpenVINO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

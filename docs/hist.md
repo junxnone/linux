@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
+- 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
+- 2026-12-06 12:33&nbsp;&nbsp; [Mesa 与 Vulkan](/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
+- 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
 - 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
@@ -853,6 +858,11 @@
 
 #### **Updated**
 
+- 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
+- 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
+- 2026-12-06 12:33&nbsp;&nbsp; [Mesa 与 Vulkan](/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
+- 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
 - 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
