@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
+- 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
+- 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
+- 2026-12-06 11:13&nbsp;&nbsp; [打印 CUPS](/0594_Desktop_CUPS)&nbsp;&nbsp; :bookmark:Desktop :bookmark:CUPS
+- 2026-12-06 11:13&nbsp;&nbsp; [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
 - 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
 - 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
 - 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
@@ -597,6 +602,11 @@
 
 #### **Updated**
 
+- 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
+- 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
+- 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
+- 2026-12-06 11:13&nbsp;&nbsp; [打印 CUPS](/0594_Desktop_CUPS)&nbsp;&nbsp; :bookmark:Desktop :bookmark:CUPS
+- 2026-12-06 11:13&nbsp;&nbsp; [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
 - 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
 - 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
 - 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock

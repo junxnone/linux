@@ -627,9 +627,14 @@
   - [GNOME](/0118_Desktop_GNOME)
   - [KDE](/0117_Desktop_KDE)
   - [CentOS 安装桌面](/0107_Desktop_CentOS)
+  - [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)
+  - [打印 CUPS](/0594_Desktop_CUPS)
   - [显示管理器](/0286_Desktop_DisplayManager)
   - [X11 与 Wayland](/0285_Desktop_DisplayServer)
+  - [输入法 fcitx5](/0595_Desktop_Fcitx5)
+  - [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)
+  - [截屏与录屏](/0596_Desktop_Screenshot)
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1113101206</sub></kbd>
+<kbd><sub>@1114311206</sub></kbd>

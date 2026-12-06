@@ -802,6 +802,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Desktop Bluetooth",
+      "group": 2,
+      "title": "蓝牙 bluetoothctl",
+      "url": "https://junxnone.github.io/linux/#/0593_Desktop_Bluetooth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop CUPS",
+      "group": 2,
+      "title": "打印 CUPS",
+      "url": "https://junxnone.github.io/linux/#/0594_Desktop_CUPS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop Fcitx5",
+      "group": 2,
+      "title": "输入法 fcitx5",
+      "url": "https://junxnone.github.io/linux/#/0595_Desktop_Fcitx5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop Screenshot",
+      "group": 2,
+      "title": "截屏与录屏",
+      "url": "https://junxnone.github.io/linux/#/0596_Desktop_Screenshot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop HiDPI",
+      "group": 2,
+      "title": "HiDPI 与多显示器配置",
+      "url": "https://junxnone.github.io/linux/#/0597_Desktop_HiDPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -5527,6 +5572,41 @@
     {
       "source": "linux Desktop",
       "target": "linux Desktop DisplayManager",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop Bluetooth",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop CUPS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop Fcitx5",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop Screenshot",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop HiDPI",
       "value": 2,
       "visible": true,
       "expand": true
