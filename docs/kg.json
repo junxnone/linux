@@ -5617,6 +5617,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel BlkMq",
+      "group": 3,
+      "title": "blk-mq 多队列块层",
+      "url": "https://junxnone.github.io/linux/#/0746_Linux_Kernel_BlkMq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel VerityFscrypt",
+      "group": 3,
+      "title": "dm-verity 与 fscrypt",
+      "url": "https://junxnone.github.io/linux/#/0747_Linux_Kernel_VerityFscrypt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Inotify",
+      "group": 3,
+      "title": "inotify 与 fanotify",
+      "url": "https://junxnone.github.io/linux/#/0748_Linux_Kernel_Inotify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel DAX",
+      "group": 3,
+      "title": "DAX 与持久内存",
+      "url": "https://junxnone.github.io/linux/#/0749_Linux_Kernel_DAX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7861,6 +7897,34 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel OverlayFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BlkMq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel VerityFscrypt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Inotify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel DAX",
       "value": 3,
       "visible": true,
       "expand": true

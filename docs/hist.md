@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
+- 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
+- 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
+- 2026-12-06 11:51&nbsp;&nbsp; [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
 - 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
@@ -749,6 +753,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
+- 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
+- 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
+- 2026-12-06 11:51&nbsp;&nbsp; [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
 - 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS

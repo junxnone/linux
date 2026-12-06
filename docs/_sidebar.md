@@ -5,6 +5,7 @@
   - [Linux Kernel](/0013_Linux_Kernel)
     - [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)
     - [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
+    - [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)
     - [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
     - [编译与安装内核](/0355_Linux_Kernel_Build)
     - [CMA 连续内存](/0735_Linux_Kernel_CMA)
@@ -20,6 +21,7 @@
       - [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
       - [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
     - [协程与用户态线程](/0718_Linux_Kernel_Coroutine)
+    - [DAX 与持久内存](/0749_Linux_Kernel_DAX)
     - [device mapper](/0397_Linux_Kernel_DeviceMapper)
     - [能效调度 EAS](/0723_Linux_Kernel_EAS)
     - [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)
@@ -32,6 +34,7 @@
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
     - [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
+    - [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)
     - [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)
     - [KSM 内存合并](/0733_Linux_Kernel_KSM)
     - [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
@@ -102,6 +105,7 @@
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
     - [userfaultfd](/0734_Linux_Kernel_Userfaultfd)
     - [VFS](/0391_Linux_Kernel_VFS)
+    - [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)
     - [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
     - [页缓存与写回](/0393_Linux_Kernel_Writeback)
@@ -788,4 +792,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1151211206</sub></kbd>
+<kbd><sub>@1152001206</sub></kbd>
