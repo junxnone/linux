@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
+- 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
+- 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
+- 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KprobeImpl
+- 2026-12-06 11:59&nbsp;&nbsp; [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
 - 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
 - 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
 - 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
@@ -781,6 +787,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
+- 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
+- 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
+- 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KprobeImpl
+- 2026-12-06 11:59&nbsp;&nbsp; [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
 - 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
 - 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
 - 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring

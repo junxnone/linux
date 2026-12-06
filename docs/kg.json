@@ -5905,6 +5905,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel BTFCORE",
+      "group": 3,
+      "title": "BTF 与 CO-RE",
+      "url": "https://junxnone.github.io/linux/#/0778_Linux_Kernel_BTFCORE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel KprobeImpl",
+      "group": 3,
+      "title": "kprobe 实现原理",
+      "url": "https://junxnone.github.io/linux/#/0779_Linux_Kernel_KprobeImpl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel UprobeImpl",
+      "group": 3,
+      "title": "uprobe 实现原理",
+      "url": "https://junxnone.github.io/linux/#/0780_Linux_Kernel_UprobeImpl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel PerfSampling",
+      "group": 3,
+      "title": "perf 采样原理",
+      "url": "https://junxnone.github.io/linux/#/0781_Linux_Kernel_PerfSampling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel BPFVerifier",
+      "group": 3,
+      "title": "eBPF verifier",
+      "url": "https://junxnone.github.io/linux/#/0782_Linux_Kernel_BPFVerifier",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel BPFMaps",
+      "group": 3,
+      "title": "bpf map 与 helper",
+      "url": "https://junxnone.github.io/linux/#/0783_Linux_Kernel_BPFMaps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8338,6 +8392,48 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel TPM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BTFCORE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel KprobeImpl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UprobeImpl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PerfSampling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BPFVerifier",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BPFMaps",
       "value": 3,
       "visible": true,
       "expand": true

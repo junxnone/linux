@@ -5,6 +5,9 @@
   - [Linux Kernel](/0013_Linux_Kernel)
     - [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)
     - [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
+    - [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)
+    - [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)
+    - [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)
     - [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)
     - [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
     - [编译与安装内核](/0355_Linux_Kernel_Build)
@@ -44,6 +47,7 @@
     - [KSM 内存合并](/0733_Linux_Kernel_KSM)
     - [内核 keyring](/0775_Linux_Kernel_Keyring)
     - [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
+    - [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)
     - [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)
     - [Landlock](/0774_Linux_Kernel_Landlock)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
@@ -79,6 +83,7 @@
     - [PELT 负载跟踪](/0720_Linux_Kernel_PELT)
     - [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)
     - [per-CPU 变量](/0763_Linux_Kernel_PerCPU)
+    - [perf 采样原理](/0781_Linux_Kernel_PerfSampling)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
     - [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
     - [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)
@@ -121,6 +126,7 @@
       - [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)
       - [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
     - [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)
+    - [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
     - [user namespace](/0768_Linux_Kernel_UserNS)
     - [userfaultfd](/0734_Linux_Kernel_Userfaultfd)
@@ -821,4 +827,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1200161206</sub></kbd>
+<kbd><sub>@1200551206</sub></kbd>
