@@ -407,6 +407,7 @@
     - [xset](/0008_Tools_OS_xset)
     - [日志审计与留存策略](/0589_Tools_OS_LogAudit)
     - [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)
+    - [PTP 精确时间](/0591_Tools_OS_PTP)
     - [NTP 与 chrony](/0280_Tools_OS_chrony)
     - [dmesg](/0277_Tools_OS_dmesg)
     - [dmidecode](/0283_Tools_OS_dmidecode)
@@ -421,6 +422,7 @@
     - [logrotate](/0276_Tools_OS_logrotate)
     - [lscpu lsmem lsblk](/0281_Tools_OS_lscpu)
     - [lspci lsusb](/0282_Tools_OS_lspci)
+    - [主机名与 machinectl](/0592_Tools_OS_machinectl)
     - [mount 与 fstab](/0260_Tools_OS_mount)
     - [mpstat](/0308_Tools_OS_mpstat)
     - [pidstat](/0309_Tools_OS_pidstat)
@@ -630,4 +632,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1112521206</sub></kbd>
+<kbd><sub>@1113101206</sub></kbd>

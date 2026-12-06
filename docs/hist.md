@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
+- 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
 - 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
 - 2026-12-06 11:12&nbsp;&nbsp; [日志审计与留存策略](/0589_Tools_OS_LogAudit)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogAudit
 - 2026-12-06 11:12&nbsp;&nbsp; [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogCentral
@@ -595,6 +597,8 @@
 
 #### **Updated**
 
+- 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
+- 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
 - 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
 - 2026-12-06 11:12&nbsp;&nbsp; [日志审计与留存策略](/0589_Tools_OS_LogAudit)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogAudit
 - 2026-12-06 11:12&nbsp;&nbsp; [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogCentral

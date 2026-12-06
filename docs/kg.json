@@ -4231,6 +4231,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools OS PTP",
+      "group": 3,
+      "title": "PTP 精确时间",
+      "url": "https://junxnone.github.io/linux/#/0591_Tools_OS_PTP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS machinectl",
+      "group": 3,
+      "title": "主机名与 machinectl",
+      "url": "https://junxnone.github.io/linux/#/0592_Tools_OS_machinectl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7343,6 +7361,20 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS hwclock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS PTP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS machinectl",
       "value": 3,
       "visible": true,
       "expand": true
