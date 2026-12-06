@@ -159,6 +159,14 @@
     - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
     - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
     - [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)
+  - Software
+    - [构建 deb 包](/0502_Linux_Software_BuildDeb)
+    - [构建 rpm 包](/0503_Linux_Software_BuildRPM)
+    - [Flatpak 与 AppImage](/0498_Linux_Software_FlatpakAppImage)
+    - [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)
+    - [Nix 包管理](/0501_Linux_Software_Nix)
+    - [pacman](/0499_Linux_Software_pacman)
+    - [zypper](/0500_Linux_Software_zypper)
   - User
     - [锁定与删除用户](/0497_Linux_User_LockDelete)
     - [passwd 与 shadow 文件](/0495_Linux_User_Shadow)
@@ -533,4 +541,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1049051206</sub></kbd>
+<kbd><sub>@1052011206</sub></kbd>

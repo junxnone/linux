@@ -3475,6 +3475,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Software FlatpakAppImage",
+      "group": 3,
+      "title": "Flatpak 与 AppImage",
+      "url": "https://junxnone.github.io/linux/#/0498_Linux_Software_FlatpakAppImage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Software pacman",
+      "group": 3,
+      "title": "pacman",
+      "url": "https://junxnone.github.io/linux/#/0499_Linux_Software_pacman",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Software zypper",
+      "group": 3,
+      "title": "zypper",
+      "url": "https://junxnone.github.io/linux/#/0500_Linux_Software_zypper",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Software Nix",
+      "group": 3,
+      "title": "Nix 包管理",
+      "url": "https://junxnone.github.io/linux/#/0501_Linux_Software_Nix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Software BuildDeb",
+      "group": 3,
+      "title": "构建 deb 包",
+      "url": "https://junxnone.github.io/linux/#/0502_Linux_Software_BuildDeb",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Software BuildRPM",
+      "group": 3,
+      "title": "构建 rpm 包",
+      "url": "https://junxnone.github.io/linux/#/0503_Linux_Software_BuildRPM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Software LocalRepo",
+      "group": 3,
+      "title": "搭建本地软件仓库",
+      "url": "https://junxnone.github.io/linux/#/0504_Linux_Software_LocalRepo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

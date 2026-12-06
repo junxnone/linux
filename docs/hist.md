@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
+- 2026-12-06 10:51&nbsp;&nbsp; [Nix 包管理](/0501_Linux_Software_Nix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Nix
+- 2026-12-06 10:51&nbsp;&nbsp; [zypper](/0500_Linux_Software_zypper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:zypper
+- 2026-12-06 10:51&nbsp;&nbsp; [pacman](/0499_Linux_Software_pacman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:pacman
+- 2026-12-06 10:50&nbsp;&nbsp; [Flatpak 与 AppImage](/0498_Linux_Software_FlatpakAppImage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:FlatpakAppImage
 - 2026-12-06 10:48&nbsp;&nbsp; [锁定与删除用户](/0497_Linux_User_LockDelete)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:LockDelete
 - 2026-12-06 10:48&nbsp;&nbsp; [密码策略与 chage](/0496_Linux_User_chage)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:chage
 - 2026-12-06 10:48&nbsp;&nbsp; [passwd 与 shadow 文件](/0495_Linux_User_Shadow)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:Shadow
@@ -502,6 +509,13 @@
 
 #### **Updated**
 
+- 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
+- 2026-12-06 10:51&nbsp;&nbsp; [Nix 包管理](/0501_Linux_Software_Nix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Nix
+- 2026-12-06 10:51&nbsp;&nbsp; [zypper](/0500_Linux_Software_zypper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:zypper
+- 2026-12-06 10:51&nbsp;&nbsp; [pacman](/0499_Linux_Software_pacman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:pacman
+- 2026-12-06 10:50&nbsp;&nbsp; [Flatpak 与 AppImage](/0498_Linux_Software_FlatpakAppImage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:FlatpakAppImage
 - 2026-12-06 10:48&nbsp;&nbsp; [锁定与删除用户](/0497_Linux_User_LockDelete)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:LockDelete
 - 2026-12-06 10:48&nbsp;&nbsp; [密码策略与 chage](/0496_Linux_User_chage)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:chage
 - 2026-12-06 10:48&nbsp;&nbsp; [passwd 与 shadow 文件](/0495_Linux_User_Shadow)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:Shadow
