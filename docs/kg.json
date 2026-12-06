@@ -4546,6 +4546,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Deploy SambaDomain",
+      "group": 3,
+      "title": "Samba 域与共享",
+      "url": "https://junxnone.github.io/linux/#/0626_Linux_Deploy_SambaDomain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Ops Ansible",
+      "group": 3,
+      "title": "Ansible",
+      "url": "https://junxnone.github.io/linux/#/0627_Linux_Ops_Ansible",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Ops Terraform",
+      "group": 3,
+      "title": "Terraform",
+      "url": "https://junxnone.github.io/linux/#/0628_Linux_Ops_Terraform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Ops ConfigMgmtCompare",
+      "group": 3,
+      "title": "配置管理工具对比",
+      "url": "https://junxnone.github.io/linux/#/0629_Linux_Ops_ConfigMgmtCompare",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Ops Prometheus",
+      "group": 3,
+      "title": "Prometheus 与 Grafana",
+      "url": "https://junxnone.github.io/linux/#/0630_Linux_Ops_Prometheus",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

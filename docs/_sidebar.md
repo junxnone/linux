@@ -130,6 +130,7 @@
     - [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)
     - [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)
     - [Redis](/0622_Linux_Deploy_Redis)
+    - [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)
   - [发行版](/0191_Linux_Distro)
     - [Alpine Linux](/0480_Linux_Distro_Alpine)
     - [Arch Linux](/0478_Linux_Distro_Arch)
@@ -156,6 +157,11 @@
     - [WSL](/0195_Linux_Install_WSL)
   - License
     - [GPL](/0193_Linux_License_GPL)
+  - Ops
+    - [Ansible](/0627_Linux_Ops_Ansible)
+    - [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)
+    - [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)
+    - [Terraform](/0628_Linux_Ops_Terraform)
   - [路径](/0200_Linux_Path)
   - Perf
     - [基线与对比](/0303_Linux_Perf_Baseline)
@@ -667,4 +673,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1119441206</sub></kbd>
+<kbd><sub>@1120201206</sub></kbd>

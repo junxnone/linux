@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
+- 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
+- 2026-12-06 11:19&nbsp;&nbsp; [Terraform](/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform
+- 2026-12-06 11:19&nbsp;&nbsp; [Ansible](/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
+- 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
 - 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
 - 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
 - 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
@@ -630,6 +635,11 @@
 
 #### **Updated**
 
+- 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
+- 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
+- 2026-12-06 11:19&nbsp;&nbsp; [Terraform](/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform
+- 2026-12-06 11:19&nbsp;&nbsp; [Ansible](/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
+- 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
 - 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
 - 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
 - 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
