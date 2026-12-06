@@ -179,6 +179,7 @@
     - [容量规划](/0637_Linux_Perf_Capacity)
     - [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)
     - [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)
+    - [容器 OOM 案例](/0697_Linux_Perf_CaseContainerOOM)
     - [磁盘 IO 打满案例](/0694_Linux_Perf_CaseDiskIO)
     - [内存泄漏案例](/0693_Linux_Perf_CaseMemLeak)
     - [网络丢包案例](/0695_Linux_Perf_CasePacketLoss)
@@ -740,4 +741,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1134191206</sub></kbd>
+<kbd><sub>@1134311206</sub></kbd>
