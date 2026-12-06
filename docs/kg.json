@@ -4591,6 +4591,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Ops NodeExporter",
+      "group": 3,
+      "title": "node_exporter",
+      "url": "https://junxnone.github.io/linux/#/0631_Linux_Ops_NodeExporter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

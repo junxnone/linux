@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
 - 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
 - 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
 - 2026-12-06 11:19&nbsp;&nbsp; [Terraform](/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform
@@ -635,6 +636,7 @@
 
 #### **Updated**
 
+- 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
 - 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
 - 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
 - 2026-12-06 11:19&nbsp;&nbsp; [Terraform](/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform

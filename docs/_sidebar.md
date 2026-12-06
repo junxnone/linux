@@ -160,6 +160,7 @@
   - Ops
     - [Ansible](/0627_Linux_Ops_Ansible)
     - [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)
+    - [node_exporter](/0631_Linux_Ops_NodeExporter)
     - [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)
     - [Terraform](/0628_Linux_Ops_Terraform)
   - [路径](/0200_Linux_Path)
@@ -673,4 +674,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1120201206</sub></kbd>
+<kbd><sub>@1120301206</sub></kbd>
