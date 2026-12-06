@@ -4,6 +4,16 @@
 
 #### **Created**
 
+- 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
+- 2026-12-06 11:37&nbsp;&nbsp; [从加电到 login 全流程](/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
+- 2026-12-06 11:37&nbsp;&nbsp; [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SourceTools
+- 2026-12-06 11:37&nbsp;&nbsp; [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReadDocs
+- 2026-12-06 11:36&nbsp;&nbsp; [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReleaseCycle
+- 2026-12-06 11:36&nbsp;&nbsp; [内核模块签名](/0700_Linux_Kernel_ModSign)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ModSign
+- 2026-12-06 11:36&nbsp;&nbsp; [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Livepatch
+- 2026-12-06 11:36&nbsp;&nbsp; [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ConfigTrim
 - 2026-12-06 11:33&nbsp;&nbsp; [容器 OOM 案例](/0697_Linux_Perf_CaseContainerOOM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseContainerOOM
 - 2026-12-06 11:33&nbsp;&nbsp; [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseBootRescue
 - 2026-12-06 11:33&nbsp;&nbsp; [网络丢包案例](/0695_Linux_Perf_CasePacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CasePacketLoss
@@ -702,6 +712,16 @@
 
 #### **Updated**
 
+- 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
+- 2026-12-06 11:37&nbsp;&nbsp; [从加电到 login 全流程](/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
+- 2026-12-06 11:37&nbsp;&nbsp; [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SourceTools
+- 2026-12-06 11:37&nbsp;&nbsp; [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReadDocs
+- 2026-12-06 11:36&nbsp;&nbsp; [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReleaseCycle
+- 2026-12-06 11:36&nbsp;&nbsp; [内核模块签名](/0700_Linux_Kernel_ModSign)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ModSign
+- 2026-12-06 11:36&nbsp;&nbsp; [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Livepatch
+- 2026-12-06 11:36&nbsp;&nbsp; [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ConfigTrim
 - 2026-12-06 11:33&nbsp;&nbsp; [容器 OOM 案例](/0697_Linux_Perf_CaseContainerOOM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseContainerOOM
 - 2026-12-06 11:33&nbsp;&nbsp; [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseBootRescue
 - 2026-12-06 11:33&nbsp;&nbsp; [网络丢包案例](/0695_Linux_Perf_CasePacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CasePacketLoss

@@ -9,6 +9,7 @@
     - [时钟与定时器](/0379_Linux_Kernel_Clock)
     - [内核启动参数](/0356_Linux_Kernel_Cmdline)
     - [内核配置 menuconfig](/0354_Linux_Kernel_Config)
+    - [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)
     - Container
       - [capabilities](/0413_Linux_Kernel_Container_Capabilities)
       - [namespace](/0411_Linux_Kernel_Container_Namespace)
@@ -19,6 +20,7 @@
     - [线程与 futex](/0369_Linux_Kernel_Futex)
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
+    - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
     - Memory
       - [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
       - [大页与透明大页](/0387_Linux_Kernel_Memory_HugePage)
@@ -30,6 +32,7 @@
       - [虚拟内存与页表](/0381_Linux_Kernel_Memory_VirtualMemory)
       - [mmap 与 brk](/0389_Linux_Kernel_Memory_mmap)
       - [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
+    - [内核模块签名](/0700_Linux_Kernel_ModSign)
     - [NVMe](/0396_Linux_Kernel_NVMe)
     - Network
       - [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)
@@ -39,6 +42,8 @@
       - [io_uring](/0402_Linux_Kernel_Network_iouring)
       - [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
     - [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
+    - [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
+    - [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)
     - Sched
       - [CPU 亲和与 NUMA 调度](/0375_Linux_Kernel_Sched_Affinity)
       - [CFS 与 EEVDF](/0372_Linux_Kernel_Sched_CFS)
@@ -51,6 +56,7 @@
       - [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)
     - [信号机制](/0370_Linux_Kernel_Signal)
     - [内核源码树与版本](/0353_Linux_Kernel_Source)
+    - [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)
     - Sync
       - [原子操作与内存屏障](/0409_Linux_Kernel_Sync_Atomic)
       - [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)
@@ -102,6 +108,10 @@
   - Boot
     - [GRUB](/0360_Linux_Boot_GRUB)
     - [init 与 systemd](/0362_Linux_Boot_Init)
+    - [从加电到 login 全流程](/0704_Linux_Boot_Process)
+    - [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)
+    - [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)
+    - [systemd-boot](/0706_Linux_Boot_SystemdBoot)
     - [UEFI 与 BIOS](/0359_Linux_Boot_UEFI)
     - [initramfs](/0361_Linux_Boot_initramfs)
   - Build
@@ -741,4 +751,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1134311206</sub></kbd>
+<kbd><sub>@1138041206</sub></kbd>

@@ -5194,6 +5194,96 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel ConfigTrim",
+      "group": 3,
+      "title": "内核裁剪与 CONFIG 精简",
+      "url": "https://junxnone.github.io/linux/#/0698_Linux_Kernel_ConfigTrim",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Livepatch",
+      "group": 3,
+      "title": "livepatch 热补丁",
+      "url": "https://junxnone.github.io/linux/#/0699_Linux_Kernel_Livepatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ModSign",
+      "group": 3,
+      "title": "内核模块签名",
+      "url": "https://junxnone.github.io/linux/#/0700_Linux_Kernel_ModSign",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ReleaseCycle",
+      "group": 3,
+      "title": "内核发布节奏与稳定版回移",
+      "url": "https://junxnone.github.io/linux/#/0701_Linux_Kernel_ReleaseCycle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ReadDocs",
+      "group": 3,
+      "title": "内核文档阅读方法",
+      "url": "https://junxnone.github.io/linux/#/0702_Linux_Kernel_ReadDocs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel SourceTools",
+      "group": 3,
+      "title": "内核源码阅读工具 cscope 与 elixir",
+      "url": "https://junxnone.github.io/linux/#/0703_Linux_Kernel_SourceTools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot Process",
+      "group": 3,
+      "title": "从加电到 login 全流程",
+      "url": "https://junxnone.github.io/linux/#/0704_Linux_Boot_Process",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot StartKernel",
+      "group": 3,
+      "title": "start_kernel 与早期启动",
+      "url": "https://junxnone.github.io/linux/#/0705_Linux_Boot_StartKernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot SystemdBoot",
+      "group": 3,
+      "title": "systemd-boot",
+      "url": "https://junxnone.github.io/linux/#/0706_Linux_Boot_SystemdBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot SecureBoot",
+      "group": 3,
+      "title": "Secure Boot 与 MOK",
+      "url": "https://junxnone.github.io/linux/#/0707_Linux_Boot_SecureBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7151,6 +7241,48 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel DeviceMapper",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ConfigTrim",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Livepatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ModSign",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ReleaseCycle",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ReadDocs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel SourceTools",
       "value": 3,
       "visible": true,
       "expand": true
