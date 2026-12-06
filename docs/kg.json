@@ -6724,6 +6724,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Dev FirstPatch",
+      "group": 3,
+      "title": "第一个内核补丁",
+      "url": "https://junxnone.github.io/linux/#/0869_Linux_Dev_FirstPatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded YoctoRecipe",
+      "group": 3,
+      "title": "Yocto recipe 与 layer",
+      "url": "https://junxnone.github.io/linux/#/0870_Linux_Embedded_YoctoRecipe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded OpenWrt",
+      "group": 3,
+      "title": "OpenWrt",
+      "url": "https://junxnone.github.io/linux/#/0871_Linux_Embedded_OpenWrt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

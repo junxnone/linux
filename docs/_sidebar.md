@@ -235,6 +235,7 @@
     - [Redis](/0622_Linux_Deploy_Redis)
     - [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)
   - Dev
+    - [第一个内核补丁](/0869_Linux_Dev_FirstPatch)
     - [KUnit](/0866_Linux_Dev_KUnit)
     - [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)
     - [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)
@@ -301,7 +302,9 @@
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
+    - [OpenWrt](/0871_Linux_Embedded_OpenWrt)
     - [U-Boot](/0472_Linux_Embedded_UBoot)
+    - [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)
   - [FHS](/0199_Linux_FHS)
   - [用户组](/0205_Linux_Group)
   - Install
@@ -916,4 +919,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1240081206</sub></kbd>
+<kbd><sub>@1240321206</sub></kbd>
