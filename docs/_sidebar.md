@@ -8,6 +8,7 @@
     - [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
     - [编译与安装内核](/0355_Linux_Kernel_Build)
     - [时钟与定时器](/0379_Linux_Kernel_Clock)
+    - [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)
     - [内核启动参数](/0356_Linux_Kernel_Cmdline)
     - [内核配置 menuconfig](/0354_Linux_Kernel_Config)
     - [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)
@@ -25,6 +26,7 @@
     - [线程与 futex](/0369_Linux_Kernel_Futex)
     - [glibc 封装与 syscall 函数](/0713_Linux_Kernel_GlibcSyscall)
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
+    - [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
     - Memory
@@ -39,6 +41,7 @@
       - [mmap 与 brk](/0389_Linux_Kernel_Memory_mmap)
       - [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
     - [内核模块签名](/0700_Linux_Kernel_ModSign)
+    - [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)
     - [NVMe](/0396_Linux_Kernel_NVMe)
     - Network
       - [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)
@@ -76,6 +79,7 @@
     - [系统调用路径](/0364_Linux_Kernel_Syscall)
     - [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)
     - [线程本地存储 TLS](/0716_Linux_Kernel_TLS)
+    - [时间戳与 TSC](/0729_Linux_Kernel_TSC)
     - [进程状态机](/0714_Linux_Kernel_TaskState)
     - [task_struct](/0367_Linux_Kernel_TaskStruct)
     - Trace
@@ -85,6 +89,7 @@
       - [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
     - [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
     - [VFS](/0391_Linux_Kernel_VFS)
+    - [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)
     - [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
     - [页缓存与写回](/0393_Linux_Kernel_Writeback)
     - [ext4 实现](/0394_Linux_Kernel_ext4)
@@ -768,4 +773,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1145021206</sub></kbd>
+<kbd><sub>@1145461206</sub></kbd>

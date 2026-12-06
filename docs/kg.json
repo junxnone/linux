@@ -5437,6 +5437,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel Clocksource",
+      "group": 3,
+      "title": "clocksource 与 clockevent",
+      "url": "https://junxnone.github.io/linux/#/0725_Linux_Kernel_Clocksource",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel NOHZ",
+      "group": 3,
+      "title": "NO_HZ 无滴答",
+      "url": "https://junxnone.github.io/linux/#/0726_Linux_Kernel_NOHZ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Watchdog",
+      "group": 3,
+      "title": "watchdog 与软死锁检测",
+      "url": "https://junxnone.github.io/linux/#/0727_Linux_Kernel_Watchdog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel IRQAffinity",
+      "group": 3,
+      "title": "IRQ 亲和性",
+      "url": "https://junxnone.github.io/linux/#/0728_Linux_Kernel_IRQAffinity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TSC",
+      "group": 3,
+      "title": "时间戳与 TSC",
+      "url": "https://junxnone.github.io/linux/#/0729_Linux_Kernel_TSC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7541,6 +7586,41 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel Schedstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Clocksource",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel NOHZ",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Watchdog",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel IRQAffinity",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TSC",
       "value": 3,
       "visible": true,
       "expand": true
