@@ -3,7 +3,7 @@
 | Title     | Linux Distro openEulerDeepin                         |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T02:44:04Z`                               |
-| Updated @ | `2026-12-06T02:44:04Z`                               |
+| Updated @ | `2026-12-06T02:44:35Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/482) |
 
@@ -51,8 +51,7 @@ sudo apt update && sudo apt install deepin-terminal
 ## 同类发行版
 
   - **openKylin**、银河麒麟、统信 UOS（商业版，基于 Deepin 技术）。
-  - 使用时的共同点：沿用 Linux 标准工具，镜像源可换成国内站点，见 \[国内镜像源配置\]({{Linux Install
-    Mirror}})。
+  - 使用时的共同点：沿用 Linux 标准工具，镜像源可换成国内站点，见 国内镜像源配置。
 
 ## Reference
 
