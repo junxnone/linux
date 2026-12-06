@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
 - 2026-12-06 11:15&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
 - 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
@@ -611,6 +612,7 @@
 
 #### **Updated**
 
+- 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
 - 2026-12-06 11:15&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
 - 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP

@@ -4375,6 +4375,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Backup borg",
+      "group": 3,
+      "title": "borg",
+      "url": "https://junxnone.github.io/linux/#/0607_Linux_Backup_borg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

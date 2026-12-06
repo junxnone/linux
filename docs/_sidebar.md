@@ -86,6 +86,7 @@
   - Backup
     - [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
     - [快照](/0293_Linux_Backup_Snapshot)
+    - [borg](/0607_Linux_Backup_borg)
     - [restic](/0606_Linux_Backup_restic)
     - [tar 备份](/0292_Linux_Backup_tar)
   - Basic
@@ -647,4 +648,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1115381206</sub></kbd>
+<kbd><sub>@1115551206</sub></kbd>
