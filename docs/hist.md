@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
+- 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
+- 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
+- 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
 - 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
@@ -712,6 +716,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
+- 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
+- 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
+- 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
 - 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel

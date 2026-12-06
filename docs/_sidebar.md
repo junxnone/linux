@@ -3,6 +3,7 @@
   - [Unix History](/0113_Linux_History)
   - [POSIX VS SystemV](/0082_Linux_POSIX与SystemV)
   - [Linux Kernel](/0013_Linux_Kernel)
+    - [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)
     - [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
     - [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
     - [编译与安装内核](/0355_Linux_Kernel_Build)
@@ -75,6 +76,7 @@
     - [页缓存与写回](/0393_Linux_Kernel_Writeback)
     - [ext4 实现](/0394_Linux_Kernel_ext4)
     - [hrtimer](/0380_Linux_Kernel_hrtimer)
+    - [ptrace 原理](/0710_Linux_Kernel_ptrace)
     - [seccomp](/0366_Linux_Kernel_seccomp)
     - [sysctl 参数](/0357_Linux_Kernel_sysctl)
     - [vDSO](/0365_Linux_Kernel_vDSO)
@@ -108,6 +110,8 @@
   - Boot
     - [GRUB](/0360_Linux_Boot_GRUB)
     - [init 与 systemd](/0362_Linux_Boot_Init)
+    - [启动耗时优化](/0709_Linux_Boot_Optimize)
+    - [PXE 网络启动](/0708_Linux_Boot_PXE)
     - [从加电到 login 全流程](/0704_Linux_Boot_Process)
     - [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)
     - [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)
@@ -751,4 +755,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1138041206</sub></kbd>
+<kbd><sub>@1138341206</sub></kbd>
