@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
 - 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
 - 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
@@ -903,6 +905,8 @@
 
 #### **Updated**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
 - 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
 - 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps

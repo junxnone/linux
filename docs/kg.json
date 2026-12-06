@@ -7003,6 +7003,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Cloud ImageCI",
+      "group": 3,
+      "title": "镜像构建 CI",
+      "url": "https://junxnone.github.io/linux/#/0900_Linux_Cloud_ImageCI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud keepalived",
+      "group": 3,
+      "title": "keepalived",
+      "url": "https://junxnone.github.io/linux/#/0901_Linux_Cloud_keepalived",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

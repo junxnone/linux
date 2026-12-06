@@ -202,11 +202,13 @@
     - [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)
     - [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)
     - [Helm](/0892_Linux_Cloud_Helm)
+    - [镜像构建 CI](/0900_Linux_Cloud_ImageCI)
     - [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)
     - [Jenkins](/0899_Linux_Cloud_Jenkins)
     - [OpenTelemetry](/0894_Linux_Cloud_OTel)
     - [Pod 与 Service](/0890_Linux_Cloud_PodService)
     - [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)
+    - [keepalived](/0901_Linux_Cloud_keepalived)
   - Container
     - [Docker Compose](/0611_Linux_Container_Compose)
     - [Docker 基础](/0295_Linux_Container_Docker)
@@ -947,4 +949,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1256091206</sub></kbd>
+<kbd><sub>@1256291206</sub></kbd>
