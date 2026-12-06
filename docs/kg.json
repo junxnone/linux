@@ -4600,6 +4600,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Ops Zabbix",
+      "group": 3,
+      "title": "Zabbix",
+      "url": "https://junxnone.github.io/linux/#/0632_Linux_Ops_Zabbix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Ops Alerting",
+      "group": 3,
+      "title": "告警与通知",
+      "url": "https://junxnone.github.io/linux/#/0633_Linux_Ops_Alerting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Ops ScriptCollection",
+      "group": 3,
+      "title": "Shell 运维脚本集",
+      "url": "https://junxnone.github.io/linux/#/0634_Linux_Ops_ScriptCollection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

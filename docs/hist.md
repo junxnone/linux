@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
+- 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
+- 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
 - 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
 - 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
 - 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
@@ -636,6 +639,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
+- 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
+- 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
 - 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
 - 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
 - 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare

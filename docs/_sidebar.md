@@ -158,11 +158,14 @@
   - License
     - [GPL](/0193_Linux_License_GPL)
   - Ops
+    - [告警与通知](/0633_Linux_Ops_Alerting)
     - [Ansible](/0627_Linux_Ops_Ansible)
     - [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)
     - [node_exporter](/0631_Linux_Ops_NodeExporter)
     - [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)
+    - [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)
     - [Terraform](/0628_Linux_Ops_Terraform)
+    - [Zabbix](/0632_Linux_Ops_Zabbix)
   - [路径](/0200_Linux_Path)
   - Perf
     - [基线与对比](/0303_Linux_Perf_Baseline)
@@ -674,4 +677,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1120301206</sub></kbd>
+<kbd><sub>@1120561206</sub></kbd>
