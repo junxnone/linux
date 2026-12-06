@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
+- 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
+- 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
+- 2026-12-06 11:24&nbsp;&nbsp; [CPU governor 调优](/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
 - 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
 - 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
 - 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
@@ -650,6 +654,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
+- 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
+- 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
+- 2026-12-06 11:24&nbsp;&nbsp; [CPU governor 调优](/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
 - 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
 - 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
 - 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI

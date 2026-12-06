@@ -4726,6 +4726,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf Governor",
+      "group": 3,
+      "title": "CPU governor 调优",
+      "url": "https://junxnone.github.io/linux/#/0646_Linux_Perf_Governor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Mitigations",
+      "group": 3,
+      "title": "微码与漏洞缓解的性能影响",
+      "url": "https://junxnone.github.io/linux/#/0647_Linux_Perf_Mitigations",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf RDT",
+      "group": 3,
+      "title": "Intel RDT 缓存分配",
+      "url": "https://junxnone.github.io/linux/#/0648_Linux_Perf_RDT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf FlameCPU",
+      "group": 3,
+      "title": "火焰图读法 CPU 篇",
+      "url": "https://junxnone.github.io/linux/#/0649_Linux_Perf_FlameCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

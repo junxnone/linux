@@ -174,16 +174,20 @@
     - [容量规划](/0637_Linux_Perf_Capacity)
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
+    - [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)
+    - [CPU governor 调优](/0646_Linux_Perf_Governor)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)
     - [负载](/0304_Linux_Perf_LoadAverage)
     - [内存带宽测试](/0322_Linux_Perf_MemoryBandwidth)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
+    - [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)
     - [OOM 分析](/0320_Linux_Perf_OOM)
     - [PSI 压力指标](/0643_Linux_Perf_PSI)
     - [丢包与重传分析](/0332_Linux_Perf_PacketLoss)
     - [文件系统缓存与 drop_caches](/0326_Linux_Perf_PageCache)
     - [性能问题复盘模板](/0639_Linux_Perf_Postmortem)
+    - [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)
     - [性能回归测试](/0638_Linux_Perf_Regression)
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [SMT 超线程影响](/0644_Linux_Perf_SMT)
@@ -688,4 +692,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1124231206</sub></kbd>
+<kbd><sub>@1124511206</sub></kbd>
