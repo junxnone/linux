@@ -201,6 +201,7 @@
     - [Ceph 入门](/0905_Linux_Cloud_Ceph)
     - [GitHub Actions](/0898_Linux_Cloud_GHActions)
     - [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)
+    - [GlusterFS](/0906_Linux_Cloud_GlusterFS)
     - [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)
     - [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)
     - [Helm](/0892_Linux_Cloud_Helm)
@@ -212,6 +213,8 @@
       - [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)
     - [OpenTelemetry](/0894_Linux_Cloud_OTel)
     - [Pod 与 Service](/0890_Linux_Cloud_PodService)
+    - [Redis 集群](/0907_Linux_Cloud_RedisCluster)
+    - [慢查询与调优](/0908_Linux_Cloud_SlowQuery)
     - [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)
     - [keepalived](/0901_Linux_Cloud_keepalived)
   - Container
@@ -954,4 +957,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1256551206</sub></kbd>
+<kbd><sub>@1257201206</sub></kbd>

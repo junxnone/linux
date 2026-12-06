@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
+- 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
+- 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
 - 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
 - 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
 - 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
@@ -909,6 +912,9 @@
 
 #### **Updated**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
+- 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
+- 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
 - 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
 - 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
 - 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA

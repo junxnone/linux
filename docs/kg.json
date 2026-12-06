@@ -7048,6 +7048,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Cloud GlusterFS",
+      "group": 3,
+      "title": "GlusterFS",
+      "url": "https://junxnone.github.io/linux/#/0906_Linux_Cloud_GlusterFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud RedisCluster",
+      "group": 3,
+      "title": "Redis 集群",
+      "url": "https://junxnone.github.io/linux/#/0907_Linux_Cloud_RedisCluster",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud SlowQuery",
+      "group": 3,
+      "title": "慢查询与调优",
+      "url": "https://junxnone.github.io/linux/#/0908_Linux_Cloud_SlowQuery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
