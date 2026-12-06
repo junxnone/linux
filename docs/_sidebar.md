@@ -189,9 +189,11 @@
     - [用户级 service](/0565_Linux_systemd_User)
 - [File System](/0064_FileSystem)
   - [文件系统格式](/0081_FileSystem_Format)
+  - [分区对齐与 4K 扇区](/0573_FileSystem_Alignment)
   - Btrfs
     - [Btrfs 子卷与快照](/0567_FileSystem_Btrfs_Snapshot)
   - [磁盘克隆与镜像](/0571_FileSystem_Clone)
+  - [磁盘满排查 inode 耗尽](/0574_FileSystem_DiskFull)
   - [LUKS](/0264_FileSystem_LUKS)
   - [OverlayFS](/0569_FileSystem_OverlayFS)
   - [quota](/0265_FileSystem_Quota)
@@ -612,4 +614,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1109131206</sub></kbd>
+<kbd><sub>@1109301206</sub></kbd>

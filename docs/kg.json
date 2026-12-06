@@ -784,6 +784,24 @@
       "childLinks": []
     },
     {
+      "id": "linux FileSystem Alignment",
+      "group": 2,
+      "title": "分区对齐与 4K 扇区",
+      "url": "https://junxnone.github.io/linux/#/0573_FileSystem_Alignment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux FileSystem DiskFull",
+      "group": 2,
+      "title": "磁盘满排查 inode 耗尽",
+      "url": "https://junxnone.github.io/linux/#/0574_FileSystem_DiskFull",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -5606,6 +5624,20 @@
     {
       "source": "linux FileSystem",
       "target": "linux FileSystem fsck",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem Alignment",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem DiskFull",
       "value": 2,
       "visible": true,
       "expand": true

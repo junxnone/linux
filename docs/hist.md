@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 11:09&nbsp;&nbsp; [磁盘满排查 inode 耗尽](/0574_FileSystem_DiskFull)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:DiskFull
+- 2026-12-06 11:08&nbsp;&nbsp; [分区对齐与 4K 扇区](/0573_FileSystem_Alignment)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Alignment
 - 2026-12-06 11:08&nbsp;&nbsp; [fsck 文件系统修复](/0572_FileSystem_fsck)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:fsck
 - 2026-12-06 11:08&nbsp;&nbsp; [磁盘克隆与镜像](/0571_FileSystem_Clone)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Clone
 - 2026-12-06 11:08&nbsp;&nbsp; [tmpfs 与 ramfs](/0570_FileSystem_tmpfs)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:tmpfs
@@ -577,6 +579,8 @@
 
 #### **Updated**
 
+- 2026-12-06 11:09&nbsp;&nbsp; [磁盘满排查 inode 耗尽](/0574_FileSystem_DiskFull)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:DiskFull
+- 2026-12-06 11:08&nbsp;&nbsp; [分区对齐与 4K 扇区](/0573_FileSystem_Alignment)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Alignment
 - 2026-12-06 11:08&nbsp;&nbsp; [fsck 文件系统修复](/0572_FileSystem_fsck)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:fsck
 - 2026-12-06 11:08&nbsp;&nbsp; [磁盘克隆与镜像](/0571_FileSystem_Clone)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Clone
 - 2026-12-06 11:08&nbsp;&nbsp; [tmpfs 与 ramfs](/0570_FileSystem_tmpfs)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:tmpfs
