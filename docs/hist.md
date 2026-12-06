@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
+- 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
+- 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
+- 2026-12-06 12:04&nbsp;&nbsp; [SR-IOV](/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
 - 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
 - 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
 - 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
@@ -792,6 +796,10 @@
 
 #### **Updated**
 
+- 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
+- 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
+- 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
+- 2026-12-06 12:04&nbsp;&nbsp; [SR-IOV](/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
 - 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
 - 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
 - 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio

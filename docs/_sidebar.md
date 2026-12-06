@@ -328,6 +328,9 @@
     - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
     - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
     - [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)
+  - RT
+    - [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)
+    - [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)
   - Software
     - [构建 deb 包](/0502_Linux_Software_BuildDeb)
     - [构建 rpm 包](/0503_Linux_Software_BuildRPM)
@@ -347,6 +350,8 @@
   - Virt
     - [VT-x 与 EPT](/0785_Linux_Virt_EPT)
     - [KVM 实现原理](/0784_Linux_Virt_KVMImpl)
+    - [嵌套虚拟化](/0790_Linux_Virt_Nested)
+    - [SR-IOV](/0789_Linux_Virt_SRIOV)
     - [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)
     - [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)
     - [virtio 设备模型](/0786_Linux_Virt_Virtio)
@@ -833,4 +838,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1204321206</sub></kbd>
+<kbd><sub>@1205031206</sub></kbd>

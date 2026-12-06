@@ -6004,6 +6004,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Virt SRIOV",
+      "group": 3,
+      "title": "SR-IOV",
+      "url": "https://junxnone.github.io/linux/#/0789_Linux_Virt_SRIOV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt Nested",
+      "group": 3,
+      "title": "嵌套虚拟化",
+      "url": "https://junxnone.github.io/linux/#/0790_Linux_Virt_Nested",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT PREEMPTRT",
+      "group": 3,
+      "title": "PREEMPT_RT",
+      "url": "https://junxnone.github.io/linux/#/0791_Linux_RT_PREEMPTRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT Cyclictest",
+      "group": 3,
+      "title": "cyclictest 延迟测量",
+      "url": "https://junxnone.github.io/linux/#/0792_Linux_RT_Cyclictest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
