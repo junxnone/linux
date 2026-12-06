@@ -6859,6 +6859,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver BlockDev",
+      "group": 3,
+      "title": "块设备驱动",
+      "url": "https://junxnone.github.io/linux/#/0884_Linux_Driver_BlockDev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver SCSI",
+      "group": 3,
+      "title": "SCSI 子系统",
+      "url": "https://junxnone.github.io/linux/#/0885_Linux_Driver_SCSI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
