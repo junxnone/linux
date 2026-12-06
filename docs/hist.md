@@ -4,6 +4,13 @@
 
 #### **Created**
 
+- 2026-12-06 11:55&nbsp;&nbsp; [D-Bus](/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
+- 2026-12-06 11:55&nbsp;&nbsp; [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
+- 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
+- 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
+- 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
+- 2026-12-06 11:54&nbsp;&nbsp; [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Qdisc
+- 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
 - 2026-12-06 11:54&nbsp;&nbsp; [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPCongestion
 - 2026-12-06 11:54&nbsp;&nbsp; [TCP 状态机](/0751_Linux_Kernel_TCPState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPState
 - 2026-12-06 11:54&nbsp;&nbsp; [IP 层与路由查找](/0750_Linux_Kernel_IPRoute)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IPRoute
@@ -756,6 +763,13 @@
 
 #### **Updated**
 
+- 2026-12-06 11:55&nbsp;&nbsp; [D-Bus](/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
+- 2026-12-06 11:55&nbsp;&nbsp; [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
+- 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
+- 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
+- 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
+- 2026-12-06 11:54&nbsp;&nbsp; [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Qdisc
+- 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
 - 2026-12-06 11:54&nbsp;&nbsp; [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPCongestion
 - 2026-12-06 11:54&nbsp;&nbsp; [TCP 状态机](/0751_Linux_Kernel_TCPState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPState
 - 2026-12-06 11:54&nbsp;&nbsp; [IP 层与路由查找](/0750_Linux_Kernel_IPRoute)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IPRoute

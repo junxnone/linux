@@ -5680,6 +5680,69 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel UDPQUIC",
+      "group": 3,
+      "title": "UDP 与 QUIC",
+      "url": "https://junxnone.github.io/linux/#/0753_Linux_Kernel_UDPQUIC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Qdisc",
+      "group": 3,
+      "title": "qdisc 队列规则",
+      "url": "https://junxnone.github.io/linux/#/0754_Linux_Kernel_Qdisc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Netlink",
+      "group": 3,
+      "title": "netlink",
+      "url": "https://junxnone.github.io/linux/#/0755_Linux_Kernel_Netlink",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel VethBridge",
+      "group": 3,
+      "title": "veth 与网桥",
+      "url": "https://junxnone.github.io/linux/#/0756_Linux_Kernel_VethBridge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel mac80211",
+      "group": 3,
+      "title": "无线 mac80211",
+      "url": "https://junxnone.github.io/linux/#/0757_Linux_Kernel_mac80211",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC EventFD",
+      "group": 3,
+      "title": "eventfd signalfd timerfd",
+      "url": "https://junxnone.github.io/linux/#/0758_Linux_IPC_EventFD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC DBus",
+      "group": 3,
+      "title": "D-Bus",
+      "url": "https://junxnone.github.io/linux/#/0759_Linux_IPC_DBus",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7978,6 +8041,41 @@
       "expand": true
     },
     {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UDPQUIC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Qdisc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Netlink",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel VethBridge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel mac80211",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download magnetW",
       "value": 3,
@@ -8841,6 +8939,20 @@
     {
       "source": "linux Linux IPC",
       "target": "linux Linux IPC UnixSocket",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC EventFD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC DBus",
       "value": 3,
       "visible": true,
       "expand": true
