@@ -6544,6 +6544,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver PanelBacklight",
+      "group": 3,
+      "title": "显示面板与背光",
+      "url": "https://junxnone.github.io/linux/#/0849_Linux_Driver_PanelBacklight",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

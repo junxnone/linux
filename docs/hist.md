@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
 - 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
@@ -852,6 +853,7 @@
 
 #### **Updated**
 
+- 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
 - 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC

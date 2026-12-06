@@ -263,6 +263,7 @@
     - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
     - [PWM](/0825_Linux_Driver_PWM)
+    - [显示面板与背光](/0849_Linux_Driver_PanelBacklight)
     - [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)
     - [RTC](/0827_Linux_Driver_RTC)
     - [regmap](/0816_Linux_Driver_Regmap)
@@ -895,4 +896,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1230581206</sub></kbd>
+<kbd><sub>@1231061206</sub></kbd>
