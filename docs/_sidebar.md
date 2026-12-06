@@ -174,12 +174,14 @@
     - [容量规划](/0637_Linux_Perf_Capacity)
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
+    - [DAMON 访问监控](/0655_Linux_Perf_DAMON)
     - [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)
     - [内存碎片分析](/0651_Linux_Perf_Fragmentation)
     - [CPU governor 调优](/0646_Linux_Perf_Governor)
     - [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
     - [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)
     - [负载](/0304_Linux_Perf_LoadAverage)
+    - [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)
     - [内存带宽测试](/0322_Linux_Perf_MemoryBandwidth)
     - [内存泄漏排查](/0318_Linux_Perf_MemoryLeak)
     - [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)
@@ -193,11 +195,13 @@
     - [运行队列与调度延迟](/0313_Linux_Perf_RunQueue)
     - [SMT 超线程影响](/0644_Linux_Perf_SMT)
     - [采样与追踪的区别](/0305_Linux_Perf_SamplingTracing)
+    - [THP 与 HugePages 调优](/0652_Linux_Perf_THP)
     - [性能工具全景图](/0635_Linux_Perf_ToolsMap)
     - [排错流程](/0302_Linux_Perf_Troubleshooting)
     - [USE 方法](/0300_Linux_Perf_USE)
     - [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)
     - [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)
+    - [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)
   - [权限](/0184_Linux_Permission)
     - [特殊权限](/0203_Linux_Permission_Special)
     - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
@@ -694,4 +698,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1125051206</sub></kbd>
+<kbd><sub>@1125341206</sub></kbd>

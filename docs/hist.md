@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:25&nbsp;&nbsp; [DAMON 访问监控](/0655_Linux_Perf_DAMON)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DAMON
+- 2026-12-06 11:25&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
+- 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
+- 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
 - 2026-12-06 11:24&nbsp;&nbsp; [内存碎片分析](/0651_Linux_Perf_Fragmentation)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Fragmentation
 - 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
 - 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
@@ -656,6 +660,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:25&nbsp;&nbsp; [DAMON 访问监控](/0655_Linux_Perf_DAMON)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DAMON
+- 2026-12-06 11:25&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
+- 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
+- 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
 - 2026-12-06 11:24&nbsp;&nbsp; [内存碎片分析](/0651_Linux_Perf_Fragmentation)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Fragmentation
 - 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
 - 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU

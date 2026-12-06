@@ -4780,6 +4780,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Perf THP",
+      "group": 3,
+      "title": "THP 与 HugePages 调优",
+      "url": "https://junxnone.github.io/linux/#/0652_Linux_Perf_THP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf zswap",
+      "group": 3,
+      "title": "zswap 与 swappiness 调优",
+      "url": "https://junxnone.github.io/linux/#/0653_Linux_Perf_zswap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf MemcgThrottle",
+      "group": 3,
+      "title": "内存 cgroup 限流排查",
+      "url": "https://junxnone.github.io/linux/#/0654_Linux_Perf_MemcgThrottle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf DAMON",
+      "group": 3,
+      "title": "DAMON 访问监控",
+      "url": "https://junxnone.github.io/linux/#/0655_Linux_Perf_DAMON",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
