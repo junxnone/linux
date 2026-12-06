@@ -237,14 +237,20 @@
     - [openSUSE](/0479_Linux_Distro_openSUSE)
   - Driver
     - [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)
+    - [完整字符设备实战](/0813_Linux_Driver_CharDemo)
+    - [class 与 device](/0815_Linux_Driver_ClassDevice)
     - [异步通知 fasync](/0811_Linux_Driver_Fasync)
     - [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)
     - [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)
     - [内核定时器](/0807_Linux_Driver_KernelTimer)
     - [kthread 内核线程](/0805_Linux_Driver_Kthread)
     - [内核链表与哈希表](/0804_Linux_Driver_ListHash)
+    - [misc 设备](/0812_Linux_Driver_Misc)
     - [模块加载流程](/0809_Linux_Driver_ModuleLoad)
+    - [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)
+    - [regmap](/0816_Linux_Driver_Regmap)
     - [等待队列](/0806_Linux_Driver_WaitQueue)
+    - [devres 托管资源](/0814_Linux_Driver_devres)
   - Embedded
     - [BSP](/0473_Linux_Embedded_BSP)
     - [Buildroot](/0471_Linux_Embedded_Buildroot)
@@ -858,4 +864,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1209251206</sub></kbd>
+<kbd><sub>@1221441206</sub></kbd>

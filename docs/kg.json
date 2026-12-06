@@ -6211,6 +6211,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver Misc",
+      "group": 3,
+      "title": "misc 设备",
+      "url": "https://junxnone.github.io/linux/#/0812_Linux_Driver_Misc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver CharDemo",
+      "group": 3,
+      "title": "完整字符设备实战",
+      "url": "https://junxnone.github.io/linux/#/0813_Linux_Driver_CharDemo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver devres",
+      "group": 3,
+      "title": "devres 托管资源",
+      "url": "https://junxnone.github.io/linux/#/0814_Linux_Driver_devres",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ClassDevice",
+      "group": 3,
+      "title": "class 与 device",
+      "url": "https://junxnone.github.io/linux/#/0815_Linux_Driver_ClassDevice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Regmap",
+      "group": 3,
+      "title": "regmap",
+      "url": "https://junxnone.github.io/linux/#/0816_Linux_Driver_Regmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Pinctrl",
+      "group": 3,
+      "title": "pinctrl 子系统",
+      "url": "https://junxnone.github.io/linux/#/0817_Linux_Driver_Pinctrl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

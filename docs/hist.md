@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
+- 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
+- 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
+- 2026-12-06 12:20&nbsp;&nbsp; [devres 托管资源](/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
+- 2026-12-06 12:20&nbsp;&nbsp; [完整字符设备实战](/0813_Linux_Driver_CharDemo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CharDemo
+- 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
 - 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
 - 2026-12-06 12:08&nbsp;&nbsp; [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockingIO
 - 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
@@ -815,6 +821,12 @@
 
 #### **Updated**
 
+- 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
+- 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
+- 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
+- 2026-12-06 12:20&nbsp;&nbsp; [devres 托管资源](/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
+- 2026-12-06 12:20&nbsp;&nbsp; [完整字符设备实战](/0813_Linux_Driver_CharDemo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CharDemo
+- 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
 - 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
 - 2026-12-06 12:08&nbsp;&nbsp; [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockingIO
 - 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
