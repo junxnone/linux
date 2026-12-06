@@ -524,6 +524,12 @@
     - [bc 浮点计算工具](/0030_Tools_bc)
     - [cal 日历小工具](/0007_Tools_cal)
     - [date - 时间管理工具](/0024_Tools_date)
+  - Dev
+    - [readelf objdump nm](/0549_Tools_Dev_Binutils)
+    - [Makefile 编写](/0545_Tools_Dev_Makefile)
+    - [ccache](/0547_Tools_Dev_ccache)
+    - [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)
+    - [pkg-config](/0546_Tools_Dev_pkgconfig)
   - Perf
     - [火焰图](/0340_Tools_Perf_FlameGraph)
     - [off-CPU 分析](/0341_Tools_Perf_OffCPU)
@@ -581,4 +587,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1102311206</sub></kbd>
+<kbd><sub>@1104531206</sub></kbd>

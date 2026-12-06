@@ -3817,6 +3817,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Dev Makefile",
+      "group": 3,
+      "title": "Makefile 编写",
+      "url": "https://junxnone.github.io/linux/#/0545_Tools_Dev_Makefile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Dev pkgconfig",
+      "group": 3,
+      "title": "pkg-config",
+      "url": "https://junxnone.github.io/linux/#/0546_Tools_Dev_pkgconfig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Dev ccache",
+      "group": 3,
+      "title": "ccache",
+      "url": "https://junxnone.github.io/linux/#/0547_Tools_Dev_ccache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Dev clangLLVM",
+      "group": 3,
+      "title": "clang 与 LLVM",
+      "url": "https://junxnone.github.io/linux/#/0548_Tools_Dev_clangLLVM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Dev Binutils",
+      "group": 3,
+      "title": "readelf objdump nm",
+      "url": "https://junxnone.github.io/linux/#/0549_Tools_Dev_Binutils",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

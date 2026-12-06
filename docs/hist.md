@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
+- 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
+- 2026-12-06 11:04&nbsp;&nbsp; [ccache](/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
+- 2026-12-06 11:04&nbsp;&nbsp; [pkg-config](/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
+- 2026-12-06 11:03&nbsp;&nbsp; [Makefile 编写](/0545_Tools_Dev_Makefile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Makefile
 - 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
 - 2026-12-06 11:01&nbsp;&nbsp; [lftp](/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
 - 2026-12-06 11:01&nbsp;&nbsp; [sshfs](/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
@@ -549,6 +554,11 @@
 
 #### **Updated**
 
+- 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
+- 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
+- 2026-12-06 11:04&nbsp;&nbsp; [ccache](/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
+- 2026-12-06 11:04&nbsp;&nbsp; [pkg-config](/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
+- 2026-12-06 11:03&nbsp;&nbsp; [Makefile 编写](/0545_Tools_Dev_Makefile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Makefile
 - 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
 - 2026-12-06 11:01&nbsp;&nbsp; [lftp](/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
 - 2026-12-06 11:01&nbsp;&nbsp; [sshfs](/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
