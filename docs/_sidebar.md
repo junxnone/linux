@@ -121,6 +121,7 @@
     - [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)
     - [core dump](/0349_Linux_Debug_CoreDump)
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
+    - [内核 oops 速读](/0690_Linux_Debug_OopsRead)
     - [Magic SysRq](/0686_Linux_Debug_SysRq)
     - [coredumpctl](/0688_Linux_Debug_coredumpctl)
     - [gdb 调试](/0350_Linux_Debug_gdb)
@@ -176,6 +177,9 @@
     - [CPU 缓存与 perf 计数器](/0315_Linux_Perf_CPUCache)
     - [CPU 使用率分解](/0311_Linux_Perf_CPUUsage)
     - [容量规划](/0637_Linux_Perf_Capacity)
+    - [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)
+    - [内存泄漏案例](/0693_Linux_Perf_CaseMemLeak)
+    - [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)
     - [cgroup 内存限制](/0321_Linux_Perf_CgroupMemory)
     - [conntrack 排查](/0666_Linux_Perf_Conntrack)
     - [上下文切换](/0312_Linux_Perf_ContextSwitch)
@@ -733,4 +737,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1133221206</sub></kbd>
+<kbd><sub>@1133541206</sub></kbd>

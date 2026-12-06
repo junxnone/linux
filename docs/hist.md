@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-06 11:33&nbsp;&nbsp; [内存泄漏案例](/0693_Linux_Perf_CaseMemLeak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseMemLeak
+- 2026-12-06 11:33&nbsp;&nbsp; [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
+- 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
+- 2026-12-06 11:33&nbsp;&nbsp; [内核 oops 速读](/0690_Linux_Debug_OopsRead)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:OopsRead
 - 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
 - 2026-12-06 11:32&nbsp;&nbsp; [coredumpctl](/0688_Linux_Debug_coredumpctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:coredumpctl
 - 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
@@ -694,6 +698,10 @@
 
 #### **Updated**
 
+- 2026-12-06 11:33&nbsp;&nbsp; [内存泄漏案例](/0693_Linux_Perf_CaseMemLeak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseMemLeak
+- 2026-12-06 11:33&nbsp;&nbsp; [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
+- 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
+- 2026-12-06 11:33&nbsp;&nbsp; [内核 oops 速读](/0690_Linux_Debug_OopsRead)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:OopsRead
 - 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
 - 2026-12-06 11:32&nbsp;&nbsp; [coredumpctl](/0688_Linux_Debug_coredumpctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:coredumpctl
 - 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
