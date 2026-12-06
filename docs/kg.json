@@ -5563,6 +5563,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel CXL",
+      "group": 3,
+      "title": "CXL 内存",
+      "url": "https://junxnone.github.io/linux/#/0739_Linux_Kernel_CXL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memcg",
+      "group": 3,
+      "title": "memcg 实现",
+      "url": "https://junxnone.github.io/linux/#/0740_Linux_Kernel_Memcg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Journaling",
+      "group": 3,
+      "title": "日志与崩溃一致性",
+      "url": "https://junxnone.github.io/linux/#/0741_Linux_Kernel_Journaling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -7765,6 +7792,27 @@
     {
       "source": "linux Linux Kernel",
       "target": "linux Linux Kernel MemHotplug",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel CXL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Memcg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Journaling",
       "value": 3,
       "visible": true,
       "expand": true

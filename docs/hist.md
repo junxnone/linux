@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-06 11:50&nbsp;&nbsp; [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Journaling
+- 2026-12-06 11:50&nbsp;&nbsp; [memcg 实现](/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
+- 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
 - 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
@@ -743,6 +746,9 @@
 
 #### **Updated**
 
+- 2026-12-06 11:50&nbsp;&nbsp; [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Journaling
+- 2026-12-06 11:50&nbsp;&nbsp; [memcg 实现](/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
+- 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
 - 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc

@@ -8,6 +8,7 @@
     - [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
     - [编译与安装内核](/0355_Linux_Kernel_Build)
     - [CMA 连续内存](/0735_Linux_Kernel_CMA)
+    - [CXL 内存](/0739_Linux_Kernel_CXL)
     - [时钟与定时器](/0379_Linux_Kernel_Clock)
     - [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)
     - [内核启动参数](/0356_Linux_Kernel_Cmdline)
@@ -30,11 +31,13 @@
     - [硬中断与软中断](/0377_Linux_Kernel_IRQ)
     - [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
     - [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
+    - [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)
     - [KSM 内存合并](/0733_Linux_Kernel_KSM)
     - [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
     - [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
     - [MGLRU](/0732_Linux_Kernel_MGLRU)
     - [内存热插拔](/0738_Linux_Kernel_MemHotplug)
+    - [memcg 实现](/0740_Linux_Kernel_Memcg)
     - Memory
       - [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
       - [大页与透明大页](/0387_Linux_Kernel_Memory_HugePage)
@@ -782,4 +785,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1150351206</sub></kbd>
+<kbd><sub>@1150581206</sub></kbd>
