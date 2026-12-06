@@ -6841,6 +6841,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver SRIOVNIC",
+      "group": 3,
+      "title": "SR-IOV 网卡驱动",
+      "url": "https://junxnone.github.io/linux/#/0882_Linux_Driver_SRIOVNIC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver WifiCfg80211",
+      "group": 3,
+      "title": "Wi-Fi 驱动 cfg80211",
+      "url": "https://junxnone.github.io/linux/#/0883_Linux_Driver_WifiCfg80211",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

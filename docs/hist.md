@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
+- 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
 - 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
 - 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
 - 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
@@ -885,6 +887,8 @@
 
 #### **Updated**
 
+- 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
+- 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
 - 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
 - 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
 - 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
