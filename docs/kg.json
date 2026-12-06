@@ -6598,6 +6598,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Driver GPUVirt",
+      "group": 3,
+      "title": "GPU 虚拟化",
+      "url": "https://junxnone.github.io/linux/#/0855_Linux_Driver_GPUVirt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug CrashTool",
+      "group": 3,
+      "title": "crash 工具实战",
+      "url": "https://junxnone.github.io/linux/#/0856_Linux_Debug_CrashTool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver JTAG",
+      "group": 3,
+      "title": "JTAG 与 OpenOCD",
+      "url": "https://junxnone.github.io/linux/#/0857_Linux_Driver_JTAG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug kmemleak",
+      "group": 3,
+      "title": "kmemleak",
+      "url": "https://junxnone.github.io/linux/#/0858_Linux_Debug_kmemleak",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug KCSAN",
+      "group": 3,
+      "title": "KCSAN 数据竞争检测",
+      "url": "https://junxnone.github.io/linux/#/0859_Linux_Debug_KCSAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

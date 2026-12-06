@@ -4,6 +4,11 @@
 
 #### **Created**
 
+- 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
+- 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
+- 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
+- 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
 - 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
 - 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
 - 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
@@ -858,6 +863,11 @@
 
 #### **Updated**
 
+- 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
+- 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
+- 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
+- 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
 - 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
 - 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
 - 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero

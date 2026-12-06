@@ -211,12 +211,15 @@
   - Debug
     - [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)
     - [core dump](/0349_Linux_Debug_CoreDump)
+    - [crash 工具实战](/0856_Linux_Debug_CrashTool)
     - [死锁与卡死排查](/0352_Linux_Debug_Deadlock)
+    - [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)
     - [内核 oops 速读](/0690_Linux_Debug_OopsRead)
     - [Magic SysRq](/0686_Linux_Debug_SysRq)
     - [coredumpctl](/0688_Linux_Debug_coredumpctl)
     - [gdb 调试](/0350_Linux_Debug_gdb)
     - [kdump 与 crash](/0351_Linux_Debug_kdump)
+    - [kmemleak](/0858_Linux_Debug_kmemleak)
     - [pstore 与 ramoops](/0687_Linux_Debug_pstore)
   - Deploy
     - [Apache](/0619_Linux_Deploy_Apache)
@@ -249,10 +252,12 @@
     - [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)
     - [异步通知 fasync](/0811_Linux_Driver_Fasync)
     - [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)
+    - [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)
     - [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)
     - [ADC 与 IIO 子系统](/0826_Linux_Driver_IIO)
     - [IOMMU 驱动](/0821_Linux_Driver_IOMMU)
     - [input 子系统](/0829_Linux_Driver_Input)
+    - [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)
     - [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)
     - [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)
     - [内核定时器](/0807_Linux_Driver_KernelTimer)
@@ -901,4 +906,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1234441206</sub></kbd>
+<kbd><sub>@1235191206</sub></kbd>
