@@ -3,7 +3,7 @@
 | Title     | Linux Kernel TCPCongestion                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:54:19Z`                               |
-| Updated @ | `2026-12-06T03:54:19Z`                               |
+| Updated @ | `2026-12-07T03:54:44Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/752) |
 
@@ -64,16 +64,16 @@ MSS）、`rtt`（平滑值/方差）、`pacing_rate`、`delivery_rate`、`retran
 
 ## 关键机制
 
-| 机制             | 说明                                                 |
-| -------------- | -------------------------------------------------- |
-| **初始窗口 IW10**  | 起始 cwnd = 10 MSS，加速短连接                             |
-| 快速重传           | 3 个重复 ACK 即重发，不等超时                                 |
-| **SACK**       | 选择性确认，精确重传丢失段                                      |
-| **RACK/TLP**   | 基于时间的丢包检测与尾丢失探测，减少 RTO                             |
-| **ECN**        | 路由器标记拥塞而非丢包：`net.ipv4.tcp_ecn=1`                   |
-| **pacing**（fq） | 按速率均匀发包，避免突发，BBR 必需，`tc qdisc ... fq`，见 qdisc 队列规则 |
-| 慢启动重启          | 空闲后重新慢启动，`tcp_slow_start_after_idle=0` 关闭          |
-| 接收窗口自动调节       | `tcp_moderate_rcvbuf`                              |
+| 机制             | 说明                                                                               |
+| -------------- | -------------------------------------------------------------------------------- |
+| **初始窗口 IW10**  | 起始 cwnd = 10 MSS，加速短连接                                                           |
+| 快速重传           | 3 个重复 ACK 即重发，不等超时                                                               |
+| **SACK**       | 选择性确认，精确重传丢失段                                                                    |
+| **RACK/TLP**   | 基于时间的丢包检测与尾丢失探测，减少 RTO                                                           |
+| **ECN**        | 路由器标记拥塞而非丢包：`net.ipv4.tcp_ecn=1`                                                 |
+| **pacing**（fq） | 按速率均匀发包，避免突发，BBR 必需，`tc qdisc ... fq`，见 [qdisc 队列规则](0754_Linux_Kernel_Qdisc.md) |
+| 慢启动重启          | 空闲后重新慢启动，`tcp_slow_start_after_idle=0` 关闭                                        |
+| 接收窗口自动调节       | `tcp_moderate_rcvbuf`                                                            |
 
 ## 内核插件接口
 

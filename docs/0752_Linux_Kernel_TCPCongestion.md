@@ -2,7 +2,7 @@
 Title | Linux Kernel TCPCongestion
 -- | --
 Created @ | `2026-12-06T03:54:19Z`
-Updated @| `2026-12-06T03:54:19Z`
+Updated @| `2026-12-07T03:54:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/752)
 
@@ -66,7 +66,7 @@ ip route change default via 10.0.0.1 congctl dctcp
 | **SACK** | 选择性确认，精确重传丢失段 |
 | **RACK/TLP** | 基于时间的丢包检测与尾丢失探测，减少 RTO |
 | **ECN** | 路由器标记拥塞而非丢包：`net.ipv4.tcp_ecn=1` |
-| **pacing**（fq） | 按速率均匀发包，避免突发，BBR 必需，`tc qdisc ... fq`，见 qdisc 队列规则 |
+| **pacing**（fq） | 按速率均匀发包，避免突发，BBR 必需，`tc qdisc ... fq`，见 [qdisc 队列规则](0754_Linux_Kernel_Qdisc.md) |
 | 慢启动重启 | 空闲后重新慢启动，`tcp_slow_start_after_idle=0` 关闭 |
 | 接收窗口自动调节 | `tcp_moderate_rcvbuf` |
 
@@ -106,5 +106,6 @@ tc -s qdisc show dev eth0                               # 队列丢包 / 排队
 
 - RFC 5681 (TCP Congestion Control)、RFC 8312 (CUBIC)
 - [BBR](https://github.com/google/bbr)
+
 
 
