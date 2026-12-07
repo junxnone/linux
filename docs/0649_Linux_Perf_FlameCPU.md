@@ -2,7 +2,7 @@
 Title | Linux Perf FlameCPU
 -- | --
 Created @ | `2026-12-06T03:24:25Z`
-Updated @| `2026-12-06T03:24:25Z`
+Updated @| `2026-12-07T03:57:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/649)
 
@@ -60,7 +60,7 @@ flowchart TB
 | `tcp_sendmsg`、`net_rx_action` 宽 | 网络栈开销，见 [socket 与 TCP](0399_Linux_Kernel_Network_Socket.md) |
 | `[unknown]` 很多 | 缺符号或帧指针，安装 debuginfo、加 `-fno-omit-frame-pointer` |
 | `native_queued_spin_lock_slowpath` | 内核自旋锁争用 |
-| 解释器栈（`PyEval_EvalFrameDefault`） | 看 py-spy，见 py-spy 与 Python 剖析 |
+| 解释器栈（`PyEval_EvalFrameDefault`） | 看 py-spy，见 [py-spy 与 Python 剖析](0674_Linux_Perf_pyspy.md) |
 | `__softirqentry_text_start` | 软中断，见 [硬中断与软中断](0377_Linux_Kernel_IRQ.md) |
 
 ## 实用技巧
@@ -80,5 +80,6 @@ flowchart TB
 ## Reference
 
 - [Flame Graphs (Brendan Gregg)](https://www.brendangregg.com/flamegraphs.html)
+
 
 
