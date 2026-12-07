@@ -2,7 +2,7 @@
 Title | Security gVisorKata
 -- | --
 Created @ | `2026-12-07T03:27:52Z`
-Updated @| `2026-12-07T03:27:52Z`
+Updated @| `2026-12-07T04:02:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/921)
 
@@ -82,7 +82,7 @@ overhead: { podFixed: { cpu: 250m, memory: 160Mi } }
 
 | 场景 | 建议 |
 | -- | -- |
-| 自家可信微服务 | runc + 加固（seccomp、AppArmor、非 root、只读根），见 seccomp profile |
+| 自家可信微服务 | runc + 加固（seccomp、AppArmor、非 root、只读根），见 [seccomp profile](0922_Security_seccompProfile.md) |
 | 运行**用户提交的代码**（Serverless、CI runner、在线 IDE） | gVisor 或 Kata（强隔离） |
 | 需要完整 Linux 兼容（内核模块、特殊 syscall、GPU 直通） | **Kata** |
 | 无 KVM（嵌套虚拟化受限的云主机） | **gVisor（systrap）** |
@@ -99,5 +99,6 @@ overhead: { podFixed: { cpu: 250m, memory: 160Mi } }
 
 - [gVisor](https://gvisor.dev/docs/)
 - [Kata Containers](https://katacontainers.io/docs/)
+
 
 
