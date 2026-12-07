@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:56&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
+- 2026-12-07 11:56&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
+- 2026-12-07 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
+- 2026-12-07 11:55&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-07 11:55&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
 - 2026-12-07 11:55&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
 - 2026-12-07 11:55&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
@@ -1196,7 +1200,6 @@
 - 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
-- 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
 - 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
 - 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
 - 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
@@ -1213,12 +1216,10 @@
 - 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
 - 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
 - 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
-- 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
 - 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
 - 2026-12-06 11:58&nbsp;&nbsp; [user namespace](/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
 - 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
 - 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
-- 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
 - 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
 - 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
 - 2026-12-06 11:54&nbsp;&nbsp; [IP 层与路由查找](/0750_Linux_Kernel_IPRoute)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IPRoute
@@ -1226,7 +1227,6 @@
 - 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
-- 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
