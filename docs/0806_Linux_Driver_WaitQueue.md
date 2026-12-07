@@ -2,7 +2,7 @@
 Title | Linux Driver WaitQueue
 -- | --
 Created @ | `2026-12-06T04:08:21Z`
-Updated @| `2026-12-06T04:08:21Z`
+Updated @| `2026-12-07T03:48:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/806)
 
@@ -75,7 +75,7 @@ static __poll_t my_poll(struct file *f, poll_table *wait) {
 }
 ```
 
-详见 poll 与 select](0433_Driver_Char_poll.md)，阻塞与非阻塞见 [阻塞与非阻塞 IO。
+详见 [poll 与 select](0433_Driver_Char_poll.md)，阻塞与非阻塞见 [阻塞与非阻塞 IO](0810_Linux_Driver_BlockingIO.md)。
 
 ## 丢失唤醒的防范
 
@@ -111,5 +111,6 @@ sudo bpftool ... ; sudo trace-cmd record -e sched:sched_wakeup -e sched:sched_sw
 
 - [内核文档 waitqueue](https://docs.kernel.org/driver-api/basics.html)
 - 《Linux Device Drivers》第 6 章 "Sleeping"
+
 
 
