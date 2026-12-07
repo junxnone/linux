@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:42&nbsp;&nbsp; [Docker Compose](/0611_Linux_Container_Compose)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Compose
+- 2026-12-07 11:42&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
+- 2026-12-07 11:41&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
+- 2026-12-07 11:41&nbsp;&nbsp; [Pod 与 Service](/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
 - 2026-12-07 11:41&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
 - 2026-12-07 11:41&nbsp;&nbsp; [LVS](/0902_Linux_Cloud_LVS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:LVS
 - 2026-12-07 11:41&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
@@ -1041,11 +1045,8 @@
 - 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
 - 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
 - 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
-- 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
-- 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
 - 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
-- 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
 - 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
@@ -1314,7 +1315,6 @@
 - 2026-12-06 11:18&nbsp;&nbsp; [containerd 与 nerdctl](/0614_Linux_Container_containerd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:containerd
 - 2026-12-06 11:17&nbsp;&nbsp; [Podman](/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
 - 2026-12-06 11:17&nbsp;&nbsp; [Dockerfile 最佳实践](/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile
-- 2026-12-06 11:17&nbsp;&nbsp; [Docker Compose](/0611_Linux_Container_Compose)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Compose
 - 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
 - 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
