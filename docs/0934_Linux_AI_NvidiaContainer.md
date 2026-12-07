@@ -2,14 +2,14 @@
 Title | Linux AI NvidiaContainer
 -- | --
 Created @ | `2026-12-07T03:31:48Z`
-Updated @| `2026-12-07T03:31:48Z`
+Updated @| `2026-12-07T03:38:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/934)
 
 ---
 # GPU 容器 nvidia-container-toolkit
 
-**NVIDIA Container Toolkit** 让容器访问宿主机 GPU：它在容器启动时通过 runtime hook 把 `/dev/nvidia*` 设备节点、驱动库（`libcuda.so` 等）注入容器。**容器内不需要装驱动，只需宿主机装驱动**，镜像里放 CUDA 运行时库即可。容器基础见 Docker 基础。
+**NVIDIA Container Toolkit** 让容器访问宿主机 GPU：它在容器启动时通过 runtime hook 把 `/dev/nvidia*` 设备节点、驱动库（`libcuda.so` 等）注入容器。**容器内不需要装驱动，只需宿主机装驱动**，镜像里放 CUDA 运行时库即可。容器基础见 [Docker 基础](0295_Linux_Container_Docker.md)。
 
 ## 安装与配置
 
@@ -56,5 +56,6 @@ docker run --device nvidia.com/gpu=all ...
 ## Reference
 
 - NVIDIA Container Toolkit 文档
+
 
 
