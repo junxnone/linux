@@ -3,7 +3,7 @@
 | Title     | Tools Dev Sanitizer                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:04:49Z`                               |
-| Updated @ | `2026-12-06T03:04:49Z`                               |
+| Updated @ | `2026-12-07T04:03:36Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/552) |
 
@@ -75,7 +75,8 @@ valgrind --tool=massif ./main          # 堆内存剖析
   - 日常开发与 CI：**ASan + UBSan** 常开，速度可接受。
   - 无法重编译或第三方二进制：**Valgrind**。
   - 多线程：**TSan**（不能与 ASan 同用）。
-  - 崩溃分析配合 gdb\](0243\_Tools\_gdb.md)、\[AddressSanitizer 崩溃分析。
+  - 崩溃分析配合 [gdb](0243_Tools_gdb.md)、[AddressSanitizer
+    崩溃分析](0689_Linux_Debug_ASan.md)。
   - 生产环境不要启用 sanitizer，可用 `GWP-ASan` 采样检测。
 
 ## 注意
