@@ -3,7 +3,7 @@
 | Title     | Linux Basic Locale                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T02:47:37Z`                               |
-| Updated @ | `2026-12-06T02:47:37Z`                               |
+| Updated @ | `2026-12-07T03:39:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/489) |
 
@@ -23,7 +23,7 @@ locale 设置有关。
 | GBK / GB2312 | 中文旧编码                     |
 | UTF-8        | 变长 1–4 字节，兼容 ASCII，现代系统默认 |
 
-文件内容转换见 iconv。
+文件内容转换见 [iconv](0532_Tools_Text_iconv.md)。
 
 ## locale 名称与变量
 
