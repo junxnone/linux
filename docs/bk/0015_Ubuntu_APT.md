@@ -3,23 +3,13 @@
 | Title     | Ubuntu APT                                          |
 | --------- | --------------------------------------------------- |
 | Created @ | `2020-06-03T03:19:10Z`                              |
-| Updated @ | `2023-06-06T14:34:35Z`                              |
+| Updated @ | `2026-12-07T05:22:18Z`                              |
 | Labels    | \`\`                                                |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/15) |
 
 -----
 
 # APT Ubuntu 包管理工具
-
-## Reference
-
-  - [Ubuntu apt man
-    page](http://manpages.ubuntu.com/manpages/bionic/man8/apt.8.html)
-  - [Apt
-    Guide](https://www.debian.org/doc/manuals/apt-guide/index.en.html)
-  - [apt repo - Github](https://github.com/Debian/apt/tree/master/doc)
-
-## Brief
 
   - Package Management System
   - apt & apt-get
@@ -176,3 +166,11 @@
 <!-- end list -->
 
     apt-cache showpkg xxx
+
+## Reference
+
+  - [Ubuntu apt man
+    page](http://manpages.ubuntu.com/manpages/bionic/man8/apt.8.html)
+  - [Apt
+    Guide](https://www.debian.org/doc/manuals/apt-guide/index.en.html)
+  - [apt repo - Github](https://github.com/Debian/apt/tree/master/doc)
