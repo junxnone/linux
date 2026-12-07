@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:59&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
+- 2026-12-07 11:59&nbsp;&nbsp; [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
+- 2026-12-07 11:58&nbsp;&nbsp; [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
+- 2026-12-07 11:58&nbsp;&nbsp; [NVMe 调优](/0656_Linux_Perf_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NVMe
 - 2026-12-07 11:58&nbsp;&nbsp; [网卡多队列 RSS RPS RFS](/0663_Linux_Perf_NICQueues)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICQueues
 - 2026-12-07 11:58&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
 - 2026-12-07 11:58&nbsp;&nbsp; [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
@@ -1274,7 +1278,6 @@
 - 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
 - 2026-12-06 11:31&nbsp;&nbsp; [LTTng](/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
 - 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
-- 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
 - 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
 - 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
@@ -1291,11 +1294,9 @@
 - 2026-12-06 11:28&nbsp;&nbsp; [ioping](/0660_Tools_Perf_ioping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:ioping
 - 2026-12-06 11:28&nbsp;&nbsp; [fsync 与数据持久性](/0659_Linux_Perf_fsync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:fsync
 - 2026-12-06 11:27&nbsp;&nbsp; [I/O 调度器选择](/0657_Linux_Perf_IOScheduler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:IOScheduler
-- 2026-12-06 11:27&nbsp;&nbsp; [NVMe 调优](/0656_Linux_Perf_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NVMe
 - 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
 - 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
 - 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
-- 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
 - 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
 - 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
 - 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
@@ -1304,7 +1305,6 @@
 - 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
 - 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
 - 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
-- 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
 - 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
 - 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
 - 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
