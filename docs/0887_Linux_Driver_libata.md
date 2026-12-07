@@ -2,7 +2,7 @@
 Title | Linux Driver libata
 -- | --
 Created @ | `2026-12-06T04:44:58Z`
-Updated @| `2026-12-06T04:44:58Z`
+Updated @| `2026-12-07T03:48:40Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/887)
 
@@ -90,11 +90,12 @@ PHY/时钟/复位见 [clk 子系统](0818_Linux_Driver_Clk.md)、[reset 控制�
 
 ## 选型与现状
 
-SATA 带宽上限 **6 Gbps（约 550 MB/s）**、队列 32；高性能场景用 [NVMe 驱动](0886_Linux_Driver_NVMeDrv.md)。SATA 仍广泛用于大容量机械盘与阵列（RAID 见 RAID 与 dm 驱动、[RAID 与 mdadm](0262_FileSystem_RAID.md)）。
+SATA 带宽上限 **6 Gbps（约 550 MB/s）**、队列 32；高性能场景用 [NVMe 驱动](0886_Linux_Driver_NVMeDrv.md)。SATA 仍广泛用于大容量机械盘与阵列（RAID 见 [RAID 与 dm 驱动](0889_Linux_Driver_DMRAID.md)、[RAID 与 mdadm](0262_FileSystem_RAID.md)）。
 
 ## Reference
 
 - [libata 文档](https://docs.kernel.org/driver-api/libata.html)
 - [Serial ATA 规范](https://sata-io.org/)
+
 
 
