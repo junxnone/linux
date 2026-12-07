@@ -3,7 +3,7 @@
 | Title     | Linux Container Kubernetes                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:18:24Z`                               |
-| Updated @ | `2026-12-06T03:18:24Z`                               |
+| Updated @ | `2026-12-07T03:42:28Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/617) |
 
@@ -100,9 +100,10 @@ kubectl top pods                       # 需 metrics-server
 ## 学习路径
 
 1.  先掌握 Docker/[Dockerfile](0612_Linux_Container_Dockerfile.md)。
-2.  本地用 kind 与 minikube 起集群。
+2.  本地用 [kind 与 minikube](0618_Linux_Container_kindMinikube.md) 起集群。
 3.  学 Pod → Deployment → Service → ConfigMap/Secret → Ingress → PV。
-4.  再学 CNI 网络、CSI 存储、Helm、RBAC、监控。
+4.  再学 [CNI 网络](0771_Linux_Cloud_CNI.md)、[CSI
+    存储](0891_Linux_Cloud_CSI.md)、Helm、RBAC、监控。
 
 ## Reference
 
