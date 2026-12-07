@@ -960,6 +960,7 @@
 
 #### **Updated**
 
+- 2026-12-07 13:17&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-12-07 12:07&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
 - 2026-12-07 12:07&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
 - 2026-12-07 12:07&nbsp;&nbsp; [yq 与 xmlstarlet](/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
@@ -1031,7 +1032,6 @@
 - 2026-12-07 11:58&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
 - 2026-12-07 11:58&nbsp;&nbsp; [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
 - 2026-12-07 11:58&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
-- 2026-12-07 11:58&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-12-07 11:58&nbsp;&nbsp; [MLC 内存延迟](/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
 - 2026-12-07 11:58&nbsp;&nbsp; [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
 - 2026-12-07 11:57&nbsp;&nbsp; [CPU governor 调优](/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
