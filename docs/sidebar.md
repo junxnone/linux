@@ -41,6 +41,11 @@ mode: tree
       - @0504  # 搭建本地软件仓库
       - @0505  # 软件包签名与校验
   - 2 命令行
+    - 编辑器
+      - @0534  # Emacs
+      - @0535  # Neovim
+      - @0536  # VS Code Remote SSH
+      - @0537  # EditorConfig
     - Shell
       - @0506  # zsh 与 oh-my-zsh
       - @0507  # fish
@@ -48,14 +53,6 @@ mode: tree
       - @0509  # 命令补全机制
       - @0510  # fzf 与 zoxide
       - @0511  # Shell 启动文件加载顺序
-    - Shell 脚本
-      - @0512  # 数组与关联数组
-      - @0513  # 字符串处理与参数展开
-      - @0514  # here document
-      - @0515  # 进程替换
-      - @0516  # trap 与信号处理
-      - @0517  # 脚本最佳实践与模板
-      - @0518  # 并行执行 parallel
     - 文件操作
       - @0519  # fd 与 ripgrep
       - @0520  # dd
@@ -73,11 +70,14 @@ mode: tree
       - @0531  # perl 一行式
       - @0532  # iconv 编码转换
       - @0533  # sed 与 awk 实战案例
-    - 编辑器
-      - @0534  # Emacs
-      - @0535  # Neovim
-      - @0536  # VS Code Remote SSH
-      - @0537  # EditorConfig
+    - Shell 脚本
+      - @0512  # 数组与关联数组
+      - @0513  # 字符串处理与参数展开
+      - @0514  # here document
+      - @0515  # 进程替换
+      - @0516  # trap 与信号处理
+      - @0517  # 脚本最佳实践与模板
+      - @0518  # 并行执行 parallel
     - 远程与传输
       - @0538  # mosh
       - @0539  # autossh
@@ -113,6 +113,14 @@ mode: tree
       - @0564  # systemd-analyze
       - @0565  # 用户级 service
       - @0566  # systemd-networkd 与 resolved
+    - 日志与启动信息
+      - @0587  # journald 配置与持久化
+      - @0588  # 集中日志 Loki 与 ELK
+      - @0589  # 日志审计与留存策略
+    - 时间与主机
+      - @0590  # hwclock 硬件时钟
+      - @0591  # PTP 精确时间
+      - @0592  # 主机名与 machinectl
     - 磁盘与文件系统
       - @0567  # Btrfs 子卷与快照
       - @0568  # ZFS 基础
@@ -135,14 +143,6 @@ mode: tree
       - @0584  # Nginx 反向代理
       - @0585  # HAProxy
       - @0586  # 网络命名空间实验
-    - 日志与启动信息
-      - @0587  # journald 配置与持久化
-      - @0588  # 集中日志 Loki 与 ELK
-      - @0589  # 日志审计与留存策略
-    - 时间与主机
-      - @0590  # hwclock 硬件时钟
-      - @0591  # PTP 精确时间
-      - @0592  # 主机名与 machinectl
     - 硬件信息
       - @0838  # lshw
       - @0839  # memtester 内存测试
@@ -156,6 +156,12 @@ mode: tree
       - @0596  # 截屏与录屏
       - @0597  # HiDPI 与多显示器配置
       - @0598  # 声音 PipeWire 与 PulseAudio
+    - 备份与恢复
+      - @0606  # restic
+      - @0607  # borg
+      - @0608  # rsnapshot
+      - @0609  # 3-2-1 备份策略
+      - @0610  # 数据库备份与恢复
     - 安全
       - @0599  # SSH 安全加固
       - @0600  # openssl 与证书
@@ -164,12 +170,6 @@ mode: tree
       - @0603  # lynis 安全审计
       - @0604  # OpenSCAP 合规扫描
       - @0605  # rkhunter 与 chkrootkit
-    - 备份与恢复
-      - @0606  # restic
-      - @0607  # borg
-      - @0608  # rsnapshot
-      - @0609  # 3-2-1 备份策略
-      - @0610  # 数据库备份与恢复
     - 容器与虚拟化
       - @0611  # Docker Compose
       - @0612  # Dockerfile 最佳实践
@@ -197,7 +197,122 @@ mode: tree
       - @0632  # Zabbix
       - @0633  # 告警与通知
       - @0634  # Shell 运维脚本集
-  - 4 性能与排错
+  - 4 内核基础
+    - 内核与版本
+      - @0698  # 内核裁剪与 CONFIG 精简
+      - @0699  # livepatch 热补丁
+      - @0700  # 内核模块签名
+      - @0701  # 内核发布节奏与稳定版回移
+      - @0702  # 内核文档阅读方法
+      - @0703  # 内核源码阅读工具 cscope 与 elixir
+    - 启动流程
+      - @0704  # 从加电到 login 全流程
+      - @0705  # start_kernel 与早期启动
+      - @0706  # systemd-boot
+      - @0707  # Secure Boot 与 MOK
+      - @0708  # PXE 网络启动
+      - @0709  # 启动耗时优化
+    - 系统调用
+      - @0710  # ptrace 原理
+      - @0711  # 新增一个系统调用
+      - @0712  # 系统调用过滤与 audit
+      - @0713  # glibc 封装与 syscall 函数
+    - 进程与线程
+      - @0714  # 进程状态机
+      - @0715  # 进程组与会话
+      - @0716  # 线程本地存储 TLS
+      - @0717  # ELF 加载与动态链接
+      - @0718  # 协程与用户态线程
+      - @0719  # 进程创建的开销
+    - IPC
+      - @0758  # eventfd signalfd timerfd
+      - @0759  # D-Bus
+      - @0760  # socketpair 与 SCM_RIGHTS
+      - @0761  # 共享内存性能对比
+    - 调度
+      - @0720  # PELT 负载跟踪
+      - @0721  # 调度域与负载均衡
+      - @0722  # sched_ext 可扩展调度
+      - @0723  # 能效调度 EAS
+      - @0724  # 调度统计 schedstat
+    - 中断与时间
+      - @0725  # clocksource 与 clockevent
+      - @0726  # NO_HZ 无滴答
+      - @0727  # watchdog 与软死锁检测
+      - @0728  # IRQ 亲和性
+      - @0729  # 时间戳与 TSC
+    - 同步与并发
+      - @0762  # seqlock
+      - @0763  # per-CPU 变量
+      - @0764  # 内核内存模型 LKMM
+      - @0765  # completion 与 wait queue
+      - @0766  # 无锁队列
+      - @0767  # mutex 与 rwsem 实现
+    - 内存管理
+      - @0730  # 五级页表与地址转换
+      - @0731  # folio 与大页面
+      - @0732  # MGLRU
+      - @0733  # KSM 内存合并
+      - @0734  # userfaultfd
+      - @0735  # CMA 连续内存
+      - @0736  # vmalloc 与 kmalloc
+      - @0737  # ioremap 与 MMIO
+      - @0738  # 内存热插拔
+      - @0739  # CXL 内存
+      - @0740  # memcg 实现
+    - 文件系统与存储
+      - @0741  # 日志与崩溃一致性
+      - @0742  # Btrfs 实现
+      - @0743  # XFS 实现
+      - @0744  # FUSE
+      - @0745  # OverlayFS 实现
+      - @0746  # blk-mq 多队列块层
+      - @0747  # dm-verity 与 fscrypt
+      - @0748  # inotify 与 fanotify
+      - @0749  # DAX 与持久内存
+    - 网络协议栈
+      - @0750  # IP 层与路由查找
+      - @0751  # TCP 状态机
+      - @0752  # TCP 拥塞控制
+      - @0753  # UDP 与 QUIC
+      - @0754  # qdisc 队列规则
+      - @0755  # netlink
+      - @0756  # veth 与网桥
+      - @0665  # XDP 与 AF_XDP
+      - @0757  # 无线 mac80211
+    - 容器基础
+      - @0768  # user namespace
+      - @0769  # cgroup v1 与 v2 对比
+      - @0770  # runc 与 OCI 运行时
+      - @0771  # 容器网络模型 CNI
+    - 安全机制
+      - @0772  # KASLR 与 CFI
+      - @0773  # IMA 与 EVM
+      - @0774  # Landlock
+      - @0775  # 内核 keyring
+      - @0776  # lockdown 模式
+      - @0777  # TPM 与度量启动
+    - 追踪基础设施
+      - @0778  # BTF 与 CO-RE
+      - @0779  # kprobe 实现原理
+      - @0780  # uprobe 实现原理
+      - @0781  # perf 采样原理
+      - @0782  # eBPF verifier
+      - @0783  # bpf map 与 helper
+    - 虚拟化原理
+      - @0784  # KVM 实现原理
+      - @0785  # VT-x 与 EPT
+      - @0786  # virtio 设备模型
+      - @0787  # vhost 与 vhost-user
+      - @0788  # VFIO 与 IOMMU
+      - @0789  # SR-IOV
+      - @0790  # 嵌套虚拟化
+    - 实时 Linux
+      - @0791  # PREEMPT_RT
+      - @0792  # cyclictest 延迟测量
+      - @0793  # 实时系统调优
+      - @0794  # Xenomai 与双内核
+  - 5 性能与排错
     - 方法
       - @0635  # 性能工具全景图
       - @0636  # Little 定律与排队论
@@ -234,7 +349,6 @@ mode: tree
       - @0662  # TCP 调优与 BBR
       - @0663  # 网卡多队列 RSS RPS RFS
       - @0664  # TSO GSO GRO 卸载
-      - @0665  # XDP 入门
       - @0666  # conntrack 排查
       - @0667  # DPDK 简介
       - @0668  # 网卡中断绑定
@@ -272,126 +386,6 @@ mode: tree
       - @0695  # 网络丢包案例
       - @0696  # 启动失败救援案例
       - @0697  # 容器 OOM 案例
-  - 5 内核基础
-    - 内核与版本
-      - @0698  # 内核裁剪与 CONFIG 精简
-      - @0699  # livepatch 热补丁
-      - @0700  # 内核模块签名
-      - @0701  # 内核发布节奏与稳定版回移
-      - @0702  # 内核文档阅读方法
-      - @0703  # 内核源码阅读工具 cscope 与 elixir
-    - 启动流程
-      - @0704  # 从加电到 login 全流程
-      - @0705  # start_kernel 与早期启动
-      - @0706  # systemd-boot
-      - @0707  # Secure Boot 与 MOK
-      - @0708  # PXE 网络启动
-      - @0709  # 启动耗时优化
-    - 系统调用
-      - @0710  # ptrace 原理
-      - @0711  # 新增一个系统调用
-      - @0712  # 系统调用过滤与 audit
-      - @0713  # glibc 封装与 syscall 函数
-    - 进程与线程
-      - @0714  # 进程状态机
-      - @0715  # 进程组与会话
-      - @0716  # 线程本地存储 TLS
-      - @0717  # ELF 加载与动态链接
-      - @0718  # 协程与用户态线程
-      - @0719  # 进程创建的开销
-    - 调度
-      - @0720  # PELT 负载跟踪
-      - @0721  # 调度域与负载均衡
-      - @0722  # sched_ext 可扩展调度
-      - @0723  # 能效调度 EAS
-      - @0724  # 调度统计 schedstat
-    - 中断与时间
-      - @0725  # clocksource 与 clockevent
-      - @0726  # NO_HZ 无滴答
-      - @0727  # watchdog 与软死锁检测
-      - @0728  # IRQ 亲和性
-      - @0729  # 时间戳与 TSC
-    - 内存管理
-      - @0730  # 五级页表与地址转换
-      - @0731  # folio 与大页面
-      - @0732  # MGLRU
-      - @0733  # KSM 内存合并
-      - @0734  # userfaultfd
-      - @0735  # CMA 连续内存
-      - @0736  # vmalloc 与 kmalloc
-      - @0737  # ioremap 与 MMIO
-      - @0738  # 内存热插拔
-      - @0739  # CXL 内存
-      - @0740  # memcg 实现
-    - 文件系统与存储
-      - @0741  # 日志与崩溃一致性
-      - @0742  # Btrfs 实现
-      - @0743  # XFS 实现
-      - @0744  # FUSE
-      - @0745  # OverlayFS 实现
-      - @0746  # blk-mq 多队列块层
-      - @0747  # dm-verity 与 fscrypt
-      - @0748  # inotify 与 fanotify
-      - @0749  # DAX 与持久内存
-    - 网络协议栈
-      - @0750  # IP 层与路由查找
-      - @0751  # TCP 状态机
-      - @0752  # TCP 拥塞控制
-      - @0753  # UDP 与 QUIC
-      - @0754  # qdisc 队列规则
-      - @0755  # netlink
-      - @0756  # veth 与网桥
-      - @0757  # 无线 mac80211
-    - IPC
-      - @0758  # eventfd signalfd timerfd
-      - @0759  # D-Bus
-      - @0760  # socketpair 与 SCM_RIGHTS
-      - @0761  # 共享内存性能对比
-    - 同步与并发
-      - @0762  # seqlock
-      - @0763  # per-CPU 变量
-      - @0764  # 内核内存模型 LKMM
-      - @0765  # completion 与 wait queue
-      - @0766  # 无锁队列
-      - @0767  # mutex 与 rwsem 实现
-    - 容器基础
-      - @0768  # user namespace
-      - @0769  # cgroup v1 与 v2 对比
-      - @0770  # runc 与 OCI 运行时
-      - @0771  # 容器网络模型 CNI
-    - 安全机制
-      - @0772  # KASLR 与 CFI
-      - @0773  # IMA 与 EVM
-      - @0774  # Landlock
-      - @0775  # 内核 keyring
-      - @0776  # lockdown 模式
-      - @0777  # TPM 与度量启动
-    - 追踪基础设施
-      - @0778  # BTF 与 CO-RE
-      - @0779  # kprobe 实现原理
-      - @0780  # uprobe 实现原理
-      - @0781  # perf 采样原理
-      - @0782  # eBPF verifier
-      - @0783  # bpf map 与 helper
-    - 虚拟化原理
-      - @0784  # KVM 实现原理
-      - @0785  # VT-x 与 EPT
-      - @0786  # virtio 设备模型
-      - @0787  # vhost 与 vhost-user
-      - @0788  # VFIO 与 IOMMU
-      - @0789  # SR-IOV
-      - @0790  # 嵌套虚拟化
-    - 实时 Linux
-      - @0791  # PREEMPT_RT
-      - @0792  # cyclictest 延迟测量
-      - @0793  # 实时系统调优
-      - @0794  # Xenomai 与双内核
-    - 电源与热管理
-      - @0795  # cpufreq 框架
-      - @0796  # cpuidle 框架
-      - @0797  # thermal 框架
-      - @0798  # runtime PM 内核实现
-      - @0799  # 系统睡眠流程
   - 6 驱动与内核开发
     - 驱动概览
       - @0800  # 驱动开发环境搭建
@@ -436,6 +430,26 @@ mode: tree
       - @0835  # 1-Wire
       - @0836  # Thunderbolt 与 USB4
       - @0837  # 蓝牙驱动
+    - 电源与热管理
+      - @0795  # cpufreq 框架
+      - @0796  # cpuidle 框架
+      - @0797  # thermal 框架
+      - @0798  # runtime PM 内核实现
+      - @0799  # 系统睡眠流程
+    - 存储驱动
+      - @0884  # 块设备驱动
+      - @0885  # SCSI 子系统
+      - @0886  # NVMe 驱动
+      - @0887  # libata 与 SATA
+      - @0888  # UFS 与 eMMC
+      - @0889  # RAID 与 dm 驱动
+    - 网络驱动
+      - @0878  # net_device 与 NAPI 驱动
+      - @0879  # ethtool 接口
+      - @0880  # PHY 与 phylib
+      - @0881  # XDP 驱动支持
+      - @0882  # SR-IOV 网卡驱动
+      - @0883  # Wi-Fi 驱动 cfg80211
     - 多媒体与显示
       - @0843  # DMA-BUF 与零拷贝
       - @0844  # V4L2 M2M 编解码
@@ -452,6 +466,15 @@ mode: tree
       - @0853  # GPU 调度与 cgroup
       - @0854  # NPU 与 OpenVINO
       - @0855  # GPU 虚拟化
+    - 嵌入式构建
+      - @0870  # Yocto recipe 与 layer
+      - @0871  # OpenWrt
+      - @0872  # 交叉编译工具链
+      - @0873  # squashfs 与只读根文件系统
+      - @0874  # OTA 升级 RAUC 与 SWUpdate
+      - @0875  # Verified Boot
+      - @0876  # Raspberry Pi 内核
+      - @0877  # BusyBox
     - 内核调试
       - @0856  # crash 工具实战
       - @0857  # JTAG 与 OpenOCD
@@ -468,29 +491,6 @@ mode: tree
       - @0867  # KernelCI 与 0-day
       - @0868  # 稳定版回移流程
       - @0869  # 第一个内核补丁
-    - 嵌入式构建
-      - @0870  # Yocto recipe 与 layer
-      - @0871  # OpenWrt
-      - @0872  # 交叉编译工具链
-      - @0873  # squashfs 与只读根文件系统
-      - @0874  # OTA 升级 RAUC 与 SWUpdate
-      - @0875  # Verified Boot
-      - @0876  # Raspberry Pi 内核
-      - @0877  # BusyBox
-    - 网络驱动
-      - @0878  # net_device 与 NAPI 驱动
-      - @0879  # ethtool 接口
-      - @0880  # PHY 与 phylib
-      - @0881  # XDP 驱动支持
-      - @0882  # SR-IOV 网卡驱动
-      - @0883  # Wi-Fi 驱动 cfg80211
-    - 存储驱动
-      - @0884  # 块设备驱动
-      - @0885  # SCSI 子系统
-      - @0886  # NVMe 驱动
-      - @0887  # libata 与 SATA
-      - @0888  # UFS 与 eMMC
-      - @0889  # RAID 与 dm 驱动
   - 7 云原生与运维实践
     - 容器编排
       - @0890  # Pod 与 Service
@@ -551,15 +551,20 @@ mode: tree
       - @0940  # pip 镜像与依赖管理
       - @0938  # Jupyter 远程
       - @0941  # uv
-    - 大模型部署
-      - @0935  # 模型服务 vLLM 与 llama.cpp
+    - 高性能互连
       - @0936  # 多 GPU 监控与拓扑
       - @0930  # NUMA 与 PCIe 亲和
-    - 高性能互连
       - @0932  # RDMA 与 InfiniBand
       - @0929  # NCCL
       - @0942  # GPUDirect
+    - 大模型部署
+      - @0935  # 模型服务 vLLM 与 llama.cpp
   - 10 综合实战与速查
+    - 迁移与升级
+      - @0948  # 系统迁移与克隆
+      - @0949  # 发行版大版本升级
+      - @0950  # 内核升级回滚
+      - @0951  # 服务器初始化清单
     - 实战项目
       - @0955  # 自建 NAS
       - @0952  # 家庭网关与旁路由
@@ -572,11 +577,6 @@ mode: tree
       - @0944  # 内核面试题
       - @0946  # 排错速查流程图
       - @0947  # 术语表
-    - 迁移与升级
-      - @0948  # 系统迁移与克隆
-      - @0949  # 发行版大版本升级
-      - @0950  # 内核升级回滚
-      - @0951  # 服务器初始化清单
 - @0001  # Linux
   - @0113  # Unix History
   - @0082  # POSIX VS SystemV
