@@ -3,7 +3,7 @@
 | Title     | Tools Networks DHCPdnsmasq                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:11:33Z`                               |
-| Updated @ | `2026-12-06T03:11:33Z`                               |
+| Updated @ | `2026-12-07T04:04:05Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/583) |
 
@@ -68,13 +68,13 @@ sudo tcpdump -ni eth1 port 67 or port 68    # 抓 DHCP 包
 
 ## 常见用途
 
-| 用途        | 配置要点                                                                       |
-| --------- | -------------------------------------------------------------------------- |
-| 家庭/实验网关   | DHCP + DNS 缓存 + NAT，见 [路由与 NAT](0272_Tools_Networks_NAT.md)                |
-| 广告拦截/内网域名 | `address=/ads.example.com/0.0.0.0`                                         |
-| PXE 网络启动  | `dhcp-boot=pxelinux.0`，`enable-tftp`，`tftp-root=/srv/tftp`，见 PXE 网络启动      |
-| 虚拟机网络     | libvirt 默认网络内部就是 dnsmasq，见 [libvirt](0299_Linux_Virtualization_libvirt.md) |
-| Wi-Fi 热点  | 配合 hostapd，见 [Wi-Fi iw 与 wpa\_supplicant](0580_Tools_Networks_WiFi.md)     |
+| 用途        | 配置要点                                                                                            |
+| --------- | ----------------------------------------------------------------------------------------------- |
+| 家庭/实验网关   | DHCP + DNS 缓存 + NAT，见 [路由与 NAT](0272_Tools_Networks_NAT.md)                                     |
+| 广告拦截/内网域名 | `address=/ads.example.com/0.0.0.0`                                                              |
+| PXE 网络启动  | `dhcp-boot=pxelinux.0`，`enable-tftp`，`tftp-root=/srv/tftp`，见 [PXE 网络启动](0708_Linux_Boot_PXE.md) |
+| 虚拟机网络     | libvirt 默认网络内部就是 dnsmasq，见 [libvirt](0299_Linux_Virtualization_libvirt.md)                      |
+| Wi-Fi 热点  | 配合 hostapd，见 [Wi-Fi iw 与 wpa\_supplicant](0580_Tools_Networks_WiFi.md)                          |
 
 ## 与 systemd-resolved 的端口冲突
 
