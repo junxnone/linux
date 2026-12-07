@@ -3,7 +3,7 @@
 | Title     | Linux Kernel LKMM                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:55:54Z`                               |
-| Updated @ | `2026-12-06T03:55:54Z`                               |
+| Updated @ | `2026-12-07T03:52:06Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/764) |
 
@@ -71,7 +71,7 @@ LKMM 把**未被
 `READ_ONCE/WRITE_ONCE`/锁/原子保护的并发访问**视为**数据竞争**（未定义行为级别的问题：撕裂、重复读、优化破坏）。
 
 ``` bash
-# 内核有 KCSAN 动态检测数据竞争，见 KCSAN 数据竞争检测
+# 内核有 KCSAN 动态检测数据竞争，见 [KCSAN 数据竞争检测](0859_Linux_Debug_KCSAN.md)
 # 注释故意允许的竞争：data_race(x)
 ```
 
