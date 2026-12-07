@@ -2,7 +2,7 @@
 Title | Linux Ops ConfigMgmtCompare
 -- | --
 Created @ | `2026-12-06T03:19:48Z`
-Updated @| `2026-12-06T03:19:48Z`
+Updated @| `2026-12-07T03:56:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/629)
 
@@ -47,7 +47,7 @@ flowchart TD
 - **刚起步 / 中小规模**：Ansible（上手快，无需部署 agent），见 [Ansible](0627_Linux_Ops_Ansible.md)。
 - **需要持续合规、防漂移的大规模环境**：Puppet/Salt。
 - **云基础设施**：Terraform（见 [Terraform](0628_Linux_Ops_Terraform.md)）。
-- **容器**：声明式 YAML + GitOps，见 GitOps ArgoCD。
+- **容器**：声明式 YAML + GitOps，见 [GitOps ArgoCD](0897_Linux_Cloud_GitOps.md)。
 - 不可变基础设施（Packer 构建镜像 / 容器）可以减少对配置管理的依赖。
 
 ## 工具评估要素
@@ -62,5 +62,6 @@ flowchart TD
 ## Reference
 
 - [Ansible vs Puppet vs Chef vs Salt](https://www.redhat.com/en/topics/automation/ansible-vs-puppet-vs-chef)
+
 
 
