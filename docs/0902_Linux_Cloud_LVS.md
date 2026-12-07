@@ -2,7 +2,7 @@
 Title | Linux Cloud LVS
 -- | --
 Created @ | `2026-12-06T04:56:09Z`
-Updated @| `2026-12-06T04:56:09Z`
+Updated @| `2026-12-07T03:41:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/902)
 
@@ -91,7 +91,7 @@ IPVS 也被 **Kubernetes kube-proxy `ipvs` 模式**使用（比 iptables 规则�
 
 ## 对比
 
-| 项目 | LVS（L4） | [HAProxy](0585_Tools_Networks_HAProxy.md)/Nginx（L4/L7） |
+| 项目 | LVS（L4） | [HAProxy](0585_Tools_Networks_HAProxy.md)/[Nginx](0904_Linux_Cloud_Nginx_LB.md)（L4/L7） |
 | -- | -- | -- |
 | 层 | 四层（内核） | 四/七层（用户态） |
 | 性能 | **极高** | 高（L7 解析开销） |
@@ -102,5 +102,6 @@ IPVS 也被 **Kubernetes kube-proxy `ipvs` 模式**使用（比 iptables 规则�
 
 - [LVS 项目](http://www.linuxvirtualserver.org/)
 - [ipvsadm man](https://linux.die.net/man/8/ipvsadm)
+
 
 
