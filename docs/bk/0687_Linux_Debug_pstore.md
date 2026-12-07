@@ -3,7 +3,7 @@
 | Title     | Linux Debug pstore                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:32:38Z`                               |
-| Updated @ | `2026-12-06T03:32:38Z`                               |
+| Updated @ | `2026-12-07T03:43:49Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/687) |
 
@@ -86,14 +86,14 @@ ls -l /sys/fs/pstore
 
 ## 对比 kdump
 
-| 项目   | pstore                 | kdump                                                                       |
-| ---- | ---------------------- | --------------------------------------------------------------------------- |
-| 保存内容 | 日志片段、控制台、ftrace（几十 KB） | **完整内存镜像 vmcore**                                                           |
-| 开销   | 极小，无需预留大内存             | 预留 `crashkernel` 内存与第二内核                                                    |
-| 分析能力 | 看 oops 调用栈             | 用 crash 工具深入分析，见 kdump 与 crash\](0351\_Linux\_Debug\_kdump.md)、\[crash 工具实战 |
-| 适用   | 嵌入式、快速定位               | 服务器深度分析                                                                     |
+| 项目   | pstore                 | kdump                                                                                                   |
+| ---- | ---------------------- | ------------------------------------------------------------------------------------------------------- |
+| 保存内容 | 日志片段、控制台、ftrace（几十 KB） | **完整内存镜像 vmcore**                                                                                       |
+| 开销   | 极小，无需预留大内存             | 预留 `crashkernel` 内存与第二内核                                                                                |
+| 分析能力 | 看 oops 调用栈             | 用 crash 工具深入分析，见 [kdump 与 crash](0351_Linux_Debug_kdump.md)、[crash 工具实战](0856_Linux_Debug_CrashTool.md) |
+| 适用   | 嵌入式、快速定位               | 服务器深度分析                                                                                                 |
 
-二者可同时使用。oops 阅读见 内核 oops 速读。
+二者可同时使用。oops 阅读见 [内核 oops 速读](0690_Linux_Debug_OopsRead.md)。
 
 ## Reference
 
