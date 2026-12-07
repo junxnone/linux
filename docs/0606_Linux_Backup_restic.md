@@ -2,14 +2,14 @@
 Title | Linux Backup restic
 -- | --
 Created @ | `2026-12-06T03:15:08Z`
-Updated @| `2026-12-06T03:15:08Z`
+Updated @| `2026-12-07T03:39:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/606)
 
 ---
 # restic
 
-**restic** 是现代的命令行备份工具：**加密、去重、增量快照、多种后端**（本地、SFTP、S3、B2、Azure、rclone），单个二进制，无需服务端。备份策略原则见 3-2-1 备份策略。
+**restic** 是现代的命令行备份工具：**加密、去重、增量快照、多种后端**（本地、SFTP、S3、B2、Azure、rclone），单个二进制，无需服务端。备份策略原则见 [3-2-1 备份策略](0609_Linux_Backup_321Rule.md)。
 
 ## 初始化与备份
 
@@ -88,7 +88,7 @@ WantedBy=timers.target
 | 并发/多客户端 | 支持多写 | 单写 | — |
 | 速度 | 较快 | 快 | 快 |
 
-见 borg、[rsync](0044_Tools_Remote_rsync.md)。
+见 [borg](0607_Linux_Backup_borg.md)、[rsync](0044_Tools_Remote_rsync.md)。
 
 ## 注意
 
@@ -99,5 +99,6 @@ WantedBy=timers.target
 ## Reference
 
 - [restic 文档](https://restic.readthedocs.io/)
+
 
 
