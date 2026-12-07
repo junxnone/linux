@@ -2,7 +2,7 @@
 Title | Linux Driver Pinctrl
 -- | --
 Created @ | `2026-12-06T04:21:16Z`
-Updated @| `2026-12-06T04:21:16Z`
+Updated @| `2026-12-07T03:47:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/817)
 
@@ -105,12 +105,13 @@ sudo cat /sys/kernel/debug/gpio                             # GPIO 状态
 | `pin X already requested by Y` | 引脚被两个设备/功能占用（冲突） |
 | 外设不工作但驱动 probe 成功 | 复用没配对（DT 的 function/group 写错），或缺上拉（I2C 必须有上拉） |
 | 引脚电平异常 | 配置的偏置/驱动强度、电压域不对 |
-| `EPROBE_DEFER` | pinctrl 驱动还没 probe，见 延迟探测 EPROBE_DEFER |
+| `EPROBE_DEFER` | pinctrl 驱动还没 probe，见 [延迟探测 EPROBE_DEFER](0823_Linux_Driver_EprobeDefer.md) |
 | 睡眠恢复后外设失效 | 缺 `sleep`/`default` 状态切换 |
 
 ## Reference
 
 - [内核文档 pin control](https://docs.kernel.org/driver-api/pin-control.html)
 - [pinctrl DT 绑定](https://docs.kernel.org/devicetree/bindings/pinctrl/pinctrl-bindings.html)
+
 
 
