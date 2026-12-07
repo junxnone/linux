@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Kmalloc                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:49:55Z`                               |
-| Updated @ | `2026-12-06T03:49:55Z`                               |
+| Updated @ | `2026-12-07T03:51:52Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/736) |
 
@@ -74,7 +74,7 @@ void *o = kmem_cache_alloc(c, GFP_KERNEL);
   - `vmalloc` 内存**不能用于 DMA**，需 `dma_alloc_coherent`，见
     [DMA](0442_Driver_Hardware_DMA.md)、[CMA
     连续内存](0735_Linux_Kernel_CMA.md)。
-  - 检查泄漏：`kmemleak`（kmemleak）、`slabtop`、`/proc/slabinfo`、`/proc/vmallocinfo`。
+  - 检查泄漏：`kmemleak`（[kmemleak](0858_Linux_Debug_kmemleak.md)）、`slabtop`、`/proc/slabinfo`、`/proc/vmallocinfo`。
 
 <!-- end list -->
 
@@ -84,7 +84,8 @@ sudo head /proc/vmallocinfo
 sudo cat /proc/buddyinfo
 ```
 
-slab 监控见 slabtop\](0317\_Tools\_OS\_slabtop.md)；设备驱动里的分配见 \[内核内存分配 API。
+slab 监控见 [slabtop](0317_Tools_OS_slabtop.md)；设备驱动里的分配见 [内核内存分配
+API](0803_Linux_Driver_KernelAlloc.md)。
 
 ## Reference
 
