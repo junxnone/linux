@@ -3,7 +3,7 @@
 | Title     | Security IncidentResponse                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:28:06Z`                               |
-| Updated @ | `2026-12-07T03:28:06Z`                               |
+| Updated @ | `2026-12-07T04:02:23Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/923) |
 
@@ -52,7 +52,7 @@ sudo journalctl --since '2 days ago' | grep -iE 'Accepted|Failed|sudo|session op
 | 措施       | 说明                                                                                                                |
 | -------- | ----------------------------------------------------------------------------------------------------------------- |
 | **网络隔离** | 云安全组改为仅允许分析主机；**不要直接关机**（丢内存证据）；`iptables -I OUTPUT -j DROP`（保留 SSH 分析口），见 [防火墙](0271_Tools_Networks_Firewall.md) |
-| 保存易失数据   | 先采**内存**（`LiME`/`AVML`）、网络连接、进程列表，见 取证 Volatility                                                                 |
+| 保存易失数据   | 先采**内存**（`LiME`/`AVML`）、网络连接、进程列表，见 [取证 Volatility](0924_Security_Volatility.md)                                  |
 | 磁盘镜像     | `dd`/`dc3dd` 做位拷贝，或云盘快照，见 [磁盘克隆与镜像](0571_FileSystem_Clone.md)                                                     |
 | 账户       | 禁用被盗账号、**撤销**密钥/令牌/API Key，见 [锁定与删除用户](0497_Linux_User_LockDelete.md)                                             |
 | 防止扩散     | 隔离同网段主机、检查横向移动痕迹（ssh 登录、共享凭据）                                                                                     |
@@ -88,7 +88,8 @@ sudo tar czf /mnt/evidence/var-log.tgz /var/log ; sudo cp -a /etc /mnt/evidence/
     与证书](0600_Security_openssl.md)。
 4.  从**事发前的干净备份**恢复数据，校验完整性，见 [3-2-1
     备份策略](0609_Linux_Backup_321Rule.md)。
-5.  加固与监控：最小权限、MFA、日志集中、告警，见 双因子认证、[系统加固](0290_Security_Hardening.md)。
+5.  加固与监控：最小权限、MFA、日志集中、告警，见
+    [双因子认证](0926_Security_2FA.md)、[系统加固](0290_Security_Hardening.md)。
 6.  恢复后**重点监控**一段时间（相同 IOC：IP、域名、哈希）。
 
 ## 5 复盘与演练
