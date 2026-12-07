@@ -3,7 +3,7 @@
 | Title     | Linux Ops Zabbix                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:20:10Z`                               |
-| Updated @ | `2026-12-06T03:20:10Z`                               |
+| Updated @ | `2026-12-07T03:56:58Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/632) |
 
@@ -94,7 +94,8 @@ zabbix_agent2 -t system.cpu.load[all,avg1]
 
   - 数据库增长：配置 housekeeping 与 TimescaleDB 分区。
   - 监控自身：`zabbix[queue]`、`zabbix[process,...]`。
-  - 告警风暴：依赖关系（trigger dependency）与维护窗口。通知方式见 告警与通知。
+  - 告警风暴：依赖关系（trigger dependency）与维护窗口。通知方式见
+    [告警与通知](0633_Linux_Ops_Alerting.md)。
 
 ## Reference
 
