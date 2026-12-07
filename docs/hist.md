@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:43&nbsp;&nbsp; [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
+- 2026-12-07 11:43&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
+- 2026-12-07 11:43&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
+- 2026-12-07 11:43&nbsp;&nbsp; [coredumpctl](/0688_Linux_Debug_coredumpctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:coredumpctl
+- 2026-12-07 11:43&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
+- 2026-12-07 11:43&nbsp;&nbsp; [Magic SysRq](/0686_Linux_Debug_SysRq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SysRq
 - 2026-12-07 11:43&nbsp;&nbsp; [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
 - 2026-12-07 11:43&nbsp;&nbsp; [内核 oops 速读](/0690_Linux_Debug_OopsRead)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:OopsRead
 - 2026-12-07 11:42&nbsp;&nbsp; [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
@@ -1081,8 +1087,6 @@
 - 2026-12-06 12:39&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
 - 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
-- 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
-- 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
 - 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
 - 2026-12-06 12:34&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
@@ -1241,9 +1245,6 @@
 - 2026-12-06 11:33&nbsp;&nbsp; [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
 - 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
 - 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
-- 2026-12-06 11:32&nbsp;&nbsp; [coredumpctl](/0688_Linux_Debug_coredumpctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:coredumpctl
-- 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
-- 2026-12-06 11:32&nbsp;&nbsp; [Magic SysRq](/0686_Linux_Debug_SysRq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SysRq
 - 2026-12-06 11:32&nbsp;&nbsp; [perf trace](/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
 - 2026-12-06 11:32&nbsp;&nbsp; [Tracee 与 Falco](/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
 - 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
@@ -1308,7 +1309,6 @@
 - 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
 - 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
 - 2026-12-06 11:18&nbsp;&nbsp; [Redis](/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
-- 2026-12-06 11:18&nbsp;&nbsp; [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
 - 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
 - 2026-12-06 11:18&nbsp;&nbsp; [Apache](/0619_Linux_Deploy_Apache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Apache
 - 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
