@@ -960,6 +960,7 @@
 
 #### **Updated**
 
+- 2026-12-07 11:42&nbsp;&nbsp; [故障注入 fault injection](/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
 - 2026-12-07 11:42&nbsp;&nbsp; [containerd 与 nerdctl](/0614_Linux_Container_containerd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:containerd
 - 2026-12-07 11:42&nbsp;&nbsp; [Kubernetes 入门](/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
 - 2026-12-07 11:42&nbsp;&nbsp; [Dockerfile 最佳实践](/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile
@@ -1079,7 +1080,6 @@
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
 - 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
-- 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
 - 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
 - 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
