@@ -3,7 +3,7 @@
 | Title     | Linux Dev StableBackport                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:39:44Z`                               |
-| Updated @ | `2026-12-06T04:39:44Z`                               |
+| Updated @ | `2026-12-07T03:44:46Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/868) |
 
@@ -96,12 +96,12 @@ Releases。
 
 ## 使用者视角
 
-| 需求          | 做法                                                                   |
-| ----------- | -------------------------------------------------------------------- |
-| 获取安全修复      | 使用 LTS/发行版内核，跟随点版本（6.6.y）更新，见 [内核升级](0073_Tools_OS_KernelUpgrade.md) |
-| 某 CVE 是否已修复 | 查 CVE 对应主线提交 → `git tag --contains` / 发行版 changelog，见 CVE 与补丁管理      |
-| 不能重启        | [livepatch 热补丁](0699_Linux_Kernel_Livepatch.md)                      |
-| 自维护旧内核分支    | 订阅 `stable-commits` 列表，定期合并 `linux-6.6.y`                            |
+| 需求          | 做法                                                                                           |
+| ----------- | -------------------------------------------------------------------------------------------- |
+| 获取安全修复      | 使用 LTS/发行版内核，跟随点版本（6.6.y）更新，见 [内核升级](0073_Tools_OS_KernelUpgrade.md)                         |
+| 某 CVE 是否已修复 | 查 CVE 对应主线提交 → `git tag --contains` / 发行版 changelog，见 [CVE 与补丁管理](0913_Security_CVEPatch.md) |
+| 不能重启        | [livepatch 热补丁](0699_Linux_Kernel_Livepatch.md)                                              |
+| 自维护旧内核分支    | 订阅 `stable-commits` 列表，定期合并 `linux-6.6.y`                                                    |
 
 ## 注意
 
