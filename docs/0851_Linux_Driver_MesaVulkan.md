@@ -2,7 +2,7 @@
 Title | Linux Driver MesaVulkan
 -- | --
 Created @ | `2026-12-06T04:33:59Z`
-Updated @| `2026-12-06T04:33:59Z`
+Updated @| `2026-12-07T03:46:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/851)
 
@@ -57,7 +57,7 @@ ls /usr/share/vulkan/icd.d/ ; echo $VK_ICD_FILENAMES               # Vulkan ICD�
 | 适用 | 兼容旧应用 | 游戏引擎、compute、Wine/DXVK（Direct3D→Vulkan）、Proton |
 | 计算 | OpenCL 另一 API | Vulkan compute shader |
 
-Steam Proton 用 **DXVK/VKD3D-Proton** 把 D3D9–12 翻译为 Vulkan。无头计算：OpenCL 与 Level Zero。
+Steam Proton 用 **DXVK/VKD3D-Proton** 把 D3D9–12 翻译为 Vulkan。无头计算：[OpenCL 与 Level Zero](0852_Linux_Driver_OpenCLLevelZero.md)。
 
 ## 排错
 
@@ -69,7 +69,7 @@ Steam Proton 用 **DXVK/VKD3D-Proton** 把 D3D9–12 翻译为 Vulkan。无头�
 | 卡顿/首次运行慢 | 着色器编译（缓存预热）；Vulkan 管线缓存 |
 | 画面撕裂 | 合成器/VSync/VRR，Wayland 下更好 |
 | Wayland 应用启动失败 | `WAYLAND_DISPLAY`、`XDG_RUNTIME_DIR` |
-| 容器内用 GPU | `--device /dev/dri`，用户组映射；NVIDIA 另见 GPU 容器 nvidia-container-toolkit |
+| 容器内用 GPU | `--device /dev/dri`，用户组映射；NVIDIA 另见 [GPU 容器 nvidia-container-toolkit](0934_Linux_AI_NvidiaContainer.md) |
 
 ```bash
 ls -l /dev/dri/ ; groups ; sudo usermod -aG render,video $USER
@@ -82,5 +82,6 @@ docker run --rm -it --device /dev/dri --group-add video --group-add render ubunt
 
 - [Mesa 3D](https://www.mesa3d.org/)
 - [Vulkan](https://www.vulkan.org/)
+
 
 
