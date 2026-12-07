@@ -3,7 +3,7 @@
 | Title     | Tools Text yq                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:00:10Z`                               |
-| Updated @ | `2026-12-06T03:00:10Z`                               |
+| Updated @ | `2026-12-07T04:07:03Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/529) |
 
@@ -74,7 +74,7 @@ flowchart LR
     B -->|CSV| F["csvkit 或 awk"]
 ```
 
-图中：按数据格式选工具，而不是把正则当万能钥匙；CSV 处理见 csvkit。
+图中：按数据格式选工具，而不是把正则当万能钥匙；CSV 处理见 [csvkit](0530_Tools_Text_csvkit.md)。
 
 ## 注意
 
