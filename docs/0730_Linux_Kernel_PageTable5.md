@@ -2,7 +2,7 @@
 Title | Linux Kernel PageTable5
 -- | --
 Created @ | `2026-12-06T03:49:03Z`
-Updated @| `2026-12-06T03:49:03Z`
+Updated @| `2026-12-07T03:53:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/730)
 
@@ -46,7 +46,7 @@ sudo cat /sys/kernel/debug/page_tables/kernel  # 内核页表转储（CONFIG_PTD
 ## 代价
 
 - 一次 TLB miss 的页表遍历需要 **多一次内存访问**（最多 5 次 vs 4 次）；用 **TLB 缓存、页结构缓存、大页**缓解，见 [THP 与 HugePages 调优](0652_Linux_Perf_THP.md)。
-- 虚拟化中嵌套分页（EPT）遍历是 **二维**：5×5 次引用，更重要使用大页，见 VT-x 与 EPT。
+- 虚拟化中嵌套分页（EPT）遍历是 **二维**：5×5 次引用，更重要使用大页，见 [VT-x 与 EPT](0785_Linux_Virt_EPT.md)。
 
 ## 软件视角
 
@@ -60,11 +60,12 @@ pte_t *pte = pte_offset_kernel(pmd, addr);      // 内核遍历页表；5 级上
 
 ## 用途
 
-- 128PB 虚拟空间：超大内存数据库、持久内存、CXL 池化内存，见 CXL 内存。
+- 128PB 虚拟空间：超大内存数据库、持久内存、CXL 池化内存，见 [CXL 内存](0739_Linux_Kernel_CXL.md)。
 - 地址空间布局见 [进程的虚拟地址空间](0371_Linux_Kernel_AddressSpace.md)；缺页处理见 [缺页异常](0382_Linux_Kernel_Memory_PageFault.md)。
 
 ## Reference
 
 - [内核文档 5-level paging](https://docs.kernel.org/arch/x86/x86_64/5level-paging.html)
+
 
 
