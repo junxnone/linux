@@ -3,7 +3,7 @@
 | Title     | Linux Driver Kallsyms                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:08:35Z`                               |
-| Updated @ | `2026-12-06T04:08:35Z`                               |
+| Updated @ | `2026-12-07T03:46:08Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/808) |
 
@@ -91,7 +91,7 @@ grep -E 'CONFIG_KALLSYMS(_ALL|_BASE_RELATIVE)?' /boot/config-$(uname -r)
 | perf/火焰图      | 把采样 IP 转函数名，见 [perf 采样原理](0781_Linux_Kernel_PerfSampling.md)                                                                  |
 | bpftrace/BCC  | `kprobe:do_sys_openat2`                                                                                                       |
 | oops/panic    | 栈中函数名，见 [oops 与 panic 分析](0462_Driver_Debug_Oops.md)                                                                          |
-| crash/gdb     | 符号来自 vmlinux，见 crash 工具实战                                                                                                     |
+| crash/gdb     | 符号来自 vmlinux，见 [crash 工具实战](0856_Linux_Debug_CrashTool.md)                                                                    |
 
 ## 注意
 
