@@ -960,6 +960,11 @@
 
 #### **Updated**
 
+- 2026-12-07 11:44&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
+- 2026-12-07 11:44&nbsp;&nbsp; [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
+- 2026-12-07 11:44&nbsp;&nbsp; [KUnit](/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
+- 2026-12-07 11:44&nbsp;&nbsp; [Redis](/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
+- 2026-12-07 11:44&nbsp;&nbsp; [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
 - 2026-12-07 11:44&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
 - 2026-12-07 11:43&nbsp;&nbsp; [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
 - 2026-12-07 11:43&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
@@ -1083,9 +1088,6 @@
 - 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
 - 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
 - 2026-12-06 12:39&nbsp;&nbsp; [稳定版回移流程](/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
-- 2026-12-06 12:39&nbsp;&nbsp; [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
-- 2026-12-06 12:39&nbsp;&nbsp; [KUnit](/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
-- 2026-12-06 12:39&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
 - 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
@@ -1308,8 +1310,6 @@
 - 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
 - 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
 - 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
-- 2026-12-06 11:18&nbsp;&nbsp; [Redis](/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
-- 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
 - 2026-12-06 11:18&nbsp;&nbsp; [Apache](/0619_Linux_Deploy_Apache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Apache
 - 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
 - 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant
