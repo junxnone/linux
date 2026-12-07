@@ -3,7 +3,7 @@
 | Title     | Linux Boot StartKernel                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:37:26Z`                               |
-| Updated @ | `2026-12-06T03:37:26Z`                               |
+| Updated @ | `2026-12-07T03:40:23Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/705) |
 
@@ -68,7 +68,8 @@ dmesg | grep 'initcall' | sed 's/.*initcall \(.*\) returned.*after \(.*\) usecs/
 cat /proc/cmdline
 ```
 
-早期阶段 `printk` 尚无控制台，要用 earlyprintk 与 netconsole 调试。
+早期阶段 `printk` 尚无控制台，要用 [earlyprintk 与
+netconsole](0863_Linux_Debug_Earlyprintk.md) 调试。
 
 ## 学习建议
 
