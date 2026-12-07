@@ -2,7 +2,7 @@
 Title | Linux Perf isolcpus
 -- | --
 Created @ | `2026-12-06T03:23:57Z`
-Updated @| `2026-12-06T03:23:57Z`
+Updated @| `2026-12-07T03:59:55Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/645)
 
@@ -16,12 +16,12 @@ Edit @| [here](https://github.com/junxnone/linux/issues/645)
 | 干扰 | 对策 |
 | -- | -- |
 | 调度器把其他进程放上来 | `isolcpus=`、cgroup `cpuset`、`taskset` |
-| 定时器 tick（周期性中断） | `nohz_full=`，见 NO_HZ 无滴答 |
+| 定时器 tick（周期性中断） | `nohz_full=`，见 [NO_HZ 无滴答](0726_Linux_Kernel_NOHZ.md) |
 | RCU 回调 | `rcu_nocbs=` |
-| 设备中断 | 把 IRQ 绑到其他核，见 IRQ 亲和性 |
+| 设备中断 | 把 IRQ 绑到其他核，见 [IRQ 亲和性](0728_Linux_Kernel_IRQAffinity.md) |
 | 内核线程 `kworker`、`ksoftirqd` | `isolcpus=managed_irq,domain`，`workqueue` 掩码 |
 | 同核兄弟线程 | 关闭 SMT 或一起隔离，见 [SMT 超线程影响](0644_Linux_Perf_SMT.md) |
-| 频率变化/节能状态 | 固定 governor，限制 C-state，见 CPU governor 调优 |
+| 频率变化/节能状态 | 固定 governor，限制 C-state，见 [CPU governor 调优](0646_Linux_Perf_Governor.md) |
 | 页面迁移、THP、定时 watchdog | `nmi_watchdog=0`、`transparent_hugepage=never` |
 
 ## 内核启动参数
@@ -62,7 +62,7 @@ echo $$ | sudo tee /sys/fs/cgroup/rt/cgroup.procs
 ## 验证隔离效果
 
 ```bash
-sudo cyclictest -t1 -p80 -a2 -n -i1000 -l100000     # 延迟测量，见 cyclictest 延迟测量
+sudo cyclictest -t1 -p80 -a2 -n -i1000 -l100000     # 延迟测量，见 [cyclictest 延迟测量](0792_Linux_RT_Cyclictest.md)
 perf stat -e context-switches,cpu-migrations -C 2 sleep 10
 cat /proc/interrupts | awk '{print $1,$4,$5}' | head       # 隔离核上的中断数应不再增长
 sudo perf sched record -C 2 -- sleep 5
@@ -80,17 +80,18 @@ flowchart TD
     E --> F
 ```
 
-图中：四个手段分别消除调度、tick、RCU 与中断四类干扰，剩下的就是应用独占 CPU，延迟抖动可降至微秒级；完整实时方案见 PREEMPT_RT、实时系统调优。
+图中：四个手段分别消除调度、tick、RCU 与中断四类干扰，剩下的就是应用独占 CPU，延迟抖动可降至微秒级；完整实时方案见 [PREEMPT_RT](0791_Linux_RT_PREEMPTRT.md)、[实时系统调优](0793_Linux_RT_Tuning.md)。
 
 ## 注意
 
 - 保留至少 1–2 个核给系统（内核线程、中断、管理进程）。
 - `nohz_full` 只在该 CPU 上**仅有一个可运行任务**时才停 tick。
-- 隔离后注意 NUMA 亲和，内存也应本地，见 numactl 与 NUMA 调优。
+- 隔离后注意 NUMA 亲和，内存也应本地，见 [numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md)。
 
 ## Reference
 
 - [内核文档：kernel-parameters isolcpus](https://docs.kernel.org/admin-guide/kernel-parameters.html)
 - [kernel.org: NO_HZ](https://docs.kernel.org/timers/no_hz.html)
+
 
 
