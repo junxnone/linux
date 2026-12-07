@@ -2,7 +2,7 @@
 Title | Linux Dev KernelCI
 -- | --
 Created @ | `2026-12-06T04:39:37Z`
-Updated @| `2026-12-06T04:39:37Z`
+Updated @| `2026-12-07T03:44:32Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/867)
 
@@ -72,7 +72,7 @@ flowchart LR
 
 1. 提交前本地跑**多架构编译**、`W=1`、`C=2`、`checkpatch`，减少 0-day 噪声。
 2. **把测试写进内核**（KUnit、kselftest），CI 才能执行。
-3. 收到回归邮件尽快回复并给出修复；`Fixes:` 提交需要 `Cc: stable`，见 稳定版回移流程。
+3. 收到回归邮件尽快回复并给出修复；`Fixes:` 提交需要 `Cc: stable`，见 [稳定版回移流程](0868_Linux_Dev_StableBackport.md)。
 4. 性能敏感的改动留意 0-day 性能报告，见 [性能回归测试](0638_Linux_Perf_Regression.md)。
 5. 为你维护的驱动，**确保能在 QEMU/虚拟设备**上自测，才能被 CI 覆盖。
 
@@ -80,5 +80,6 @@ flowchart LR
 
 - [KernelCI](https://kernelci.org/)
 - [lkp-tests](https://github.com/intel/lkp-tests)
+
 
 
