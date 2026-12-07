@@ -2,7 +2,7 @@
 Title | Linux Kernel Keyring
 -- | --
 Created @ | `2026-12-06T03:59:33Z`
-Updated @| `2026-12-06T03:59:33Z`
+Updated @| `2026-12-07T03:51:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/775)
 
@@ -55,7 +55,7 @@ sudo sysctl kernel.keys.maxkeys kernel.keys.maxbytes     # 每用户配额
 | **fscrypt** | 目录加密主密钥注入内核，**锁定=移除密钥**，见 [dm-verity 与 fscrypt](0747_Linux_Kernel_VerityFscrypt.md) |
 | **内核模块/镜像签名** | 受信任公钥保存在 `.builtin_trusted_keys`、`.platform`（来自 Secure Boot db）、`.machine`（MOK）keyring，见 [内核模块签名](0700_Linux_Kernel_ModSign.md)、[Secure Boot 与 MOK](0707_Linux_Boot_SecureBoot.md) |
 | **IMA/EVM** | `.ima`、`.evm` keyring，见 [IMA 与 EVM](0773_Linux_Kernel_IMAEVM.md) |
-| **trusted / encrypted keys** | **trusted**：由 **TPM** 封装（sealed），主密钥不离开 TPM；**encrypted**：用另一个主密钥加密后可导出，用于 EVM、eCryptfs，见 TPM 与度量启动 |
+| **trusted / encrypted keys** | **trusted**：由 **TPM** 封装（sealed），主密钥不离开 TPM；**encrypted**：用另一个主密钥加密后可导出，用于 EVM、eCryptfs，见 [TPM 与度量启动](0777_Linux_Kernel_TPM.md) |
 | **NFS / CIFS / Kerberos** | `cifs.upcall`、`request-key` 机制按需获取凭据 |
 | **SSH/GPG 口令缓存** | 部分工具把口令放内核 keyring 而非内存 |
 | **DNS resolver** | NFS/CIFS 主机名解析结果 |
@@ -78,11 +78,12 @@ flowchart LR
 - `user` 类型密钥**root 可读**；真正保护用 **TPM trusted keys** 或 `logon` 类型。
 - 密钥 keyring 会话生命周期：登录会话结束后被销毁（`pam_keyinit`）。
 - 配额：`keys.maxkeys`（默认 200/用户）。
-- 容器内要谨慎暴露：`keyctl` 系统调用在默认 seccomp profile 中被限制，见 seccomp profile。
+- 容器内要谨慎暴露：`keyctl` 系统调用在默认 seccomp profile 中被限制，见 [seccomp profile](0922_Security_seccompProfile.md)。
 
 ## Reference
 
 - [内核文档 keys](https://docs.kernel.org/security/keys/core.html)
 - `man 7 keyrings`、`man keyctl`
+
 
 
