@@ -2,7 +2,7 @@
 Title | Linux Dev MaintainersB4
 -- | --
 Created @ | `2026-12-06T04:39:22Z`
-Updated @| `2026-12-06T04:39:22Z`
+Updated @| `2026-12-07T03:44:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/865)
 
@@ -84,7 +84,7 @@ flowchart TD
 | 正文 | 说明**问题、原因、如何修复**，不是复述代码；贴复现与日志 |
 | `Signed-off-by:` | DCO（Developer Certificate of Origin）声明，必须有 |
 | `Fixes:` | `Fixes: 123456789abc ("title")` 指明引入 bug 的提交 |
-| `Cc: stable@vger.kernel.org` | 需要回移到稳定版，见 稳定版回移流程 |
+| `Cc: stable@vger.kernel.org` | 需要回移到稳定版，见 [稳定版回移流程](0868_Linux_Dev_StableBackport.md) |
 | `Reported-by:`/`Suggested-by:`/`Tested-by:` | 致谢 |
 | `Link:`/`Closes:` | 指向 bug 报告 |
 | 纯文本邮件 | **不要 HTML、不要附件**，补丁在正文内；`git send-email` |
@@ -97,11 +97,12 @@ flowchart TD
 - **评审者/维护者**：`b4 am` 应用别人的系列、`b4 diff` 看版本差异、`b4 ty`（thank-you）回复合入。
 - **测试者**：拿到补丁用 `b4 shazam` 应用后测试，再回 `Tested-by:`（lore 上的邮件）。
 
-结合 git 与补丁](0467_Driver_Dev_Patch.md)、[第一个内核补丁、KernelCI 与 0-day；邮件网页档案：`lore.kernel.org`。
+结合 [git 与补丁](0467_Driver_Dev_Patch.md)、[第一个内核补丁](0869_Linux_Dev_FirstPatch.md)、[KernelCI 与 0-day](0867_Linux_Dev_KernelCI.md)；邮件网页档案：`lore.kernel.org`。
 
 ## Reference
 
 - [b4 文档](https://b4.docs.kernel.org/)
 - [内核文档 submitting-patches](https://docs.kernel.org/process/submitting-patches.html)
+
 
 
