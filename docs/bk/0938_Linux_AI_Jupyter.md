@@ -3,7 +3,7 @@
 | Title     | Linux AI Jupyter                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:32:16Z`                               |
-| Updated @ | `2026-12-07T03:32:16Z`                               |
+| Updated @ | `2026-12-07T03:38:34Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/938) |
 
@@ -52,7 +52,7 @@ systemctl --user enable --now jupyter ; loginctl enable-linger $USER   # 退出�
 python -m ipykernel install --user --name proj --display-name "Python (proj)"   # 注册内核
 ```
 
-使用 conda 环境时见 conda 与 mamba。
+使用 conda 环境时见 [conda 与 mamba](0939_Linux_AI_conda.md)。
 
 ## 注意
 
