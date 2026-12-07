@@ -2,7 +2,7 @@
 Title | Linux Kernel CXL
 -- | --
 Created @ | `2026-12-06T03:50:16Z`
-Updated @| `2026-12-06T03:50:16Z`
+Updated @| `2026-12-07T03:50:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/739)
 
@@ -72,7 +72,7 @@ numastat -m ; grep -E 'pgdemote|pgpromote' /proc/vmstat
 | -- | -- |
 | 作为系统内存 | 上线为 NUMA 节点，由 OS 自动分层（透明） |
 | 绑定策略 | `numactl --membind=2`、`--preferred`，大内存工作集手工放置，见 [numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md) |
-| 作为 DAX 设备 | 应用直接 mmap，见 DAX 与持久内存 |
+| 作为 DAX 设备 | 应用直接 mmap，见 [DAX 与持久内存](0749_Linux_Kernel_DAX.md) |
 | 热插拔 | 与 [内存热插拔](0738_Linux_Kernel_MemHotplug.md) 机制配合 |
 
 ## 评估与基准
@@ -100,5 +100,6 @@ sudo ./mlc --bandwidth_matrix
 
 - [内核文档 CXL](https://docs.kernel.org/driver-api/cxl/index.html)
 - [CXL Consortium](https://www.computeexpresslink.org/)
+
 
 
