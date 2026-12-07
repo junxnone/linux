@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 12:03&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
+- 2026-12-07 12:03&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
+- 2026-12-07 12:03&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
 - 2026-12-07 12:02&nbsp;&nbsp; [lynis 安全审计](/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
 - 2026-12-07 12:02&nbsp;&nbsp; [gVisor 与 Kata](/0921_Security_gVisorKata)&nbsp;&nbsp; :bookmark:Security :bookmark:gVisorKata
 - 2026-12-07 12:02&nbsp;&nbsp; [eBPF 安全](/0920_Security_eBPFSec)&nbsp;&nbsp; :bookmark:Security :bookmark:eBPFSec
@@ -1322,11 +1325,9 @@
 - 2026-12-06 11:18&nbsp;&nbsp; [LXC 与 LXD](/0615_Linux_Container_LXC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:LXC
 - 2026-12-06 11:17&nbsp;&nbsp; [Podman](/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
 - 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
-- 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
 - 2026-12-06 11:14&nbsp;&nbsp; [GPG 加密与签名](/0602_Security_GPG)&nbsp;&nbsp; :bookmark:Security :bookmark:GPG
 - 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
-- 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
 - 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
 - 2026-12-06 11:14&nbsp;&nbsp; [声音 PipeWire 与 PulseAudio](/0598_Desktop_Audio)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Audio
 - 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
@@ -1373,7 +1374,6 @@
 - 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
 - 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
 - 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
-- 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
 - 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
 - 2026-12-06 11:04&nbsp;&nbsp; [ccache](/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
 - 2026-12-06 11:04&nbsp;&nbsp; [pkg-config](/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
