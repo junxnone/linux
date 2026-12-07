@@ -3,7 +3,7 @@
 | Title     | Linux Cloud GitOps                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:55:33Z`                               |
-| Updated @ | `2026-12-06T04:55:33Z`                               |
+| Updated @ | `2026-12-07T03:41:07Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/897) |
 
@@ -33,8 +33,10 @@ flowchart LR
     K -->|状态 健康 OutOfSync| A
 ```
 
-图中：CI 只负责**构建镜像并更新 Git**，Argo CD 在集群内**检测差异并同步**；分离了"构建"和"部署"，见 GitHub
-Actions、镜像构建 CI、[镜像仓库 Harbor](0893_Linux_Cloud_Harbor.md)。
+图中：CI 只负责**构建镜像并更新 Git**，Argo CD 在集群内**检测差异并同步**；分离了"构建"和"部署"，见 [GitHub
+Actions](0898_Linux_Cloud_GHActions.md)、[镜像构建
+CI](0900_Linux_Cloud_ImageCI.md)、[镜像仓库
+Harbor](0893_Linux_Cloud_Harbor.md)。
 
 ## Argo CD 使用
 
