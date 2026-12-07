@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:49&nbsp;&nbsp; [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
+- 2026-12-07 11:49&nbsp;&nbsp; [D-Bus](/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
+- 2026-12-07 11:49&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
+- 2026-12-07 11:49&nbsp;&nbsp; [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
 - 2026-12-07 11:48&nbsp;&nbsp; [OpenWrt](/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
 - 2026-12-07 11:48&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
 - 2026-12-07 11:48&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
@@ -1109,9 +1113,7 @@
 - 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
 - 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
 - 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
-- 2026-12-06 12:40&nbsp;&nbsp; [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
 - 2026-12-06 12:40&nbsp;&nbsp; [交叉编译工具链](/0872_Linux_Embedded_Toolchain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Toolchain
-- 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
 - 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
 - 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
@@ -1184,8 +1186,6 @@
 - 2026-12-06 11:55&nbsp;&nbsp; [seqlock](/0762_Linux_Kernel_Seqlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Seqlock
 - 2026-12-06 11:55&nbsp;&nbsp; [共享内存性能对比](/0761_Linux_IPC_ShmPerf)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:ShmPerf
 - 2026-12-06 11:55&nbsp;&nbsp; [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SCMRights
-- 2026-12-06 11:55&nbsp;&nbsp; [D-Bus](/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
-- 2026-12-06 11:55&nbsp;&nbsp; [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
 - 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
 - 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
 - 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
