@@ -2,7 +2,7 @@
 Title | Linux Security Trivy
 -- | --
 Created @ | `2026-12-07T03:27:16Z`
-Updated @| `2026-12-07T03:27:16Z`
+Updated @| `2026-12-07T04:00:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/916)
 
@@ -65,10 +65,11 @@ flowchart LR
 
 ## 与其他工具
 
-Grype（Anchore）、Clair、Snyk、Docker Scout；SBOM 生成 Syft，见 SBOM；签名见 cosign 签名；运行时防护 [Tracee 与 Falco](0684_Security_Falco.md)。扫描结果要**定期复扫**（漏洞库每天更新，旧镜像会"变脆弱"）。
+Grype（Anchore）、Clair、Snyk、Docker Scout；SBOM 生成 Syft，见 [SBOM](0918_Security_SBOM.md)；签名见 [cosign 签名](0917_Linux_Security_cosign.md)；运行时防护 [Tracee 与 Falco](0684_Security_Falco.md)。扫描结果要**定期复扫**（漏洞库每天更新，旧镜像会"变脆弱"）。
 
 ## Reference
 
 - [Trivy 文档](https://trivy.dev/)
+
 
 
