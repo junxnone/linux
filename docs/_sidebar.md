@@ -459,10 +459,15 @@
     - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
     - [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)
   - Practice
+    - [搭建博客与反向代理](/0954_Linux_Practice_Blog)
+    - [自建 CI 服务器](/0953_Linux_Practice_CIServer)
     - [命令速查表](/0945_Linux_Practice_CheatSheet)
     - [术语表](/0947_Linux_Practice_Glossary)
+    - [家庭网关与旁路由](/0952_Linux_Practice_HomeGateway)
     - [Linux 面试题](/0943_Linux_Practice_InterviewQA)
     - [内核面试题](/0944_Linux_Practice_KernelInterviewQA)
+    - [自建 NAS](/0955_Linux_Practice_NAS)
+    - [远程办公环境](/0956_Linux_Practice_RemoteWork)
     - [服务器初始化清单](/0951_Linux_Practice_ServerInit)
     - [排错速查流程图](/0946_Linux_Practice_TroubleFlow)
   - RT
@@ -1004,4 +1009,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1136181207</sub></kbd>
+<kbd><sub>@1136571207</sub></kbd>

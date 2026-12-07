@@ -7462,6 +7462,51 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Practice HomeGateway",
+      "group": 3,
+      "title": "家庭网关与旁路由",
+      "url": "https://junxnone.github.io/linux/#/0952_Linux_Practice_HomeGateway",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice CIServer",
+      "group": 3,
+      "title": "自建 CI 服务器",
+      "url": "https://junxnone.github.io/linux/#/0953_Linux_Practice_CIServer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice Blog",
+      "group": 3,
+      "title": "搭建博客与反向代理",
+      "url": "https://junxnone.github.io/linux/#/0954_Linux_Practice_Blog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice NAS",
+      "group": 3,
+      "title": "自建 NAS",
+      "url": "https://junxnone.github.io/linux/#/0955_Linux_Practice_NAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice RemoteWork",
+      "group": 3,
+      "title": "远程办公环境",
+      "url": "https://junxnone.github.io/linux/#/0956_Linux_Practice_RemoteWork",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
