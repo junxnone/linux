@@ -2,7 +2,7 @@
 Title | Linux AI NvidiaCUDA
 -- | --
 Created @ | `2026-12-07T03:31:06Z`
-Updated @| `2026-12-07T03:31:06Z`
+Updated @| `2026-12-07T03:38:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/928)
 
@@ -33,7 +33,7 @@ nvcc --version
 | Secure Boot | 开启时需给模块签名（MOK），否则 `modprobe nvidia` 失败 |
 | 内核升级 | 用 DKMS 自动重编译；`dkms status` 检查 |
 | 多版本 CUDA | `/usr/local/cuda-12.4`、`/usr/local/cuda-12.1`，`/usr/local/cuda` 是软链 |
-| 容器 | 容器内只放 Toolkit，驱动用宿主机的，见 GPU 容器 |
+| 容器 | 容器内只放 Toolkit，驱动用宿主机的，见 [GPU 容器](0934_Linux_AI_NvidiaContainer.md) |
 | pip/conda 的 PyTorch | 自带 CUDA 运行时，只要求宿主机驱动足够新 |
 
 ## 常见问题
@@ -46,5 +46,6 @@ nvcc --version
 
 - NVIDIA CUDA Installation Guide for Linux
 - 驱动与 GPU 虚拟化见 [GPU 虚拟化](0855_Linux_Driver_GPUVirt.md)
+
 
 
