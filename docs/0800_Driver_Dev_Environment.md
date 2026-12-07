@@ -2,7 +2,7 @@
 Title | Driver Dev Environment
 -- | --
 Created @ | `2026-12-06T04:07:39Z`
-Updated @| `2026-12-06T04:07:39Z`
+Updated @| `2026-12-07T03:38:05Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/800)
 
@@ -17,7 +17,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/800)
 sudo apt install build-essential linux-headers-$(uname -r) git bc flex bison libssl-dev libelf-dev dwarves
 ls /lib/modules/$(uname -r)/build                 # 头文件与 Makefile 入口（指向 linux-headers）
 sudo apt install qemu-system-x86 busybox-static   # 测试环境
-sudo apt install sparse coccinelle cscope universal-ctags   # 辅助工具，见 sparse 与 Coccinelle
+sudo apt install sparse coccinelle cscope universal-ctags   # 辅助工具，见 [sparse 与 Coccinelle](0862_Linux_Debug_SparseCoccinelle.md)
 ```
 
 ## 2 最小模块与 Kbuild
@@ -72,9 +72,9 @@ gdb vmlinux -ex 'target remote :1234'
 | 选项 | 作用 |
 | -- | -- |
 | `DEBUG_KERNEL`、`DEBUG_INFO` | 调试符号 |
-| `KASAN`、`UBSAN`、`KCSAN` | 内存/未定义行为/数据竞争检测，见 KASAN 与 lockdep](0465_Driver_Debug_KASAN.md)、[KCSAN 数据竞争检测 |
+| `KASAN`、`UBSAN`、`KCSAN` | 内存/未定义行为/数据竞争检测，见 [KASAN 与 lockdep](0465_Driver_Debug_KASAN.md)、[KCSAN 数据竞争检测](0859_Linux_Debug_KCSAN.md) |
 | `PROVE_LOCKING`、`DEBUG_ATOMIC_SLEEP` | 锁依赖与睡眠检查 |
-| `DEBUG_KMEMLEAK` | 泄漏，见 kmemleak |
+| `DEBUG_KMEMLEAK` | 泄漏，见 [kmemleak](0858_Linux_Debug_kmemleak.md) |
 | `DYNAMIC_DEBUG` | `pr_debug` 动态开关，见 [dynamic debug](0460_Driver_Debug_DynamicDebug.md) |
 | `FTRACE`、`KPROBES` | 追踪 |
 | `MAGIC_SYSRQ` | 救援，见 [Magic SysRq](0686_Linux_Debug_SysRq.md) |
@@ -111,5 +111,6 @@ make menuconfig && make M=drivers/misc modules
 
 - [内核文档 kbuild](https://docs.kernel.org/kbuild/modules.html)
 - 《Linux Device Drivers》第 1–2 章
+
 
 
