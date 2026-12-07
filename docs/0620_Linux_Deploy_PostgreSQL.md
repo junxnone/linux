@@ -2,7 +2,7 @@
 Title | Linux Deploy PostgreSQL
 -- | --
 Created @ | `2026-12-06T03:18:45Z`
-Updated @| `2026-12-06T03:18:45Z`
+Updated @| `2026-12-07T03:44:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/620)
 
@@ -93,10 +93,11 @@ flowchart LR
 | `FATAL: no pg_hba.conf entry` | 补 `pg_hba.conf` 并 reload |
 | 复制延迟 | `pg_stat_replication` 的 lag |
 
-监控指标可通过 `postgres_exporter` 接入 Prometheus 与 Grafana。性能调优见 慢查询与调优。
+监控指标可通过 `postgres_exporter` 接入 [Prometheus 与 Grafana](0630_Linux_Ops_Prometheus.md)。性能调优见 [慢查询与调优](0908_Linux_Cloud_SlowQuery.md)。
 
 ## Reference
 
 - [PostgreSQL 文档](https://www.postgresql.org/docs/current/)
+
 
 
