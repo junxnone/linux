@@ -2,7 +2,7 @@
 Title | Tools Networks Netns
 -- | --
 Created @ | `2026-12-06T03:11:55Z`
-Updated @| `2026-12-06T03:11:55Z`
+Updated @| `2026-12-07T04:04:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/586)
 
@@ -107,10 +107,11 @@ sudo ip link del br0 2>/dev/null
 
 ## 用途
 
-学习容器网络、复现网络问题、测试防火墙与路由规则、编写网络程序的集成测试。容器网络模型见 容器网络模型 CNI。
+学习容器网络、复现网络问题、测试防火墙与路由规则、编写网络程序的集成测试。容器网络模型见 [容器网络模型 CNI](0771_Linux_Cloud_CNI.md)。
 
 ## Reference
 
 - `man ip-netns`、`man network_namespaces`
+
 
 
