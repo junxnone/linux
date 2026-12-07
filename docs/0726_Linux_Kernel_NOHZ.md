@@ -2,7 +2,7 @@
 Title | Linux Kernel NOHZ
 -- | --
 Created @ | `2026-12-06T03:44:51Z`
-Updated @| `2026-12-06T03:44:51Z`
+Updated @| `2026-12-07T03:53:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/726)
 
@@ -47,7 +47,7 @@ isolcpus=domain,managed_irq,2-7 nohz_full=2-7 rcu_nocbs=2-7 rcu_nocb_poll
 
 - `nohz_full=2-7`：这些 CPU 在**仅 1 个可运行任务**时停 tick。
 - 至少保留 CPU 0 或 1 作为**时间保持（housekeeping）CPU**，处理全局 tick、RCU、定时器。
-- 同时把**中断、RCU 回调、kworker** 移出，见 [isolcpus 与 CPU 隔离](0645_Linux_Perf_isolcpus.md)、IRQ 亲和性。
+- 同时把**中断、RCU 回调、kworker** 移出，见 [isolcpus 与 CPU 隔离](0645_Linux_Perf_isolcpus.md)、[IRQ 亲和性](0728_Linux_Kernel_IRQAffinity.md)。
 
 ```bash
 taskset -c 3 ./busy_loop &
@@ -65,7 +65,7 @@ perf stat -e irq_vectors:local_timer_entry -C 3 sleep 10
 | 项目 | 说明 |
 | -- | -- |
 | 省电 | NO_HZ_IDLE 对笔记本、服务器空闲功耗显著 |
-| 延迟 | 深度 C-state 退出延迟（几十–几百 µs），实时场景需限制 C-state，见 cpuidle 框架 |
+| 延迟 | 深度 C-state 退出延迟（几十–几百 µs），实时场景需限制 C-state，见 [cpuidle 框架](0796_Linux_Kernel_cpuidle.md) |
 | 内核态/用户态切换 | NO_HZ_FULL 在用户态/内核态切换时要做**上下文跟踪**（`context_tracking`），系统调用开销稍大 |
 | 调度公平性 | 单任务无需抢占，不受影响；多任务时 tick 自动恢复 |
 | 依赖 | 高精度定时器（hrtimer），见 [hrtimer](0380_Linux_Kernel_hrtimer.md) |
@@ -84,5 +84,6 @@ sudo bpftrace -e 'tracepoint:timer:tick_stop { printf("cpu %d: %s\n", cpu, str(a
 ## Reference
 
 - [内核文档 NO_HZ](https://docs.kernel.org/timers/no_hz.html)
+
 
 
