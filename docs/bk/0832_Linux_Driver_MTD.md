@@ -3,7 +3,7 @@
 | Title     | Linux Driver MTD                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:26:37Z`                               |
-| Updated @ | `2026-12-06T04:26:37Z`                               |
+| Updated @ | `2026-12-07T03:46:22Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/832) |
 
@@ -58,7 +58,7 @@ flowchart TD
 ```
 
 图中：**裸 Flash** 走 MTD → UBI → UBIFS 路线，由软件做磨损均衡与坏块管理；而 **eMMC/SD/SSD 内置了
-FTL 控制器**，对外就是块设备，用普通文件系统，见 SD 与 MMC。
+FTL 控制器**，对外就是块设备，用普通文件系统，见 [SD 与 MMC](0833_Linux_Driver_SDMMC.md)。
 
 ## UBI / UBIFS
 
@@ -70,12 +70,12 @@ sudo mount -t ubifs ubi0:rootfs /mnt
 # 制作镜像（离线）：mkfs.ubifs -r rootdir -m 2048 -e 126976 -c 800 -o rootfs.ubifs ; ubinize -o ubi.img -m 2048 -p 128KiB ubinize.cfg
 ```
 
-| 层                  | 功能                                 |
-| ------------------ | ---------------------------------- |
-| **UBI**            | 磨损均衡（wear leveling）、坏块管理、逻辑卷、位翻转迁移 |
-| **UBIFS**          | 日志式文件系统，压缩，崩溃安全，比 JFFS2 扩展性好       |
-| JFFS2              | 老，小容量 NOR 可用，挂载慢                   |
-| SquashFS + overlay | 只读根 + 可写层，见 squashfs 与只读根文件系统      |
+| 层                  | 功能                                                                 |
+| ------------------ | ------------------------------------------------------------------ |
+| **UBI**            | 磨损均衡（wear leveling）、坏块管理、逻辑卷、位翻转迁移                                 |
+| **UBIFS**          | 日志式文件系统，压缩，崩溃安全，比 JFFS2 扩展性好                                       |
+| JFFS2              | 老，小容量 NOR 可用，挂载慢                                                   |
+| SquashFS + overlay | 只读根 + 可写层，见 [squashfs 与只读根文件系统](0873_Linux_Embedded_SquashfsRO.md) |
 
 ## ECC 与坏块
 
@@ -101,7 +101,8 @@ Parameters）自动识别参数；支持 **QSPI/DSPI** 高速读；**XIP**（启
   - **擦写寿命**（NOR 约 10 万次，NAND SLC 10 万、MLC
     3000–10000）：日志/频繁写应放内存或带均衡的方案，避免烧坏。
   - **断电安全**：UBIFS/JFFS2 保证一致；原始 `mtd` 写入要自己保证。
-  - OTA 升级使用 A/B 分区，见 OTA 升级 RAUC 与 SWUpdate。
+  - OTA 升级使用 A/B 分区，见 [OTA 升级 RAUC 与
+    SWUpdate](0874_Linux_Embedded_OTA.md)。
   - 启动参数：`mtdparts=`（旧）、`ubi.mtd=`、`root=ubi0:rootfs rootfstype=ubifs`。
   - U-Boot 也能读写 NAND/SPI-NOR，见 [U-Boot](0472_Linux_Embedded_UBoot.md)。
 
