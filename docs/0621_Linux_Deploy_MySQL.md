@@ -2,7 +2,7 @@
 Title | Linux Deploy MySQL
 -- | --
 Created @ | `2026-12-06T03:18:52Z`
-Updated @| `2026-12-06T03:18:52Z`
+Updated @| `2026-12-07T03:43:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/621)
 
@@ -94,11 +94,12 @@ xtrabackup --backup --target-dir=/backup/full
 | 主从延迟 | 大事务、单线程重放：开启并行复制 |
 | OOM | `innodb_buffer_pool_size` 过大，见 [OOM 分析](0320_Linux_Perf_OOM.md) |
 
-调优见 慢查询与调优。
+调优见 [慢查询与调优](0908_Linux_Cloud_SlowQuery.md)。
 
 ## Reference
 
 - [MySQL 文档](https://dev.mysql.com/doc/)
 - [MariaDB Knowledge Base](https://mariadb.com/kb/en/)
+
 
 
