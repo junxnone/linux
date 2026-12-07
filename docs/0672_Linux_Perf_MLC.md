@@ -2,7 +2,7 @@
 Title | Linux Perf MLC
 -- | --
 Created @ | `2026-12-06T03:29:45Z`
-Updated @| `2026-12-06T03:29:45Z`
+Updated @| `2026-12-07T03:58:09Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/672)
 
@@ -58,7 +58,7 @@ flowchart LR
 | NUMA 拓扑 | 延迟矩阵确认远端惩罚，见 [numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md) |
 | 子 NUMA 簇（SNC）/ NPS 设置效果 | 对比 BIOS 设置 |
 | 比较不同平台 | 同样参数运行 |
-| CXL 内存延迟 | 显示 CXL 节点延迟，见 CXL 内存 |
+| CXL 内存延迟 | 显示 CXL 节点延迟，见 [CXL 内存](0739_Linux_Kernel_CXL.md) |
 | 容量规划 | 内存带宽受限应用的上限 |
 
 ## 其他内存基准
@@ -80,5 +80,6 @@ flowchart LR
 ## Reference
 
 - [Intel MLC](https://www.intel.com/content/www/us/en/developer/articles/tool/intelr-memory-latency-checker.html)
+
 
 
