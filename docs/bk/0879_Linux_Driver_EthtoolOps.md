@@ -3,7 +3,7 @@
 | Title     | Linux Driver EthtoolOps                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:43:50Z`                               |
-| Updated @ | `2026-12-06T04:43:50Z`                               |
+| Updated @ | `2026-12-07T03:45:31Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/879) |
 
@@ -43,7 +43,7 @@ ethtool_ops`**：查询/设置链路参数、ring、队列、offload、统计、
 ``` c
 static int my_get_link_ksettings(struct net_device *ndev, struct ethtool_link_ksettings *cmd) {
     struct my_priv *p = netdev_priv(ndev);
-    phy_ethtool_ksettings_get(ndev->phydev, cmd);              // 有 PHY：委托给 phylib，见 PHY 与 phylib
+    phy_ethtool_ksettings_get(ndev->phydev, cmd);              // 有 PHY：委托给 phylib，见 [PHY 与 phylib](0880_Linux_Driver_Phylib.md)
     return 0;
 }
 static void my_get_drvinfo(struct net_device *ndev, struct ethtool_drvinfo *info) {
@@ -104,7 +104,7 @@ ethtool --monitor                                              # 订阅链路/�
 sudo strace -e sendmsg,recvmsg ethtool eth0 2>&1 | head        # 看 netlink 交互
 ```
 
-PHY 与链路见 PHY 与 phylib；网络性能调优中的使用见
+PHY 与链路见 [PHY 与 phylib](0880_Linux_Driver_Phylib.md)；网络性能调优中的使用见
 [ethtool](0575_Tools_Networks_ethtool.md)、[网卡多队列 RSS RPS
 RFS](0663_Linux_Perf_NICQueues.md)。
 
