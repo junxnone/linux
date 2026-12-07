@@ -2,7 +2,7 @@
 Title | Linux Kernel BPFVerifier
 -- | --
 Created @ | `2026-12-06T04:00:22Z`
-Updated @| `2026-12-06T04:00:22Z`
+Updated @| `2026-12-07T03:49:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/782)
 
@@ -55,7 +55,7 @@ R1 invalid mem access 'scalar'
 | `program is too large` / `BPF program is too complex` | 超 1M 指令或状态；拆分（尾调用、子程序）、降低分支、减少内联展开 |
 | `invalid indirect read from stack` | 栈缓冲未完整初始化；`char buf[64] = {};` |
 | `unreachable insn` | 编译器优化出的死代码；通常调整 `-O2` 或写法 |
-| `Unknown func` / `helper call is not allowed` | 该程序类型不允许此 helper，见 bpf map 与 helper |
+| `Unknown func` / `helper call is not allowed` | 该程序类型不允许此 helper，见 [bpf map 与 helper](0783_Linux_Kernel_BPFMaps.md) |
 | `Caller passes invalid args into func#N` | 子函数参数类型不匹配 |
 
 获取详细日志：
@@ -104,5 +104,6 @@ verifier 的**逻辑错误**会让 BPF 获得任意内核读写（多个 CVE：�
 
 - [内核文档 verifier](https://docs.kernel.org/bpf/verifier.html)
 - [eBPF 文档](https://ebpf.io/what-is-ebpf/)
+
 
 
