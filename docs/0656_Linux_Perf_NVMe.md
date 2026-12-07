@@ -2,7 +2,7 @@
 Title | Linux Perf NVMe
 -- | --
 Created @ | `2026-12-06T03:27:43Z`
-Updated @| `2026-12-06T03:27:43Z`
+Updated @| `2026-12-07T03:58:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/656)
 
@@ -25,14 +25,14 @@ ls /sys/block/nvme0n1/mq/ | wc -l                   # 硬件队列数
 
 | 项目 | 建议 |
 | -- | -- |
-| 调度器 | `none`（NVMe 自带并行调度），见 I/O 调度器选择 |
+| 调度器 | `none`（NVMe 自带并行调度），见 [I/O 调度器选择](0657_Linux_Perf_IOScheduler.md) |
 | 队列深度 | 应用/fio 使用 `iodepth=32–128`，`numjobs` 匹配核数 |
-| 直接 IO | 数据库用 `O_DIRECT` 绕过页缓存；或使用 io_uring 性能 |
+| 直接 IO | 数据库用 `O_DIRECT` 绕过页缓存；或使用 [io_uring 性能](0661_Linux_Perf_iouring.md) |
 | 中断/轮询 | 高 IOPS 用 `io_poll`：`echo 1 > /sys/block/nvme0n1/queue/io_poll`，`nvme.poll_queues=4` |
 | 电源状态 | APST 过深会增加延迟：`nvme_core.default_ps_max_latency_us=0` |
 | 热降频 | 温度高自动限速，保证散热，监控 `temperature` |
 | 对齐与 TRIM | 1MiB 对齐，`fstrim.timer`，见 [分区对齐与 4K 扇区](0573_FileSystem_Alignment.md) |
-| 文件系统 | XFS/ext4 + `noatime`，见 文件系统挂载选项调优 |
+| 文件系统 | XFS/ext4 + `noatime`，见 [文件系统挂载选项调优](0658_Linux_Perf_MountOpts.md) |
 | NUMA | 应用线程与 NVMe 同一节点，见 [numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md) |
 
 ## 测试
@@ -68,5 +68,6 @@ flowchart LR
 ## Reference
 
 - [Linux NVMe 文档](https://docs.kernel.org/nvme/index.html)
+
 
 
