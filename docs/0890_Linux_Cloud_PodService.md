@@ -2,7 +2,7 @@
 Title | Linux Cloud PodService
 -- | --
 Created @ | `2026-12-06T04:54:44Z`
-Updated @| `2026-12-06T04:54:44Z`
+Updated @| `2026-12-07T03:41:51Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/890)
 
@@ -36,7 +36,7 @@ spec:
 | 概念 | 说明 |
 | -- | -- |
 | 共享网络 | Pod 内容器共用同一 IP，用 `localhost` 通信（"pause" 容器持有 netns），见 [网络命名空间实验](0586_Tools_Networks_Netns.md) |
-| 共享卷 | `emptyDir`、ConfigMap、PVC，见 CSI 存储 |
+| 共享卷 | `emptyDir`、ConfigMap、PVC，见 [CSI 存储](0891_Linux_Cloud_CSI.md) |
 | initContainers | 按序先于主容器运行 |
 | 探针 | `liveness`（失败重启）、`readiness`（失败摘出 Service）、`startup` |
 | 重启策略 | `Always/OnFailure/Never` |
@@ -87,7 +87,7 @@ sudo iptables -t nat -S | grep -E 'KUBE-SVC|KUBE-SEP' | head ; sudo ipvsadm -Ln
 | -- | -- |
 | Pod `Pending` | 资源不足、调度约束（taint、affinity）、PVC 未绑定 |
 | `CrashLoopBackOff` | 应用退出：`logs --previous`、探针过严 |
-| `ImagePullBackOff` | 镜像名/仓库认证，见 镜像仓库 Harbor |
+| `ImagePullBackOff` | 镜像名/仓库认证，见 [镜像仓库 Harbor](0893_Linux_Cloud_Harbor.md) |
 | Service 无响应 | 标签不匹配（Endpoints 为空）、readiness 失败、`targetPort` 错、NetworkPolicy、CNI，见 [容器网络模型 CNI](0771_Linux_Cloud_CNI.md) |
 | DNS 失败 | CoreDNS 状态、`ndots:5` 导致慢查询 |
 
@@ -95,5 +95,6 @@ sudo iptables -t nat -S | grep -E 'KUBE-SVC|KUBE-SEP' | head ; sudo ipvsadm -Ln
 
 - [Pods](https://kubernetes.io/docs/concepts/workloads/pods/)
 - [Service](https://kubernetes.io/docs/concepts/services-networking/service/)
+
 
 
