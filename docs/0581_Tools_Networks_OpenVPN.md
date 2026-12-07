@@ -2,14 +2,14 @@
 Title | Tools Networks OpenVPN
 -- | --
 Created @ | `2026-12-06T03:11:19Z`
-Updated @| `2026-12-06T03:11:19Z`
+Updated @| `2026-12-07T04:05:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/581)
 
 ---
 # OpenVPN
 
-OpenVPN 是成熟的开源 **SSL/TLS VPN**：基于 OpenSSL，可运行在 UDP 或 TCP 上，支持证书、用户名密码、多因素认证，能穿越 NAT 与防火墙，跨平台客户端齐全。现代轻量替代见 WireGuard 配置。
+OpenVPN 是成熟的开源 **SSL/TLS VPN**：基于 OpenSSL，可运行在 UDP 或 TCP 上，支持证书、用户名密码、多因素认证，能穿越 NAT 与防火墙，跨平台客户端齐全。现代轻量替代见 [WireGuard 配置](0582_Tools_Networks_WireGuard.md)。
 
 ## 工作模式
 
@@ -113,5 +113,6 @@ sudo tcpdump -ni eth0 udp port 1194
 ## Reference
 
 - [OpenVPN 文档](https://openvpn.net/community-resources/)
+
 
 
