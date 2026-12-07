@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:40&nbsp;&nbsp; [CSI 存储](/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
+- 2026-12-07 11:40&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
+- 2026-12-07 11:40&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
 - 2026-12-07 11:40&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
 - 2026-12-07 11:40&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
 - 2026-12-07 11:40&nbsp;&nbsp; [从加电到 login 全流程](/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
@@ -1042,7 +1045,6 @@
 - 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
 - 2026-12-06 12:54&nbsp;&nbsp; [Helm](/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
-- 2026-12-06 12:54&nbsp;&nbsp; [CSI 存储](/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
 - 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
@@ -1159,7 +1161,6 @@
 - 2026-12-06 11:59&nbsp;&nbsp; [Landlock](/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
 - 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
 - 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
-- 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
 - 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
 - 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
 - 2026-12-06 11:58&nbsp;&nbsp; [user namespace](/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
@@ -1221,7 +1222,6 @@
 - 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
 - 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
-- 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SourceTools
 - 2026-12-06 11:37&nbsp;&nbsp; [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReadDocs
 - 2026-12-06 11:36&nbsp;&nbsp; [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReleaseCycle
