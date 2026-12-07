@@ -2,7 +2,7 @@
 Title | Linux Virt SRIOV
 -- | --
 Created @ | `2026-12-06T04:04:14Z`
-Updated @| `2026-12-06T04:04:14Z`
+Updated @| `2026-12-07T04:01:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/789)
 
@@ -85,11 +85,12 @@ ethtool -k enp3s0f0 | grep hw-tc-offload
 
 ## 其他 SR-IOV 设备
 
-NVMe（多个命名空间/控制器）、GPU（NVIDIA vGPU 基于 SR-IOV 新架构）、FPGA、RDMA 网卡（`mlx5` VF，见 RDMA 与 InfiniBand）。
+NVMe（多个命名空间/控制器）、GPU（NVIDIA vGPU 基于 SR-IOV 新架构）、FPGA、RDMA 网卡（`mlx5` VF，见 [RDMA 与 InfiniBand](0932_Linux_AI_RDMA.md)）。
 
 ## Reference
 
 - [内核文档 PCI SR-IOV](https://docs.kernel.org/PCI/pci-iov-howto.html)
 - [PCI-SIG SR-IOV 规范](https://pcisig.com/specifications/iov)
+
 
 
