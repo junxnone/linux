@@ -3,7 +3,7 @@
 | Title     | Linux Migrate DistUpgrade                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:35:38Z`                               |
-| Updated @ | `2026-12-07T03:35:38Z`                               |
+| Updated @ | `2026-12-07T03:56:16Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/949) |
 
@@ -45,13 +45,13 @@ CentOS 7/8 的替代路径：ELevate（迁移到 AlmaLinux/Rocky）。
 
 ## 升级后检查
 
-| 项    | 命令                                                      |
-| ---- | ------------------------------------------------------- |
-| 残留旧包 | `apt autoremove`、`dnf list extras`、\`rpm -qa            |
-| 服务状态 | `systemctl --failed`                                    |
-| 配置冲突 | `find /etc -name '*.dpkg-new' -o -name '*.rpmnew'`，合并差异 |
-| 内核   | `uname -r`，旧内核保留以便回滚，见 内核升级回滚                           |
-| 第三方源 | 重新启用并确认兼容                                               |
+| 项    | 命令                                                                    |
+| ---- | --------------------------------------------------------------------- |
+| 残留旧包 | `apt autoremove`、`dnf list extras`、\`rpm -qa                          |
+| 服务状态 | `systemctl --failed`                                                  |
+| 配置冲突 | `find /etc -name '*.dpkg-new' -o -name '*.rpmnew'`，合并差异               |
+| 内核   | `uname -r`，旧内核保留以便回滚，见 [内核升级回滚](0950_Linux_Migrate_KernelRollback.md) |
+| 第三方源 | 重新启用并确认兼容                                                             |
 
 ## 回滚
 
