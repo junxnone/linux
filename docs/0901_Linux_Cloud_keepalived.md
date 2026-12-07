@@ -2,14 +2,14 @@
 Title | Linux Cloud keepalived
 -- | --
 Created @ | `2026-12-06T04:56:02Z`
-Updated @| `2026-12-06T04:56:02Z`
+Updated @| `2026-12-07T03:42:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/901)
 
 ---
 # keepalived
 
-**keepalived** 用 **VRRP** 协议实现 **IP 地址的高可用漂移（VIP）**，并内置**健康检查**与 **IPVS 负载均衡管理**。典型用途：给 **Nginx/HAProxy/数据库代理**做**双机热备**，避免单点故障，见 HAProxy 高可用、Nginx 负载均衡。
+**keepalived** 用 **VRRP** 协议实现 **IP 地址的高可用漂移（VIP）**，并内置**健康检查**与 **IPVS 负载均衡管理**。典型用途：给 **Nginx/HAProxy/数据库代理**做**双机热备**，避免单点故障，见 [HAProxy 高可用](0903_Linux_Cloud_HAProxyHA.md)、[Nginx 负载均衡](0904_Linux_Cloud_Nginx_LB.md)。
 
 ## VRRP 原理
 
@@ -69,7 +69,7 @@ sudo keepalived -t -f /etc/keepalived/keepalived.conf   # 配置检查
 
 ## 与 LVS 配合（负载均衡 + 高可用）
 
-keepalived 能直接配置 **IPVS** 虚拟服务与后端健康检查，见 LVS：
+keepalived 能直接配置 **IPVS** 虚拟服务与后端健康检查，见 [LVS](0902_Linux_Cloud_LVS.md)：
 
 ```text
 virtual_server 10.0.0.100 80 {
@@ -103,5 +103,6 @@ virtual_server 10.0.0.100 80 {
 
 - [keepalived](https://www.keepalived.org/manpage.html)
 - RFC 5798（VRRPv3）
+
 
 
