@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:40&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
+- 2026-12-07 11:39&nbsp;&nbsp; [终端模拟器与字体](/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
 - 2026-12-07 11:39&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
 - 2026-12-07 11:39&nbsp;&nbsp; [rsnapshot](/0608_Linux_Backup_rsnapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:rsnapshot
 - 2026-12-07 11:39&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
@@ -1215,7 +1217,6 @@
 - 2026-12-06 11:38&nbsp;&nbsp; [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SyscallFilter
 - 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
-- 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
 - 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
 - 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
@@ -1427,7 +1428,6 @@
 - 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
 - 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
 - 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
-- 2026-12-06 10:47&nbsp;&nbsp; [终端模拟器与字体](/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
 - 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
 - 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
 - 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
