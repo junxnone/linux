@@ -2,14 +2,14 @@
 Title | Desktop Bluetooth
 -- | --
 Created @ | `2026-12-06T03:13:35Z`
-Updated @| `2026-12-06T03:13:35Z`
+Updated @| `2026-12-07T03:37:50Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/593)
 
 ---
 # 蓝牙 bluetoothctl
 
-Linux 蓝牙协议栈是 **BlueZ**，由内核蓝牙驱动 + `bluetoothd` 守护进程组成，命令行工具为 `bluetoothctl`。音频设备通过 PipeWire/PulseAudio 接入，见 声音 PipeWire 与 PulseAudio。
+Linux 蓝牙协议栈是 **BlueZ**，由内核蓝牙驱动 + `bluetoothd` 守护进程组成，命令行工具为 `bluetoothctl`。音频设备通过 PipeWire/PulseAudio 接入，见 [声音 PipeWire 与 PulseAudio](0598_Desktop_Audio.md)。
 
 ## 准备
 
@@ -64,5 +64,6 @@ flowchart LR
 
 - [BlueZ](http://www.bluez.org/)
 - [ArchWiki Bluetooth](https://wiki.archlinux.org/title/Bluetooth)
+
 
 
