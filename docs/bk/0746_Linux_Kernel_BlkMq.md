@@ -3,7 +3,7 @@
 | Title     | Linux Kernel BlkMq                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:51:06Z`                               |
-| Updated @ | `2026-12-06T03:51:06Z`                               |
+| Updated @ | `2026-12-07T03:50:04Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/746) |
 
@@ -107,7 +107,8 @@ static blk_status_t my_queue_rq(struct blk_mq_hw_ctx *hctx, const struct blk_mq_
 static const struct blk_mq_ops my_mq_ops = { .queue_rq = my_queue_rq };
 ```
 
-见 NVMe\](0396\_Linux\_Kernel\_NVMe.md)、\[块设备驱动。
+见
+[NVMe](0396_Linux_Kernel_NVMe.md)、[块设备驱动](0884_Linux_Driver_BlockDev.md)。
 
 ## 调试
 
