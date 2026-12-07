@@ -3,7 +3,7 @@
 | Title     | Linux Software LocalRepo                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T02:51:36Z`                               |
-| Updated @ | `2026-12-06T02:51:36Z`                               |
+| Updated @ | `2026-12-07T04:01:06Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/504) |
 
@@ -37,7 +37,7 @@ python3 -m http.server 8080 --directory /srv/repo
 deb [trusted=yes] http://repo.lan:8080/ ./
 ```
 
-正式环境应当签名而不是 `trusted=yes`，见 软件包签名与校验。
+正式环境应当签名而不是 `trusted=yes`，见 [软件包签名与校验](0505_Linux_Software_Signing.md)。
 
 ## APT 缓存代理
 
