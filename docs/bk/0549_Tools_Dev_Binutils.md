@@ -3,7 +3,7 @@
 | Title     | Tools Dev Binutils                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:04:27Z`                               |
-| Updated @ | `2026-12-06T03:04:27Z`                               |
+| Updated @ | `2026-12-07T04:03:19Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/549) |
 
@@ -87,12 +87,12 @@ c++filt _ZN3foo3barEv
 
 ## 常见场景
 
-| 问题                           | 方法                                                          |
-| ---------------------------- | ----------------------------------------------------------- |
-| `undefined reference to foo` | `nm -C libx.a \| grep foo` 找哪个库定义了它                         |
-| 运行时找不到库                      | `readelf -d a.out \| grep NEEDED` 再看 动态库与 LD\_LIBRARY\_PATH |
-| 体积太大                         | `size`、`nm --size-sort` 找大符号，`strip`                        |
-| 想看某函数汇编                      | `objdump -d --disassemble=main a.out`                       |
+| 问题                           | 方法                                                                                         |
+| ---------------------------- | ------------------------------------------------------------------------------------------ |
+| `undefined reference to foo` | `nm -C libx.a \| grep foo` 找哪个库定义了它                                                        |
+| 运行时找不到库                      | `readelf -d a.out \| grep NEEDED` 再看 [动态库与 LD\_LIBRARY\_PATH](0551_Tools_Dev_SharedLib.md) |
+| 体积太大                         | `size`、`nm --size-sort` 找大符号，`strip`                                                       |
+| 想看某函数汇编                      | `objdump -d --disassemble=main a.out`                                                      |
 
 ## Reference
 
