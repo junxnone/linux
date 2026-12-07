@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Memcg                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:50:24Z`                               |
-| Updated @ | `2026-12-06T03:50:24Z`                               |
+| Updated @ | `2026-12-07T03:52:40Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/740) |
 
@@ -97,8 +97,9 @@ cat /proc/<PID>/cgroup ; cat /proc/<PID>/smaps_rollup
   - **成本**：每次分配 charge 的开销（per-cpu stock 缓解）、页上的 `memcg_data`、每 memcg 的
     LRU。
   - **共享页归属**：首个访问者被 charge，之后别的 cgroup 使用同一页不计费，会造成统计偏差。
-  - **cgroup v1** 有独立的 kmem/tcp 限额与 `memsw`，v2 简化为统一接口，见 cgroup v1 与 v2
-    对比、[cgroup v2](0412_Linux_Kernel_Container_cgroupv2.md)。
+  - **cgroup v1** 有独立的 kmem/tcp 限额与 `memsw`，v2 简化为统一接口，见 [cgroup v1 与 v2
+    对比](0769_Linux_Kernel_CgroupV1V2.md)、[cgroup
+    v2](0412_Linux_Kernel_Container_cgroupv2.md)。
 
 ## Reference
 
