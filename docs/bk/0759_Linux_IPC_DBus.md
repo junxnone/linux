@@ -3,7 +3,7 @@
 | Title     | Linux IPC DBus                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:55:19Z`                               |
-| Updated @ | `2026-12-06T03:55:19Z`                               |
+| Updated @ | `2026-12-07T03:49:15Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/759) |
 
@@ -80,8 +80,8 @@ C 库：`sd-bus`（systemd）、GDBus（GLib）、`libdbus`（低层，已不推
   - 系统总线通过 `/etc/dbus-1/system.d/*.conf`、`/usr/share/dbus-1/system.d/`
     配置**谁可以拥有名字、发送/接收消息**；结合 **polkit** 做细粒度授权（如
     `org.freedesktop.NetworkManager.settings.modify.system`）。
-  - 凭据传递：Unix socket 的 `SO_PEERCRED`，总线可知道调用者 UID/PID，见 socketpair 与
-    SCM\_RIGHTS。
+  - 凭据传递：Unix socket 的 `SO_PEERCRED`，总线可知道调用者 UID/PID，见 [socketpair 与
+    SCM\_RIGHTS](0760_Linux_IPC_SCMRights.md)。
   - 可用 `AppArmor/SELinux` 做 D-Bus 中介，见 [SELinux 与
     AppArmor](0288_Security_SELinux.md)。
 
