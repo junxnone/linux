@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:50&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
+- 2026-12-07 11:50&nbsp;&nbsp; [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
+- 2026-12-07 11:49&nbsp;&nbsp; [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
+- 2026-12-07 11:49&nbsp;&nbsp; [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
+- 2026-12-07 11:49&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
+- 2026-12-07 11:49&nbsp;&nbsp; [共享内存性能对比](/0761_Linux_IPC_ShmPerf)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:ShmPerf
 - 2026-12-07 11:49&nbsp;&nbsp; [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SCMRights
 - 2026-12-07 11:49&nbsp;&nbsp; [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
 - 2026-12-07 11:49&nbsp;&nbsp; [D-Bus](/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
@@ -1165,11 +1171,9 @@
 - 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
 - 2026-12-06 12:03&nbsp;&nbsp; [KVM 实现原理](/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
 - 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
-- 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
 - 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
 - 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
 - 2026-12-06 12:00&nbsp;&nbsp; [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KprobeImpl
-- 2026-12-06 11:59&nbsp;&nbsp; [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
 - 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
 - 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
 - 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
@@ -1185,7 +1189,6 @@
 - 2026-12-06 11:55&nbsp;&nbsp; [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LKMM
 - 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
 - 2026-12-06 11:55&nbsp;&nbsp; [seqlock](/0762_Linux_Kernel_Seqlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Seqlock
-- 2026-12-06 11:55&nbsp;&nbsp; [共享内存性能对比](/0761_Linux_IPC_ShmPerf)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:ShmPerf
 - 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
 - 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
 - 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
@@ -1197,7 +1200,6 @@
 - 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
 - 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
 - 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
-- 2026-12-06 11:51&nbsp;&nbsp; [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
 - 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
@@ -1207,7 +1209,6 @@
 - 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
-- 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
 - 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
@@ -1430,7 +1431,6 @@
 - 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
 - 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
 - 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
-- 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
 - 2026-12-06 10:47&nbsp;&nbsp; [国内镜像源配置](/0484_Linux_Install_Mirror)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Mirror
 - 2026-12-06 10:46&nbsp;&nbsp; [磁盘分区方案](/0483_Linux_Install_Partition)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Partition
 - 2026-12-06 10:44&nbsp;&nbsp; [国产发行版 openEuler 与 Deepin](/0482_Linux_Distro_openEulerDeepin)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openEulerDeepin
