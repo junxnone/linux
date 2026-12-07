@@ -3,7 +3,7 @@
 | Title     | Linux Cloud ImageCI                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:55:55Z`                               |
-| Updated @ | `2026-12-06T04:55:55Z`                               |
+| Updated @ | `2026-12-07T03:41:29Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/900) |
 
@@ -39,8 +39,9 @@ flowchart LR
     G --> H["更新 GitOps 配置仓库 触发部署"]
 ```
 
-图中：**构建 → 扫描 → 签名 → 推送 → 更新部署配置**，每一步都可自动阻断；扫描与签名见 Trivy 镜像扫描、cosign
-签名、SBOM。
+图中：**构建 → 扫描 → 签名 → 推送 → 更新部署配置**，每一步都可自动阻断；扫描与签名见 [Trivy
+镜像扫描](0916_Linux_Security_Trivy.md)、[cosign
+签名](0917_Linux_Security_cosign.md)、[SBOM](0918_Security_SBOM.md)。
 
 ## 示例
 
@@ -81,16 +82,16 @@ Kaniko（K8s 内）：
 
 ## 安全要点
 
-| 项             | 说明                                                               |
-| ------------- | ---------------------------------------------------------------- |
-| **不要在镜像里放密钥** | 用 `--mount=type=secret`，历史层可被提取                                  |
-| 基础镜像          | 固定 digest（`@sha256:`），使用 distroless/slim，定期重建                    |
-| 非 root 运行、只读根 | `USER`，见 seccomp profile                                         |
-| 扫描阻断门禁        | CRITICAL/HIGH 失败；允许例外需审批                                         |
-| **签名与证明**     | cosign 签名 + SLSA provenance，部署端校验（Kyverno/admission），见 cosign 签名 |
-| **可重现构建**     | 固定版本、锁文件、`SOURCE_DATE_EPOCH`                                     |
-| CI 凭据         | OIDC 短期令牌，最小权限的 registry robot 账号                                |
-| 隔离            | 构建 runner 临时（ephemeral），公开仓库不用自托管特权 runner                       |
+| 项             | 说明                                                                                                |
+| ------------- | ------------------------------------------------------------------------------------------------- |
+| **不要在镜像里放密钥** | 用 `--mount=type=secret`，历史层可被提取                                                                   |
+| 基础镜像          | 固定 digest（`@sha256:`），使用 distroless/slim，定期重建                                                     |
+| 非 root 运行、只读根 | `USER`，见 [seccomp profile](0922_Security_seccompProfile.md)                                       |
+| 扫描阻断门禁        | CRITICAL/HIGH 失败；允许例外需审批                                                                          |
+| **签名与证明**     | cosign 签名 + SLSA provenance，部署端校验（Kyverno/admission），见 [cosign 签名](0917_Linux_Security_cosign.md) |
+| **可重现构建**     | 固定版本、锁文件、`SOURCE_DATE_EPOCH`                                                                      |
+| CI 凭据         | OIDC 短期令牌，最小权限的 registry robot 账号                                                                 |
+| 隔离            | 构建 runner 临时（ephemeral），公开仓库不用自托管特权 runner                                                        |
 
 ## 标签策略
 
@@ -111,7 +112,8 @@ Kaniko（K8s 内）：
 | 推送限流（Docker Hub） | 登录、镜像缓存代理                                                                                             |
 | 镜像过大             | 多阶段、清理缓存，见 [Alpine Linux](0480_Linux_Distro_Alpine.md)                                                |
 
-自托管 CI 见 自建 CI 服务器；部署交付见 [GitOps ArgoCD](0897_Linux_Cloud_GitOps.md)。
+自托管 CI 见 [自建 CI 服务器](0953_Linux_Practice_CIServer.md)；部署交付见 [GitOps
+ArgoCD](0897_Linux_Cloud_GitOps.md)。
 
 ## Reference
 
