@@ -2,7 +2,7 @@
 Title | Linux Perf perfc2c
 -- | --
 Created @ | `2026-12-06T03:30:13Z`
-Updated @| `2026-12-06T03:30:13Z`
+Updated @| `2026-12-07T04:00:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/676)
 
@@ -72,7 +72,7 @@ struct stats {
 | 方法 | 说明 |
 | -- | -- |
 | 对齐/填充到 64B | 最直接，浪费内存 |
-| 每线程私有计数，最后汇总 | per-CPU/线程本地变量，见 per-CPU 变量 |
+| 每线程私有计数，最后汇总 | per-CPU/线程本地变量，见 [per-CPU 变量](0763_Linux_Kernel_PerCPU.md) |
 | 把读多写少与写多分开 | 冷热分离 |
 | 调整结构体字段顺序 | 常一起写的放一起，不同线程写的分开（`pahole` 查看布局） |
 
@@ -94,5 +94,6 @@ pahole -C stats ./app                      # 查看结构体偏移与缓存行�
 
 - [perf-c2c man page](https://man7.org/linux/man-pages/man1/perf-c2c.1.html)
 - [Joe Mario: C2C - False Sharing Detection](https://joemario.github.io/blog/2016/09/01/c2c-blog/)
+
 
 
