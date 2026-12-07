@@ -3,7 +3,7 @@
 | Title     | Tools Networks tc                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:10:57Z`                               |
-| Updated @ | `2026-12-06T03:10:57Z`                               |
+| Updated @ | `2026-12-07T04:05:25Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/578) |
 
@@ -13,7 +13,7 @@
 
 `tc`（traffic control）配置 Linux
 的**队列规则（qdisc）、分类（class）、过滤器（filter）**，用于**限速、整形、优先级、模拟网络条件**。只作用于**出站**方向（入站用
-ingress 或 IFB 重定向）。网络栈内的位置见 qdisc 队列规则。
+ingress 或 IFB 重定向）。网络栈内的位置见 [qdisc 队列规则](0754_Linux_Kernel_Qdisc.md)。
 
 ## 概念
 
