@@ -3,7 +3,7 @@
 | Title     | Tools OS LogCentral                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:12:10Z`                               |
-| Updated @ | `2026-12-06T03:12:10Z`                               |
+| Updated @ | `2026-12-07T04:05:32Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/588) |
 
@@ -94,7 +94,9 @@ sum by (host) (rate({job="varlogs"} |= "error" [5m]))
 ## 选择建议
 
 小团队与 K8s 场景优先 Loki；需要复杂全文检索或安全审计选 ELK/OpenSearch；日志量很小可以只用 rsyslog
-集中到一台机器。留存与审计要求见 日志审计与留存策略，指标与监控见 Prometheus 与 Grafana。
+集中到一台机器。留存与审计要求见
+[日志审计与留存策略](0589_Tools_OS_LogAudit.md)，指标与监控见
+[Prometheus 与 Grafana](0630_Linux_Ops_Prometheus.md)。
 
 ## Reference
 
