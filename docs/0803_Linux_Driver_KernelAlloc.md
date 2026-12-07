@@ -2,7 +2,7 @@
 Title | Linux Driver KernelAlloc
 -- | --
 Created @ | `2026-12-06T04:08:00Z`
-Updated @| `2026-12-06T04:08:00Z`
+Updated @| `2026-12-07T03:46:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/803)
 
@@ -21,7 +21,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/803)
 | 固定大小的频繁对象 | `kmem_cache_create` + `kmem_cache_alloc`（slab 缓存） |
 | 整页 | `alloc_pages(gfp, order)`、`__get_free_pages` |
 | **设备 DMA 缓冲** | `dma_alloc_coherent`、`dma_map_single`（流式）、`dmam_alloc_coherent` |
-| **随设备自动释放** | **devm_***：`devm_kzalloc`、`devm_kmalloc_array`，见 devres 托管资源 |
+| **随设备自动释放** | **devm_***：`devm_kzalloc`、`devm_kmalloc_array`，见 [devres 托管资源](0814_Linux_Driver_devres.md) |
 | 复制用户缓冲 | `memdup_user`、`vmemdup_user`、`strndup_user` |
 | 高对齐/小粒度池 | `dma_pool_create`（小的 DMA 描述符） |
 | per-CPU | `alloc_percpu`，见 [per-CPU 变量](0763_Linux_Kernel_PerCPU.md) |
@@ -65,7 +65,7 @@ static int my_probe(struct platform_device *pdev) {
 ```bash
 sudo cat /proc/slabinfo | head ; sudo slabtop -o | head
 grep -E 'Slab|SUnreclaim|VmallocUsed|Percpu' /proc/meminfo
-echo scan | sudo tee /sys/kernel/debug/kmemleak ; sudo cat /sys/kernel/debug/kmemleak       # 见 kmemleak
+echo scan | sudo tee /sys/kernel/debug/kmemleak ; sudo cat /sys/kernel/debug/kmemleak       # 见 [kmemleak](0858_Linux_Debug_kmemleak.md)
 # 启动参数：slub_debug=FZPU（红区/毒化/用户跟踪）；CONFIG_KASAN，见 [KASAN 与 lockdep](0465_Driver_Debug_KASAN.md)
 sudo cat /sys/kernel/debug/page_owner 2>/dev/null | head       # page_owner=on
 ```
@@ -83,5 +83,6 @@ sudo cat /sys/kernel/debug/page_owner 2>/dev/null | head       # page_owner=on
 
 - [内核文档 memory-allocation](https://docs.kernel.org/core-api/memory-allocation.html)
 - [DMA API 指南](https://docs.kernel.org/core-api/dma-api-howto.html)
+
 
 
