@@ -3,7 +3,7 @@
 | Title     | Linux Driver BlockingIO                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:08:49Z`                               |
-| Updated @ | `2026-12-06T04:08:49Z`                               |
+| Updated @ | `2026-12-07T03:45:01Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/810) |
 
@@ -93,7 +93,7 @@ flowchart TD
 
 | 需求             | 机制                                                                                      |
 | -------------- | --------------------------------------------------------------------------------------- |
-| **异步通知**（信号驱动） | `fasync` + `kill_fasync`，见 异步通知 fasync                                                  |
+| **异步通知**（信号驱动） | `fasync` + `kill_fasync`，见 [异步通知 fasync](0811_Linux_Driver_Fasync.md)                   |
 | 事件 fd          | [eventfd signalfd timerfd](0758_Linux_IPC_EventFD.md)                                   |
 | io\_uring      | 驱动实现 `uring_cmd` 或 `read_iter` 支持异步，见 [io\_uring](0402_Linux_Kernel_Network_iouring.md) |
 | 超时读            | 用户 `poll(fd, 1, timeout)`；内核 `wait_event_interruptible_timeout`                         |
