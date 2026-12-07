@@ -3,7 +3,7 @@
 | Title     | Security AppArmorProfile                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:26:34Z`                               |
-| Updated @ | `2026-12-07T03:26:34Z`                               |
+| Updated @ | `2026-12-07T04:02:02Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/910) |
 
@@ -62,7 +62,9 @@ sudo aa-disable ... ; journalctl -k | grep -i 'apparmor="DENIED"'
   - systemd：`AppArmorProfile=`；Snap 严格依赖。
   - 与 SELinux 对比：路径 vs 标签；配置简单 vs 表达力强；内核 LSM 栈见
     [LSM](0415_Linux_Kernel_Security_LSM.md)。
-  - 与 seccomp profile、[Landlock](0774_Linux_Kernel_Landlock.md) 叠加使用。
+  - 与 [seccomp
+    profile](0922_Security_seccompProfile.md)、[Landlock](0774_Linux_Kernel_Landlock.md)
+    叠加使用。
 
 ## Reference
 
