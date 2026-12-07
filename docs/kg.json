@@ -982,6 +982,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Security SELinuxPolicy",
+      "group": 2,
+      "title": "SELinux 策略编写",
+      "url": "https://junxnone.github.io/linux/#/0919_Security_SELinuxPolicy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security eBPFSec",
+      "group": 2,
+      "title": "eBPF 安全",
+      "url": "https://junxnone.github.io/linux/#/0920_Security_eBPFSec",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security gVisorKata",
+      "group": 2,
+      "title": "gVisor 与 Kata",
+      "url": "https://junxnone.github.io/linux/#/0921_Security_gVisorKata",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -8998,6 +9025,27 @@
     {
       "source": "linux Security",
       "target": "linux Security SBOM",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security SELinuxPolicy",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security eBPFSec",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security gVisorKata",
       "value": 2,
       "visible": true,
       "expand": true
