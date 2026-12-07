@@ -3,7 +3,7 @@
 | Title     | Security CVEPatch                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:26:55Z`                               |
-| Updated @ | `2026-12-07T03:26:55Z`                               |
+| Updated @ | `2026-12-07T04:02:09Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/913) |
 
@@ -34,7 +34,7 @@ sudo apt install debsecan ; debsecan --suite $(lsb_release -cs) --only-fixed    
 sudo dnf updateinfo list security ; sudo dnf updateinfo info --cve CVE-2024-3094 ; sudo dnf check-update --security
 ubuntu-security-status ; pro fix CVE-2024-3094                                       # Ubuntu
 uname -r ; cat /sys/devices/system/cpu/vulnerabilities/*                              # 内核与 CPU 缓解，见 [微码与漏洞缓解的性能影响](0647_Linux_Perf_Mitigations.md)
-trivy fs / ; trivy image app:1.0 ; grype dir:/                                         # 扫描软件包与镜像，见 Trivy 镜像扫描
+trivy fs / ; trivy image app:1.0 ; grype dir:/                                         # 扫描软件包与镜像，见 [Trivy 镜像扫描](0916_Linux_Security_Trivy.md)
 ```
 
 **注意**：发行版常**回移修复而不升版本号**（`openssl 3.0.2-0ubuntu1.15` 已修
@@ -57,7 +57,7 @@ flowchart TD
 
 ## 流程
 
-1.  **资产清单**（软件版本、容器镜像、SBOM，见 SBOM）。
+1.  **资产清单**（软件版本、容器镜像、SBOM，见 [SBOM](0918_Security_SBOM.md)）。
 2.  自动订阅公告，扫描比对。
 3.  **测试环境验证**，灰度（金丝雀）→ 分批。
 4.  部署：`unattended-upgrades`（安全更新自动）、Ansible 批量，见
