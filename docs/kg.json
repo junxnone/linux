@@ -7381,6 +7381,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Practice InterviewQA",
+      "group": 3,
+      "title": "Linux 面试题",
+      "url": "https://junxnone.github.io/linux/#/0943_Linux_Practice_InterviewQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice KernelInterviewQA",
+      "group": 3,
+      "title": "内核面试题",
+      "url": "https://junxnone.github.io/linux/#/0944_Linux_Practice_KernelInterviewQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice CheatSheet",
+      "group": 3,
+      "title": "命令速查表",
+      "url": "https://junxnone.github.io/linux/#/0945_Linux_Practice_CheatSheet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice TroubleFlow",
+      "group": 3,
+      "title": "排错速查流程图",
+      "url": "https://junxnone.github.io/linux/#/0946_Linux_Practice_TroubleFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice Glossary",
+      "group": 3,
+      "title": "术语表",
+      "url": "https://junxnone.github.io/linux/#/0947_Linux_Practice_Glossary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Migrate Clone",
+      "group": 3,
+      "title": "系统迁移与克隆",
+      "url": "https://junxnone.github.io/linux/#/0948_Linux_Migrate_Clone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

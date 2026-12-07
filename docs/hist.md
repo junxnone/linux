@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-07 11:35&nbsp;&nbsp; [系统迁移与克隆](/0948_Linux_Migrate_Clone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:Clone
+- 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
+- 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow
+- 2026-12-07 11:35&nbsp;&nbsp; [命令速查表](/0945_Linux_Practice_CheatSheet)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:CheatSheet
+- 2026-12-07 11:35&nbsp;&nbsp; [内核面试题](/0944_Linux_Practice_KernelInterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:KernelInterviewQA
+- 2026-12-07 11:34&nbsp;&nbsp; [Linux 面试题](/0943_Linux_Practice_InterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:InterviewQA
 - 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
 - 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
 - 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
@@ -946,6 +952,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:35&nbsp;&nbsp; [系统迁移与克隆](/0948_Linux_Migrate_Clone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:Clone
+- 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
+- 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow
+- 2026-12-07 11:35&nbsp;&nbsp; [命令速查表](/0945_Linux_Practice_CheatSheet)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:CheatSheet
+- 2026-12-07 11:35&nbsp;&nbsp; [内核面试题](/0944_Linux_Practice_KernelInterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:KernelInterviewQA
+- 2026-12-07 11:34&nbsp;&nbsp; [Linux 面试题](/0943_Linux_Practice_InterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:InterviewQA
 - 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
 - 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
 - 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip

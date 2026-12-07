@@ -374,6 +374,8 @@
     - [WSL](/0195_Linux_Install_WSL)
   - License
     - [GPL](/0193_Linux_License_GPL)
+  - Migrate
+    - [系统迁移与克隆](/0948_Linux_Migrate_Clone)
   - Ops
     - [告警与通知](/0633_Linux_Ops_Alerting)
     - [Ansible](/0627_Linux_Ops_Ansible)
@@ -454,6 +456,12 @@
     - [权限排错思路](/0492_Linux_Permission_Troubleshooting)
     - [chattr 与 lsattr](/0491_Linux_Permission_chattr)
     - [umask 与默认权限实验](/0493_Linux_Permission_umaskLab)
+  - Practice
+    - [命令速查表](/0945_Linux_Practice_CheatSheet)
+    - [术语表](/0947_Linux_Practice_Glossary)
+    - [Linux 面试题](/0943_Linux_Practice_InterviewQA)
+    - [内核面试题](/0944_Linux_Practice_KernelInterviewQA)
+    - [排错速查流程图](/0946_Linux_Practice_TroubleFlow)
   - RT
     - [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)
     - [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)
@@ -993,4 +1001,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1133281207</sub></kbd>
+<kbd><sub>@1135581207</sub></kbd>
