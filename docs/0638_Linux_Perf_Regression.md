@@ -2,7 +2,7 @@
 Title | Linux Perf Regression
 -- | --
 Created @ | `2026-12-06T03:23:08Z`
-Updated @| `2026-12-06T03:23:08Z`
+Updated @| `2026-12-07T03:59:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/638)
 
@@ -30,8 +30,8 @@ flowchart LR
 | 要点 | 做法 |
 | -- | -- |
 | 独占机器 | 专用裸机/固定规格实例，避免邻居噪声 |
-| 固定 CPU 频率 | `cpupower frequency-set -g performance`，见 CPU governor 调优 |
-| 关闭干扰 | 关 Turbo（视需要）、`isolcpus`/`taskset` 绑核，见 isolcpus 与 CPU 隔离 |
+| 固定 CPU 频率 | `cpupower frequency-set -g performance`，见 [CPU governor 调优](0646_Linux_Perf_Governor.md) |
+| 关闭干扰 | 关 Turbo（视需要）、`isolcpus`/`taskset` 绑核，见 [isolcpus 与 CPU 隔离](0645_Linux_Perf_isolcpus.md) |
 | 预热 | 先跑几轮丢弃（JIT、缓存、页缓存） |
 | 控制缓存 | 需要冷缓存时 `echo 3 > /proc/sys/vm/drop_caches`，见 [页缓存](0326_Linux_Perf_PageCache.md) |
 | 固定数据与种子 | 相同输入与随机种子 |
@@ -67,7 +67,7 @@ benchstat old.txt new.txt        # 输出变化百分比与 p 值，p>0.05 视�
 1. **二分法**（`git bisect run ./bench.sh`）找到引入退化的提交。
 2. **差分火焰图**看哪些函数时间增加，见 [火焰图](0340_Tools_Perf_FlameGraph.md)。
 3. `perf stat` 对比 IPC、cache-miss、分支预测，判断是算法还是微架构问题。
-4. 内核或系统升级导致的退化需对比 微码与漏洞缓解的性能影响 与 sysctl 差异。
+4. 内核或系统升级导致的退化需对比 [微码与漏洞缓解的性能影响](0647_Linux_Perf_Mitigations.md) 与 sysctl 差异。
 
 ```bash
 git bisect start HEAD v1.2 && git bisect run sh -c 'make -s && ./bench.sh | awk "{exit \$1 > 120}"'
@@ -83,5 +83,6 @@ git bisect start HEAD v1.2 && git bisect run sh -c 'make -s && ./bench.sh | awk 
 
 - [benchstat](https://pkg.go.dev/golang.org/x/perf/cmd/benchstat)
 - [hyperfine](https://github.com/sharkdp/hyperfine)
+
 
 
