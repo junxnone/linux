@@ -2,7 +2,7 @@
 Title | Linux Perf CaseCPU
 -- | --
 Created @ | `2026-12-06T03:33:24Z`
-Updated @| `2026-12-06T03:33:24Z`
+Updated @| `2026-12-07T03:57:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/692)
 
@@ -90,7 +90,7 @@ flowchart TD
 | 锁自旋/竞争 | `sy` 高、`futex`、`native_queued_spin_lock_slowpath` |
 | 日志同步写 | 栈在 `write`、`fsync` |
 | 流量突增/爬虫 | 请求量与 QPS 同步增长，`ss`/日志，见 [sed 与 awk 实战案例](0533_Tools_Text_Cases.md) |
-| 挖矿木马 | 陌生进程、`/tmp` 下文件，见 应急响应流程 |
+| 挖矿木马 | 陌生进程、`/tmp` 下文件，见 [应急响应流程](0923_Security_IncidentResponse.md) |
 | 内核漏洞缓解/频率变化 | 升级后变化，见 [微码与漏洞缓解的性能影响](0647_Linux_Perf_Mitigations.md) |
 
 ## 处置
@@ -102,5 +102,6 @@ flowchart TD
 ## Reference
 
 - [Java 线程 CPU 高排查](https://docs.oracle.com/en/java/javase/17/troubleshoot/)
+
 
 
