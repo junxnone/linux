@@ -3,7 +3,7 @@
 | Title     | Linux AI conda                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:32:30Z`                               |
-| Updated @ | `2026-12-07T03:32:30Z`                               |
+| Updated @ | `2026-12-07T03:39:03Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/939) |
 
@@ -39,15 +39,16 @@ conda config --add channels conda-forge ; conda config --set channel_priority st
 conda config --set solver libmamba
 ```
 
-镜像可在 `~/.condarc` 的 `channels`/`default_channels` 中配置，见 pip 镜像与依赖管理。
+镜像可在 `~/.condarc` 的 `channels`/`default_channels` 中配置，见 [pip
+镜像与依赖管理](0940_Linux_AI_pip.md)。
 
 ## 对比
 
-| 工具          | 特点                  | 适用                   |
-| ----------- | ------------------- | -------------------- |
-| conda/mamba | 管理非 Python 依赖，环境隔离强 | GPU/科学计算、需要特定 CUDA 库 |
-| venv + pip  | 轻量、标准               | 纯 Python 项目          |
-| uv          | 极快，pip/venv 的替代     | 纯 Python、CI          |
+| 工具                        | 特点                  | 适用                   |
+| ------------------------- | ------------------- | -------------------- |
+| conda/mamba               | 管理非 Python 依赖，环境隔离强 | GPU/科学计算、需要特定 CUDA 库 |
+| venv + pip                | 轻量、标准               | 纯 Python 项目          |
+| [uv](0941_Linux_AI_uv.md) | 极快，pip/venv 的替代     | 纯 Python、CI          |
 
 ## 注意
 
