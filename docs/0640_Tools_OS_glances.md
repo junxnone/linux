@@ -2,7 +2,7 @@
 Title | Tools OS glances
 -- | --
 Created @ | `2026-12-06T03:23:22Z`
-Updated @| `2026-12-06T03:23:22Z`
+Updated @| `2026-12-07T04:05:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/640)
 
@@ -65,7 +65,7 @@ flowchart LR
 | `top`/`htop` | 进程为中心，见 [top](0009_Tools_Process_top.md)、[htop](0247_Tools_Process_htop.md) |
 | `btop` | 更美观的终端监控，见 [htop 与 btop](0310_Tools_Process_btop.md) |
 | `glances` | **全局概览** + API/导出 |
-| `nmon`、`dstat` | 轻量，见 nmon、dstat |
+| `nmon`、`dstat` | 轻量，见 [nmon](0641_Tools_OS_nmon.md)、[dstat](0642_Tools_OS_dstat.md) |
 | `netdata` | 实时 Web 仪表盘，见 [netdata](0108_Tools_OS_netdata.md) |
 
 ## 注意
@@ -77,5 +77,6 @@ flowchart LR
 ## Reference
 
 - [glances](https://nicolargo.github.io/glances/)
+
 
 
