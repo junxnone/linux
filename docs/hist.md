@@ -4,6 +4,7 @@
 
 #### **Created**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
 - 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
 - 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
 - 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
@@ -945,6 +946,7 @@
 
 #### **Updated**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
 - 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
 - 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
 - 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda

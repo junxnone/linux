@@ -168,6 +168,7 @@
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
   - AI
+    - [GPUDirect](/0942_Linux_AI_GPUDirect)
     - [Jupyter 远程](/0938_Linux_AI_Jupyter)
     - [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)
     - [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)
@@ -992,4 +993,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1133131207</sub></kbd>
+<kbd><sub>@1133281207</sub></kbd>

@@ -7372,6 +7372,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux AI GPUDirect",
+      "group": 3,
+      "title": "GPUDirect",
+      "url": "https://junxnone.github.io/linux/#/0942_Linux_AI_GPUDirect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
