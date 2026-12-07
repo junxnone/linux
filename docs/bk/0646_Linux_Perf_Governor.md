@@ -3,7 +3,7 @@
 | Title     | Linux Perf Governor                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:24:04Z`                               |
-| Updated @ | `2026-12-06T03:24:04Z`                               |
+| Updated @ | `2026-12-07T03:57:54Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/646) |
 
@@ -13,7 +13,7 @@
 
 **CPU 频率调节器（governor）** 决定内核何时升降 CPU
 频率，在**性能与功耗**之间折中。服务器延迟抖动、基准测试不稳定，常常是频率变化造成。框架实现见
-cpufreq 框架。
+[cpufreq 框架](0795_Linux_Kernel_cpufreq.md)。
 
 ## 查看
 
@@ -81,7 +81,8 @@ flowchart LR
 
   - 低频→突发请求→升频需要毫秒级，**首批请求延迟高**；`performance` 可消除。
   - 同时要控制 **C-state**（深睡眠唤醒慢）：`cpupower idle-set -D 0` 或启动参数
-    `intel_idle.max_cstate=1`，见 cpuidle 框架。
+    `intel_idle.max_cstate=1`，见 [cpuidle
+    框架](0796_Linux_Kernel_cpuidle.md)。
   - 基准测试：固定 governor 并关闭 Turbo，见
     [性能回归测试](0638_Linux_Perf_Regression.md)。
   - 功耗与温度：`performance` 会提高功耗与发热，见
