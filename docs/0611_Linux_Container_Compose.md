@@ -2,7 +2,7 @@
 Title | Linux Container Compose
 -- | --
 Created @ | `2026-12-06T03:17:42Z`
-Updated @| `2026-12-06T03:17:42Z`
+Updated @| `2026-12-07T03:42:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/611)
 
@@ -83,12 +83,13 @@ flowchart LR
 
 ## 注意
 
-- 生产多机编排用 Kubernetes，见 Kubernetes 入门。
+- 生产多机编排用 Kubernetes，见 [Kubernetes 入门](0617_Linux_Container_Kubernetes.md)。
 - 不要把密码写进 yaml，使用 secrets/环境文件并排除出版本库。
-- 写法最佳实践见 Dockerfile 最佳实践。
+- 写法最佳实践见 [Dockerfile 最佳实践](0612_Linux_Container_Dockerfile.md)。
 
 ## Reference
 
 - [Compose 文档](https://docs.docker.com/compose/)
+
 
 
