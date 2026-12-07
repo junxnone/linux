@@ -2,7 +2,7 @@
 Title | Linux Kernel mac80211
 -- | --
 Created @ | `2026-12-06T03:55:05Z`
-Updated @| `2026-12-06T03:55:05Z`
+Updated @| `2026-12-07T03:55:55Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/757)
 
@@ -85,7 +85,7 @@ struct ieee80211_hw *hw = ieee80211_alloc_hw(sizeof(struct my_priv), &my_ops);
 ieee80211_register_hw(hw);                 // 注册后出现 wlan0
 ```
 
-与 Wi-Fi 驱动 cfg80211 的 FullMAC 方式对比；固件加载见 [固件加载](0449_Driver_Hardware_Firmware.md)。
+与 [Wi-Fi 驱动 cfg80211](0883_Linux_Driver_WifiCfg80211.md) 的 FullMAC 方式对比；固件加载见 [固件加载](0449_Driver_Hardware_Firmware.md)。
 
 ## 常见问题
 
@@ -100,5 +100,6 @@ ieee80211_register_hw(hw);                 // 注册后出现 wlan0
 
 - [Linux Wireless 文档](https://wireless.docs.kernel.org/)
 - [内核文档 mac80211](https://docs.kernel.org/driver-api/80211/mac80211.html)
+
 
 
