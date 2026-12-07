@@ -3,7 +3,7 @@
 | Title     | Linux Perf Fragmentation                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:24:39Z`                               |
-| Updated @ | `2026-12-06T03:24:39Z`                               |
+| Updated @ | `2026-12-07T03:57:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/651) |
 
@@ -52,14 +52,14 @@ sudo sysctl vm.watermark_scale_factor=100
 echo 3 | sudo tee /proc/sys/vm/drop_caches               # 释放页缓存，可暂时缓解（见 [页缓存](0326_Linux_Perf_PageCache.md)）
 ```
 
-| 手段                   | 说明                                                       |
-| -------------------- | -------------------------------------------------------- |
-| **预留大页**             | 开机预留 HugeTLB（`hugepages=`），避免运行时分配，见 THP 与 HugePages 调优  |
-| 关闭/限制 THP            | 碎片导致 `khugepaged`/直接整理卡顿时 `transparent_hugepage=madvise` |
-| 提高 `min_free_kbytes` | 给内核留余量                                                   |
-| 减少长期占用               | 内存泄漏、slab 无限增长，见 [slabtop](0317_Tools_OS_slabtop.md)     |
-| CMA                  | 为需要连续内存的设备预留，见 CMA 连续内存                                  |
-| 定期重启                 | 长期运行的极端办法                                                |
+| 手段                   | 说明                                                                                |
+| -------------------- | --------------------------------------------------------------------------------- |
+| **预留大页**             | 开机预留 HugeTLB（`hugepages=`），避免运行时分配，见 [THP 与 HugePages 调优](0652_Linux_Perf_THP.md) |
+| 关闭/限制 THP            | 碎片导致 `khugepaged`/直接整理卡顿时 `transparent_hugepage=madvise`                          |
+| 提高 `min_free_kbytes` | 给内核留余量                                                                            |
+| 减少长期占用               | 内存泄漏、slab 无限增长，见 [slabtop](0317_Tools_OS_slabtop.md)                              |
+| CMA                  | 为需要连续内存的设备预留，见 [CMA 连续内存](0735_Linux_Kernel_CMA.md)                               |
+| 定期重启                 | 长期运行的极端办法                                                                         |
 
 ## 诊断步骤
 
