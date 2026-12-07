@@ -2,7 +2,7 @@
 Title | Linux IPC ShmPerf
 -- | --
 Created @ | `2026-12-06T03:55:33Z`
-Updated @| `2026-12-06T03:55:33Z`
+Updated @| `2026-12-07T03:49:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/761)
 
@@ -65,7 +65,7 @@ struct ring { _Atomic uint64_t head, tail; char buf[N]; };   // 缓存行对齐 
 // 消费者：atomic_load_explicit(&head, memory_order_acquire) 后读 buf[tail % N]
 ```
 
-伪共享问题见 [perf c2c 伪共享](0676_Linux_Perf_perfc2c.md)，无锁结构见 无锁队列，内存序见 内核内存模型 LKMM。
+伪共享问题见 [perf c2c 伪共享](0676_Linux_Perf_perfc2c.md)，无锁结构见 [无锁队列](0766_Linux_Kernel_LockFree.md)，内存序见 [内核内存模型 LKMM](0764_Linux_Kernel_LKMM.md)。
 
 ## 测量方法
 
@@ -107,5 +107,6 @@ flowchart TD
 
 - [lmbench](https://lmbench.sourceforge.net/)
 - [Linux IPC Performance (various benchmarks)](https://github.com/goldsborough/ipc-bench)
+
 
 
