@@ -3,7 +3,7 @@
 | Title     | Linux Practice CheatSheet                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:35:08Z`                               |
-| Updated @ | `2026-12-07T03:35:08Z`                               |
+| Updated @ | `2026-12-07T04:00:23Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/945) |
 
@@ -61,7 +61,7 @@ visudo ; id ; last ; w
   - 谁占端口：`ss -tlnp | grep :8080`。
   - 为什么被杀：`dmesg -T | grep -i 'killed process'`。
 
-完整排查顺序见 排错速查流程图。
+完整排查顺序见 [排错速查流程图](0946_Linux_Practice_TroubleFlow.md)。
 
 ## Reference
 
