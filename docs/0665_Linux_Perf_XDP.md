@@ -2,7 +2,7 @@
 Title | Linux Perf XDP
 -- | --
 Created @ | `2026-12-06T03:28:55Z`
-Updated @| `2026-12-06T03:28:55Z`
+Updated @| `2026-12-07T03:59:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/665)
 
@@ -75,18 +75,18 @@ sudo bpftool prog list ; sudo bpftool net
 | 驱动 | 内核原有驱动 | 用户态 PMD，独占网卡 |
 | 与内核栈共存 | 可以（部分流量走栈） | 通常不能 |
 | 性能 | 接近 DPDK | 最高 |
-| 运维 | 简单（ip、ethtool、tcpdump 仍可用） | 复杂，见 DPDK 简介 |
+| 运维 | 简单（ip、ethtool、tcpdump 仍可用） | 复杂，见 [DPDK 简介](0667_Linux_Perf_DPDK.md) |
 
 ## 常用 Map 与辅助
 
-XDP 程序与用户态通过 **BPF map** 通信（黑名单、计数器、会话表），使用 `bpf_map_lookup_elem`、`bpf_redirect_map`、`bpf_xdp_adjust_head`（加/去封装头）。见 bpf map 与 helper。
+XDP 程序与用户态通过 **BPF map** 通信（黑名单、计数器、会话表），使用 `bpf_map_lookup_elem`、`bpf_redirect_map`、`bpf_xdp_adjust_head`（加/去封装头）。见 [bpf map 与 helper](0783_Linux_Kernel_BPFMaps.md)。
 
 ## 限制
 
 - 只能处理**入站**；出站对应 TC eBPF 或 XDP_TX。
-- 无 `sk_buff` 元数据，需要自己解析包头；程序受 verifier 限制（边界检查、有限循环），见 eBPF verifier。
+- 无 `sk_buff` 元数据，需要自己解析包头；程序受 verifier 限制（边界检查、有限循环），见 [eBPF verifier](0782_Linux_Kernel_BPFVerifier.md)。
 - 巨帧（jumbo）多缓冲（multi-buffer XDP）支持较新。
-- 与 [tc 流量控制](0578_Tools_Networks_tc.md) 组合；驱动支持见 XDP 驱动支持。
+- 与 [tc 流量控制](0578_Tools_Networks_tc.md) 组合；驱动支持见 [XDP 驱动支持](0881_Linux_Driver_XDP.md)。
 
 ## 测试性能
 
@@ -100,5 +100,6 @@ mpstat -P ALL 1 ; sudo bpftool prog profile id N duration 5 cycles instructions
 
 - [xdp-tutorial](https://github.com/xdp-project/xdp-tutorial)
 - [内核文档 AF_XDP](https://docs.kernel.org/networking/af_xdp.html)
+
 
 
