@@ -2,7 +2,7 @@
 Title | Linux Kernel SyscallFilter
 -- | --
 Created @ | `2026-12-06T03:38:24Z`
-Updated @| `2026-12-06T03:38:24Z`
+Updated @| `2026-12-07T03:54:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/712)
 
@@ -18,7 +18,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/712)
 | **seccomp-bpf** | 对调用**过滤/拒绝/杀死** | 进程自愿加载或容器运行时、systemd 设置 | 沙箱：Chrome、Docker 默认 profile |
 | **Linux Audit** | 对调用**记录日志** | 内核审计子系统 + `auditd` | 合规审计、入侵检测，见 [审计 auditd](0291_Security_auditd.md) |
 | ptrace | 拦截并修改 | 调试器 | 不适合生产，见 [ptrace 原理](0710_Linux_Kernel_ptrace.md) |
-| eBPF（LSM/tracepoint） | 观测或策略 | 见 eBPF 安全 | 运行时安全、Falco |
+| eBPF（LSM/tracepoint） | 观测或策略 | 见 [eBPF 安全](0920_Security_eBPFSec.md) | 运行时安全、Falco |
 
 ## seccomp 过滤
 
@@ -40,7 +40,7 @@ seccomp_load(ctx);                                               // 之后只允
 | `SECCOMP_RET_LOG` | 允许并记录日志 |
 | `SECCOMP_RET_USER_NOTIF` | 通知用户态监督进程决策 |
 
-systemd：`SystemCallFilter=@system-service`，见 [systemd 服务沙箱加固](0563_Linux_systemd_Hardening.md)；Docker：`--security-opt seccomp=profile.json`，详见 seccomp profile；内核机制见 [seccomp](0366_Linux_Kernel_seccomp.md)。
+systemd：`SystemCallFilter=@system-service`，见 [systemd 服务沙箱加固](0563_Linux_systemd_Hardening.md)；Docker：`--security-opt seccomp=profile.json`，详见 [seccomp profile](0922_Security_seccompProfile.md)；内核机制见 [seccomp](0366_Linux_Kernel_seccomp.md)。
 
 ## audit 记录系统调用
 
@@ -81,11 +81,12 @@ flowchart LR
 
 - seccomp 的 `execve` 后不能撤销，**只能更严不能放宽**。
 - audit 规则太多会带来性能与日志量问题（`execve` 全量记录要评估）。
-- 参数检查（如限制 `open` 的 flags）受 BPF 只能检查寄存器值的限制：**无法解引用用户指针**（路径字符串），路径限制应使用 LSM/Landlock，见 Landlock。
+- 参数检查（如限制 `open` 的 flags）受 BPF 只能检查寄存器值的限制：**无法解引用用户指针**（路径字符串），路径限制应使用 LSM/Landlock，见 [Landlock](0774_Linux_Kernel_Landlock.md)。
 
 ## Reference
 
 - [内核文档 seccomp filter](https://docs.kernel.org/userspace-api/seccomp_filter.html)
 - `man 8 auditctl`
+
 
 
