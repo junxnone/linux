@@ -2,7 +2,7 @@
 Title | Linux Kernel Watchdog
 -- | --
 Created @ | `2026-12-06T03:44:58Z`
-Updated @| `2026-12-06T03:44:58Z`
+Updated @| `2026-12-07T03:55:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/727)
 
@@ -66,7 +66,7 @@ sudo apt install watchdog
 # systemd：/etc/systemd/system.conf  RuntimeWatchdogSec=30  RebootWatchdogSec=10min
 ```
 
-systemd 以 `RuntimeWatchdogSec` 定期喂狗；服务级看门狗：`WatchdogSec=30`，服务需 `sd_notify("WATCHDOG=1")`。硬件驱动在 watchdog 子系统。
+systemd 以 `RuntimeWatchdogSec` 定期喂狗；服务级看门狗：`WatchdogSec=30`，服务需 `sd_notify("WATCHDOG=1")`。硬件驱动在 [watchdog](0828_Linux_Driver_Watchdog.md) 子系统。
 
 ## 与监控配合
 
@@ -77,5 +77,6 @@ systemd 以 `RuntimeWatchdogSec` 定期喂狗；服务级看门狗：`WatchdogSe
 ## Reference
 
 - [内核文档 lockup-watchdogs](https://docs.kernel.org/admin-guide/lockup-watchdogs.html)
+
 
 
