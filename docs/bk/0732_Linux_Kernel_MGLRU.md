@@ -3,7 +3,7 @@
 | Title     | Linux Kernel MGLRU                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:49:26Z`                               |
-| Updated @ | `2026-12-06T03:49:26Z`                               |
+| Updated @ | `2026-12-07T03:52:26Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/732) |
 
@@ -76,7 +76,8 @@ grep -E 'pgscan|pgsteal|workingset_refault|pgmajfault' /proc/vmstat
 
 ## 注意
 
-  - 与 cgroup 内存限额集成（每个 memcg 也有多代 LRU），见 memcg 实现。
+  - 与 cgroup 内存限额集成（每个 memcg 也有多代 LRU），见 [memcg
+    实现](0740_Linux_Kernel_Memcg.md)。
   - 对大量**顺序流式访问**（备份、日志读）页的处理更好（不污染工作集）。
   - 5.x 旧内核无此特性；开启后若行为异常，可 `lru_gen/enabled=n` 回退。
   - 与 zswap、swappiness 调优协同：[zswap 与 swappiness
