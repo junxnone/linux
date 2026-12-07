@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:39&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
+- 2026-12-07 11:39&nbsp;&nbsp; [rsnapshot](/0608_Linux_Backup_rsnapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:rsnapshot
 - 2026-12-07 11:39&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
 - 2026-12-07 11:39&nbsp;&nbsp; [数据库备份与恢复](/0610_Linux_Backup_Database)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Database
 - 2026-12-07 11:39&nbsp;&nbsp; [3-2-1 备份策略](/0609_Linux_Backup_321Rule)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:321Rule
@@ -1312,7 +1314,6 @@
 - 2026-12-06 11:17&nbsp;&nbsp; [Podman](/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
 - 2026-12-06 11:17&nbsp;&nbsp; [Dockerfile 最佳实践](/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile
 - 2026-12-06 11:17&nbsp;&nbsp; [Docker Compose](/0611_Linux_Container_Compose)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Compose
-- 2026-12-06 11:15&nbsp;&nbsp; [rsnapshot](/0608_Linux_Backup_rsnapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:rsnapshot
 - 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
 - 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
@@ -1426,7 +1427,6 @@
 - 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
 - 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
 - 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
-- 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
 - 2026-12-06 10:47&nbsp;&nbsp; [终端模拟器与字体](/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
 - 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
 - 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
