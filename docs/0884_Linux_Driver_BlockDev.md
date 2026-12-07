@@ -2,7 +2,7 @@
 Title | Linux Driver BlockDev
 -- | --
 Created @ | `2026-12-06T04:44:35Z`
-Updated @| `2026-12-06T04:44:35Z`
+Updated @| `2026-12-07T03:44:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/884)
 
@@ -89,8 +89,8 @@ flowchart TD
 | `loop`、`nbd`、`ublk` | 虚拟块设备：文件/网络/用户态后端，**`ublk`（io_uring）** 用户态实现块设备 |
 | `null_blk` | 测试用，**内核内置、极快**，测块层上限：`modprobe null_blk queue_mode=2 irqmode=0` |
 | `zram`、`brd` | 内存块设备，见 [zswap 与 swappiness 调优](0653_Linux_Perf_zswap.md) |
-| NVMe / SCSI / SATA / MMC | 见 NVMe 驱动、SCSI 子系统、libata 与 SATA、[SD 与 MMC](0833_Linux_Driver_SDMMC.md) |
-| device-mapper | 块设备栈叠，见 RAID 与 dm 驱动 |
+| NVMe / SCSI / SATA / MMC | 见 [NVMe 驱动](0886_Linux_Driver_NVMeDrv.md)、[SCSI 子系统](0885_Linux_Driver_SCSI.md)、[libata 与 SATA](0887_Linux_Driver_libata.md)、[SD 与 MMC](0833_Linux_Driver_SDMMC.md) |
+| device-mapper | 块设备栈叠，见 [RAID 与 dm 驱动](0889_Linux_Driver_DMRAID.md) |
 
 ## 调试
 
@@ -107,5 +107,6 @@ echo 'file block/blk-mq.c +p' | sudo tee /sys/kernel/debug/dynamic_debug/control
 
 - [内核文档 block](https://docs.kernel.org/block/index.html)
 - [null_blk](https://docs.kernel.org/block/null_blk.html)
+
 
 
