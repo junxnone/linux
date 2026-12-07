@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:41&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
+- 2026-12-07 11:40&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
 - 2026-12-07 11:40&nbsp;&nbsp; [CSI 存储](/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
 - 2026-12-07 11:40&nbsp;&nbsp; [容器网络模型 CNI](/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
 - 2026-12-07 11:40&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
@@ -1031,14 +1033,12 @@
 - 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
 - 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
 - 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
-- 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
 - 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
 - 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
 - 2026-12-06 12:56&nbsp;&nbsp; [LVS](/0902_Linux_Cloud_LVS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:LVS
 - 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
-- 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
 - 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
 - 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
 - 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
