@@ -2,7 +2,7 @@
 Title | Linux Virt VFIO
 -- | --
 Created @ | `2026-12-06T04:04:07Z`
-Updated @| `2026-12-06T04:04:07Z`
+Updated @| `2026-12-07T04:01:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/788)
 
@@ -92,7 +92,7 @@ flowchart TD
 | -- | -- | -- | -- |
 | 性能 | 近原生 | 较高（半虚拟化） | 近原生 |
 | 迁移/快照 | 困难（设备状态）；新有 VFIO migration | 容易 | 困难 |
-| 设备共享 | 独占整个设备 | 共享 | **一块物理卡分成多个 VF**，见 SR-IOV |
+| 设备共享 | 独占整个设备 | 共享 | **一块物理卡分成多个 VF**，见 [SR-IOV](0789_Linux_Virt_SRIOV.md) |
 | 安全隔离 | 依赖 IOMMU 与 ACS | 依赖 hypervisor | 同 VFIO |
 
 - 常见坑：IOMMU 组过大、设备不支持 FLR 重置、中断重映射（`interrupt remapping`）未启用 → 安全隔离不完整。
@@ -102,5 +102,6 @@ flowchart TD
 
 - [内核文档 VFIO](https://docs.kernel.org/driver-api/vfio.html)
 - [Arch Wiki PCI passthrough](https://wiki.archlinux.org/title/PCI_passthrough_via_OVMF)
+
 
 
