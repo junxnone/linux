@@ -3,7 +3,7 @@
 | Title     | Linux IPC SCMRights                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:55:26Z`                               |
-| Updated @ | `2026-12-06T03:55:26Z`                               |
+| Updated @ | `2026-12-07T03:49:29Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/760) |
 
@@ -89,15 +89,15 @@ flowchart LR
 
 ## 典型应用
 
-| 场景                  | 使用方式                                                                             |
-| ------------------- | -------------------------------------------------------------------------------- |
-| **特权分离**            | 特权进程打开受限资源（如 `/dev/xxx`、低端口 socket），把 fd 传给低权限进程；OpenSSH、Chrome、Wayland          |
-| **socket 激活**       | systemd 把监听 socket 的 fd 传给服务，见 [systemd socket 激活](0562_Linux_systemd_Socket.md) |
-| **零停机升级**           | 旧进程把监听 fd 传给新进程（Nginx、Envoy hot restart）                                         |
-| **容器/沙箱**           | runc 通过 socket 传递 pty/console fd；seccomp **user notify** 返回 fd                   |
-| **fd 作为能力**         | 传递 `memfd`/dma-buf/`pidfd` 让对方访问内存/进程，见 DMA-BUF 与零拷贝                             |
-| **Wayland / D-Bus** | 传递共享内存 fd、缓冲区，见 [D-Bus](0759_Linux_IPC_DBus.md)                                  |
-| Android Binder 类    | 类似"传递句柄"的思想                                                                      |
+| 场景                  | 使用方式                                                                                |
+| ------------------- | ----------------------------------------------------------------------------------- |
+| **特权分离**            | 特权进程打开受限资源（如 `/dev/xxx`、低端口 socket），把 fd 传给低权限进程；OpenSSH、Chrome、Wayland             |
+| **socket 激活**       | systemd 把监听 socket 的 fd 传给服务，见 [systemd socket 激活](0562_Linux_systemd_Socket.md)    |
+| **零停机升级**           | 旧进程把监听 fd 传给新进程（Nginx、Envoy hot restart）                                            |
+| **容器/沙箱**           | runc 通过 socket 传递 pty/console fd；seccomp **user notify** 返回 fd                      |
+| **fd 作为能力**         | 传递 `memfd`/dma-buf/`pidfd` 让对方访问内存/进程，见 [DMA-BUF 与零拷贝](0843_Linux_Driver_DMABUF.md) |
+| **Wayland / D-Bus** | 传递共享内存 fd、缓冲区，见 [D-Bus](0759_Linux_IPC_DBus.md)                                     |
+| Android Binder 类    | 类似"传递句柄"的思想                                                                         |
 
 ## 注意
 
@@ -107,7 +107,7 @@ flowchart LR
   - 在途 fd 可能造成**循环引用**（把 socket A 的 fd 通过 socket A 发送），内核有 **Unix GC**
     回收（历史上有安全问题）。
   - 对 `SOCK_STREAM`，辅助数据绑定到**第一个字节**；合并读取时要注意边界。
-  - 命名空间：跨 user namespace 传 fd 受限制。
+  - 命名空间：跨 [user namespace](0768_Linux_Kernel_UserNS.md) 传 fd 受限制。
 
 ## 查看
 
