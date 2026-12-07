@@ -2,7 +2,7 @@
 Title | Linux Backup 321Rule
 -- | --
 Created @ | `2026-12-06T03:15:38Z`
-Updated @| `2026-12-06T03:15:38Z`
+Updated @| `2026-12-07T03:39:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/609)
 
@@ -68,7 +68,7 @@ $$RPO \le T_{backup}$$
 - **RAID 不是备份**：不防误删、勒索、逻辑损坏。
 - **快照不是备份**：与原数据同一存储，见 [快照](0293_Linux_Backup_Snapshot.md)。
 - **同步（rsync/网盘）不是备份**：错误删除会被同步，需保留历史版本。
-- 只备份文件不备份数据库一致性，见 数据库备份与恢复。
+- 只备份文件不备份数据库一致性，见 [数据库备份与恢复](0610_Linux_Backup_Database.md)。
 - 从未恢复验证过。
 
 ## 工具
@@ -78,5 +78,6 @@ $$RPO \le T_{backup}$$
 ## Reference
 
 - [US-CERT: Data Backup Options](https://www.cisa.gov/news-events/news/data-backup-options)
+
 
 
