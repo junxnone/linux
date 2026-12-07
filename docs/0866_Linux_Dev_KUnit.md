@@ -2,7 +2,7 @@
 Title | Linux Dev KUnit
 -- | --
 Created @ | `2026-12-06T04:39:29Z`
-Updated @| `2026-12-06T04:39:29Z`
+Updated @| `2026-12-07T03:44:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/866)
 
@@ -101,7 +101,7 @@ KTAP version 1
 | **kselftest**（`tools/testing/selftests`） | 用户态程序测试**内核接口**（系统调用、sysfs），见 [kselftest](0469_Driver_Dev_kselftest.md) |
 | LTP | 用户态黑盒大测试集 |
 | syzkaller | 模糊测试，见 [syzkaller 模糊测试](0861_Linux_Debug_Syzkaller.md) |
-| KernelCI | 在多硬件上运行测试，见 KernelCI 与 0-day |
+| KernelCI | 在多硬件上运行测试，见 [KernelCI 与 0-day](0867_Linux_Dev_KernelCI.md) |
 | `CONFIG_*_SELFTEST`（旧式内置自测） | 逐步迁移到 KUnit |
 
 ## 适用与技巧
@@ -115,5 +115,6 @@ KTAP version 1
 ## Reference
 
 - [内核文档 KUnit](https://docs.kernel.org/dev-tools/kunit/index.html)
+
 
 
