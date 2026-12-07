@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:47&nbsp;&nbsp; [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
+- 2026-12-07 11:47&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
+- 2026-12-07 11:47&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
 - 2026-12-07 11:47&nbsp;&nbsp; [SCSI 子系统](/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
 - 2026-12-07 11:47&nbsp;&nbsp; [reset 控制器](/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
 - 2026-12-07 11:47&nbsp;&nbsp; [regulator 子系统](/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
@@ -1111,7 +1114,6 @@
 - 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
 - 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
 - 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
-- 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
 - 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
 - 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
@@ -1125,13 +1127,11 @@
 - 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
 - 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
-- 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
 - 2026-12-06 12:26&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
 - 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
 - 2026-12-06 12:26&nbsp;&nbsp; [RTC](/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
 - 2026-12-06 12:25&nbsp;&nbsp; [PWM](/0825_Linux_Driver_PWM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PWM
-- 2026-12-06 12:25&nbsp;&nbsp; [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
 - 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
 - 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
 - 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
