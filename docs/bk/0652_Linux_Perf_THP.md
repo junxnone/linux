@@ -3,7 +3,7 @@
 | Title     | Linux Perf THP                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:24:46Z`                               |
-| Updated @ | `2026-12-06T03:24:46Z`                               |
+| Updated @ | `2026-12-07T03:59:27Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/652) |
 
@@ -91,7 +91,8 @@ flowchart TD
 
 HugeTLB
 可以按节点预留：`/sys/devices/system/node/node0/hugepages/hugepages-2048kB/nr_hugepages`，见
-[numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md)。大模型部署中的使用见 大模型部署。
+[numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md)。大模型部署中的使用见
+[大模型部署](0935_Linux_AI_LLMServing.md)。
 
 ## Reference
 
