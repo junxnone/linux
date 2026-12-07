@@ -2,7 +2,7 @@
 Title | Linux Cloud Ceph
 -- | --
 Created @ | `2026-12-06T04:56:31Z`
-Updated @| `2026-12-06T04:56:31Z`
+Updated @| `2026-12-07T03:40:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/905)
 
@@ -91,7 +91,7 @@ ceph osd perf ; ceph tell osd.0 bench
 
 ## 与其他存储对比
 
-| 项目 | Ceph | GlusterFS | NFS/本地 LVM |
+| 项目 | Ceph | [GlusterFS](0906_Linux_Cloud_GlusterFS.md) | NFS/本地 LVM |
 | -- | -- | -- | -- |
 | 类型 | 块 + 文件 + 对象 | 文件（POSIX） | 文件 / 块 |
 | 扩展性 | 极强（PB） | 好 | 有限 |
@@ -103,5 +103,6 @@ ceph osd perf ; ceph tell osd.0 bench
 
 - [Ceph 文档](https://docs.ceph.com/)
 - [Rook](https://rook.io/)
+
 
 
