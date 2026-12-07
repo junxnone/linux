@@ -3,7 +3,7 @@
 | Title     | Linux Ops Prometheus                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:19:55Z`                               |
-| Updated @ | `2026-12-06T03:19:55Z`                               |
+| Updated @ | `2026-12-07T03:56:51Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/630) |
 
@@ -88,7 +88,9 @@ groups:
     annotations: { summary: "{{ $labels.instance }} CPU > 85% 持续 10 分钟" }
 ```
 
-`for` 避免瞬时抖动误报；采集主机指标见 node\_exporter，告警通知见 告警与通知。
+`for` 避免瞬时抖动误报；采集主机指标见
+[node\_exporter](0631_Linux_Ops_NodeExporter.md)，告警通知见
+[告警与通知](0633_Linux_Ops_Alerting.md)。
 
 ## 注意
 
