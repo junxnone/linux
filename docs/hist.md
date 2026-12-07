@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:45&nbsp;&nbsp; [设备树 overlay](/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
+- 2026-12-07 11:45&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
+- 2026-12-07 11:45&nbsp;&nbsp; [clk 子系统](/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
+- 2026-12-07 11:45&nbsp;&nbsp; [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockingIO
 - 2026-12-07 11:44&nbsp;&nbsp; [块设备驱动](/0884_Linux_Driver_BlockDev)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockDev
 - 2026-12-07 11:44&nbsp;&nbsp; [稳定版回移流程](/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
 - 2026-12-07 11:44&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
@@ -1104,7 +1108,6 @@
 - 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
 - 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
 - 2026-12-06 12:30&nbsp;&nbsp; [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
-- 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
 - 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
 - 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
 - 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
@@ -1125,11 +1128,9 @@
 - 2026-12-06 12:25&nbsp;&nbsp; [PWM](/0825_Linux_Driver_PWM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PWM
 - 2026-12-06 12:25&nbsp;&nbsp; [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
 - 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
-- 2026-12-06 12:21&nbsp;&nbsp; [设备树 overlay](/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
 - 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
 - 2026-12-06 12:21&nbsp;&nbsp; [reset 控制器](/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
 - 2026-12-06 12:21&nbsp;&nbsp; [regulator 子系统](/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
-- 2026-12-06 12:21&nbsp;&nbsp; [clk 子系统](/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
 - 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
 - 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
 - 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
@@ -1137,7 +1138,6 @@
 - 2026-12-06 12:20&nbsp;&nbsp; [完整字符设备实战](/0813_Linux_Driver_CharDemo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CharDemo
 - 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
 - 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
-- 2026-12-06 12:08&nbsp;&nbsp; [阻塞与非阻塞 IO](/0810_Linux_Driver_BlockingIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockingIO
 - 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
 - 2026-12-06 12:08&nbsp;&nbsp; [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kallsyms
 - 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
