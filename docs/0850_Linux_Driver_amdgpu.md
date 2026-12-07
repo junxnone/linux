@@ -2,7 +2,7 @@
 Title | Linux Driver amdgpu
 -- | --
 Created @ | `2026-12-06T04:33:52Z`
-Updated @| `2026-12-06T04:33:52Z`
+Updated @| `2026-12-07T03:48:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/850)
 
@@ -55,15 +55,16 @@ radeontop ; nvtop ; rocm-smi ; vulkaninfo --summary ; glxinfo -B | grep -iE 'ren
 | 休眠恢复失败 | `amdgpu.runpm=0`、`mem_sleep_default=s2idle/deep`，见 [系统睡眠流程](0799_Linux_Kernel_Suspend.md) |
 | 性能差 | `power_dpm_force_performance_level`、PCIe ASPM、ReBAR（Resizable BAR）开启 |
 | 混合显卡 | `DRI_PRIME=1`（Mesa）、`switcheroo-control` |
-| ROCm 找不到 GPU | 需 ROCm 支持的架构/内核版本，用户加入 `render`/`video` 组，见 ROCm |
+| ROCm 找不到 GPU | 需 ROCm 支持的架构/内核版本，用户加入 `render`/`video` 组，见 [ROCm](0933_Linux_AI_ROCm.md) |
 
 ## 内核视角（要点）
 
-KMS 显示由 **DC（Display Core）** 管理；内存 **TTM + GEM**，VRAM/GTT 分配，**VM**（每进程 GPU 页表）；命令提交 **drm_sched**（调度器）与 **fence**，见 [DMA-BUF 与零拷贝](0843_Linux_Driver_DMABUF.md)；电源由 **SMU** 固件控制；虚拟化见 GPU 虚拟化；DRM 总览 [DRM 与 KMS](0453_Driver_Media_DRM.md)。
+KMS 显示由 **DC（Display Core）** 管理；内存 **TTM + GEM**，VRAM/GTT 分配，**VM**（每进程 GPU 页表）；命令提交 **drm_sched**（调度器）与 **fence**，见 [DMA-BUF 与零拷贝](0843_Linux_Driver_DMABUF.md)；电源由 **SMU** 固件控制；虚拟化见 [GPU 虚拟化](0855_Linux_Driver_GPUVirt.md)；DRM 总览 [DRM 与 KMS](0453_Driver_Media_DRM.md)。
 
 ## Reference
 
 - [内核文档 amdgpu](https://docs.kernel.org/gpu/amdgpu/index.html)
 - [ArchWiki AMDGPU](https://wiki.archlinux.org/title/AMDGPU)
+
 
 
