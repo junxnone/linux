@@ -2,7 +2,7 @@
 Title | Linux Kernel BTFCORE
 -- | --
 Created @ | `2026-12-06T03:59:54Z`
-Updated @| `2026-12-06T03:59:54Z`
+Updated @| `2026-12-07T03:49:57Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/778)
 
@@ -104,11 +104,12 @@ sudo cat /sys/kernel/debug/tracing/trace_pipe
 | `/sys/kernel/btf/vmlinux` 不存在 | 内核未启用 `CONFIG_DEBUG_INFO_BTF`（5.2+）；老内核需 **BTFHub** 提供外部 BTF（`btfhub-archive`） |
 | `libbpf: failed to find BTF info` | 同上 |
 | 重定位失败 | 字段在目标内核不存在，用 `bpf_core_field_exists` 分支处理 |
-| verifier 拒绝 | 见 eBPF verifier |
+| verifier 拒绝 | 见 [eBPF verifier](0782_Linux_Kernel_BPFVerifier.md) |
 
 ## Reference
 
 - [BPF CO-RE reference](https://nakryiko.com/posts/bpf-core-reference-guide/)
 - [内核文档 BTF](https://docs.kernel.org/bpf/btf.html)
+
 
 
