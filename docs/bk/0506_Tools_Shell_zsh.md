@@ -3,7 +3,7 @@
 | Title     | Tools Shell zsh                                      |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T02:51:50Z`                               |
-| Updated @ | `2026-12-06T02:51:50Z`                               |
+| Updated @ | `2026-12-07T04:06:56Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/506) |
 
@@ -64,14 +64,14 @@ flowchart LR
     D --> E[".zlogin 登录后"]
 ```
 
-图中：几个启动文件按顺序加载；环境变量放 `.zshenv`/`.zprofile`，交互设置放 `.zshrc`。顺序详情见 Shell
-启动文件加载顺序。
+图中：几个启动文件按顺序加载；环境变量放 `.zshenv`/`.zprofile`，交互设置放 `.zshrc`。顺序详情见 [Shell
+启动文件加载顺序](0511_Tools_Shell_Startup.md)。
 
 ## 注意
 
   - 启动慢时用 `zprof` 排查插件；插件不超过 10 个。
   - 脚本仍用 `#!/bin/bash`，不要依赖 zsh 特性。
-  - 轻量替代：`zinit`/`antidote` 插件管理器，或 fish。
+  - 轻量替代：`zinit`/`antidote` 插件管理器，或 [fish](0507_Tools_Shell_fish.md)。
 
 ## Reference
 
