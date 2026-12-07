@@ -7336,6 +7336,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux AI Jupyter",
+      "group": 3,
+      "title": "Jupyter 远程",
+      "url": "https://junxnone.github.io/linux/#/0938_Linux_AI_Jupyter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI conda",
+      "group": 3,
+      "title": "conda 与 mamba",
+      "url": "https://junxnone.github.io/linux/#/0939_Linux_AI_conda",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

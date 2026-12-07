@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
+- 2026-12-07 11:32&nbsp;&nbsp; [Jupyter 远程](/0938_Linux_AI_Jupyter)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:Jupyter
 - 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
 - 2026-12-07 11:32&nbsp;&nbsp; [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:MultiGPUTopo
 - 2026-12-07 11:31&nbsp;&nbsp; [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:LLMServing
@@ -941,6 +943,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
+- 2026-12-07 11:32&nbsp;&nbsp; [Jupyter 远程](/0938_Linux_AI_Jupyter)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:Jupyter
 - 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
 - 2026-12-07 11:32&nbsp;&nbsp; [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:MultiGPUTopo
 - 2026-12-07 11:31&nbsp;&nbsp; [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:LLMServing

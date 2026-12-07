@@ -168,6 +168,7 @@
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
   - AI
+    - [Jupyter 远程](/0938_Linux_AI_Jupyter)
     - [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)
     - [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)
     - [NCCL](/0929_Linux_AI_NCCL)
@@ -178,6 +179,7 @@
     - [OpenVINO](/0931_Linux_AI_OpenVINO)
     - [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)
     - [ROCm](/0933_Linux_AI_ROCm)
+    - [conda 与 mamba](/0939_Linux_AI_conda)
   - Backup
     - [3-2-1 备份策略](/0609_Linux_Backup_321Rule)
     - [数据库备份与恢复](/0610_Linux_Backup_Database)
@@ -988,4 +990,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1132301207</sub></kbd>
+<kbd><sub>@1132581207</sub></kbd>
