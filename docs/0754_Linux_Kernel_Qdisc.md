@@ -2,7 +2,7 @@
 Title | Linux Kernel Qdisc
 -- | --
 Created @ | `2026-12-06T03:54:43Z`
-Updated @| `2026-12-06T03:54:43Z`
+Updated @| `2026-12-07T03:53:39Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/754)
 
@@ -88,12 +88,13 @@ cat /sys/class/net/eth0/queues/tx-0/byte_queue_limits/{limit,inflight}
 ## 注意
 
 - qdisc 只作用于**出站**；入站要 IFB 或 ingress police，见 [tc 流量控制](0578_Tools_Networks_tc.md)。
-- 虚拟设备（veth、lo）默认 `noqueue`；容器网络整形要在宿主 veth 上设置，见 veth 与网桥。
+- 虚拟设备（veth、lo）默认 `noqueue`；容器网络整形要在宿主 veth 上设置，见 [veth 与网桥](0756_Linux_Kernel_VethBridge.md)。
 - TSO/GSO 使包很大，影响整形精度，见 [TSO GSO GRO 卸载](0664_Linux_Perf_Offload.md)。
 
 ## Reference
 
 - [Bufferbloat](https://www.bufferbloat.net/)
 - `man tc`、`man tc-fq_codel`、`man tc-cake`
+
 
 
