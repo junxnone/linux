@@ -3,7 +3,7 @@
 | Title     | Linux Perf CaseBootRescue                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:33:51Z`                               |
-| Updated @ | `2026-12-06T03:33:51Z`                               |
+| Updated @ | `2026-12-07T03:57:12Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/696) |
 
@@ -13,7 +13,8 @@
 
 **现象**：服务器重启后停在 GRUB 提示、`initramfs` 提示符、`emergency
 mode`，或反复重启。核心思路：**判断启动流程停在哪一阶段**，进入救援环境，修复后验证。流程见
-从加电到 login 全流程、[系统恢复与救援模式](0294_Linux_Backup_Recovery.md)。
+[从加电到 login
+全流程](0704_Linux_Boot_Process.md)、[系统恢复与救援模式](0294_Linux_Backup_Recovery.md)。
 
 ## 启动阶段与常见故障
 
@@ -78,7 +79,8 @@ lsinitramfs /boot/initrd.img-$(uname -r) | grep -i nvme     # 检查是否含驱
 sudo apt remove linux-image-<bad>                  # 或设置默认旧内核，见 [设置默认内核](0114_Ubuntu_SetDefaultKernel.md)
 ```
 
-见 initramfs\](0361\_Linux\_Boot\_initramfs.md)、\[内核升级回滚。
+见
+[initramfs](0361_Linux_Boot_initramfs.md)、[内核升级回滚](0950_Linux_Migrate_KernelRollback.md)。
 
 ## 案例 4：忘记 root 密码 / 单用户模式
 
