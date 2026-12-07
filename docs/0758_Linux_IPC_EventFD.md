@@ -2,7 +2,7 @@
 Title | Linux IPC EventFD
 -- | --
 Created @ | `2026-12-06T03:55:12Z`
-Updated @| `2026-12-06T03:55:12Z`
+Updated @| `2026-12-07T03:49:22Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/758)
 
@@ -32,7 +32,7 @@ uint64_t cnt; read(efd, &cnt, 8);                          // 读出累计值并
 ```
 
 - 默认模式：`read` 返回当前计数并**清零**；`EFD_SEMAPHORE` 模式：每次 `read` 返回 1 并**减 1**。
-- 用途：线程池唤醒、事件循环跨线程通知、**KVM/vhost 的 irqfd/ioeventfd**（内核与用户态/虚拟机间的轻量信号），见 vhost 与 vhost-user；BPF ring buffer 通知。
+- 用途：线程池唤醒、事件循环跨线程通知、**KVM/vhost 的 irqfd/ioeventfd**（内核与用户态/虚拟机间的轻量信号），见 [vhost 与 vhost-user](0787_Linux_Virt_Vhost.md)；BPF ring buffer 通知。
 
 ## signalfd
 
@@ -73,7 +73,7 @@ flowchart LR
 ## 实现要点
 
 - 它们在内核里都是**匿名 inode 文件**（`anon_inode`），`/proc/<pid>/fd` 显示为 `anon_inode:[eventfd]`、`[signalfd]`、`[timerfd]`。
-- 等待队列 + 唤醒：写 eventfd 时唤醒 `poll`/`epoll` 等待者，见 等待队列、completion 与 wait queue。
+- 等待队列 + 唤醒：写 eventfd 时唤醒 `poll`/`epoll` 等待者，见 [等待队列](0806_Linux_Driver_WaitQueue.md)、[completion 与 wait queue](0765_Linux_Kernel_Completion.md)。
 - 查看：`ls -l /proc/<pid>/fd`，`cat /proc/<pid>/fdinfo/<fd>`（eventfd-count、timerfd 间隔）。
 
 ## 典型应用
@@ -88,5 +88,6 @@ flowchart LR
 ## Reference
 
 - `man 2 eventfd`、`man 2 signalfd`、`man 2 timerfd_create`
+
 
 
