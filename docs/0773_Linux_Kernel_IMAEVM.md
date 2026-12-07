@@ -2,14 +2,14 @@
 Title | Linux Kernel IMAEVM
 -- | --
 Created @ | `2026-12-06T03:59:19Z`
-Updated @| `2026-12-06T03:59:19Z`
+Updated @| `2026-12-07T03:50:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/773)
 
 ---
 # IMA 与 EVM
 
-**IMA（Integrity Measurement Architecture）** 在文件被**执行、读取、加载为库/模块**时对其做**度量（哈希）**、记录到**度量日志**、并可**评估（校验签名/哈希）**，决定是否允许访问。**EVM（Extended Verification Module）** 保护文件的**扩展属性**（安全标签、IMA 哈希）免于离线篡改。二者构成 Linux 的**运行时完整性与远程证明**基础，配合 TPM 与度量启动。
+**IMA（Integrity Measurement Architecture）** 在文件被**执行、读取、加载为库/模块**时对其做**度量（哈希）**、记录到**度量日志**、并可**评估（校验签名/哈希）**，决定是否允许访问。**EVM（Extended Verification Module）** 保护文件的**扩展属性**（安全标签、IMA 哈希）免于离线篡改。二者构成 Linux 的**运行时完整性与远程证明**基础，配合 [TPM 与度量启动](0777_Linux_Kernel_TPM.md)。
 
 ## 三种功能
 
@@ -97,5 +97,6 @@ HMAC 使用**本机密钥**防离线篡改；签名模式（`evm_signature`）�
 
 - [内核文档 IMA](https://docs.kernel.org/security/IMA-templates.html)
 - [IMA wiki](https://sourceforge.net/p/linux-ima/wiki/Home/)
+
 
 
