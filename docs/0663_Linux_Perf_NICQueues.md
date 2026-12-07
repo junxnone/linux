@@ -2,7 +2,7 @@
 Title | Linux Perf NICQueues
 -- | --
 Created @ | `2026-12-06T03:28:41Z`
-Updated @| `2026-12-06T03:28:41Z`
+Updated @| `2026-12-07T03:58:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/663)
 
@@ -69,7 +69,7 @@ echo 2 | sudo tee /proc/irq/123/smp_affinity_list
 sudo set_irq_affinity.sh eth0            # 厂商脚本（Intel/Mellanox 提供）
 ```
 
-详见 网卡中断绑定、IRQ 亲和性。
+详见 [网卡中断绑定](0668_Linux_Perf_NICIRQ.md)、[IRQ 亲和性](0728_Linux_Kernel_IRQAffinity.md)。
 
 ## 诊断
 
@@ -90,5 +90,6 @@ perf top -C 3                            # 软中断热点
 ## Reference
 
 - [内核文档 scaling](https://docs.kernel.org/networking/scaling.html)
+
 
 
