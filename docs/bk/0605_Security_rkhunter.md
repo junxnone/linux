@@ -3,7 +3,7 @@
 | Title     | Security rkhunter                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:15:01Z`                               |
-| Updated @ | `2026-12-06T03:15:01Z`                               |
+| Updated @ | `2026-12-07T04:03:12Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/605) |
 
@@ -87,8 +87,9 @@ sudo lsof -nP -i
 ## 局限与更好的方案
 
   - 基于签名与基线，**无法发现内核级新型 rootkit**。
-  - 更强的方案：**AIDE/Tripwire** 文件完整性监控、**auditd**、**OSSEC/Wazuh** HIDS，见 审计
-    auditd\](0291\_Security\_auditd.md)、\[OSSEC 与 Wazuh。
+  - 更强的方案：**AIDE/Tripwire** 文件完整性监控、**auditd**、**OSSEC/Wazuh** HIDS，见
+    [审计 auditd](0291_Security_auditd.md)、[OSSEC 与
+    Wazuh](0914_Security_Wazuh.md)。
   - 预防优先：补丁、最小权限、强认证，见 [SSH
     安全加固](0599_Security_SSH_Hardening.md)、[系统加固](0290_Security_Hardening.md)。
 
