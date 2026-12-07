@@ -2,7 +2,7 @@
 Title | Tools Remote ssh Cert
 -- | --
 Created @ | `2026-12-06T03:01:37Z`
-Updated @| `2026-12-06T03:01:37Z`
+Updated @| `2026-12-07T04:06:35Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/541)
 
@@ -78,10 +78,11 @@ flowchart LR
 
 - CA 私钥泄露等于整个环境沦陷，应离线保存或放入 HSM。
 - 证书选项可限制 `force-command`、`source-address`：`ssh-keygen -O source-address=10.0.0.0/8`。
-- 参见 SSH 安全加固。
+- 参见 [SSH 安全加固](0599_Security_SSH_Hardening.md)。
 
 ## Reference
 
 - `man ssh-keygen` 的 CERTIFICATES 一节
+
 
 
