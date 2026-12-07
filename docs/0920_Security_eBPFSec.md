@@ -2,7 +2,7 @@
 Title | Security eBPFSec
 -- | --
 Created @ | `2026-12-07T03:27:45Z`
-Updated @| `2026-12-07T03:27:45Z`
+Updated @| `2026-12-07T04:02:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/920)
 
@@ -18,7 +18,7 @@ eBPF 与安全有**两面**：作为**防御工具**（运行时检测与阻断�
 | **运行时检测** | Falco、Tracee、Tetragon（系统调用/进程/文件/网络），见 [Tracee 与 Falco](0684_Security_Falco.md)、[eBPF 可观测 Cilium 与 Pixie](0896_Linux_Cloud_eBPFObs.md) |
 | **BPF LSM**（`CONFIG_BPF_LSM`，5.7+） | 用 eBPF 程序挂在 **LSM 钩子**上做访问控制（`file_open`、`bprm_check_security`、`socket_connect`），**动态加载、可编程**，无需重编译内核 |
 | **网络策略** | Cilium 的 L3–L7 策略、XDP DDoS 过滤，见 [XDP 入门](0665_Linux_Perf_XDP.md) |
-| **seccomp-bpf** | 经典 BPF 过滤系统调用，见 seccomp profile |
+| **seccomp-bpf** | 经典 BPF 过滤系统调用，见 [seccomp profile](0922_Security_seccompProfile.md) |
 | **cgroup BPF** | `cgroup/sock_addr`、`cgroup/connect4` 控制容器出站连接 |
 | 阻断 | Tetragon `Sigkill`/`Override` 动作 |
 
@@ -62,7 +62,7 @@ cat /sys/kernel/security/lockdown                              # integrity/confi
 | 措施 | 说明 |
 | -- | -- |
 | 禁止非特权 BPF | `kernel.unprivileged_bpf_disabled=1/2` |
-| 容器不授予 `CAP_BPF/SYS_ADMIN/CAP_PERFMON` | 默认 seccomp 禁用 `bpf`，见 seccomp profile、[capabilities](0413_Linux_Kernel_Container_Capabilities.md) |
+| 容器不授予 `CAP_BPF/SYS_ADMIN/CAP_PERFMON` | 默认 seccomp 禁用 `bpf`，见 [seccomp profile](0922_Security_seccompProfile.md)、[capabilities](0413_Linux_Kernel_Container_Capabilities.md) |
 | 及时更新内核 | verifier 漏洞修复，见 [CVE 与补丁管理](0913_Security_CVEPatch.md) |
 | Secure Boot + lockdown | 防 root 绕过，见 [Secure Boot 与 MOK](0707_Linux_Boot_SecureBoot.md) |
 | 监控 `bpf()` 调用和已加载程序 | 对基线外的程序告警（Falco/Tetragon 规则、auditd） |
@@ -83,5 +83,6 @@ verifier 原理见 [eBPF verifier](0782_Linux_Kernel_BPFVerifier.md)。
 ## Reference
 
 - [内核文档 BPF LSM](https://docs.kernel.org/bpf/prog_lsm.html)
+
 
 
