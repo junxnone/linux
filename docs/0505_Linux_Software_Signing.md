@@ -2,14 +2,14 @@
 Title | Linux Software Signing
 -- | --
 Created @ | `2026-12-06T02:51:43Z`
-Updated @| `2026-12-06T02:51:43Z`
+Updated @| `2026-12-07T04:01:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/505)
 
 ---
 # 软件包签名与校验
 
-从网络安装软件意味着信任下载内容。**签名**确保包确实来自仓库维护者，**校验和**确保没有被篡改或损坏。依赖 GPG 的基础见 GPG 加密与签名。
+从网络安装软件意味着信任下载内容。**签名**确保包确实来自仓库维护者，**校验和**确保没有被篡改或损坏。依赖 GPG 的基础见 [GPG 加密与签名](0602_Security_GPG.md)。
 
 ## 信任链
 
@@ -68,5 +68,6 @@ gpg --verify SHA256SUMS.asc SHA256SUMS      # 先验证校验和文件的签名
 
 - [Debian SecureApt](https://wiki.debian.org/SecureApt)
 - [RPM Signing](https://rpm-software-management.github.io/rpm/manual/signatures_digests.html)
+
 
 
