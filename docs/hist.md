@@ -960,6 +960,7 @@
 
 #### **Updated**
 
+- 2026-12-07 11:39&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
 - 2026-12-07 11:39&nbsp;&nbsp; [数据库备份与恢复](/0610_Linux_Backup_Database)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Database
 - 2026-12-07 11:39&nbsp;&nbsp; [3-2-1 备份策略](/0609_Linux_Backup_321Rule)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:321Rule
 - 2026-12-07 11:39&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
@@ -1313,7 +1314,6 @@
 - 2026-12-06 11:17&nbsp;&nbsp; [Docker Compose](/0611_Linux_Container_Compose)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Compose
 - 2026-12-06 11:15&nbsp;&nbsp; [rsnapshot](/0608_Linux_Backup_rsnapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:rsnapshot
 - 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
-- 2026-12-06 11:15&nbsp;&nbsp; [restic](/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
 - 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
 - 2026-12-06 11:14&nbsp;&nbsp; [lynis 安全审计](/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
