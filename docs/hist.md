@@ -960,6 +960,11 @@
 
 #### **Updated**
 
+- 2026-12-07 11:57&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
+- 2026-12-07 11:57&nbsp;&nbsp; [DPDK 简介](/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
+- 2026-12-07 11:57&nbsp;&nbsp; [DAMON 访问监控](/0655_Linux_Perf_DAMON)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DAMON
+- 2026-12-07 11:57&nbsp;&nbsp; [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
+- 2026-12-07 11:57&nbsp;&nbsp; [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseBootRescue
 - 2026-12-07 11:57&nbsp;&nbsp; [容量规划](/0637_Linux_Perf_Capacity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Capacity
 - 2026-12-07 11:56&nbsp;&nbsp; [Zabbix](/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
 - 2026-12-07 11:56&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
@@ -1248,11 +1253,9 @@
 - 2026-12-06 11:36&nbsp;&nbsp; [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Livepatch
 - 2026-12-06 11:36&nbsp;&nbsp; [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ConfigTrim
 - 2026-12-06 11:33&nbsp;&nbsp; [容器 OOM 案例](/0697_Linux_Perf_CaseContainerOOM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseContainerOOM
-- 2026-12-06 11:33&nbsp;&nbsp; [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseBootRescue
 - 2026-12-06 11:33&nbsp;&nbsp; [网络丢包案例](/0695_Linux_Perf_CasePacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CasePacketLoss
 - 2026-12-06 11:33&nbsp;&nbsp; [磁盘 IO 打满案例](/0694_Linux_Perf_CaseDiskIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseDiskIO
 - 2026-12-06 11:33&nbsp;&nbsp; [内存泄漏案例](/0693_Linux_Perf_CaseMemLeak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseMemLeak
-- 2026-12-06 11:33&nbsp;&nbsp; [CPU 飙高案例](/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
 - 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
 - 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
 - 2026-12-06 11:32&nbsp;&nbsp; [perf trace](/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
@@ -1273,7 +1276,6 @@
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
 - 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
 - 2026-12-06 11:29&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
-- 2026-12-06 11:29&nbsp;&nbsp; [DPDK 简介](/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
 - 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
 - 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
 - 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload
@@ -1285,13 +1287,11 @@
 - 2026-12-06 11:28&nbsp;&nbsp; [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
 - 2026-12-06 11:27&nbsp;&nbsp; [I/O 调度器选择](/0657_Linux_Perf_IOScheduler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:IOScheduler
 - 2026-12-06 11:27&nbsp;&nbsp; [NVMe 调优](/0656_Linux_Perf_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NVMe
-- 2026-12-06 11:25&nbsp;&nbsp; [DAMON 访问监控](/0655_Linux_Perf_DAMON)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DAMON
 - 2026-12-06 11:25&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
 - 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
 - 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
 - 2026-12-06 11:24&nbsp;&nbsp; [内存碎片分析](/0651_Linux_Perf_Fragmentation)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Fragmentation
 - 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
-- 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
 - 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
 - 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
 - 2026-12-06 11:24&nbsp;&nbsp; [CPU governor 调优](/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
