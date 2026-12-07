@@ -2,7 +2,7 @@
 Title | Linux Perf LittleLaw
 -- | --
 Created @ | `2026-12-06T03:22:54Z`
-Updated @| `2026-12-06T03:22:54Z`
+Updated @| `2026-12-07T03:58:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/636)
 
@@ -71,11 +71,12 @@ flowchart LR
 
 ## 小结
 
-Little 定律用来**估算并发与容量**，M/M/1 模型用来**解释延迟拐点**。真实系统服务时间不是指数分布，但趋势一致，参见 延迟与吞吐](0301_Linux_Perf_LatencyThroughput.md)、[容量规划。
+Little 定律用来**估算并发与容量**，M/M/1 模型用来**解释延迟拐点**。真实系统服务时间不是指数分布，但趋势一致，参见 [延迟与吞吐](0301_Linux_Perf_LatencyThroughput.md)、[容量规划](0637_Linux_Perf_Capacity.md)。
 
 ## Reference
 
 - Neil Gunther, *Analyzing Computer System Performance with Perl::PDQ*
 - [Little's law](https://en.wikipedia.org/wiki/Little%27s_law)
+
 
 
