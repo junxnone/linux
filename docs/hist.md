@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 12:02&nbsp;&nbsp; [CVE 与补丁管理](/0913_Security_CVEPatch)&nbsp;&nbsp; :bookmark:Security :bookmark:CVEPatch
+- 2026-12-07 12:02&nbsp;&nbsp; [AppArmor profile](/0910_Security_AppArmorProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:AppArmorProfile
+- 2026-12-07 12:01&nbsp;&nbsp; [systemd-analyze](/0564_Linux_systemd_Analyze)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Analyze
+- 2026-12-07 12:01&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
 - 2026-12-07 12:01&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
 - 2026-12-07 12:01&nbsp;&nbsp; [SR-IOV](/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
 - 2026-12-07 12:01&nbsp;&nbsp; [KVM 实现原理](/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
@@ -1185,10 +1189,8 @@
 - 2026-12-07 11:27&nbsp;&nbsp; [SBOM](/0918_Security_SBOM)&nbsp;&nbsp; :bookmark:Security :bookmark:SBOM
 - 2026-12-07 11:27&nbsp;&nbsp; [Suricata](/0915_Security_Suricata)&nbsp;&nbsp; :bookmark:Security :bookmark:Suricata
 - 2026-12-07 11:27&nbsp;&nbsp; [OSSEC 与 Wazuh](/0914_Security_Wazuh)&nbsp;&nbsp; :bookmark:Security :bookmark:Wazuh
-- 2026-12-07 11:26&nbsp;&nbsp; [CVE 与补丁管理](/0913_Security_CVEPatch)&nbsp;&nbsp; :bookmark:Security :bookmark:CVEPatch
 - 2026-12-07 11:26&nbsp;&nbsp; [LDAP 与 SSSD](/0912_Security_LDAPSSSD)&nbsp;&nbsp; :bookmark:Security :bookmark:LDAPSSSD
 - 2026-12-07 11:26&nbsp;&nbsp; [Kerberos](/0911_Security_Kerberos)&nbsp;&nbsp; :bookmark:Security :bookmark:Kerberos
-- 2026-12-07 11:26&nbsp;&nbsp; [AppArmor profile](/0910_Security_AppArmorProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:AppArmorProfile
 - 2026-12-07 09:32&nbsp;&nbsp; [Btrfs 实现](/0742_Linux_Kernel_Btrfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Btrfs
 - 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
 - 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
@@ -1245,7 +1247,6 @@
 - 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
 - 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
 - 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
-- 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
 - 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
 - 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
 - 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
@@ -1358,7 +1359,6 @@
 - 2026-12-06 11:08&nbsp;&nbsp; [Btrfs 子卷与快照](/0567_FileSystem_Btrfs_Snapshot)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Btrfs :bookmark:Snapshot
 - 2026-12-06 11:08&nbsp;&nbsp; [systemd-networkd 与 resolved](/0566_Linux_systemd_Networkd)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Networkd
 - 2026-12-06 11:07&nbsp;&nbsp; [用户级 service](/0565_Linux_systemd_User)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:User
-- 2026-12-06 11:07&nbsp;&nbsp; [systemd-analyze](/0564_Linux_systemd_Analyze)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Analyze
 - 2026-12-06 11:07&nbsp;&nbsp; [systemd 服务沙箱加固](/0563_Linux_systemd_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Hardening
 - 2026-12-06 11:07&nbsp;&nbsp; [systemd socket 激活](/0562_Linux_systemd_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Socket
 - 2026-12-06 11:07&nbsp;&nbsp; [systemd-run 与 scope](/0561_Linux_systemd_Run)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Run
