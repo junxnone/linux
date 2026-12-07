@@ -2,7 +2,7 @@
 Title | Linux Driver DMABUF
 -- | --
 Created @ | `2026-12-06T04:29:58Z`
-Updated @| `2026-12-06T04:29:58Z`
+Updated @| `2026-12-07T03:45:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/843)
 
@@ -94,10 +94,11 @@ struct dma_buf_sync s = { .flags = DMA_BUF_SYNC_START | DMA_BUF_SYNC_RW }; ioctl
 | 跨 GPU 共享性能差 | 需 P2P/IOMMU 支持，可能经系统内存 |
 | `cache` 属性 | WC/UC/cached 不一致，需遵守 `dma_buf_begin_cpu_access` |
 
-多媒体链路见 V4L2 M2M 编解码、[DRM 与 KMS](0453_Driver_Media_DRM.md)。
+多媒体链路见 [V4L2 M2M 编解码](0844_Linux_Driver_V4L2M2M.md)、[DRM 与 KMS](0453_Driver_Media_DRM.md)。
 
 ## Reference
 
 - [内核文档 dma-buf](https://docs.kernel.org/driver-api/dma-buf.html)
+
 
 
