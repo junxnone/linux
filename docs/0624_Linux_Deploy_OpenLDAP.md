@@ -2,14 +2,14 @@
 Title | Linux Deploy OpenLDAP
 -- | --
 Created @ | `2026-12-06T03:19:13Z`
-Updated @| `2026-12-06T03:19:13Z`
+Updated @| `2026-12-07T03:44:03Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/624)
 
 ---
 # OpenLDAP
 
-**LDAP（Lightweight Directory Access Protocol）** 是目录服务协议，用树形结构存储用户、组、主机等信息，实现**集中身份认证**；**OpenLDAP** 是开源实现（`slapd`）。多台 Linux 服务器可通过 LDAP/SSSD 使用同一套账号，见 LDAP 与 SSSD。
+**LDAP（Lightweight Directory Access Protocol）** 是目录服务协议，用树形结构存储用户、组、主机等信息，实现**集中身份认证**；**OpenLDAP** 是开源实现（`slapd`）。多台 Linux 服务器可通过 LDAP/SSSD 使用同一套账号，见 [LDAP 与 SSSD](0912_Security_LDAPSSSD.md)。
 
 ## 数据模型
 
@@ -92,10 +92,11 @@ getent passwd alice                     # 能查到说明 NSS 已生效
 | -- | -- |
 | phpLDAPadmin / LDAP Account Manager | Web 管理 |
 | Apache Directory Studio | 桌面客户端 |
-| FreeIPA / 389-ds | 带 Kerberos/DNS/CA 的完整身份系统，见 Kerberos |
+| FreeIPA / 389-ds | 带 Kerberos/DNS/CA 的完整身份系统，见 [Kerberos](0911_Security_Kerberos.md) |
 
 ## Reference
 
 - [OpenLDAP 管理员指南](https://www.openldap.org/doc/admin26/)
+
 
 
