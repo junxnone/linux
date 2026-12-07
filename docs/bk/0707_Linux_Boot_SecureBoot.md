@@ -3,7 +3,7 @@
 | Title     | Linux Boot SecureBoot                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:37:40Z`                               |
-| Updated @ | `2026-12-06T03:37:40Z`                               |
+| Updated @ | `2026-12-07T03:40:16Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/707) |
 
@@ -74,7 +74,8 @@ sudo sbctl create-keys ; sudo sbctl enroll-keys -m ; sudo sbctl sign -s /boot/vm
 ## 与 lockdown
 
 Secure Boot 开启时，内核自动进入 **lockdown 模式**：禁止 `/dev/mem`、未签名模块、kexec
-加载未签名镜像、直接 PCI 访问等，防止 root 绕过 Secure Boot，见 lockdown 模式。
+加载未签名镜像、直接 PCI 访问等，防止 root 绕过 Secure Boot，见 [lockdown
+模式](0776_Linux_Kernel_Lockdown.md)。
 
 ## 常见问题
 
@@ -88,7 +89,8 @@ Secure Boot 开启时，内核自动进入 **lockdown 模式**：禁止 `/dev/me
 
 ## 与度量启动
 
-Secure Boot 只**阻止**不可信代码；**度量启动**（TPM）还记录**启动了什么**，用于远程证明，见 TPM 与度量启动。
+Secure Boot 只**阻止**不可信代码；**度量启动**（TPM）还记录**启动了什么**，用于远程证明，见 [TPM
+与度量启动](0777_Linux_Kernel_TPM.md)。
 
 ## Reference
 
