@@ -443,6 +443,8 @@
     - [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)
     - [实时系统调优](/0793_Linux_RT_Tuning)
     - [Xenomai 与双内核](/0794_Linux_RT_Xenomai)
+  - Security
+    - [Trivy 镜像扫描](/0916_Linux_Security_Trivy)
   - Software
     - [构建 deb 包](/0502_Linux_Software_BuildDeb)
     - [构建 rpm 包](/0503_Linux_Software_BuildRPM)
@@ -561,14 +563,20 @@
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
   - [ACL](/0287_Security_ACL)
+  - [AppArmor profile](/0910_Security_AppArmorProfile)
+  - [CVE 与补丁管理](/0913_Security_CVEPatch)
   - [Tracee 与 Falco](/0684_Security_Falco)
   - [GPG 加密与签名](/0602_Security_GPG)
   - [系统加固](/0290_Security_Hardening)
+  - [Kerberos](/0911_Security_Kerberos)
+  - [LDAP 与 SSSD](/0912_Security_LDAPSSSD)
   - [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)
   - [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)
   - [SELinux 与 AppArmor](/0288_Security_SELinux)
   - SSH
     - [SSH 安全加固](/0599_Security_SSH_Hardening)
+  - [Suricata](/0915_Security_Suricata)
+  - [OSSEC 与 Wazuh](/0914_Security_Wazuh)
   - [auditd](/0291_Security_auditd)
   - [fail2ban](/0289_Security_fail2ban)
   - [lynis 安全审计](/0603_Security_lynis)
@@ -958,4 +966,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@0933171207</sub></kbd>
+<kbd><sub>@1127421207</sub></kbd>

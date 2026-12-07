@@ -919,6 +919,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Security AppArmorProfile",
+      "group": 2,
+      "title": "AppArmor profile",
+      "url": "https://junxnone.github.io/linux/#/0910_Security_AppArmorProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Kerberos",
+      "group": 2,
+      "title": "Kerberos",
+      "url": "https://junxnone.github.io/linux/#/0911_Security_Kerberos",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security LDAPSSSD",
+      "group": 2,
+      "title": "LDAP 与 SSSD",
+      "url": "https://junxnone.github.io/linux/#/0912_Security_LDAPSSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security CVEPatch",
+      "group": 2,
+      "title": "CVE 与补丁管理",
+      "url": "https://junxnone.github.io/linux/#/0913_Security_CVEPatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Wazuh",
+      "group": 2,
+      "title": "OSSEC 与 Wazuh",
+      "url": "https://junxnone.github.io/linux/#/0914_Security_Wazuh",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Suricata",
+      "group": 2,
+      "title": "Suricata",
+      "url": "https://junxnone.github.io/linux/#/0915_Security_Suricata",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -7084,6 +7138,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Security Trivy",
+      "group": 3,
+      "title": "Trivy 镜像扫描",
+      "url": "https://junxnone.github.io/linux/#/0916_Linux_Security_Trivy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8868,6 +8931,48 @@
     {
       "source": "linux Security",
       "target": "linux Security Falco",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security AppArmorProfile",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Kerberos",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security LDAPSSSD",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security CVEPatch",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Wazuh",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Suricata",
       "value": 2,
       "visible": true,
       "expand": true
