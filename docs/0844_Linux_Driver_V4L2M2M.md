@@ -2,7 +2,7 @@
 Title | Linux Driver V4L2M2M
 -- | --
 Created @ | `2026-12-06T04:30:05Z`
-Updated @| `2026-12-06T04:30:05Z`
+Updated @| `2026-12-07T03:48:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/844)
 
@@ -77,11 +77,12 @@ v4l2_m2m_buf_done(src, VB2_BUF_STATE_DONE); v4l2_m2m_buf_done(dst, VB2_BUF_STATE
 | `EBUSY`/多实例 | 硬件只支持有限并发上下文，M2M job 排队 |
 | 版本差异 | 无状态接口较新（≥5.x 稳定，Request API）；用户态库 `libva-v4l2-request`、FFmpeg `v4l2-request` |
 
-相机/ISP 链路见 V4L2 相机驱动](0451_Driver_Media_Camera.md)、[ISP 驱动](0452_Driver_Media_ISP.md)，管线拓扑见 [Media Controller。
+相机/ISP 链路见 [V4L2 相机驱动](0451_Driver_Media_Camera.md)、[ISP 驱动](0452_Driver_Media_ISP.md)，管线拓扑见 [Media Controller](0845_Linux_Driver_MediaController.md)。
 
 ## Reference
 
 - [内核文档 V4L2 codec](https://docs.kernel.org/userspace-api/media/v4l/dev-decoder.html)
 - [v4l-utils](https://git.linuxtv.org/v4l-utils.git)
+
 
 
