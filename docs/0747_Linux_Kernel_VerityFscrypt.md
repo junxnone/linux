@@ -2,7 +2,7 @@
 Title | Linux Kernel VerityFscrypt
 -- | --
 Created @ | `2026-12-06T03:51:14Z`
-Updated @| `2026-12-06T03:51:14Z`
+Updated @| `2026-12-07T03:55:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/747)
 
@@ -44,7 +44,7 @@ sudo mount -o ro /dev/mapper/vroot /mnt
 sudo veritysetup status vroot ; sudo veritysetup verify rootfs.img rootfs.hash <ROOT_HASH>
 ```
 
-特点：`--fec-device` 提供前向纠错（Reed-Solomon，Android 用），`verity_mode`：`eio`/`restart`/`panic`/`ignore_corruption`。与 Secure Boot、IMA 联合构成**可信根文件系统**，见 Verified Boot、IMA 与 EVM。
+特点：`--fec-device` 提供前向纠错（Reed-Solomon，Android 用），`verity_mode`：`eio`/`restart`/`panic`/`ignore_corruption`。与 Secure Boot、IMA 联合构成**可信根文件系统**，见 [Verified Boot](0875_Linux_Embedded_VerifiedBoot.md)、[IMA 与 EVM](0773_Linux_Kernel_IMAEVM.md)。
 
 ## fscrypt：文件级加密
 
@@ -81,7 +81,7 @@ flowchart LR
 
 ## 如何选择
 
-- **防篡改（只读系统分区、固件、容器镜像）** → dm-verity（常与 squashfs 与只读根文件系统 搭配）。
+- **防篡改（只读系统分区、固件、容器镜像）** → dm-verity（常与 [squashfs 与只读根文件系统](0873_Linux_Embedded_SquashfsRO.md) 搭配）。
 - **多用户目录加密、手机/笔记本、可单独锁定** → fscrypt。
 - **整盘加密、含元数据与 swap** → [LUKS](0264_FileSystem_LUKS.md)。
 - 三者可叠加：dm-verity 保护系统，fscrypt 或 LUKS 保护数据。
@@ -89,12 +89,13 @@ flowchart LR
 ## 注意
 
 - fscrypt 不加密 inode 元数据（大小、时间戳、权限）、目录项数量。
-- dm-verity 后根分区只读；更新要整体替换（A/B 分区、OTA，见 OTA 升级 RAUC 与 SWUpdate）。
+- dm-verity 后根分区只读；更新要整体替换（A/B 分区、OTA，见 [OTA 升级 RAUC 与 SWUpdate](0874_Linux_Embedded_OTA.md)）。
 - 密钥与根哈希的**信任来源**是关键，否则校验形同虚设。
 
 ## Reference
 
 - [内核文档 dm-verity](https://docs.kernel.org/admin-guide/device-mapper/verity.html)
 - [内核文档 fscrypt](https://docs.kernel.org/filesystems/fscrypt.html)
+
 
 
