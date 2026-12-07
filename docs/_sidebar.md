@@ -167,6 +167,13 @@
   - [VNC System](/0105_Linux_VNC)
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
+  - AI
+    - [NCCL](/0929_Linux_AI_NCCL)
+    - [NUMA 与 PCIe 亲和](/0930_Linux_AI_NUMAPCIe)
+    - [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)
+    - [OpenVINO](/0931_Linux_AI_OpenVINO)
+    - [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)
+    - [ROCm](/0933_Linux_AI_ROCm)
   - Backup
     - [3-2-1 备份策略](/0609_Linux_Backup_321Rule)
     - [数据库备份与恢复](/0610_Linux_Backup_Database)
@@ -977,4 +984,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1129001207</sub></kbd>
+<kbd><sub>@1132061207</sub></kbd>

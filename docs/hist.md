@@ -4,6 +4,12 @@
 
 #### **Created**
 
+- 2026-12-07 11:31&nbsp;&nbsp; [ROCm](/0933_Linux_AI_ROCm)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:ROCm
+- 2026-12-07 11:31&nbsp;&nbsp; [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:RDMA
+- 2026-12-07 11:31&nbsp;&nbsp; [OpenVINO](/0931_Linux_AI_OpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OpenVINO
+- 2026-12-07 11:31&nbsp;&nbsp; [NUMA 与 PCIe 亲和](/0930_Linux_AI_NUMAPCIe)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NUMAPCIe
+- 2026-12-07 11:31&nbsp;&nbsp; [NCCL](/0929_Linux_AI_NCCL)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NCCL
+- 2026-12-07 11:31&nbsp;&nbsp; [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaCUDA
 - 2026-12-07 11:28&nbsp;&nbsp; [渗透测试环境 Kali](/0927_Security_Kali)&nbsp;&nbsp; :bookmark:Security :bookmark:Kali
 - 2026-12-07 11:28&nbsp;&nbsp; [双因子认证](/0926_Security_2FA)&nbsp;&nbsp; :bookmark:Security :bookmark:2FA
 - 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI
@@ -931,6 +937,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:31&nbsp;&nbsp; [ROCm](/0933_Linux_AI_ROCm)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:ROCm
+- 2026-12-07 11:31&nbsp;&nbsp; [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:RDMA
+- 2026-12-07 11:31&nbsp;&nbsp; [OpenVINO](/0931_Linux_AI_OpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OpenVINO
+- 2026-12-07 11:31&nbsp;&nbsp; [NUMA 与 PCIe 亲和](/0930_Linux_AI_NUMAPCIe)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NUMAPCIe
+- 2026-12-07 11:31&nbsp;&nbsp; [NCCL](/0929_Linux_AI_NCCL)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NCCL
+- 2026-12-07 11:31&nbsp;&nbsp; [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaCUDA
 - 2026-12-07 11:28&nbsp;&nbsp; [渗透测试环境 Kali](/0927_Security_Kali)&nbsp;&nbsp; :bookmark:Security :bookmark:Kali
 - 2026-12-07 11:28&nbsp;&nbsp; [双因子认证](/0926_Security_2FA)&nbsp;&nbsp; :bookmark:Security :bookmark:2FA
 - 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI

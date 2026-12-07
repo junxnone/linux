@@ -7246,6 +7246,60 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux AI NvidiaCUDA",
+      "group": 3,
+      "title": "NVIDIA 驱动与 CUDA",
+      "url": "https://junxnone.github.io/linux/#/0928_Linux_AI_NvidiaCUDA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI NCCL",
+      "group": 3,
+      "title": "NCCL",
+      "url": "https://junxnone.github.io/linux/#/0929_Linux_AI_NCCL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI NUMAPCIe",
+      "group": 3,
+      "title": "NUMA 与 PCIe 亲和",
+      "url": "https://junxnone.github.io/linux/#/0930_Linux_AI_NUMAPCIe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI OpenVINO",
+      "group": 3,
+      "title": "OpenVINO",
+      "url": "https://junxnone.github.io/linux/#/0931_Linux_AI_OpenVINO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI RDMA",
+      "group": 3,
+      "title": "RDMA 与 InfiniBand",
+      "url": "https://junxnone.github.io/linux/#/0932_Linux_AI_RDMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI ROCm",
+      "group": 3,
+      "title": "ROCm",
+      "url": "https://junxnone.github.io/linux/#/0933_Linux_AI_ROCm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
