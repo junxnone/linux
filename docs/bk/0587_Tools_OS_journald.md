@@ -3,7 +3,7 @@
 | Title     | Tools OS journald                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:12:02Z`                               |
-| Updated @ | `2026-12-06T03:12:02Z`                               |
+| Updated @ | `2026-12-07T04:05:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/587) |
 
@@ -89,8 +89,8 @@ flowchart LR
 ```
 
 图中：journald 汇集各来源并补充元数据（UID、unit、PID、cgroup）；可同时转发给
-rsyslog\](0275\_Tools\_OS\_rsyslog.md) 保留传统文本日志或发往集中日志系统，见 \[集中日志 Loki 与
-ELK。
+[rsyslog](0275_Tools_OS_rsyslog.md) 保留传统文本日志或发往集中日志系统，见 [集中日志 Loki 与
+ELK](0588_Tools_OS_LogCentral.md)。
 
 ## 查询技巧
 
