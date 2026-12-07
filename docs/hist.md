@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 12:07&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
+- 2026-12-07 12:07&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
+- 2026-12-07 12:07&nbsp;&nbsp; [yq 与 xmlstarlet](/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
+- 2026-12-07 12:06&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
+- 2026-12-07 12:06&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
+- 2026-12-07 12:06&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
 - 2026-12-07 12:06&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
 - 2026-12-07 12:06&nbsp;&nbsp; [mosh](/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
 - 2026-12-07 12:06&nbsp;&nbsp; [pgrep 与 pkill](/0558_Tools_Process_pgrep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:pgrep
@@ -1310,9 +1316,7 @@
 - 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
 - 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
 - 2026-12-06 11:32&nbsp;&nbsp; [perf trace](/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
-- 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
 - 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
-- 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
 - 2026-12-06 11:31&nbsp;&nbsp; [LTTng](/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
 - 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
@@ -1394,7 +1398,6 @@
 - 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
 - 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
 - 2026-12-06 11:00&nbsp;&nbsp; [csvkit](/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit
-- 2026-12-06 11:00&nbsp;&nbsp; [yq 与 xmlstarlet](/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
 - 2026-12-06 11:00&nbsp;&nbsp; [正则进阶 PCRE](/0528_Tools_Text_PCRE)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:PCRE
 - 2026-12-06 10:59&nbsp;&nbsp; [column 与 printf](/0527_Tools_Text_column)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:column
 - 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
@@ -1411,11 +1414,8 @@
 - 2026-12-06 10:55&nbsp;&nbsp; [字符串处理与参数展开](/0513_Tools_Shell_Script_String)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:String
 - 2026-12-06 10:55&nbsp;&nbsp; [数组与关联数组](/0512_Tools_Shell_Script_Array)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Array
 - 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
-- 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
-- 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
 - 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
 - 2026-12-06 10:52&nbsp;&nbsp; [fish](/0507_Tools_Shell_fish)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fish
-- 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
 - 2026-12-06 10:51&nbsp;&nbsp; [Nix 包管理](/0501_Linux_Software_Nix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Nix
