@@ -2,7 +2,7 @@
 Title | Linux Driver GPUCgroup
 -- | --
 Created @ | `2026-12-06T04:34:13Z`
-Updated @| `2026-12-06T04:34:13Z`
+Updated @| `2026-12-07T03:45:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/853)
 
@@ -57,7 +57,7 @@ cat /sys/fs/cgroup/<g>/dmem.current /sys/fs/cgroup/<g>/dmem.capacity 2>/dev/null
 | **时间切片（time-slicing）** | 多个进程轮流使用 GPU，无隔离，不保证性能（K8s `nvidia.com/gpu` 超分） |
 | **MPS（Multi-Process Service）** | 多进程**同时**共享 SM，提高利用率，故障隔离较弱 |
 | **MIG（Multi-Instance GPU，A100/H100）** | **硬件分区**：独立 SM、显存、缓存与带宽，强隔离（`nvidia-smi mig`） |
-| **vGPU** | 虚拟化许可方案，见 GPU 虚拟化 |
+| **vGPU** | 虚拟化许可方案，见 [GPU 虚拟化](0855_Linux_Driver_GPUVirt.md) |
 | `CUDA_VISIBLE_DEVICES`、`NVIDIA_VISIBLE_DEVICES` | 控制可见的 GPU |
 | 显存限制 | 无原生；用 `CUDA_MPS_PINNED_DEVICE_MEM_LIMIT`、框架参数（PyTorch `set_per_process_memory_fraction`） |
 
@@ -73,19 +73,20 @@ resources: { limits: { nvidia.com/gpu: 1 } }                 # 整卡
 # MIG：nvidia.com/mig-1g.10gb: 1 ；AMD：amd.com/gpu；Intel：gpu.intel.com/i915（共享 gpu.intel.com/millicores）
 ```
 
-device plugin 报告资源，调度器按整数分配，**不理解显存/算力大小**；需要拓扑感知（NVLink、NUMA）见 多 GPU 监控与拓扑、NUMA 与 PCIe 亲和。
+device plugin 报告资源，调度器按整数分配，**不理解显存/算力大小**；需要拓扑感知（NVLink、NUMA）见 [多 GPU 监控与拓扑](0936_Linux_AI_MultiGPUTopo.md)、[NUMA 与 PCIe 亲和](0930_Linux_AI_NUMAPCIe.md)。
 
 ## 实践建议
 
 1. **关键任务整卡独占或 MIG**，开发测试用时间切片。
 2. 监控每进程显存/引擎（fdinfo、DCGM），限制失控任务。
 3. 防止一个进程挂死 GPU 影响他人：开启 GPU 复位恢复、设置作业超时（`lockup_timeout`：`amdgpu.lockup_timeout=10000`）。
-4. 容器权限：不要给无关容器 `/dev/dri`、`/dev/nvidia*`，见 seccomp profile。
+4. 容器权限：不要给无关容器 `/dev/dri`、`/dev/nvidia*`，见 [seccomp profile](0922_Security_seccompProfile.md)。
 5. 对公平性要求高的桌面/云游戏：用 drm 优先级与 compositor 调度。
 
 ## Reference
 
 - [内核文档 DRM scheduler](https://docs.kernel.org/gpu/drm-mm.html)
 - [内核文档 cgroup v2 dmem](https://docs.kernel.org/admin-guide/cgroup-v2.html)
+
 
 
