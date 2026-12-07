@@ -3,7 +3,7 @@
 | Title     | Linux Debug Syzkaller                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:35:08Z`                               |
-| Updated @ | `2026-12-06T04:35:08Z`                               |
+| Updated @ | `2026-12-07T03:43:28Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/861) |
 
@@ -68,8 +68,9 @@ Web 界面显示：执行次数、覆盖率、语料库大小、**崩溃列表**
 3.  定位源码、找到根因；对应 **KASAN
     类型**（slab-out-of-bounds、use-after-free、double-free）。
 4.  写修复补丁，带 `Reported-by: syzbot+...@syzkaller.appspotmail.com` 与 `#syz
-    fix:` 标签，见 第一个内核补丁。
-5.  用 `git bisect` 找到引入提交，决定 `Fixes:` 与稳定版回移，见 稳定版回移流程。
+    fix:` 标签，见 [第一个内核补丁](0869_Linux_Dev_FirstPatch.md)。
+5.  用 `git bisect` 找到引入提交，决定 `Fixes:` 与稳定版回移，见
+    [稳定版回移流程](0868_Linux_Dev_StableBackport.md)。
 
 ## syzbot（社区自动化）
 
@@ -94,7 +95,7 @@ Web 界面显示：执行次数、覆盖率、语料库大小、**崩溃列表**
   - 为驱动**编写 syzlang 描述**（`ioctl` 命令、结构体）加入 syzkaller。
   - 使用虚拟设备/模拟器驱动（QEMU 自定义设备、`vkms`、`netdevsim`、`dummy_hcd`）。
   - 本地运行小规模 syzkaller 或使用 **AFL++ / libFuzzer**（用户态接口）、**kAFL**（虚拟化辅助）。
-  - 配合 KUnit 做针对性单元测试。
+  - 配合 [KUnit](0866_Linux_Dev_KUnit.md) 做针对性单元测试。
 
 ## Reference
 
