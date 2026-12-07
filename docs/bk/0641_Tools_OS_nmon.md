@@ -3,7 +3,7 @@
 | Title     | Tools OS nmon                                        |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:23:29Z`                               |
-| Updated @ | `2026-12-06T03:23:29Z`                               |
+| Updated @ | `2026-12-07T04:06:06Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/641) |
 
@@ -91,12 +91,13 @@ flowchart LR
 | nmon                                | 轻量，**事后分析**、跨 Unix 兼容                                       |
 | [sar](0048_Tools_Networks_sar.md)   | 系统级历史（sysstat 自动采集）                                         |
 | [glances](0640_Tools_OS_glances.md) | 实时+API                                                      |
-| dstat                               | 命令行滚动显示                                                     |
+| [dstat](0642_Tools_OS_dstat.md)     | 命令行滚动显示                                                     |
 | Prometheus                          | 长期监控，见 [Prometheus 与 Grafana](0630_Linux_Ops_Prometheus.md) |
 
 ## 注意
 
-  - 磁盘视图的繁忙度 (`Busy%`) 对多队列 NVMe 参考价值有限，见 NVMe 调优。
+  - 磁盘视图的繁忙度 (`Busy%`) 对多队列 NVMe 参考价值有限，见 [NVMe
+    调优](0656_Linux_Perf_NVMe.md)。
   - 采样间隔太小会增加开销，长时间录制用 30–60 秒。
 
 ## Reference
