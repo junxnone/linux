@@ -3,7 +3,7 @@
 | Title     | Linux Kernel ReleaseCycle                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:36:59Z`                               |
-| Updated @ | `2026-12-06T03:36:59Z`                               |
+| Updated @ | `2026-12-07T03:53:53Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/701) |
 
@@ -60,7 +60,7 @@ Fixes: 1234567890ab ("subsystem: introduced bug")    # 指明引入问题的提�
 ```
 
 稳定版团队（Greg Kroah-Hartman、Sasha Levin）把标记的补丁加入 `stable-queue`，发 `-rc`
-供测试，通常每周更新。回移流程见 稳定版回移流程。
+供测试，通常每周更新。回移流程见 [稳定版回移流程](0868_Linux_Dev_StableBackport.md)。
 
 ## 选择内核版本
 
@@ -81,7 +81,7 @@ git tag -l 'v6.6.*' | tail -3
 git describe --contains <commit>           # 补丁最早进入哪个版本
 ```
 
-CVE 与版本对应见 CVE 与补丁管理；内核社区流程见 [邮件列表与
+CVE 与版本对应见 [CVE 与补丁管理](0913_Security_CVEPatch.md)；内核社区流程见 [邮件列表与
 send-email](0468_Driver_Dev_Mailing.md)。
 
 ## Reference
