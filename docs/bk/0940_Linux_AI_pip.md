@@ -3,7 +3,7 @@
 | Title     | Linux AI pip                                         |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:32:38Z`                               |
-| Updated @ | `2026-12-07T03:32:38Z`                               |
+| Updated @ | `2026-12-07T03:39:10Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/940) |
 
@@ -48,7 +48,7 @@ pip install --no-index --find-links wheels -r requirements.txt
 ## 常见问题
 
   - `externally-managed-environment`：Debian/Ubuntu 系统 Python 禁止直接 pip，使用
-    venv、`pipx` 或 uv。
+    venv、`pipx` 或 [uv](0941_Linux_AI_uv.md)。
   - 编译失败：缺 `python3-dev`、`build-essential`，或选择预编译 wheel。
   - 与 conda 的选择见 [conda 与 mamba](0939_Linux_AI_conda.md)。
 
