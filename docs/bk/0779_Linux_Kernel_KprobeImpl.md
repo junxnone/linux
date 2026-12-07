@@ -3,7 +3,7 @@
 | Title     | Linux Kernel KprobeImpl                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:00:01Z`                               |
-| Updated @ | `2026-12-06T04:00:01Z`                               |
+| Updated @ | `2026-12-07T03:51:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/779) |
 
@@ -92,7 +92,7 @@ echo 1 | sudo tee /sys/kernel/debug/tracing/events/kprobes/myopen/enable
 | **tracepoint**                   | 稳定 ABI             | 低     | 内核预置，优先使用，见 [tracepoint](0418_Linux_Kernel_Trace_Tracepoint.md) |
 | **kprobe**                       | **不稳定**（函数可能改名/内联） | 中     | 任意位置                                                            |
 | **fentry/fexit（BPF trampoline）** | 同 kprobe           | **低** | 需 BTF，见 [BTF 与 CO-RE](0778_Linux_Kernel_BTFCORE.md)             |
-| **uprobe**                       | 用户函数               | 中偏高   | 见 uprobe 实现原理                                                   |
+| **uprobe**                       | 用户函数               | 中偏高   | 见 [uprobe 实现原理](0780_Linux_Kernel_UprobeImpl.md)                |
 
 ## 安全
 
