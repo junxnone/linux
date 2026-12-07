@@ -2,7 +2,7 @@
 Title | Linux RT PREEMPTRT
 -- | --
 Created @ | `2026-12-06T04:04:28Z`
-Updated @| `2026-12-06T04:04:28Z`
+Updated @| `2026-12-07T04:00:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/791)
 
@@ -78,7 +78,7 @@ pthread_mutexattr_setprotocol(&attr, PTHREAD_PRIO_INHERIT);    // 优先级继�
 
 ## 验证延迟
 
-用 cyclictest 延迟测量 测量最坏延迟，配合 实时系统调优：
+用 [cyclictest 延迟测量](0792_Linux_RT_Cyclictest.md) 测量最坏延迟，配合 [实时系统调优](0793_Linux_RT_Tuning.md)：
 
 ```bash
 sudo cyclictest -t -p 90 -n -i 200 -l 1000000 -h 400 -q
@@ -99,11 +99,12 @@ sudo cyclictest -t -p 90 -n -i 200 -l 1000000 -h 400 -q
 
 ## 与双内核方案
 
-PREEMPT_RT 直接在 Linux 上做实时；**Xenomai/RTAI** 用"双内核"方式，见 Xenomai 与双内核。
+PREEMPT_RT 直接在 Linux 上做实时；**Xenomai/RTAI** 用"双内核"方式，见 [Xenomai 与双内核](0794_Linux_RT_Xenomai.md)。
 
 ## Reference
 
 - [PREEMPT_RT wiki](https://wiki.linuxfoundation.org/realtime/start)
 - [内核文档 real-time](https://docs.kernel.org/core-api/real-time/index.html)
+
 
 
