@@ -2,7 +2,7 @@
 Title | Linux Driver Touchscreen
 -- | --
 Created @ | `2026-12-06T04:30:33Z`
-Updated @| `2026-12-06T04:30:33Z`
+Updated @| `2026-12-07T03:47:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/848)
 
@@ -92,11 +92,12 @@ dmesg | grep -iE 'goodix|ft5|touch|ts'
 | 延迟高 | 线程化中断优先级、I2C 速率（400kHz）、控制器扫描率 |
 | 手套/水滴/掌拒 | 控制器固件或 libinput 的 palm rejection |
 
-显示联动（背光、旋转）见 显示面板与背光、[DRM 与 KMS](0453_Driver_Media_DRM.md)。
+显示联动（背光、旋转）见 [显示面板与背光](0849_Linux_Driver_PanelBacklight.md)、[DRM 与 KMS](0453_Driver_Media_DRM.md)。
 
 ## Reference
 
 - [内核文档 multi-touch](https://docs.kernel.org/input/multi-touch-protocol.html)
 - [touchscreen DT 绑定](https://docs.kernel.org/devicetree/bindings/input/touchscreen/touchscreen.html)
+
 
 
