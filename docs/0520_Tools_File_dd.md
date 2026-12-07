@@ -2,7 +2,7 @@
 Title | Tools File dd
 -- | --
 Created @ | `2026-12-06T02:56:04Z`
-Updated @| `2026-12-06T02:56:04Z`
+Updated @| `2026-12-07T03:37:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/520)
 
@@ -53,7 +53,7 @@ dd if=/dev/zero of=test bs=1G count=1 oflag=direct     # 写（绕过缓存）
 dd if=test of=/dev/null bs=1M iflag=direct              # 读
 ```
 
-不加 `direct`/`fsync` 测到的是内存缓存速度。更专业的测试用 fio，见 磁盘与 I/O。
+不加 `direct`/`fsync` 测到的是内存缓存速度。更专业的测试用 fio，见 [磁盘与 I/O](0323_Tools_OS_iostat_Detail.md)。
 
 ## 工作流程
 
@@ -78,5 +78,6 @@ flowchart LR
 ## Reference
 
 - `man dd`
+
 
 
