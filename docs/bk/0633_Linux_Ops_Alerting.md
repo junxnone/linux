@@ -3,7 +3,7 @@
 | Title     | Linux Ops Alerting                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:20:17Z`                               |
-| Updated @ | `2026-12-06T03:20:17Z`                               |
+| Updated @ | `2026-12-07T03:56:31Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/633) |
 
@@ -95,7 +95,7 @@ curl -fsS -X POST -H 'Content-Type: application/json' -d '{"msgtype":"text","tex
 1.  每条 critical 告警对应一份 **Runbook**（现象、影响、排查命令、处置、升级路径）。
 2.  定期复盘：删除从不处理的告警，调整阈值。
 3.  区分"需要立刻起床"和"明天处理"。
-4.  事后复盘（postmortem）记录根因与改进，见 性能问题复盘模板。
+4.  事后复盘（postmortem）记录根因与改进，见 [性能问题复盘模板](0639_Linux_Perf_Postmortem.md)。
 
 ## Reference
 
