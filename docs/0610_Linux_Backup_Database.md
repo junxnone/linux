@@ -2,7 +2,7 @@
 Title | Linux Backup Database
 -- | --
 Created @ | `2026-12-06T03:15:45Z`
-Updated @| `2026-12-06T03:15:45Z`
+Updated @| `2026-12-07T03:39:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/610)
 
@@ -88,10 +88,11 @@ restic backup "$DIR"                          # 再推送到异地，见 [restic
 - **恢复演练**：定期把备份恢复到测试库并校验行数/校验和。
 - 备份文件加密、异地保存；凭据放 `~/.my.cnf`（权限 600）而非命令行。
 - 大库在从库上做备份，避免影响主库。
-- 数据库运维见 PostgreSQL 运维、MySQL 与 MariaDB。
+- 数据库运维见 [PostgreSQL 运维](0620_Linux_Deploy_PostgreSQL.md)、[MySQL 与 MariaDB](0621_Linux_Deploy_MySQL.md)。
 
 ## Reference
 
 - [MySQL 备份](https://dev.mysql.com/doc/refman/8.0/en/backup-and-recovery.html)
 - [PostgreSQL 备份](https://www.postgresql.org/docs/current/backup.html)
+
 
