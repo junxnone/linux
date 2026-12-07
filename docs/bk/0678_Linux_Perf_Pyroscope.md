@@ -3,7 +3,7 @@
 | Title     | Linux Perf Pyroscope                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:30:27Z`                               |
-| Updated @ | `2026-12-06T03:30:27Z`                               |
+| Updated @ | `2026-12-07T03:58:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/678) |
 
@@ -88,8 +88,8 @@ bpftrace](0347_Tools_Trace_bpftrace.md)。
 
 ## 与手动剖析的关系
 
-持续剖析负责**发现与回溯**，精细分析仍用专用工具：perf\](<https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)、[火焰图](0340_Tools_Perf_FlameGraph.md)、[bpftrace>
-剖析实战。
+持续剖析负责**发现与回溯**，精细分析仍用专用工具：[perf](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)、[火焰图](0340_Tools_Perf_FlameGraph.md)、[bpftrace
+剖析实战](0679_Linux_Perf_bpftraceCases.md)。
 
 ## Reference
 
