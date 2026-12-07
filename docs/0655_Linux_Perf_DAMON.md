@@ -2,7 +2,7 @@
 Title | Linux Perf DAMON
 -- | --
 Created @ | `2026-12-06T03:25:06Z`
-Updated @| `2026-12-06T03:25:06Z`
+Updated @| `2026-12-07T03:57:26Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/655)
 
@@ -55,7 +55,7 @@ sudo damo start --damos_action pageout --damos_access_rate 0 0 --damos_age 5s ma
 | `pageout` | 回收冷页（可换出到 swap/zswap） |
 | `hugepage` / `nohugepage` | 热区域用 THP，冷区域取消，见 [THP 与 HugePages 调优](0652_Linux_Perf_THP.md) |
 | `lru_prio` / `lru_deprio` | 调整 LRU 优先级 |
-| `migrate_cold` / `migrate_hot` | 在不同内存层（DRAM / CXL / PMEM）之间迁移，见 CXL 内存 |
+| `migrate_cold` / `migrate_hot` | 在不同内存层（DRAM / CXL / PMEM）之间迁移，见 [CXL 内存](0739_Linux_Kernel_CXL.md) |
 | `stat` | 只统计 |
 
 还提供**内核模块**无需用户态：`DAMON_RECLAIM`（主动回收冷页）、`DAMON_LRU_SORT`：
@@ -95,4 +95,5 @@ cat /sys/module/damon_reclaim/parameters/{nr_reclaim_tried_regions,bytes_reclaim
 
 - [内核文档 DAMON](https://docs.kernel.org/mm/damon/index.html)
 - [damo](https://github.com/damonitor/damo)
+
 
