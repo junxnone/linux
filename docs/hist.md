@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 12:01&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
+- 2026-12-07 12:01&nbsp;&nbsp; [SR-IOV](/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
+- 2026-12-07 12:01&nbsp;&nbsp; [KVM 实现原理](/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
+- 2026-12-07 12:01&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
+- 2026-12-07 12:01&nbsp;&nbsp; [软件包签名与校验](/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
+- 2026-12-07 12:01&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
 - 2026-12-07 12:00&nbsp;&nbsp; [cosign 签名](/0917_Linux_Security_cosign)&nbsp;&nbsp; :bookmark:Linux :bookmark:Security :bookmark:cosign
 - 2026-12-07 12:00&nbsp;&nbsp; [Trivy 镜像扫描](/0916_Linux_Security_Trivy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Security :bookmark:Trivy
 - 2026-12-07 12:00&nbsp;&nbsp; [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
@@ -1238,12 +1244,8 @@
 - 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
 - 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
 - 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
-- 2026-12-06 12:04&nbsp;&nbsp; [SR-IOV](/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
-- 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
 - 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
 - 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
-- 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
-- 2026-12-06 12:03&nbsp;&nbsp; [KVM 实现原理](/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
 - 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
 - 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
 - 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
@@ -1414,8 +1416,6 @@
 - 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
 - 2026-12-06 10:52&nbsp;&nbsp; [fish](/0507_Tools_Shell_fish)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fish
 - 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
-- 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
-- 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
 - 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
 - 2026-12-06 10:51&nbsp;&nbsp; [Nix 包管理](/0501_Linux_Software_Nix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Nix
