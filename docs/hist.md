@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 12:02&nbsp;&nbsp; [lynis 安全审计](/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
+- 2026-12-07 12:02&nbsp;&nbsp; [gVisor 与 Kata](/0921_Security_gVisorKata)&nbsp;&nbsp; :bookmark:Security :bookmark:gVisorKata
+- 2026-12-07 12:02&nbsp;&nbsp; [eBPF 安全](/0920_Security_eBPFSec)&nbsp;&nbsp; :bookmark:Security :bookmark:eBPFSec
 - 2026-12-07 12:02&nbsp;&nbsp; [SBOM](/0918_Security_SBOM)&nbsp;&nbsp; :bookmark:Security :bookmark:SBOM
 - 2026-12-07 12:02&nbsp;&nbsp; [Kerberos](/0911_Security_Kerberos)&nbsp;&nbsp; :bookmark:Security :bookmark:Kerberos
 - 2026-12-07 12:02&nbsp;&nbsp; [应急响应流程](/0923_Security_IncidentResponse)&nbsp;&nbsp; :bookmark:Security :bookmark:IncidentResponse
@@ -1186,8 +1189,6 @@
 - 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI
 - 2026-12-07 11:28&nbsp;&nbsp; [取证 Volatility](/0924_Security_Volatility)&nbsp;&nbsp; :bookmark:Security :bookmark:Volatility
 - 2026-12-07 11:27&nbsp;&nbsp; [seccomp profile](/0922_Security_seccompProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:seccompProfile
-- 2026-12-07 11:27&nbsp;&nbsp; [gVisor 与 Kata](/0921_Security_gVisorKata)&nbsp;&nbsp; :bookmark:Security :bookmark:gVisorKata
-- 2026-12-07 11:27&nbsp;&nbsp; [eBPF 安全](/0920_Security_eBPFSec)&nbsp;&nbsp; :bookmark:Security :bookmark:eBPFSec
 - 2026-12-07 11:27&nbsp;&nbsp; [SELinux 策略编写](/0919_Security_SELinuxPolicy)&nbsp;&nbsp; :bookmark:Security :bookmark:SELinuxPolicy
 - 2026-12-07 11:27&nbsp;&nbsp; [Suricata](/0915_Security_Suricata)&nbsp;&nbsp; :bookmark:Security :bookmark:Suricata
 - 2026-12-07 11:27&nbsp;&nbsp; [OSSEC 与 Wazuh](/0914_Security_Wazuh)&nbsp;&nbsp; :bookmark:Security :bookmark:Wazuh
@@ -1323,7 +1324,6 @@
 - 2026-12-06 11:15&nbsp;&nbsp; [borg](/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
 - 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
-- 2026-12-06 11:14&nbsp;&nbsp; [lynis 安全审计](/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
 - 2026-12-06 11:14&nbsp;&nbsp; [GPG 加密与签名](/0602_Security_GPG)&nbsp;&nbsp; :bookmark:Security :bookmark:GPG
 - 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
 - 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
