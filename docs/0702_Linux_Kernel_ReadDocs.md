@@ -2,7 +2,7 @@
 Title | Linux Kernel ReadDocs
 -- | --
 Created @ | `2026-12-06T03:37:06Z`
-Updated @| `2026-12-06T03:37:06Z`
+Updated @| `2026-12-07T03:53:46Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/702)
 
@@ -53,8 +53,8 @@ flowchart TD
 | 某启动参数 | `Documentation/admin-guide/kernel-parameters.txt`，见 [内核启动参数](0356_Linux_Kernel_Cmdline.md) |
 | 某 sysctl | `Documentation/admin-guide/sysctl/{kernel,vm,net,fs}.rst`，见 [sysctl 参数](0357_Linux_Kernel_sysctl.md) |
 | 某 `/proc` `/sys` 项 | `Documentation/filesystems/proc.rst`、`Documentation/ABI/` |
-| 函数/结构 API | 源码中的 kernel-doc 注释，`scripts/kernel-doc file.c`，见 kernel-doc 文档 |
-| 谁维护 | `scripts/get_maintainer.pl -f file.c`，见 MAINTAINERS 与 b4 |
+| 函数/结构 API | 源码中的 kernel-doc 注释，`scripts/kernel-doc file.c`，见 [kernel-doc 文档](0864_Linux_Dev_KernelDoc.md) |
+| 谁维护 | `scripts/get_maintainer.pl -f file.c`，见 [MAINTAINERS 与 b4](0865_Linux_Dev_MaintainersB4.md) |
 | 为什么这样 | `git log -S symbol`、`git blame -L`、lore 邮件搜索 |
 | 配置项含义 | `make menuconfig` 的 `?` 帮助，`Kconfig` |
 | 版本差异 | `Documentation/admin-guide/` 对比不同 tag |
@@ -63,7 +63,7 @@ flowchart TD
 
 ```bash
 git grep -n 'EXPORT_SYMBOL.*vfs_read'
-ctags -R . ; cscope -Rbq             # 见 内核源码阅读工具 cscope 与 elixir
+ctags -R . ; cscope -Rbq             # 见 [内核源码阅读工具 cscope 与 elixir](0703_Linux_Kernel_SourceTools.md)
 make C=1 ; scripts/checkpatch.pl     # 风格检查
 ```
 
@@ -80,5 +80,6 @@ make C=1 ; scripts/checkpatch.pl     # 风格检查
 
 - [docs.kernel.org](https://docs.kernel.org/)
 - [lore.kernel.org](https://lore.kernel.org/)
+
 
 
