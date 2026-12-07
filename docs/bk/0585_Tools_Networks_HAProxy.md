@@ -3,7 +3,7 @@
 | Title     | Tools Networks HAProxy                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:11:48Z`                               |
-| Updated @ | `2026-12-06T03:11:48Z`                               |
+| Updated @ | `2026-12-07T04:04:12Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/585) |
 
@@ -114,7 +114,8 @@ echo "show stat" | sudo socat stdio /run/haproxy/admin.sock
 
 ## 高可用
 
-HAProxy 本身是单点，需配合 **keepalived**（VRRP 虚拟 IP）做双机热备，见 HAProxy 高可用。
+HAProxy 本身是单点，需配合 **keepalived**（VRRP 虚拟 IP）做双机热备，见 [HAProxy
+高可用](0903_Linux_Cloud_HAProxyHA.md)。
 
 ## 与 Nginx 的选择
 
