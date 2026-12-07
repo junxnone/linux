@@ -960,6 +960,11 @@
 
 #### **Updated**
 
+- 2026-12-07 12:00&nbsp;&nbsp; [命令速查表](/0945_Linux_Practice_CheatSheet)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:CheatSheet
+- 2026-12-07 12:00&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
+- 2026-12-07 12:00&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
+- 2026-12-07 12:00&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
+- 2026-12-07 11:59&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
 - 2026-12-07 11:59&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
 - 2026-12-07 11:59&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
 - 2026-12-07 11:59&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
@@ -1147,7 +1152,6 @@
 - 2026-12-07 11:35&nbsp;&nbsp; [系统迁移与克隆](/0948_Linux_Migrate_Clone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:Clone
 - 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
 - 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow
-- 2026-12-07 11:35&nbsp;&nbsp; [命令速查表](/0945_Linux_Practice_CheatSheet)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:CheatSheet
 - 2026-12-07 11:35&nbsp;&nbsp; [内核面试题](/0944_Linux_Practice_KernelInterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:KernelInterviewQA
 - 2026-12-07 11:34&nbsp;&nbsp; [Linux 面试题](/0943_Linux_Practice_InterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:InterviewQA
 - 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
@@ -1283,8 +1287,6 @@
 - 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
 - 2026-12-06 11:31&nbsp;&nbsp; [LTTng](/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
-- 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
-- 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
 - 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
 - 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
@@ -1297,9 +1299,7 @@
 - 2026-12-06 11:28&nbsp;&nbsp; [fsync 与数据持久性](/0659_Linux_Perf_fsync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:fsync
 - 2026-12-06 11:27&nbsp;&nbsp; [I/O 调度器选择](/0657_Linux_Perf_IOScheduler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:IOScheduler
 - 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
-- 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
 - 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
-- 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
 - 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
 - 2026-12-06 11:23&nbsp;&nbsp; [dstat](/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
 - 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
