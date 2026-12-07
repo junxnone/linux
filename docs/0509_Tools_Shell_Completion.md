@@ -2,7 +2,7 @@
 Title | Tools Shell Completion
 -- | --
 Created @ | `2026-12-06T02:52:21Z`
-Updated @| `2026-12-06T02:52:21Z`
+Updated @| `2026-12-07T04:06:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/509)
 
@@ -75,11 +75,12 @@ set colored-stats on
 "\e[B": history-search-forward
 ```
 
-zsh 使用 `compinit` 与 `_arguments` 系统，补全能力更强，见 [zsh 与 oh-my-zsh](0506_Tools_Shell_zsh.md)；模糊补全可用 fzf 与 zoxide。
+zsh 使用 `compinit` 与 `_arguments` 系统，补全能力更强，见 [zsh 与 oh-my-zsh](0506_Tools_Shell_zsh.md)；模糊补全可用 [fzf 与 zoxide](0510_Tools_Shell_fzf.md)。
 
 ## Reference
 
 - [bash-completion](https://github.com/scop/bash-completion)
 - `man bash` 的 Programmable Completion 一节
+
 
 
