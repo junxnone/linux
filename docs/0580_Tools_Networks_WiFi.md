@@ -2,14 +2,14 @@
 Title | Tools Networks WiFi
 -- | --
 Created @ | `2026-12-06T03:11:12Z`
-Updated @| `2026-12-06T03:11:12Z`
+Updated @| `2026-12-07T04:05:11Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/580)
 
 ---
 # Wi-Fi iw 与 wpa_supplicant
 
-Linux 无线栈由内核的 **cfg80211/mac80211** 与用户态工具组成。`iw` 查看与配置无线设备，**wpa_supplicant** 负责关联和认证（WPA/WPA2/WPA3、802.1X）。`NetworkManager`、`iwd` 都是它们的上层。内核实现见 无线 mac80211。
+Linux 无线栈由内核的 **cfg80211/mac80211** 与用户态工具组成。`iw` 查看与配置无线设备，**wpa_supplicant** 负责关联和认证（WPA/WPA2/WPA3、802.1X）。`NetworkManager`、`iwd` 都是它们的上层。内核实现见 [无线 mac80211](0757_Linux_Kernel_mac80211.md)。
 
 ## 栈结构
 
@@ -81,7 +81,7 @@ wpa_cli -i wlan0 scan_results
 
 ```bash
 nmcli device wifi hotspot ifname wlan0 ssid MyAP password "12345678"
-# 或 hostapd + dnsmasq，见 DHCP 与 dnsmasq
+# 或 hostapd + dnsmasq，见 [DHCP 与 dnsmasq](0583_Tools_Networks_DHCPdnsmasq.md)
 ```
 
 ## 抓包
@@ -97,5 +97,6 @@ sudo tcpdump -i wlan0mon -e
 
 - [Linux Wireless 文档](https://wireless.docs.kernel.org/)
 - `man iw`、`man wpa_supplicant`
+
 
 
