@@ -7300,6 +7300,42 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux AI NvidiaContainer",
+      "group": 3,
+      "title": "GPU 容器 nvidia-container-toolkit",
+      "url": "https://junxnone.github.io/linux/#/0934_Linux_AI_NvidiaContainer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI LLMServing",
+      "group": 3,
+      "title": "模型服务 vLLM 与 llama.cpp",
+      "url": "https://junxnone.github.io/linux/#/0935_Linux_AI_LLMServing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI MultiGPUTopo",
+      "group": 3,
+      "title": "多 GPU 监控与拓扑",
+      "url": "https://junxnone.github.io/linux/#/0936_Linux_AI_MultiGPUTopo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI OneAPI",
+      "group": 3,
+      "title": "Intel GPU 与 oneAPI",
+      "url": "https://junxnone.github.io/linux/#/0937_Linux_AI_OneAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

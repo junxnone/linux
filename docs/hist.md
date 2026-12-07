@@ -4,6 +4,10 @@
 
 #### **Created**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
+- 2026-12-07 11:32&nbsp;&nbsp; [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:MultiGPUTopo
+- 2026-12-07 11:31&nbsp;&nbsp; [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:LLMServing
+- 2026-12-07 11:31&nbsp;&nbsp; [GPU 容器 nvidia-container-toolkit](/0934_Linux_AI_NvidiaContainer)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaContainer
 - 2026-12-07 11:31&nbsp;&nbsp; [ROCm](/0933_Linux_AI_ROCm)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:ROCm
 - 2026-12-07 11:31&nbsp;&nbsp; [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:RDMA
 - 2026-12-07 11:31&nbsp;&nbsp; [OpenVINO](/0931_Linux_AI_OpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OpenVINO
@@ -937,6 +941,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
+- 2026-12-07 11:32&nbsp;&nbsp; [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:MultiGPUTopo
+- 2026-12-07 11:31&nbsp;&nbsp; [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:LLMServing
+- 2026-12-07 11:31&nbsp;&nbsp; [GPU 容器 nvidia-container-toolkit](/0934_Linux_AI_NvidiaContainer)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaContainer
 - 2026-12-07 11:31&nbsp;&nbsp; [ROCm](/0933_Linux_AI_ROCm)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:ROCm
 - 2026-12-07 11:31&nbsp;&nbsp; [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:RDMA
 - 2026-12-07 11:31&nbsp;&nbsp; [OpenVINO](/0931_Linux_AI_OpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OpenVINO

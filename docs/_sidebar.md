@@ -168,9 +168,13 @@
   - [Yocto](/0084_Linux_Yocto)
     - [设置静态IP](/0085_Linux_Yocto_SetStaticIP)
   - AI
+    - [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)
+    - [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)
     - [NCCL](/0929_Linux_AI_NCCL)
     - [NUMA 与 PCIe 亲和](/0930_Linux_AI_NUMAPCIe)
     - [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)
+    - [GPU 容器 nvidia-container-toolkit](/0934_Linux_AI_NvidiaContainer)
+    - [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)
     - [OpenVINO](/0931_Linux_AI_OpenVINO)
     - [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)
     - [ROCm](/0933_Linux_AI_ROCm)
@@ -984,4 +988,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1132061207</sub></kbd>
+<kbd><sub>@1132301207</sub></kbd>
