@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:50&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
+- 2026-12-07 11:50&nbsp;&nbsp; [folio 与大页面](/0731_Linux_Kernel_Folio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Folio
+- 2026-12-07 11:50&nbsp;&nbsp; [能效调度 EAS](/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
 - 2026-12-07 11:50&nbsp;&nbsp; [completion 与 wait queue](/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
 - 2026-12-07 11:50&nbsp;&nbsp; [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clocksource
 - 2026-12-07 11:50&nbsp;&nbsp; [CXL 内存](/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
@@ -1181,7 +1184,6 @@
 - 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
 - 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
 - 2026-12-06 11:59&nbsp;&nbsp; [Landlock](/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
-- 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
 - 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
 - 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
 - 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
@@ -1213,14 +1215,12 @@
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
 - 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
-- 2026-12-06 11:49&nbsp;&nbsp; [folio 与大页面](/0731_Linux_Kernel_Folio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Folio
 - 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
 - 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
 - 2026-12-06 11:44&nbsp;&nbsp; [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NOHZ
 - 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
-- 2026-12-06 11:44&nbsp;&nbsp; [能效调度 EAS](/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
 - 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
 - 2026-12-06 11:44&nbsp;&nbsp; [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedDomain
 - 2026-12-06 11:44&nbsp;&nbsp; [PELT 负载跟踪](/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
