@@ -2,7 +2,7 @@
 Title | Linux Driver IIO
 -- | --
 Created @ | `2026-12-06T04:25:56Z`
-Updated @| `2026-12-06T04:25:56Z`
+Updated @| `2026-12-07T03:45:53Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/826)
 
@@ -79,8 +79,8 @@ I2C/SPI 传感器用 [regmap](0816_Linux_Driver_Regmap.md) 访问；电源/时�
 | 子系统 | 适合 |
 | -- | -- |
 | **IIO** | ADC/DAC、IMU、环境传感器，需要缓冲与触发 |
-| `hwmon` | 温度/电压/风扇监控，见 hwmon |
-| `input` | 事件型设备（按键、触摸、摇杆），见 input 子系统 |
+| `hwmon` | 温度/电压/风扇监控，见 [hwmon](0831_Linux_Driver_hwmon.md) |
+| `input` | 事件型设备（按键、触摸、摇杆），见 [input 子系统](0829_Linux_Driver_Input.md) |
 | `thermal` | 温控，见 [thermal 框架](0797_Linux_Kernel_thermal.md) |
 | `iio-hwmon` / `iio-input` 桥 | 把 IIO 通道导出为 hwmon/input |
 
@@ -99,5 +99,6 @@ dmesg | grep -i iio
 
 - [内核文档 IIO](https://docs.kernel.org/driver-api/iio/index.html)
 - [libiio](https://github.com/analogdevicesinc/libiio)
+
 
 
