@@ -2,7 +2,7 @@
 Title | Linux Driver Clk
 -- | --
 Created @ | `2026-12-06T04:21:23Z`
-Updated @| `2026-12-06T04:21:23Z`
+Updated @| `2026-12-07T03:45:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/818)
 
@@ -101,16 +101,17 @@ dmesg | grep -i 'clk'
 | 现象 | 原因 |
 | -- | -- |
 | 访问寄存器时系统挂死（总线错误/卡住） | **外设时钟未使能**就读写寄存器 |
-| `EPROBE_DEFER` | 时钟控制器驱动尚未加载，见 延迟探测 EPROBE_DEFER |
+| `EPROBE_DEFER` | 时钟控制器驱动尚未加载，见 [延迟探测 EPROBE_DEFER](0823_Linux_Driver_EprobeDefer.md) |
 | 频率与预期不符 | 父时钟/PLL 不同、`round_rate` 取整、共享时钟被他人改变 |
 | 功耗高 | 忘记 `disable_unprepare`；`clk_ignore_unused` 内核参数掩盖了问题（调试用） |
 | 没有 `clk_summary` | 需 `CONFIG_COMMON_CLK` 与 debugfs |
 
-内核默认在启动末尾**关闭未被使用的时钟**（`clk_disable_unused`），所以驱动必须自己 `enable`。电源见 [runtime PM 内核实现](0798_Linux_Kernel_RuntimePM.md)，电源域/电压见 regulator 子系统。
+内核默认在启动末尾**关闭未被使用的时钟**（`clk_disable_unused`），所以驱动必须自己 `enable`。电源见 [runtime PM 内核实现](0798_Linux_Kernel_RuntimePM.md)，电源域/电压见 [regulator 子系统](0819_Linux_Driver_Regulator.md)。
 
 ## Reference
 
 - [内核文档 CCF](https://docs.kernel.org/driver-api/clk.html)
 - [clock DT 绑定](https://docs.kernel.org/devicetree/bindings/clock/clock-bindings.html)
+
 
 
