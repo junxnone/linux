@@ -3,7 +3,7 @@
 | Title     | Linux Driver DTOverlay                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:21:52Z`                               |
-| Updated @ | `2026-12-06T04:21:52Z`                               |
+| Updated @ | `2026-12-07T03:45:23Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/822) |
 
@@ -115,8 +115,8 @@ echo 'file drivers/of/overlay.c +p' | sudo tee /sys/kernel/debug/dynamic_debug/c
     组合；BeagleBone：`uboot_overlay_addr0`。
 5.  FPGA：使用 `fpga-region` + overlay 在重配置比特流后加载对应 IP 节点。
 
-驱动侧见 platform 驱动\](0437\_Driver\_Model\_Platform.md)，延后探测问题见 \[延迟探测
-EPROBE\_DEFER。
+驱动侧见 [platform 驱动](0437_Driver_Model_Platform.md)，延后探测问题见 [延迟探测
+EPROBE\_DEFER](0823_Linux_Driver_EprobeDefer.md)。
 
 ## Reference
 
