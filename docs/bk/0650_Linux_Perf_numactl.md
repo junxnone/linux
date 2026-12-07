@@ -3,7 +3,7 @@
 | Title     | Linux Perf numactl                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:24:32Z`                               |
-| Updated @ | `2026-12-06T03:24:32Z`                               |
+| Updated @ | `2026-12-07T04:00:02Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/650) |
 
@@ -71,9 +71,10 @@ grep -E 'numa_(hit|miss|foreign|pages_migrated|pte_updates)' /proc/vmstat
     `--cpuset-mems`）。
 3.  网卡/GPU/NVMe 也属于某个节点：`cat
     /sys/class/net/eth0/device/numa_node`，应用线程放在**同一节点**，见
-    NUMA 与 PCIe 亲和。
-4.  大页与 THP 的节点分配，见 THP 与 HugePages 调优。
-5.  对比 `perf stat` 的内存带宽，使用 `mlc`、STREAM 验证，见 MLC 内存延迟。
+    [NUMA 与 PCIe 亲和](0930_Linux_AI_NUMAPCIe.md)。
+4.  大页与 THP 的节点分配，见 [THP 与 HugePages 调优](0652_Linux_Perf_THP.md)。
+5.  对比 `perf stat` 的内存带宽，使用 `mlc`、STREAM 验证，见 [MLC
+    内存延迟](0672_Linux_Perf_MLC.md)。
 
 ## 虚拟机与容器
 
