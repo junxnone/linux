@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:46&nbsp;&nbsp; [NVMe 驱动](/0886_Linux_Driver_NVMeDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NVMeDrv
+- 2026-12-07 11:46&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
+- 2026-12-07 11:46&nbsp;&nbsp; [Mesa 与 Vulkan](/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
+- 2026-12-07 11:46&nbsp;&nbsp; [MTD 与 Flash](/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
 - 2026-12-07 11:46&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
 - 2026-12-07 11:46&nbsp;&nbsp; [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kallsyms
 - 2026-12-07 11:46&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
@@ -1082,7 +1086,6 @@
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
 - 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
-- 2026-12-06 12:44&nbsp;&nbsp; [NVMe 驱动](/0886_Linux_Driver_NVMeDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NVMeDrv
 - 2026-12-06 12:44&nbsp;&nbsp; [SCSI 子系统](/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
 - 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
 - 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
@@ -1102,9 +1105,7 @@
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
 - 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
-- 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
 - 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
-- 2026-12-06 12:33&nbsp;&nbsp; [Mesa 与 Vulkan](/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
 - 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
 - 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
@@ -1122,7 +1123,6 @@
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
 - 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
 - 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
-- 2026-12-06 12:26&nbsp;&nbsp; [MTD 与 Flash](/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
 - 2026-12-06 12:26&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
 - 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
