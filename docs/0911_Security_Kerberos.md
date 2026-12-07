@@ -2,7 +2,7 @@
 Title | Security Kerberos
 -- | --
 Created @ | `2026-12-07T03:26:41Z`
-Updated @| `2026-12-07T03:26:41Z`
+Updated @| `2026-12-07T04:02:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/911)
 
@@ -49,7 +49,7 @@ sudo kadmin.local -q "addprinc -randkey host/web01.example.com" ; sudo kadmin.lo
 kvno host/web01.example.com ; klist -ket /etc/krb5.keytab
 ```
 
-最小 KDC（MIT）：`apt install krb5-kdc krb5-admin-server`，`krb5_newrealm`。生产更常用 **FreeIPA/AD**，见 [OpenLDAP](0624_Linux_Deploy_OpenLDAP.md)、LDAP 与 SSSD。
+最小 KDC（MIT）：`apt install krb5-kdc krb5-admin-server`，`krb5_newrealm`。生产更常用 **FreeIPA/AD**，见 [OpenLDAP](0624_Linux_Deploy_OpenLDAP.md)、[LDAP 与 SSSD](0912_Security_LDAPSSSD.md)。
 
 ## 要点与排错
 
@@ -66,5 +66,6 @@ kvno host/web01.example.com ; klist -ket /etc/krb5.keytab
 ## Reference
 
 - [MIT Kerberos](https://web.mit.edu/kerberos/krb5-latest/doc/)
+
 
 
