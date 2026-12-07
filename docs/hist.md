@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:46&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
+- 2026-12-07 11:45&nbsp;&nbsp; [ADC 与 IIO 子系统](/0826_Linux_Driver_IIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IIO
 - 2026-12-07 11:45&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
 - 2026-12-07 11:45&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
 - 2026-12-07 11:45&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
@@ -1121,10 +1123,8 @@
 - 2026-12-06 12:26&nbsp;&nbsp; [MTD 与 Flash](/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
 - 2026-12-06 12:26&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
 - 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
-- 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
 - 2026-12-06 12:26&nbsp;&nbsp; [RTC](/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
-- 2026-12-06 12:25&nbsp;&nbsp; [ADC 与 IIO 子系统](/0826_Linux_Driver_IIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IIO
 - 2026-12-06 12:25&nbsp;&nbsp; [PWM](/0825_Linux_Driver_PWM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PWM
 - 2026-12-06 12:25&nbsp;&nbsp; [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
 - 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
