@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:45&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
+- 2026-12-07 11:45&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
+- 2026-12-07 11:45&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
 - 2026-12-07 11:45&nbsp;&nbsp; [设备树 overlay](/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
 - 2026-12-07 11:45&nbsp;&nbsp; [DMA-BUF 与零拷贝](/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
 - 2026-12-07 11:45&nbsp;&nbsp; [clk 子系统](/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
@@ -1081,7 +1084,6 @@
 - 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
 - 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
 - 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
-- 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
 - 2026-12-06 12:43&nbsp;&nbsp; [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
 - 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
 - 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
@@ -1096,9 +1098,7 @@
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
 - 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
-- 2026-12-06 12:34&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
 - 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
-- 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
 - 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
 - 2026-12-06 12:33&nbsp;&nbsp; [Mesa 与 Vulkan](/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
 - 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
