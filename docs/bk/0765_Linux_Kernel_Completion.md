@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Completion                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:56:01Z`                               |
-| Updated @ | `2026-12-06T03:56:01Z`                               |
+| Updated @ | `2026-12-07T03:50:32Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/765) |
 
@@ -100,7 +100,8 @@ static ssize_t my_read(struct file *f, char __user *buf, size_t n, loff_t *off) 
 static irqreturn_t my_isr(int irq, void *id) { dev->has_data = 1; wake_up_interruptible(&dev->wq); return IRQ_HANDLED; }
 ```
 
-阻塞/非阻塞选项见 阻塞与非阻塞 IO，等待队列见 等待队列。
+阻塞/非阻塞选项见 [阻塞与非阻塞 IO](0810_Linux_Driver_BlockingIO.md)，等待队列见
+[等待队列](0806_Linux_Driver_WaitQueue.md)。
 
 ## 调试
 
