@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:46&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
+- 2026-12-07 11:46&nbsp;&nbsp; [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kallsyms
 - 2026-12-07 11:46&nbsp;&nbsp; [input 子系统](/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
 - 2026-12-07 11:45&nbsp;&nbsp; [ADC 与 IIO 子系统](/0826_Linux_Driver_IIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IIO
 - 2026-12-07 11:45&nbsp;&nbsp; [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
@@ -1139,12 +1141,10 @@
 - 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
 - 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
 - 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
-- 2026-12-06 12:08&nbsp;&nbsp; [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kallsyms
 - 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
 - 2026-12-06 12:08&nbsp;&nbsp; [等待队列](/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
 - 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
-- 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
 - 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
