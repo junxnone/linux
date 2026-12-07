@@ -2,7 +2,7 @@
 Title | Linux Cloud CSI
 -- | --
 Created @ | `2026-12-06T04:54:51Z`
-Updated @| `2026-12-06T04:54:51Z`
+Updated @| `2026-12-07T03:40:45Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/891)
 
@@ -70,7 +70,7 @@ kubectl get volumesnapshot ; kubectl get csidrivers ; kubectl get csinodes
 | 类型 | 方案 | 特点 |
 | -- | -- | -- |
 | 云盘 | AWS EBS、GCE PD、阿里云盘 CSI | RWO，高可用，性能受云盘规格 |
-| 分布式 | **Ceph RBD/CephFS（Rook）**、Longhorn、OpenEBS | 自建，见 Ceph 入门 |
+| 分布式 | **Ceph RBD/CephFS（Rook）**、Longhorn、OpenEBS | 自建，见 [Ceph 入门](0905_Linux_Cloud_Ceph.md) |
 | NFS | `nfs-subdir-external-provisioner`、csi-driver-nfs | RWX，见 [NFS](0238_Tools_Remote_NFS.md) |
 | 本地盘 | local-path、TopoLVM | 性能最好，节点绑定，见 [LVM](0131_Linux_LVM.md) |
 
@@ -88,5 +88,6 @@ kubectl get volumesnapshot ; kubectl get csidrivers ; kubectl get csinodes
 
 - [CSI 规范](https://github.com/container-storage-interface/spec)
 - [K8s 存储](https://kubernetes.io/docs/concepts/storage/)
+
 
 
