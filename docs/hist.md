@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 12:04&nbsp;&nbsp; [网络命名空间实验](/0586_Tools_Networks_Netns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Netns
+- 2026-12-07 12:04&nbsp;&nbsp; [HAProxy](/0585_Tools_Networks_HAProxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:HAProxy
 - 2026-12-07 12:04&nbsp;&nbsp; [DHCP 与 dnsmasq](/0583_Tools_Networks_DHCPdnsmasq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DHCPdnsmasq
 - 2026-12-07 12:03&nbsp;&nbsp; [inotify 文件监控](/0522_Tools_File_inotify)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:inotify
 - 2026-12-07 12:03&nbsp;&nbsp; [pkg-config](/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
@@ -1345,8 +1347,6 @@
 - 2026-12-06 11:12&nbsp;&nbsp; [日志审计与留存策略](/0589_Tools_OS_LogAudit)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogAudit
 - 2026-12-06 11:12&nbsp;&nbsp; [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogCentral
 - 2026-12-06 11:12&nbsp;&nbsp; [journald 配置与持久化](/0587_Tools_OS_journald)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:journald
-- 2026-12-06 11:11&nbsp;&nbsp; [网络命名空间实验](/0586_Tools_Networks_Netns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Netns
-- 2026-12-06 11:11&nbsp;&nbsp; [HAProxy](/0585_Tools_Networks_HAProxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:HAProxy
 - 2026-12-06 11:11&nbsp;&nbsp; [Nginx 反向代理](/0584_Tools_Networks_Nginx)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Nginx
 - 2026-12-06 11:11&nbsp;&nbsp; [WireGuard 配置](/0582_Tools_Networks_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WireGuard
 - 2026-12-06 11:11&nbsp;&nbsp; [OpenVPN](/0581_Tools_Networks_OpenVPN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:OpenVPN
