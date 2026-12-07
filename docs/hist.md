@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:40&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
+- 2026-12-07 11:40&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
+- 2026-12-07 11:40&nbsp;&nbsp; [从加电到 login 全流程](/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
 - 2026-12-07 11:40&nbsp;&nbsp; [启动耗时优化](/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
 - 2026-12-07 11:39&nbsp;&nbsp; [终端模拟器与字体](/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
 - 2026-12-07 11:39&nbsp;&nbsp; [locale 与字符编码](/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
@@ -1218,10 +1221,7 @@
 - 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
 - 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
-- 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
 - 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
-- 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
-- 2026-12-06 11:37&nbsp;&nbsp; [从加电到 login 全流程](/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
 - 2026-12-06 11:37&nbsp;&nbsp; [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SourceTools
 - 2026-12-06 11:37&nbsp;&nbsp; [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReadDocs
 - 2026-12-06 11:36&nbsp;&nbsp; [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReleaseCycle
