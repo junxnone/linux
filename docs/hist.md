@@ -4,6 +4,8 @@
 
 #### **Created**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
+- 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
 - 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
 - 2026-12-07 11:32&nbsp;&nbsp; [Jupyter 远程](/0938_Linux_AI_Jupyter)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:Jupyter
 - 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
@@ -943,6 +945,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
+- 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
 - 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
 - 2026-12-07 11:32&nbsp;&nbsp; [Jupyter 远程](/0938_Linux_AI_Jupyter)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:Jupyter
 - 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI

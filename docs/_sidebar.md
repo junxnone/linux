@@ -180,6 +180,8 @@
     - [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)
     - [ROCm](/0933_Linux_AI_ROCm)
     - [conda 与 mamba](/0939_Linux_AI_conda)
+    - [pip 镜像与依赖管理](/0940_Linux_AI_pip)
+    - [uv](/0941_Linux_AI_uv)
   - Backup
     - [3-2-1 备份策略](/0609_Linux_Backup_321Rule)
     - [数据库备份与恢复](/0610_Linux_Backup_Database)
@@ -990,4 +992,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1132581207</sub></kbd>
+<kbd><sub>@1133131207</sub></kbd>

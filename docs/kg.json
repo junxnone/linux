@@ -7354,6 +7354,24 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux AI pip",
+      "group": 3,
+      "title": "pip 镜像与依赖管理",
+      "url": "https://junxnone.github.io/linux/#/0940_Linux_AI_pip",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI uv",
+      "group": 3,
+      "title": "uv",
+      "url": "https://junxnone.github.io/linux/#/0941_Linux_AI_uv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
