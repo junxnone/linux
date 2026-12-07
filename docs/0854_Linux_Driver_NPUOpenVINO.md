@@ -2,7 +2,7 @@
 Title | Linux Driver NPUOpenVINO
 -- | --
 Created @ | `2026-12-06T04:34:20Z`
-Updated @| `2026-12-06T04:34:20Z`
+Updated @| `2026-12-07T03:46:36Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/854)
 
@@ -39,7 +39,7 @@ python3 -c "import openvino as ov; print(ov.Core().available_devices)"   # ['CPU
 pip install openvino openvino-dev
 benchmark_app -m model.xml -d NPU -hint latency -t 15                   # 在 NPU 上基准
 benchmark_app -m model.xml -d AUTO:NPU,GPU,CPU                          # 自动选择并回退
-ovc model.onnx --output_model model.xml                                  # 模型转换（IR），见 OpenVINO 安装与使用
+ovc model.onnx --output_model model.xml                                  # 模型转换（IR），见 [OpenVINO 安装与使用](0931_Linux_AI_OpenVINO.md)
 ```
 
 ```python
@@ -86,11 +86,12 @@ journalctl -k | grep -iE 'vpu|ivpu'
 | 与容器 | 映射 `/dev/accel`，加 `render` 组，见 [容器网络模型 CNI](0771_Linux_Cloud_CNI.md) 的设备插件思路 |
 | 其他厂商 | AMD XDNA（`amdxdna` 驱动 + XRT）、Rockchip RKNN-Toolkit、Ascend CANN；均通过 `accel` 或各自内核驱动 |
 
-安装步骤见 OpenVINO 安装与使用；转换工具链见 openvino-converter 类流程；调度与资源隔离见 [GPU 调度与 cgroup](0853_Linux_Driver_GPUCgroup.md)。
+安装步骤见 [OpenVINO 安装与使用](0931_Linux_AI_OpenVINO.md)；转换工具链见 openvino-converter 类流程；调度与资源隔离见 [GPU 调度与 cgroup](0853_Linux_Driver_GPUCgroup.md)。
 
 ## Reference
 
 - [内核文档 accel](https://docs.kernel.org/accel/index.html)
 - [OpenVINO NPU 设备](https://docs.openvino.ai/2024/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html)
+
 
 
