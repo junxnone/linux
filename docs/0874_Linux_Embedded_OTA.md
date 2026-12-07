@@ -2,7 +2,7 @@
 Title | Linux Embedded OTA
 -- | --
 Created @ | `2026-12-06T04:40:27Z`
-Updated @| `2026-12-06T04:40:27Z`
+Updated @| `2026-12-07T03:48:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/874)
 
@@ -102,7 +102,7 @@ swupdate -w "-document_root /www"                          # Web 界面
 
 | 要点 | 做法 |
 | -- | -- |
-| **更新包签名与验证** | x509/CMS 签名，设备预置根证书；防止篡改与回滚攻击（**版本单调**检查、反回滚计数器），与 Verified Boot 配合 |
+| **更新包签名与验证** | x509/CMS 签名，设备预置根证书；防止篡改与回滚攻击（**版本单调**检查、反回滚计数器），与 [Verified Boot](0875_Linux_Embedded_VerifiedBoot.md) 配合 |
 | **传输安全** | HTTPS/TLS（`mTLS`），见 [openssl 与证书](0600_Security_openssl.md) |
 | **原子性** | 写入未激活 slot，**最后一步切换启动标志**（单次原子写） |
 | **自检与确认（mark-good）** | 新系统启动后验证关键服务/网络再确认；超时由看门狗回滚 |
@@ -136,5 +136,6 @@ bitbake core-image-minimal ; bitbake update-bundle
 - [RAUC](https://rauc.readthedocs.io/)
 - [SWUpdate](https://sbabic.github.io/swupdate/)
 - [Mender](https://mender.io/)
+
 
 
