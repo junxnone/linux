@@ -3,7 +3,7 @@
 | Title     | Linux Perf MemcgThrottle                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:25:00Z`                               |
-| Updated @ | `2026-12-06T03:25:00Z`                               |
+| Updated @ | `2026-12-07T03:58:24Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/654) |
 
@@ -59,14 +59,14 @@ flowchart TD
 
 ## 常见情况
 
-| 现象                             | 根因与处理                                                             |
-| ------------------------------ | ----------------------------------------------------------------- |
-| `high` 事件多、延迟高                 | `memory.high` 设得太低；调高，或增加内存，或使用 `memory.max` + 应用内限制              |
-| `oom_kill` 增长                  | `memory.max` 不够；调大，或找泄漏，见 [内存泄漏排查](0318_Linux_Perf_MemoryLeak.md) |
-| 容器 `docker stats` 内存接近限额但无 OOM | 大部分是**可回收页缓存**（`file`），并非真正压力，看 `anon` 与 PSI                      |
-| 读 IO 突增                        | `workingset_refault_file` 高：页缓存工作集 \> 限额，限额应覆盖热数据                 |
-| swap 抖动                        | 该 cgroup 使用 swap：`memory.swap.current`，限制或关闭 `memory.swap.max=0`  |
-| JVM 被 OOM kill                 | 堆 + 堆外 + 元空间 \> 限额；`-XX:MaxRAMPercentage` 配合，见 容器 OOM 案例          |
+| 现象                             | 根因与处理                                                                                           |
+| ------------------------------ | ----------------------------------------------------------------------------------------------- |
+| `high` 事件多、延迟高                 | `memory.high` 设得太低；调高，或增加内存，或使用 `memory.max` + 应用内限制                                            |
+| `oom_kill` 增长                  | `memory.max` 不够；调大，或找泄漏，见 [内存泄漏排查](0318_Linux_Perf_MemoryLeak.md)                               |
+| 容器 `docker stats` 内存接近限额但无 OOM | 大部分是**可回收页缓存**（`file`），并非真正压力，看 `anon` 与 PSI                                                    |
+| 读 IO 突增                        | `workingset_refault_file` 高：页缓存工作集 \> 限额，限额应覆盖热数据                                               |
+| swap 抖动                        | 该 cgroup 使用 swap：`memory.swap.current`，限制或关闭 `memory.swap.max=0`                                |
+| JVM 被 OOM kill                 | 堆 + 堆外 + 元空间 \> 限额；`-XX:MaxRAMPercentage` 配合，见 [容器 OOM 案例](0697_Linux_Perf_CaseContainerOOM.md) |
 
 ## 调整
 
@@ -85,7 +85,7 @@ kubectl set resources deploy myapp --limits=memory=3Gi
   - 设置 Kubernetes `requests == limits`（Guaranteed）降低驱逐风险。
   - 观察指标：`container_memory_working_set_bytes`（用于驱逐判断），不是 `usage_bytes`。
 
-内核实现见 memcg 实现，OOM 细节见 [OOM
+内核实现见 [memcg 实现](0740_Linux_Kernel_Memcg.md)，OOM 细节见 [OOM
 killer](0390_Linux_Kernel_Memory_OOMKiller.md)。
 
 ## Reference
