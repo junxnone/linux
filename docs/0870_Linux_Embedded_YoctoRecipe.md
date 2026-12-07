@@ -2,7 +2,7 @@
 Title | Linux Embedded YoctoRecipe
 -- | --
 Created @ | `2026-12-06T04:39:58Z`
-Updated @| `2026-12-06T04:39:58Z`
+Updated @| `2026-12-07T03:49:08Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/870)
 
@@ -104,7 +104,7 @@ oe-pkgdata-util find-path /usr/bin/hello ; bitbake -c cleansstate hello         
 | 机器（`conf/machine/*.conf`）与发行版（`conf/distro/*.conf`）分离 | |
 | 镜像配方（`recipes-core/images/*.bb`） | 定义 rootfs 包含什么（`IMAGE_INSTALL`、`IMAGE_FEATURES`） |
 | 版本固定 | 使用 `kas`/`repo`/`bitbake-setup` 锁定各层 commit，保证可重复构建 |
-| 许可合规 | `LICENSE`、`LIC_FILES_CHKSUM`，生成 SBOM（`create-spdx`），见 SBOM |
+| 许可合规 | `LICENSE`、`LIC_FILES_CHKSUM`，生成 SBOM（`create-spdx`），见 [SBOM](0918_Security_SBOM.md) |
 | 内核/模块 | `linux-yocto` 配方，`KERNEL_FEATURES`、配置片段；外部模块用 `inherit module`，见 [最小内核模块](0424_Driver_Module_Hello.md) |
 
 ## 常见问题
@@ -119,11 +119,12 @@ oe-pkgdata-util find-path /usr/bin/hello ; bitbake -c cleansstate hello         
 | 构建很慢 | 使用 sstate 镜像、`BB_NUMBER_THREADS`、`PARALLEL_MAKE`，见 [ccache](0547_Tools_Dev_ccache.md) 思路 |
 | 交叉编译问题 | 使用配方环境 `${CC}`、`${STAGING_DIR_TARGET}`，见 [交叉编译](0550_Tools_Dev_CrossCompile.md) |
 
-相关：Yocto 静态 IP](0085_Linux_Yocto_SetStaticIP.md)、[Buildroot](0471_Linux_Embedded_Buildroot.md)、[BSP](0473_Linux_Embedded_BSP.md)、[OTA 升级 RAUC 与 SWUpdate。
+相关：[Yocto 静态 IP](0085_Linux_Yocto_SetStaticIP.md)、[Buildroot](0471_Linux_Embedded_Buildroot.md)、[BSP](0473_Linux_Embedded_BSP.md)、[OTA 升级 RAUC 与 SWUpdate](0874_Linux_Embedded_OTA.md)。
 
 ## Reference
 
 - [Yocto Project 文档](https://docs.yoctoproject.org/)
 - [BitBake 用户手册](https://docs.yoctoproject.org/bitbake/)
+
 
 
