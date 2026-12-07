@@ -3,7 +3,7 @@
 | Title     | Tools OS PTP                                         |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:12:33Z`                               |
-| Updated @ | `2026-12-06T03:12:33Z`                               |
+| Updated @ | `2026-12-07T04:05:39Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/591) |
 
@@ -81,12 +81,12 @@ pmc -u -b 0 'GET CURRENT_DATA_SET'      # 管理查询
 
 ## 常见问题
 
-| 问题                   | 处理                                                         |
-| -------------------- | ---------------------------------------------------------- |
-| 无 `/dev/ptp0`        | 网卡/驱动不支持 PHC，只能软件时间戳                                       |
-| `master offset` 大幅抖动 | 非对称链路、交换机不支持、CPU 节能引起延迟，关闭 C-state，见 CPU governor 调优       |
-| 系统时间跳变               | `phc2sys` 需正确配置，避免与 chrony 同时调整系统时钟                        |
-| 同时使用 NTP             | 二选一调整系统时钟，或让 chrony 用 PHC 作为参考时钟（`refclock PHC /dev/ptp0`） |
+| 问题                   | 处理                                                                                  |
+| -------------------- | ----------------------------------------------------------------------------------- |
+| 无 `/dev/ptp0`        | 网卡/驱动不支持 PHC，只能软件时间戳                                                                |
+| `master offset` 大幅抖动 | 非对称链路、交换机不支持、CPU 节能引起延迟，关闭 C-state，见 [CPU governor 调优](0646_Linux_Perf_Governor.md) |
+| 系统时间跳变               | `phc2sys` 需正确配置，避免与 chrony 同时调整系统时钟                                                 |
+| 同时使用 NTP             | 二选一调整系统时钟，或让 chrony 用 PHC 作为参考时钟（`refclock PHC /dev/ptp0`）                          |
 
 ## Reference
 
