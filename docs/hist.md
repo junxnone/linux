@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:58&nbsp;&nbsp; [网卡多队列 RSS RPS RFS](/0663_Linux_Perf_NICQueues)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICQueues
+- 2026-12-07 11:58&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
 - 2026-12-07 11:58&nbsp;&nbsp; [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
 - 2026-12-07 11:58&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
 - 2026-12-07 11:58&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
@@ -1281,11 +1283,9 @@
 - 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
 - 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
-- 2026-12-06 11:29&nbsp;&nbsp; [网卡中断绑定](/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
 - 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
 - 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
 - 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload
-- 2026-12-06 11:28&nbsp;&nbsp; [网卡多队列 RSS RPS RFS](/0663_Linux_Perf_NICQueues)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICQueues
 - 2026-12-06 11:28&nbsp;&nbsp; [TCP 调优与 BBR](/0662_Linux_Perf_TCPBBR)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:TCPBBR
 - 2026-12-06 11:28&nbsp;&nbsp; [io_uring 性能](/0661_Linux_Perf_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:iouring
 - 2026-12-06 11:28&nbsp;&nbsp; [ioping](/0660_Tools_Perf_ioping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:ioping
