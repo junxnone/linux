@@ -2,7 +2,7 @@
 Title | Linux Perf pyspy
 -- | --
 Created @ | `2026-12-06T03:29:59Z`
-Updated @| `2026-12-06T03:29:59Z`
+Updated @| `2026-12-07T04:00:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/674)
 
@@ -67,7 +67,7 @@ flowchart LR
 | `memray`、`tracemalloc` | **内存**剖析与泄漏 |
 | `austin` | 同样是外部采样 |
 | `perf` + `PYTHONPERFSUPPORT=1`（3.12+） | 让 perf 看到 Python 函数名，见 [火焰图](0340_Tools_Perf_FlameGraph.md) |
-| Pyroscope | 持续剖析，见 Pyroscope 持续剖析 |
+| Pyroscope | 持续剖析，见 [Pyroscope 持续剖析](0678_Linux_Perf_Pyroscope.md) |
 
 ## 提示
 
@@ -78,5 +78,6 @@ flowchart LR
 ## Reference
 
 - [py-spy](https://github.com/benfred/py-spy)
+
 
 
