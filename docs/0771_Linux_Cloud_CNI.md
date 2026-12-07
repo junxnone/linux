@@ -2,7 +2,7 @@
 Title | Linux Cloud CNI
 -- | --
 Created @ | `2026-12-06T03:59:05Z`
-Updated @| `2026-12-06T03:59:05Z`
+Updated @| `2026-12-07T03:40:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/771)
 
@@ -62,7 +62,7 @@ sudo ip netns exec t1 ip a
 | 覆盖网络 | **Flannel**（VXLAN）、Weave | 简单 |
 | eBPF | **Cilium**（eBPF 替代 kube-proxy、可观测 Hubble、L7 策略） | 高性能，见 [XDP 入门](0665_Linux_Perf_XDP.md) |
 | 云厂商 | AWS VPC CNI、Azure CNI | Pod 直接用 VPC IP |
-| 多网卡 | **Multus** | Pod 多个网络（SR-IOV，见 SR-IOV） |
+| 多网卡 | **Multus** | Pod 多个网络（SR-IOV，见 [SR-IOV](0789_Linux_Virt_SRIOV.md)） |
 
 ## Kubernetes 网络模型要求
 
@@ -97,11 +97,12 @@ sudo conntrack -L | head
 
 ## 选型建议
 
-小集群/学习：Flannel；需要网络策略与 BGP：Calico；需要高性能、可观测、替代 kube-proxy：Cilium；云上托管：厂商 CNI；多网络/电信：Multus + SR-IOV。存储对应的是 CSI 存储。
+小集群/学习：Flannel；需要网络策略与 BGP：Calico；需要高性能、可观测、替代 kube-proxy：Cilium；云上托管：厂商 CNI；多网络/电信：Multus + SR-IOV。存储对应的是 [CSI 存储](0891_Linux_Cloud_CSI.md)。
 
 ## Reference
 
 - [CNI 规范](https://github.com/containernetworking/cni/blob/main/SPEC.md)
 - [Kubernetes 集群网络](https://kubernetes.io/docs/concepts/cluster-administration/networking/)
+
 
 
