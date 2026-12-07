@@ -3,7 +3,7 @@
 | Title     | Tools Dev clangLLVM                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:04:20Z`                               |
-| Updated @ | `2026-12-06T03:04:20Z`                               |
+| Updated @ | `2026-12-07T04:03:43Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/548) |
 
@@ -44,16 +44,16 @@ clang -### main.c                             # 查看内部实际执行的命�
 
 ## 工具
 
-| 工具                                      | 作用                                         |
-| --------------------------------------- | ------------------------------------------ |
-| `clang-format`                          | 按 `.clang-format` 格式化代码                    |
-| `clang-tidy`                            | 静态检查与现代化重构                                 |
-| `clangd`                                | 语言服务器（补全、跳转、诊断），配合 `compile_commands.json` |
-| `scan-build`                            | 静态分析                                       |
-| `llvm-objdump` `llvm-nm` `llvm-readelf` | 二进制工具，见 readelf objdump nm                 |
-| `lldb`                                  | 调试器，对应 [gdb](0243_Tools_gdb.md)            |
-| `opt` / `llc`                           | IR 优化 / 后端                                 |
-| `lld` / `mold`                          | 链接器                                        |
+| 工具                                      | 作用                                                       |
+| --------------------------------------- | -------------------------------------------------------- |
+| `clang-format`                          | 按 `.clang-format` 格式化代码                                  |
+| `clang-tidy`                            | 静态检查与现代化重构                                               |
+| `clangd`                                | 语言服务器（补全、跳转、诊断），配合 `compile_commands.json`               |
+| `scan-build`                            | 静态分析                                                     |
+| `llvm-objdump` `llvm-nm` `llvm-readelf` | 二进制工具，见 [readelf objdump nm](0549_Tools_Dev_Binutils.md) |
+| `lldb`                                  | 调试器，对应 [gdb](0243_Tools_gdb.md)                          |
+| `opt` / `llc`                           | IR 优化 / 后端                                               |
+| `lld` / `mold`                          | 链接器                                                      |
 
 生成 `compile_commands.json`：
 
@@ -81,8 +81,8 @@ make CC=clang
 update-alternatives --config c++        # 见 update-alternatives
 ```
 
-更多相关：cmake\](0245\_Tools\_cmake.md)、\[Valgrind 与 sanitizer
-入门、[update-alternatives](0016_Tools_OS_updatealternatives.md)。
+更多相关：[cmake](0245_Tools_cmake.md)、[Valgrind 与 sanitizer
+入门](0552_Tools_Dev_Sanitizer.md)、[update-alternatives](0016_Tools_OS_updatealternatives.md)。
 
 ## Reference
 
