@@ -2,14 +2,14 @@
 Title | Linux Perf NICIRQ
 -- | --
 Created @ | `2026-12-06T03:29:16Z`
-Updated @| `2026-12-06T03:29:16Z`
+Updated @| `2026-12-07T03:58:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/668)
 
 ---
 # 网卡中断绑定
 
-网卡收到包后触发中断。**中断绑定（IRQ affinity）** 把每个队列的中断固定到特定 CPU，使收包处理分布均衡、缓存命中高，并避免与关键业务线程争用。内核机制见 硬中断与软中断](0377_Linux_Kernel_IRQ.md)、[IRQ 亲和性。
+网卡收到包后触发中断。**中断绑定（IRQ affinity）** 把每个队列的中断固定到特定 CPU，使收包处理分布均衡、缓存命中高，并避免与关键业务线程争用。内核机制见 [硬中断与软中断](0377_Linux_Kernel_IRQ.md)、[IRQ 亲和性](0728_Linux_Kernel_IRQAffinity.md)。
 
 ## 查看
 
@@ -82,5 +82,6 @@ sudo bpftrace -e 'tracepoint:irq:irq_handler_entry { @[cpu, str(args->name)] = c
 ## Reference
 
 - [内核文档 IRQ affinity](https://docs.kernel.org/core-api/irq/irq-affinity.html)
+
 
 
