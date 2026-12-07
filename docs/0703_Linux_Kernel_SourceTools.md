@@ -2,7 +2,7 @@
 Title | Linux Kernel SourceTools
 -- | --
 Created @ | `2026-12-06T03:37:13Z`
-Updated @| `2026-12-06T03:37:13Z`
+Updated @| `2026-12-07T03:54:29Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/703)
 
@@ -62,7 +62,7 @@ python3 scripts/clang-tools/gen_compile_commands.py
 | `git log -S'symbol'` / `git blame` | 追溯某行/符号的引入提交 |
 | `scripts/get_maintainer.pl` | 查维护者 |
 | `ripgrep` | 全文，见 [fd 与 ripgrep](0519_Tools_File_fdrg.md) |
-| Coccinelle | 语义补丁，见 sparse 与 Coccinelle |
+| Coccinelle | 语义补丁，见 [sparse 与 Coccinelle](0862_Linux_Debug_SparseCoccinelle.md) |
 | `make cscope` + `Source Insight`（Windows） | |
 
 ## 阅读流程
@@ -88,5 +88,6 @@ flowchart LR
 
 - [Elixir Bootlin](https://elixir.bootlin.com/)
 - [cscope](http://cscope.sourceforge.net/)
+
 
 
