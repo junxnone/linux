@@ -2,7 +2,7 @@
 Title | Linux Basic Terminal
 -- | --
 Created @ | `2026-12-06T02:47:30Z`
-Updated @| `2026-12-06T02:47:30Z`
+Updated @| `2026-12-07T03:39:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/488)
 
@@ -57,12 +57,13 @@ fc-list | grep -i "JetBrains"
 | -- | -- |
 | `TERM` | `xterm-256color`，`echo $TERM` |
 | 真彩色 | `COLORTERM=truecolor` |
-| 字符编码 | UTF-8，见 locale 与字符编码 |
+| 字符编码 | UTF-8，见 [locale 与字符编码](0489_Linux_Basic_Locale.md) |
 | 配色 | Solarized、Dracula、Nord |
 
 ## Reference
 
 - [Terminal emulator - Wikipedia](https://en.wikipedia.org/wiki/Terminal_emulator)
 - [Nerd Fonts](https://www.nerdfonts.com/)
+
 
 
