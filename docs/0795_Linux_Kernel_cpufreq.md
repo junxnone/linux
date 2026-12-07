@@ -2,7 +2,7 @@
 Title | Linux Kernel cpufreq
 -- | --
 Created @ | `2026-12-06T04:04:56Z`
-Updated @| `2026-12-06T04:04:56Z`
+Updated @| `2026-12-07T03:55:34Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/795)
 
@@ -98,11 +98,12 @@ sudo perf stat -e power/energy-pkg/ -a sleep 5                 # RAPL 能耗（�
 sudo bpftrace -e 'tracepoint:power:cpu_frequency { @[args->cpu_id] = hist(args->state); }'
 ```
 
-热限频见 thermal 框架；与空闲状态协同见 cpuidle 框架；整体电源见 [电源管理](https://junxnone.github.io/xwiki/#/0415_Hardware_CPU_PowerMgmt)。
+热限频见 [thermal 框架](0797_Linux_Kernel_thermal.md)；与空闲状态协同见 [cpuidle 框架](0796_Linux_Kernel_cpuidle.md)；整体电源见 [电源管理](https://junxnone.github.io/xwiki/#/0415_Hardware_CPU_PowerMgmt)。
 
 ## Reference
 
 - [内核文档 cpufreq](https://docs.kernel.org/admin-guide/pm/cpufreq.html)
 - [intel_pstate](https://docs.kernel.org/admin-guide/pm/intel_pstate.html)
+
 
 
