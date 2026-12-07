@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:47&nbsp;&nbsp; [SCSI 子系统](/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
+- 2026-12-07 11:47&nbsp;&nbsp; [reset 控制器](/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
+- 2026-12-07 11:47&nbsp;&nbsp; [regulator 子系统](/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
+- 2026-12-07 11:47&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
+- 2026-12-07 11:46&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
+- 2026-12-07 11:46&nbsp;&nbsp; [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
 - 2026-12-07 11:46&nbsp;&nbsp; [NVMe 驱动](/0886_Linux_Driver_NVMeDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NVMeDrv
 - 2026-12-07 11:46&nbsp;&nbsp; [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
 - 2026-12-07 11:46&nbsp;&nbsp; [Mesa 与 Vulkan](/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
@@ -1086,12 +1092,10 @@
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
 - 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
-- 2026-12-06 12:44&nbsp;&nbsp; [SCSI 子系统](/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
 - 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
 - 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
 - 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
 - 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
-- 2026-12-06 12:43&nbsp;&nbsp; [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
 - 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
 - 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
 - 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
@@ -1105,7 +1109,6 @@
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
 - 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
-- 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
 - 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
 - 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
@@ -1131,9 +1134,6 @@
 - 2026-12-06 12:25&nbsp;&nbsp; [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
 - 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
 - 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
-- 2026-12-06 12:21&nbsp;&nbsp; [reset 控制器](/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
-- 2026-12-06 12:21&nbsp;&nbsp; [regulator 子系统](/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
-- 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
 - 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
 - 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
 - 2026-12-06 12:20&nbsp;&nbsp; [devres 托管资源](/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
