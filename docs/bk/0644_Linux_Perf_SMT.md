@@ -3,7 +3,7 @@
 | Title     | Linux Perf SMT                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:23:50Z`                               |
-| Updated @ | `2026-12-06T03:23:50Z`                               |
+| Updated @ | `2026-12-07T03:59:20Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/644) |
 
@@ -58,13 +58,15 @@ taskset -c 0-7 ./app
 ```
 
 BIOS 里也可关闭 Hyper-Threading。绑核见
-taskset\](0034\_Tools\_Process\_taskset.md)、\[isolcpus 与 CPU 隔离。
+[taskset](0034_Tools_Process_taskset.md)、[isolcpus 与 CPU
+隔离](0645_Linux_Perf_isolcpus.md)。
 
 ## 调度器相关
 
-  - 调度器知道 SMT 拓扑（sched domain），优先把任务分散到**不同物理核**，再使用兄弟线程，见 调度域与负载均衡。
+  - 调度器知道 SMT 拓扑（sched domain），优先把任务分散到**不同物理核**，再使用兄弟线程，见
+    [调度域与负载均衡](0721_Linux_Kernel_SchedDomain.md)。
   - **安全**：L1TF、MDS 等漏洞使同核兄弟线程可能窥探数据，云租户隔离需要考虑关闭 SMT 或 core scheduling，见
-    微码与漏洞缓解的性能影响。
+    [微码与漏洞缓解的性能影响](0647_Linux_Perf_Mitigations.md)。
   - CPU 使用率：SMT 开启时 100% 的"逻辑 CPU 利用率"并不等于物理核满载。
 
 ## 实验方法
