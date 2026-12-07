@@ -3,7 +3,7 @@
 | Title     | Tools OS nvidiasmi                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:29:51Z`                               |
-| Updated @ | `2026-12-06T04:29:51Z`                               |
+| Updated @ | `2026-12-07T04:06:13Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/842) |
 
@@ -13,7 +13,8 @@
 
 **nvidia-smi**（System Management Interface）是 NVIDIA 驱动自带的 GPU
 监控/管理命令；**nvtop** 是类似 `htop` 的交互式 GPU 监视器（也支持
-AMD/Intel）。训练/推理排错、容量规划、故障排查都靠它们。驱动安装见 NVIDIA 驱动与 CUDA。
+AMD/Intel）。训练/推理排错、容量规划、故障排查都靠它们。驱动安装见 [NVIDIA 驱动与
+CUDA](0928_Linux_AI_NvidiaCUDA.md)。
 
 ## nvidia-smi 基础
 
@@ -67,15 +68,15 @@ sudo apt install nvtop ; nvtop                     # 交互：F2 设置，F6 排
 
 ## 排错场景
 
-| 现象                                                                             | 查看                                                                                                                    |
-| ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| `NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver` | 驱动未加载/版本不匹配；\`dmesg                                                                                                   |
-| 显存满、进程残留                                                                       | `nvidia-smi` 找 PID 并 kill；`fuser -v /dev/nvidia*`                                                                     |
-| 训练速度降低                                                                         | `-q -d PERFORMANCE`：`Thermal slowdown`/`SW Power Cap`/`HW Slowdown` 降频原因，见 [thermal 框架](0797_Linux_Kernel_thermal.md) |
-| 多卡通信慢                                                                          | `topo -m` 看 `NV#`（NVLink）vs `PHB/SYS`（跨 PCIe/NUMA），见 NUMA 与 PCIe 亲和、NCCL                                              |
-| ECC 错误                                                                         | `-q -d ECC`，Xid 错误见 `dmesg \| grep Xid`                                                                               |
-| 掉卡 `GPU has fallen off the bus`                                                | 供电/过热/PCIe 链路，查 `lspci`、重插、更新驱动                                                                                       |
-| 容器看不到 GPU                                                                      | 需 NVIDIA Container Toolkit，见 GPU 容器 nvidia-container-toolkit                                                          |
+| 现象                                                                             | 查看                                                                                                                             |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver` | 驱动未加载/版本不匹配；\`dmesg                                                                                                            |
+| 显存满、进程残留                                                                       | `nvidia-smi` 找 PID 并 kill；`fuser -v /dev/nvidia*`                                                                              |
+| 训练速度降低                                                                         | `-q -d PERFORMANCE`：`Thermal slowdown`/`SW Power Cap`/`HW Slowdown` 降频原因，见 [thermal 框架](0797_Linux_Kernel_thermal.md)          |
+| 多卡通信慢                                                                          | `topo -m` 看 `NV#`（NVLink）vs `PHB/SYS`（跨 PCIe/NUMA），见 [NUMA 与 PCIe 亲和](0930_Linux_AI_NUMAPCIe.md)、[NCCL](0929_Linux_AI_NCCL.md) |
+| ECC 错误                                                                         | `-q -d ECC`，Xid 错误见 `dmesg \| grep Xid`                                                                                        |
+| 掉卡 `GPU has fallen off the bus`                                                | 供电/过热/PCIe 链路，查 `lspci`、重插、更新驱动                                                                                                |
+| 容器看不到 GPU                                                                      | 需 NVIDIA Container Toolkit，见 [GPU 容器 nvidia-container-toolkit](0934_Linux_AI_NvidiaContainer.md)                               |
 
 ## 监控导出
 
@@ -85,7 +86,8 @@ docker run -d --gpus all -p 9400:9400 nvcr.io/nvidia/k8s/dcgm-exporter:3.3.5-3.4
 curl -s localhost:9400/metrics | grep DCGM_FI_DEV_GPU_UTIL
 ```
 
-Xid 错误码文档、`nvidia-bug-report.sh` 用于提交故障。AMD GPU 对应 `rocm-smi`，见 ROCm。
+Xid 错误码文档、`nvidia-bug-report.sh` 用于提交故障。AMD GPU 对应 `rocm-smi`，见
+[ROCm](0933_Linux_AI_ROCm.md)。
 
 ## Reference
 
