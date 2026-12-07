@@ -960,6 +960,14 @@
 
 #### **Updated**
 
+- 2026-12-07 12:06&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
+- 2026-12-07 12:06&nbsp;&nbsp; [mosh](/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
+- 2026-12-07 12:06&nbsp;&nbsp; [pgrep 与 pkill](/0558_Tools_Process_pgrep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:pgrep
+- 2026-12-07 12:06&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
+- 2026-12-07 12:06&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
+- 2026-12-07 12:05&nbsp;&nbsp; [journald 配置与持久化](/0587_Tools_OS_journald)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:journald
+- 2026-12-07 12:05&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
+- 2026-12-07 12:05&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
 - 2026-12-07 12:05&nbsp;&nbsp; [PTP 精确时间](/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
 - 2026-12-07 12:05&nbsp;&nbsp; [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogCentral
 - 2026-12-07 12:05&nbsp;&nbsp; [tc 流量控制](/0578_Tools_Networks_tc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tc
@@ -1237,7 +1245,6 @@
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
 - 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
 - 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
-- 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
 - 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
 - 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
 - 2026-12-06 12:29&nbsp;&nbsp; [memtester](/0839_Tools_OS_memtester)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:memtester
@@ -1323,8 +1330,6 @@
 - 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
 - 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
 - 2026-12-06 11:23&nbsp;&nbsp; [dstat](/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
-- 2026-12-06 11:23&nbsp;&nbsp; [nmon](/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
-- 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
 - 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
 - 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
 - 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
@@ -1349,9 +1354,7 @@
 - 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
 - 2026-12-06 11:13&nbsp;&nbsp; [打印 CUPS](/0594_Desktop_CUPS)&nbsp;&nbsp; :bookmark:Desktop :bookmark:CUPS
 - 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
-- 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
 - 2026-12-06 11:12&nbsp;&nbsp; [日志审计与留存策略](/0589_Tools_OS_LogAudit)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogAudit
-- 2026-12-06 11:12&nbsp;&nbsp; [journald 配置与持久化](/0587_Tools_OS_journald)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:journald
 - 2026-12-06 11:11&nbsp;&nbsp; [WireGuard 配置](/0582_Tools_Networks_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WireGuard
 - 2026-12-06 11:10&nbsp;&nbsp; [VLAN 配置](/0577_Tools_Networks_VLAN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:VLAN
 - 2026-12-06 11:10&nbsp;&nbsp; [bridge 与 bonding](/0576_Tools_Networks_BridgeBond)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:BridgeBond
@@ -1369,7 +1372,6 @@
 - 2026-12-06 11:07&nbsp;&nbsp; [systemd-run 与 scope](/0561_Linux_systemd_Run)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Run
 - 2026-12-06 11:07&nbsp;&nbsp; [进程状态 D 与 Z](/0560_Tools_Process_State)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:State
 - 2026-12-06 11:07&nbsp;&nbsp; [proc 进程信息解读](/0559_Tools_Process_Proc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Proc
-- 2026-12-06 11:07&nbsp;&nbsp; [pgrep 与 pkill](/0558_Tools_Process_pgrep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:pgrep
 - 2026-12-06 11:05&nbsp;&nbsp; [ts 与 moreutils](/0557_Tools_Misc_moreutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:moreutils
 - 2026-12-06 11:05&nbsp;&nbsp; [numfmt](/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
 - 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
@@ -1382,10 +1384,8 @@
 - 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
 - 2026-12-06 11:01&nbsp;&nbsp; [lftp](/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
 - 2026-12-06 11:01&nbsp;&nbsp; [sshfs](/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
-- 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
 - 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
 - 2026-12-06 11:01&nbsp;&nbsp; [autossh](/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
-- 2026-12-06 11:01&nbsp;&nbsp; [mosh](/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
 - 2026-12-06 11:01&nbsp;&nbsp; [EditorConfig](/0537_Tools_Text_EditorConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:EditorConfig
 - 2026-12-06 11:01&nbsp;&nbsp; [VS Code Remote SSH](/0536_Tools_Text_VSCodeRemote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:VSCodeRemote
 - 2026-12-06 11:00&nbsp;&nbsp; [Neovim](/0535_Tools_Text_Neovim)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Neovim
