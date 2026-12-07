@@ -3,7 +3,7 @@
 | Title     | Linux Kernel RuntimePM                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:05:17Z`                               |
-| Updated @ | `2026-12-06T04:05:17Z`                               |
+| Updated @ | `2026-12-07T03:54:00Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/798) |
 
@@ -13,7 +13,7 @@
 
 **runtime PM（运行时电源管理）**
 让**单个设备在系统运行时**按需**挂起（suspend）**和**恢复（resume）**：空闲的设备（USB、PCIe、I2C、GPU、传感器）自动进入低功耗，使用时再唤醒。不同于**系统睡眠**（整机
-S3/S4，见 系统睡眠流程）。
+S3/S4，见 [系统睡眠流程](0799_Linux_Kernel_Suspend.md)）。
 
 ## 状态与引用计数
 
@@ -82,7 +82,8 @@ echo 2000 | sudo tee /sys/bus/usb/devices/1-1/power/autosuspend_delay_ms
 sudo powertop --auto-tune                                         # 把所有设备 control 设为 auto
 ```
 
-`powertop` 的 Tunables 页展示"Bad"项（`control=on`）；见 powertop。
+`powertop` 的 Tunables 页展示"Bad"项（`control=on`）；见
+[powertop](0841_Tools_OS_powertop.md)。
 
 ## 与系统睡眠协同
 
@@ -104,7 +105,7 @@ dmesg | grep -iE 'runtime|resume|suspend'
 | ----------- | ----------------------------------------------------------- |
 | 设备从不挂起      | 引用计数泄漏（`get` 未配对 `put`）、`control=on`、子设备活跃、驱动没启用 runtime PM |
 | 唤醒慢导致 IO 延迟 | autosuspend 延迟太短；关闭该设备 runtime PM（延迟敏感场景）                   |
-| resume 失败   | 恢复流程顺序、依赖电源/时钟未就绪，见 clk 子系统                                 |
+| resume 失败   | 恢复流程顺序、依赖电源/时钟未就绪，见 [clk 子系统](0818_Linux_Driver_Clk.md)     |
 | 总线设备异常      | 总线父设备被挂起，需确保 `pm_runtime_enable` 顺序                         |
 
 ## 在 SoC 里
