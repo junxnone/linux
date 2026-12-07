@@ -2,7 +2,7 @@
 Title | Linux Driver OpenCLLevelZero
 -- | --
 Created @ | `2026-12-06T04:34:06Z`
-Updated @| `2026-12-06T04:34:06Z`
+Updated @| `2026-12-07T03:46:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/852)
 
@@ -90,12 +90,13 @@ ZE_AFFINITY_MASK=0 ./app                                            # 限制可�
 | 首次运行慢 | JIT 编译（缓存 `~/.cache/neo_compiler_cache`，设置 `NEO_CACHE_PERSISTENT=1`） |
 | 内存不足 | 集显共享系统内存；独显 VRAM 限制；`sycl::malloc_device` vs shared |
 | 性能低 | 工作组大小、内存访问合并、转置；GPU 降频（热/功耗） |
-| 与 OpenVINO | GPU 插件通过 OpenCL/Level Zero，见 NPU 与 OpenVINO |
-| 混合 NVIDIA | 用 CUDA/OpenCL（nvidia），见 NVIDIA 驱动与 CUDA |
+| 与 OpenVINO | GPU 插件通过 OpenCL/Level Zero，见 [NPU 与 OpenVINO](0854_Linux_Driver_NPUOpenVINO.md) |
+| 混合 NVIDIA | 用 CUDA/OpenCL（nvidia），见 [NVIDIA 驱动与 CUDA](0928_Linux_AI_NvidiaCUDA.md) |
 
 ## Reference
 
 - [oneAPI Level Zero](https://oneapi-src.github.io/level-zero-spec/)
 - [intel/compute-runtime](https://github.com/intel/compute-runtime)
+
 
 
