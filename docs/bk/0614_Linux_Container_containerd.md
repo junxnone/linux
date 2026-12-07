@@ -3,7 +3,7 @@
 | Title     | Linux Container containerd                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:18:03Z`                               |
-| Updated @ | `2026-12-06T03:18:03Z`                               |
+| Updated @ | `2026-12-07T03:42:35Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/614) |
 
@@ -26,7 +26,8 @@ flowchart TD
 ```
 
 图中：上层调用 containerd；containerd 通过 shim 调用 **runc** 创建容器；shim 让 containerd
-重启时容器不受影响。Docker 与 K8s 是 containerd 的不同客户端。runc 见 runc 与 OCI 运行时。
+重启时容器不受影响。Docker 与 K8s 是 containerd 的不同客户端。runc 见 [runc 与 OCI
+运行时](0770_Linux_Kernel_runc.md)。
 
 ## 安装与使用
 
