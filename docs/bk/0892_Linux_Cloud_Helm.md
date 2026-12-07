@@ -3,7 +3,7 @@
 | Title     | Linux Cloud Helm                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:54:58Z`                               |
-| Updated @ | `2026-12-06T04:54:58Z`                               |
+| Updated @ | `2026-12-07T03:41:22Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/892) |
 
@@ -16,12 +16,12 @@
 
 ## 概念
 
-| 概念               | 说明                                          |
-| ---------------- | ------------------------------------------- |
-| Chart            | 目录/压缩包：模板 + 默认 values + 元数据                 |
-| Release          | Chart 在集群中的一次安装实例（有版本号历史）                   |
-| Repository / OCI | Chart 仓库（HTTP 或 OCI registry，见 镜像仓库 Harbor） |
-| values           | 配置参数，`-f values.yaml`、`--set k=v`           |
+| 概念               | 说明                                                                        |
+| ---------------- | ------------------------------------------------------------------------- |
+| Chart            | 目录/压缩包：模板 + 默认 values + 元数据                                               |
+| Release          | Chart 在集群中的一次安装实例（有版本号历史）                                                 |
+| Repository / OCI | Chart 仓库（HTTP 或 OCI registry，见 [镜像仓库 Harbor](0893_Linux_Cloud_Harbor.md)） |
+| values           | 配置参数，`-f values.yaml`、`--set k=v`                                         |
 
 ``` bash
 helm repo add bitnami https://charts.bitnami.com/bitnami ; helm repo update ; helm search repo nginx
@@ -74,12 +74,14 @@ flowchart LR
 
 ## 最佳实践
 
-1.  **固定 Chart 与镜像版本**，不用 `latest`；values 纳入 Git，见 GitOps ArgoCD。
+1.  **固定 Chart 与镜像版本**，不用 `latest`；values 纳入 Git，见 [GitOps
+    ArgoCD](0897_Linux_Cloud_GitOps.md)。
 2.  密钥不进 values：用 External Secrets/SOPS/sealed-secrets。
 3.  `helm diff upgrade`（插件）先看变更。
 4.  钩子（`helm.sh/hook: pre-upgrade`）做迁移任务；`helm test`。
 5.  对比 Kustomize：Helm 重模板化分发，Kustomize 重叠加补丁，可组合使用。
-6.  Chart 安全扫描（`kubeconform`、Trivy），见 Trivy 镜像扫描。
+6.  Chart 安全扫描（`kubeconform`、Trivy），见 [Trivy
+    镜像扫描](0916_Linux_Security_Trivy.md)。
 
 ## 排错
 
