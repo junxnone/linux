@@ -3,7 +3,7 @@
 | Title     | Linux Kernel EAS                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:44:30Z`                               |
-| Updated @ | `2026-12-06T03:44:30Z`                               |
+| Updated @ | `2026-12-07T03:50:40Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/723) |
 
@@ -62,8 +62,8 @@ $$E \\approx \\sum\_{pd} P\_{pd}(f)\\cdot\\frac{u\_{pd}}{cap\_{pd}(f)}$$
 | ------------------------ | --------------------------------------------------------- |
 | **uclamp**               | 给任务/cgroup 设置利用率下限/上限（前台 App 提速、后台限频）                     |
 | schedutil                | 根据利用率选频率，见 [CPU governor 调优](0646_Linux_Perf_Governor.md) |
-| 热管理                      | 温度高时降低大核容量，见 thermal 框架                                   |
-| 空闲状态                     | cpuidle，见 cpuidle 框架                                      |
+| 热管理                      | 温度高时降低大核容量，见 [thermal 框架](0797_Linux_Kernel_thermal.md)   |
+| 空闲状态                     | cpuidle，见 [cpuidle 框架](0796_Linux_Kernel_cpuidle.md)      |
 | Android 的 top-app cgroup | 根据前后台设置 uclamp                                            |
 
 ## 观察与调试
@@ -76,7 +76,7 @@ cat /proc/sys/kernel/sched_energy_aware                       # 1 开启
 echo 0 | sudo tee /proc/sys/kernel/sched_energy_aware         # 关闭 EAS 对比
 ```
 
-对比关闭前后：功耗（电量计/powertop，见 powertop）与性能指标。
+对比关闭前后：功耗（电量计/powertop，见 [powertop](0841_Tools_OS_powertop.md)）与性能指标。
 
 ## 常见问题
 
