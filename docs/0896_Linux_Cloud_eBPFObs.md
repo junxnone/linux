@@ -2,7 +2,7 @@
 Title | Linux Cloud eBPFObs
 -- | --
 Created @ | `2026-12-06T04:55:26Z`
-Updated @| `2026-12-06T04:55:26Z`
+Updated @| `2026-12-07T03:41:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/896)
 
@@ -60,7 +60,7 @@ px run px/cluster ; px run px/http_data ; px live px/service_stats     # 内置�
 | 项目 | 用途 |
 | -- | -- |
 | **Beyla**（Grafana） | 零代码生成 OTel Trace/Metric（HTTP/gRPC），Go/Java/Python/Node 等，见 [OpenTelemetry](0894_Linux_Cloud_OTel.md) |
-| **Tetragon** | 运行时安全：进程执行、文件、网络、系统调用审计与**阻断**，见 [Tracee 与 Falco](0684_Security_Falco.md)、eBPF 安全 |
+| **Tetragon** | 运行时安全：进程执行、文件、网络、系统调用审计与**阻断**，见 [Tracee 与 Falco](0684_Security_Falco.md)、[eBPF 安全](0920_Security_eBPFSec.md) |
 | **Parca / Pyroscope eBPF** | 全系统持续剖析，见 [Pyroscope 持续剖析](0678_Linux_Perf_Pyroscope.md) |
 | **Inspektor Gadget** | 把 BCC/bpftrace 工具做成 kubectl 插件：`kubectl gadget trace tcp`，见 [BCC 工具集](0348_Tools_Trace_BCC.md) |
 | **Retina**、**Coroot** | 网络/服务观测 |
@@ -71,7 +71,7 @@ px run px/cluster ; px run px/http_data ; px live px/service_stats     # 内置�
 | 点 | 说明 |
 | -- | -- |
 | 内核要求 | 5.x+，BTF；托管 K8s 节点镜像版本不一 |
-| 特权 | 需要 `CAP_BPF/SYS_ADMIN`，**agent 是高权限 DaemonSet**，要审计供应链，见 Trivy 镜像扫描 |
+| 特权 | 需要 `CAP_BPF/SYS_ADMIN`，**agent 是高权限 DaemonSet**，要审计供应链，见 [Trivy 镜像扫描](0916_Linux_Security_Trivy.md) |
 | 加密流量 | 通过 uprobe 钩 TLS 库（静态链接/新库版本可能失效） |
 | 协议解析 | 采样/截断，部分协议不支持；有隐私问题（请求体），需脱敏 |
 | 开销 | 通常 1–5% CPU，热点探针（`tcp_sendmsg`、`read/write`）需控制 |
@@ -87,5 +87,6 @@ px run px/cluster ; px run px/http_data ; px live px/service_stats     # 内置�
 - [Cilium](https://docs.cilium.io/)
 - [Pixie](https://docs.px.dev/)
 - [eBPF](https://ebpf.io/)
+
 
 
