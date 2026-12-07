@@ -3,7 +3,7 @@
 | Title     | Security openssl                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:14:25Z`                               |
-| Updated @ | `2026-12-06T03:14:25Z`                               |
+| Updated @ | `2026-12-07T04:03:06Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/600) |
 
@@ -83,7 +83,7 @@ flowchart TD
   - 现代浏览器**只看 SAN**，不看 CN，务必写 `subjectAltName`。
   - 私钥权限 600；不要用 `-nodes` 保存重要私钥而不加保护。
   - 避免 SHA-1、RSA \< 2048；优先 ECDSA P-256 或 Ed25519（取决于客户端兼容性）。
-  - 自动签发证书见 Let's Encrypt 与 certbot。
+  - 自动签发证书见 [Let's Encrypt 与 certbot](0601_Security_LetsEncrypt.md)。
 
 ## Reference
 
