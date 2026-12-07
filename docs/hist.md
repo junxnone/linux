@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:50&nbsp;&nbsp; [completion 与 wait queue](/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
+- 2026-12-07 11:50&nbsp;&nbsp; [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clocksource
+- 2026-12-07 11:50&nbsp;&nbsp; [CXL 内存](/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
 - 2026-12-07 11:50&nbsp;&nbsp; [CMA 连续内存](/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
 - 2026-12-07 11:50&nbsp;&nbsp; [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
 - 2026-12-07 11:49&nbsp;&nbsp; [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
@@ -1185,7 +1188,6 @@
 - 2026-12-06 11:58&nbsp;&nbsp; [user namespace](/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
 - 2026-12-06 11:56&nbsp;&nbsp; [mutex 与 rwsem 实现](/0767_Linux_Kernel_MutexRwsem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MutexRwsem
 - 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
-- 2026-12-06 11:56&nbsp;&nbsp; [completion 与 wait queue](/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
 - 2026-12-06 11:55&nbsp;&nbsp; [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LKMM
 - 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
 - 2026-12-06 11:55&nbsp;&nbsp; [seqlock](/0762_Linux_Kernel_Seqlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Seqlock
@@ -1205,7 +1207,6 @@
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
 - 2026-12-06 11:50&nbsp;&nbsp; [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Journaling
 - 2026-12-06 11:50&nbsp;&nbsp; [memcg 实现](/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
-- 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
 - 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
@@ -1218,7 +1219,6 @@
 - 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
 - 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
 - 2026-12-06 11:44&nbsp;&nbsp; [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NOHZ
-- 2026-12-06 11:44&nbsp;&nbsp; [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clocksource
 - 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
 - 2026-12-06 11:44&nbsp;&nbsp; [能效调度 EAS](/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
 - 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
