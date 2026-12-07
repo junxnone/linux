@@ -2,7 +2,7 @@
 Title | Linux Boot Optimize
 -- | --
 Created @ | `2026-12-06T03:37:54Z`
-Updated @| `2026-12-06T03:37:54Z`
+Updated @| `2026-12-07T03:40:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/709)
 
@@ -83,14 +83,15 @@ systemd-analyze critical-chain network-online.target
 
 | 方案 | 说明 |
 | -- | -- |
-| 精简 init（BusyBox init） | 见 BusyBox |
+| 精简 init（BusyBox init） | 见 [BusyBox](0877_Linux_Embedded_BusyBox.md) |
 | Falcon mode（U-Boot 直接启动内核） | 跳过 SPL 之后的 U-Boot，见 [U-Boot](0472_Linux_Embedded_UBoot.md) |
 | 冻结/快照启动（hibernation image） | 恢复比冷启动快 |
-| 只读根 + overlay | 见 squashfs 与只读根文件系统 |
+| 只读根 + overlay | 见 [squashfs 与只读根文件系统](0873_Linux_Embedded_SquashfsRO.md) |
 
 ## Reference
 
 - [Boot time optimization (elinux.org)](https://elinux.org/Boot_Time)
 - `man systemd-analyze`
+
 
 
