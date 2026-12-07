@@ -170,6 +170,7 @@
 - 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
+- 2026-12-06 11:50&nbsp;&nbsp; [Btrfs 实现](/0742_Linux_Kernel_Btrfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Btrfs
 - 2026-12-06 11:50&nbsp;&nbsp; [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Journaling
 - 2026-12-06 11:50&nbsp;&nbsp; [memcg 实现](/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
 - 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
@@ -912,6 +913,7 @@
 
 #### **Updated**
 
+- 2026-12-07 09:32&nbsp;&nbsp; [Btrfs 实现](/0742_Linux_Kernel_Btrfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Btrfs
 - 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
 - 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
 - 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
