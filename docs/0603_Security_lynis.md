@@ -2,7 +2,7 @@
 Title | Security lynis
 -- | --
 Created @ | `2026-12-06T03:14:46Z`
-Updated @| `2026-12-06T03:14:46Z`
+Updated @| `2026-12-07T04:02:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/603)
 
@@ -79,10 +79,11 @@ grep -E '^(hardening_index|warning)' /var/log/lynis-report.dat
 
 - 它是**基线检查工具，不是漏洞扫描器**（漏洞用 OpenVAS、Trivy 等）。
 - 建议需结合业务判断，不必追求满分。
-- 合规基线（CIS、PCI）的精确核查见 OpenSCAP 合规扫描。
+- 合规基线（CIS、PCI）的精确核查见 [OpenSCAP 合规扫描](0604_Security_OpenSCAP.md)。
 
 ## Reference
 
 - [Lynis](https://cisofy.com/lynis/)
+
 
 
