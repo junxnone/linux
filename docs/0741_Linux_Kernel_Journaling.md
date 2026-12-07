@@ -2,7 +2,7 @@
 Title | Linux Kernel Journaling
 -- | --
 Created @ | `2026-12-06T03:50:31Z`
-Updated @| `2026-12-06T03:50:31Z`
+Updated @| `2026-12-07T03:51:38Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/741)
 
@@ -49,7 +49,7 @@ flowchart LR
 | 方案 | 文件系统 | 思想 |
 | -- | -- | -- |
 | 元数据日志 | ext4、XFS、JFS | 日志仅记录元数据变更 |
-| **COW（写时复制）** | Btrfs、ZFS、bcachefs | 从不覆盖原数据，新写位置完整后再**原子切换根指针**；天然一致，快照廉价，见 Btrfs 实现 |
+| **COW（写时复制）** | Btrfs、ZFS、bcachefs | 从不覆盖原数据，新写位置完整后再**原子切换根指针**；天然一致，快照廉价，见 [Btrfs 实现](0742_Linux_Kernel_Btrfs.md) |
 | 软更新（Soft Updates） | FFS（BSD） | 精心排序写顺序，保证任何时刻一致 |
 | 日志结构（LFS） | F2FS、NILFS2、UBIFS | 追加式写入日志区，适合闪存 |
 
@@ -88,5 +88,6 @@ flowchart TD
 
 - 《Operating Systems: Three Easy Pieces》Crash Consistency 章
 - [内核文档 ext4 journal](https://docs.kernel.org/filesystems/ext4/journal.html)
+
 
 
