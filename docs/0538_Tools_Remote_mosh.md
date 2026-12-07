@@ -2,7 +2,7 @@
 Title | Tools Remote mosh
 -- | --
 Created @ | `2026-12-06T03:01:15Z`
-Updated @| `2026-12-06T03:01:15Z`
+Updated @| `2026-12-07T04:06:28Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/538)
 
@@ -58,10 +58,11 @@ mosh -p 60001 user@host          # 固定端口
 - 不支持 X11 转发与 ssh agent 转发。
 - 滚动历史需要配合 tmux/screen 使用。
 - 跳板机场景：先用 `ProxyJump` 配置 ssh，再 `mosh --ssh="ssh -J jump"`。
-- 断线很频繁时也可使用 autossh 保持隧道。
+- 断线很频繁时也可使用 [autossh](0539_Tools_Remote_autossh.md) 保持隧道。
 
 ## Reference
 
 - [mosh 官网](https://mosh.org/)
+
 
 
