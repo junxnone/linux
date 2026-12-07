@@ -2,7 +2,7 @@
 Title | Linux Driver NVMeDrv
 -- | --
 Created @ | `2026-12-06T04:44:50Z`
-Updated @| `2026-12-06T04:44:50Z`
+Updated @| `2026-12-07T03:46:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/886)
 
@@ -96,11 +96,12 @@ lspci -vv -s <BDF> | grep -E 'LnkCap|LnkSta' ; dmesg | grep -iE 'nvme|pcieport.*
 sudo bpftrace -e 'tracepoint:nvme:nvme_setup_cmd { @[args->opcode] = count(); }'
 ```
 
-块层通用见 [块设备驱动](0884_Linux_Driver_BlockDev.md)；服务器上的 NVMe-oF 与 RDMA 见 RDMA 与 InfiniBand。
+块层通用见 [块设备驱动](0884_Linux_Driver_BlockDev.md)；服务器上的 NVMe-oF 与 RDMA 见 [RDMA 与 InfiniBand](0932_Linux_AI_RDMA.md)。
 
 ## Reference
 
 - [NVMe 规范](https://nvmexpress.org/specifications/)
 - [nvme-cli](https://github.com/linux-nvme/nvme-cli)
+
 
 
