@@ -2,7 +2,7 @@
 Title | Linux Perf bpftraceCases
 -- | --
 Created @ | `2026-12-06T03:30:34Z`
-Updated @| `2026-12-06T03:30:34Z`
+Updated @| `2026-12-07T03:59:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/679)
 
@@ -83,7 +83,7 @@ sudo bpftrace -e 'tracepoint:oom:mark_victim { printf("OOM kill %d %s\n", args->
 ```bash
 sudo bpftrace -e 'uprobe:/lib/x86_64-linux-gnu/libc.so.6:malloc { @[comm] = sum(arg0); }'       # malloc 字节
 sudo bpftrace -e 'uretprobe:/usr/bin/bash:readline { printf("%s\n", str(retval)); }'              # bash 输入的命令
-sudo bpftrace -l 'usdt:/usr/sbin/mysqld:*'                                                         # 列出 USDT 探针，见 USDT 探针
+sudo bpftrace -l 'usdt:/usr/sbin/mysqld:*'                                                         # 列出 USDT 探针，见 [USDT 探针](0682_Linux_Trace_USDT.md)
 ```
 
 ## 使用方法
@@ -110,4 +110,5 @@ flowchart LR
 
 - [bpftrace 参考手册](https://github.com/bpftrace/bpftrace/blob/master/docs/reference_guide.md)
 - [BPF Performance Tools](https://www.brendangregg.com/bpf-performance-tools-book.html)
+
 
