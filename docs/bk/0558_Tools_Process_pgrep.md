@@ -3,7 +3,7 @@
 | Title     | Tools Process pgrep                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:07:03Z`                               |
-| Updated @ | `2026-12-06T03:07:03Z`                               |
+| Updated @ | `2026-12-07T04:06:21Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/558) |
 
@@ -74,8 +74,8 @@ flowchart LR
     C --> D["输出 PID pkill 则 kill 系统调用"]
 ```
 
-图中：pgrep 本质是读取 `/proc` 做过滤，进程名（`comm`）最多 15 个字符，超长名称需要 `-f`，见 proc
-进程信息解读。
+图中：pgrep 本质是读取 `/proc` 做过滤，进程名（`comm`）最多 15 个字符，超长名称需要 `-f`，见 [proc
+进程信息解读](0559_Tools_Process_Proc.md)。
 
 ## Reference
 
