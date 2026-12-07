@@ -3,7 +3,7 @@
 | Title     | Linux Ops Ansible                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:19:34Z`                               |
-| Updated @ | `2026-12-06T03:19:34Z`                               |
+| Updated @ | `2026-12-07T03:56:37Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/627) |
 
@@ -106,11 +106,11 @@ flowchart LR
   - 总是先 `--check --diff`；用 `serial:` 控制滚动升级批次。
   - 对接 SSH 密钥认证，见 [ssh 密钥与免密登录](0188_Tools_Remote_ssh_Key.md)；批量命令也可参考
     [并行执行 parallel](0518_Tools_Shell_Script_Parallel.md)。
-  - 与云资源创建配合：Terraform 创建，Ansible 配置。
+  - 与云资源创建配合：[Terraform](0628_Linux_Ops_Terraform.md) 创建，Ansible 配置。
 
 ## 对比
 
-见 配置管理工具对比。
+见 [配置管理工具对比](0629_Linux_Ops_ConfigMgmtCompare.md)。
 
 ## Reference
 
