@@ -2,7 +2,7 @@
 Title | Tools Trace KernelShark
 -- | --
 Created @ | `2026-12-06T03:32:10Z`
-Updated @| `2026-12-06T03:32:10Z`
+Updated @| `2026-12-07T04:07:10Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/683)
 
@@ -61,7 +61,7 @@ sudo trace-cmd record -e sched_wakeup -e sched_switch -e sched_waking -- ./rt_ap
 
 - 远程采集：`trace-cmd listen` / `trace-cmd record -N host:port`。
 - 把 `perf` 数据转换/对比：`perf sched timehist` 文本替代；`trace-cmd` 与 `perf` 工具侧重不同。
-- 与 cyclictest 延迟测量 配合：`cyclictest -b <us>` 超阈值时停止追踪并保留现场。
+- 与 [cyclictest 延迟测量](0792_Linux_RT_Cyclictest.md) 配合：`cyclictest -b <us>` 超阈值时停止追踪并保留现场。
 
 ```bash
 sudo cyclictest -p80 -t1 -n -i 1000 -b 200 --tracemark       # 延迟 > 200µs 触发 ftrace 停止，再用 KernelShark 看
@@ -71,5 +71,6 @@ sudo cyclictest -p80 -t1 -n -i 1000 -b 200 --tracemark       # 延迟 > 200µs �
 
 - [KernelShark](https://kernelshark.org/)
 - [trace-cmd](https://trace-cmd.org/)
+
 
 
