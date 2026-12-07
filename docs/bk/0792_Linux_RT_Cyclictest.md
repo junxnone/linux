@@ -3,7 +3,7 @@
 | Title     | Linux RT Cyclictest                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:04:35Z`                               |
-| Updated @ | `2026-12-06T04:04:35Z`                               |
+| Updated @ | `2026-12-07T04:00:38Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/792) |
 
@@ -111,7 +111,7 @@ cat /sys/kernel/debug/tracing/trace | head -100
 | `oslat`                             | 用户态忙等测量被打断时间（不依赖定时器） |
 | `hwlatdetect`                       | 硬件延迟                 |
 
-调优方法见 实时系统调优。
+调优方法见 [实时系统调优](0793_Linux_RT_Tuning.md)。
 
 ## Reference
 
