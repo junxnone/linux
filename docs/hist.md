@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:59&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
+- 2026-12-07 11:59&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
+- 2026-12-07 11:59&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
 - 2026-12-07 11:59&nbsp;&nbsp; [THP 与 HugePages 调优](/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
 - 2026-12-07 11:59&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
 - 2026-12-07 11:59&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
@@ -1279,17 +1282,14 @@
 - 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
 - 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
 - 2026-12-06 11:31&nbsp;&nbsp; [LTTng](/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
-- 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
 - 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
 - 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
-- 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
 - 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
 - 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
 - 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
 - 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
 - 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
-- 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
 - 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload
 - 2026-12-06 11:28&nbsp;&nbsp; [TCP 调优与 BBR](/0662_Linux_Perf_TCPBBR)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:TCPBBR
 - 2026-12-06 11:28&nbsp;&nbsp; [io_uring 性能](/0661_Linux_Perf_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:iouring
