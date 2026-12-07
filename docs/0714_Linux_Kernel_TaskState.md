@@ -2,7 +2,7 @@
 Title | Linux Kernel TaskState
 -- | --
 Created @ | `2026-12-06T03:38:38Z`
-Updated @| `2026-12-06T03:38:38Z`
+Updated @| `2026-12-07T03:55:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/714)
 
@@ -52,7 +52,7 @@ if (!condition)
     schedule();                       // 让出 CPU，直到被 wake_up
 __set_current_state(TASK_RUNNING);
 // 另一方：
-wake_up_process(task);                // 或 wake_up(&wait_queue)，见 等待队列
+wake_up_process(task);                // 或 wake_up(&wait_queue)，见 [等待队列](0806_Linux_Driver_WaitQueue.md)
 ```
 
 内核用**等待队列**与 `wait_event()` 宏封装此模式，避免"丢失唤醒"。调度见 [CFS 与 EEVDF](0372_Linux_Kernel_Sched_CFS.md)。
@@ -82,5 +82,6 @@ vmstat 1                                     # r 运行队列、b 阻塞(D) 数
 
 - [内核 task states](https://elixir.bootlin.com/linux/latest/source/include/linux/sched.h)
 - `man 5 proc`
+
 
 
