@@ -2,7 +2,7 @@
 Title | Linux Kernel PELT
 -- | --
 Created @ | `2026-12-06T03:44:08Z`
-Updated @| `2026-12-06T03:44:08Z`
+Updated @| `2026-12-07T03:53:25Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/720)
 
@@ -58,10 +58,11 @@ cat /sys/devices/system/cpu/cpu0/cpu_capacity   # CPU 容量（大小核异构�
 
 ## 相关
 
-负载均衡使用 `load_avg` 比较 CPU，见 调度域与负载均衡；能效选核见 能效调度 EAS；统计见 调度统计 schedstat。
+负载均衡使用 `load_avg` 比较 CPU，见 [调度域与负载均衡](0721_Linux_Kernel_SchedDomain.md)；能效选核见 [能效调度 EAS](0723_Linux_Kernel_EAS.md)；统计见 [调度统计 schedstat](0724_Linux_Kernel_Schedstat.md)。
 
 ## Reference
 
 - [内核文档 sched-pelt](https://docs.kernel.org/scheduler/sched-pelt.html)
+
 
 
