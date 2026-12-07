@@ -3,7 +3,7 @@
 | Title     | Linux Kernel MemHotplug                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:50:09Z`                               |
-| Updated @ | `2026-12-06T03:50:09Z`                               |
+| Updated @ | `2026-12-07T03:52:33Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/738) |
 
@@ -57,13 +57,13 @@ ZONE\_MOVABLE**。
 
 ## 使用场景
 
-| 场景                   | 方式                                                                           |
-| -------------------- | ---------------------------------------------------------------------------- |
-| 服务器 RAS（更换故障 DIMM）   | 硬件与固件支持 + `offline`                                                          |
-| 虚拟机在线扩容              | libvirt `virsh setmem`/`attach-device memory`；virtio-mem 按块热插拔客户机内存          |
-| 容器/节点弹性              | 云平台调整                                                                        |
-| **CXL 内存**接入         | 新内存作为 CPU-less NUMA 节点上线，见 CXL 内存                                            |
-| **持久内存（pmem）** 作 RAM | `daxctl reconfigure-device --mode=system-ram` → `online_movable`，见 DAX 与持久内存 |
+| 场景                   | 方式                                                                                                       |
+| -------------------- | -------------------------------------------------------------------------------------------------------- |
+| 服务器 RAS（更换故障 DIMM）   | 硬件与固件支持 + `offline`                                                                                      |
+| 虚拟机在线扩容              | libvirt `virsh setmem`/`attach-device memory`；virtio-mem 按块热插拔客户机内存                                      |
+| 容器/节点弹性              | 云平台调整                                                                                                    |
+| **CXL 内存**接入         | 新内存作为 CPU-less NUMA 节点上线，见 [CXL 内存](0739_Linux_Kernel_CXL.md)                                            |
+| **持久内存（pmem）** 作 RAM | `daxctl reconfigure-device --mode=system-ram` → `online_movable`，见 [DAX 与持久内存](0749_Linux_Kernel_DAX.md) |
 
 ``` bash
 # KVM 示例：热添加 2GB 内存
