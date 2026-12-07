@@ -3,7 +3,7 @@
 | Title     | Tools OS hwclock                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:12:26Z`                               |
-| Updated @ | `2026-12-06T03:12:26Z`                               |
+| Updated @ | `2026-12-07T04:05:53Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/590) |
 
@@ -79,8 +79,8 @@ makestep 1.0 3
 
 ## 嵌入式场景
 
-没有电池的板子上，`fake-hwclock` 在关机时保存时间戳，开机恢复，避免时间倒回到 1970（会导致证书校验失败）。精确同步见 PTP
-精确时间。
+没有电池的板子上，`fake-hwclock` 在关机时保存时间戳，开机恢复，避免时间倒回到 1970（会导致证书校验失败）。精确同步见
+[PTP 精确时间](0591_Tools_OS_PTP.md)。
 
 ## Reference
 
