@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 12:02&nbsp;&nbsp; [SBOM](/0918_Security_SBOM)&nbsp;&nbsp; :bookmark:Security :bookmark:SBOM
+- 2026-12-07 12:02&nbsp;&nbsp; [Kerberos](/0911_Security_Kerberos)&nbsp;&nbsp; :bookmark:Security :bookmark:Kerberos
+- 2026-12-07 12:02&nbsp;&nbsp; [应急响应流程](/0923_Security_IncidentResponse)&nbsp;&nbsp; :bookmark:Security :bookmark:IncidentResponse
+- 2026-12-07 12:02&nbsp;&nbsp; [Tracee 与 Falco](/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
 - 2026-12-07 12:02&nbsp;&nbsp; [CVE 与补丁管理](/0913_Security_CVEPatch)&nbsp;&nbsp; :bookmark:Security :bookmark:CVEPatch
 - 2026-12-07 12:02&nbsp;&nbsp; [AppArmor profile](/0910_Security_AppArmorProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:AppArmorProfile
 - 2026-12-07 12:01&nbsp;&nbsp; [systemd-analyze](/0564_Linux_systemd_Analyze)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Analyze
@@ -1181,16 +1185,13 @@
 - 2026-12-07 11:28&nbsp;&nbsp; [双因子认证](/0926_Security_2FA)&nbsp;&nbsp; :bookmark:Security :bookmark:2FA
 - 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI
 - 2026-12-07 11:28&nbsp;&nbsp; [取证 Volatility](/0924_Security_Volatility)&nbsp;&nbsp; :bookmark:Security :bookmark:Volatility
-- 2026-12-07 11:28&nbsp;&nbsp; [应急响应流程](/0923_Security_IncidentResponse)&nbsp;&nbsp; :bookmark:Security :bookmark:IncidentResponse
 - 2026-12-07 11:27&nbsp;&nbsp; [seccomp profile](/0922_Security_seccompProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:seccompProfile
 - 2026-12-07 11:27&nbsp;&nbsp; [gVisor 与 Kata](/0921_Security_gVisorKata)&nbsp;&nbsp; :bookmark:Security :bookmark:gVisorKata
 - 2026-12-07 11:27&nbsp;&nbsp; [eBPF 安全](/0920_Security_eBPFSec)&nbsp;&nbsp; :bookmark:Security :bookmark:eBPFSec
 - 2026-12-07 11:27&nbsp;&nbsp; [SELinux 策略编写](/0919_Security_SELinuxPolicy)&nbsp;&nbsp; :bookmark:Security :bookmark:SELinuxPolicy
-- 2026-12-07 11:27&nbsp;&nbsp; [SBOM](/0918_Security_SBOM)&nbsp;&nbsp; :bookmark:Security :bookmark:SBOM
 - 2026-12-07 11:27&nbsp;&nbsp; [Suricata](/0915_Security_Suricata)&nbsp;&nbsp; :bookmark:Security :bookmark:Suricata
 - 2026-12-07 11:27&nbsp;&nbsp; [OSSEC 与 Wazuh](/0914_Security_Wazuh)&nbsp;&nbsp; :bookmark:Security :bookmark:Wazuh
 - 2026-12-07 11:26&nbsp;&nbsp; [LDAP 与 SSSD](/0912_Security_LDAPSSSD)&nbsp;&nbsp; :bookmark:Security :bookmark:LDAPSSSD
-- 2026-12-07 11:26&nbsp;&nbsp; [Kerberos](/0911_Security_Kerberos)&nbsp;&nbsp; :bookmark:Security :bookmark:Kerberos
 - 2026-12-07 09:32&nbsp;&nbsp; [Btrfs 实现](/0742_Linux_Kernel_Btrfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Btrfs
 - 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
 - 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
@@ -1284,7 +1285,6 @@
 - 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
 - 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
 - 2026-12-06 11:32&nbsp;&nbsp; [perf trace](/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
-- 2026-12-06 11:32&nbsp;&nbsp; [Tracee 与 Falco](/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
 - 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
 - 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
 - 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
