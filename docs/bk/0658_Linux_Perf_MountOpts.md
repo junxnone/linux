@@ -3,7 +3,7 @@
 | Title     | Linux Perf MountOpts                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:28:06Z`                               |
-| Updated @ | `2026-12-06T03:28:06Z`                               |
+| Updated @ | `2026-12-07T03:58:31Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/658) |
 
@@ -76,7 +76,8 @@ flowchart LR
     E["依靠应用 fsync 与 UPS 电池缓存"] --> F["折中"]
 ```
 
-图中：任何降低同步频率的选项都在**用持久性换性能**；关键数据靠应用显式 `fsync`，见 fsync 与数据持久性。
+图中：任何降低同步频率的选项都在**用持久性换性能**；关键数据靠应用显式 `fsync`，见 [fsync
+与数据持久性](0659_Linux_Perf_fsync.md)。
 
 ## 查看与验证
 
