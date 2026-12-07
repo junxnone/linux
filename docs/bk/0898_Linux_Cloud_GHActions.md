@@ -3,7 +3,7 @@
 | Title     | Linux Cloud GHActions                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:55:40Z`                               |
-| Updated @ | `2026-12-06T04:55:40Z`                               |
+| Updated @ | `2026-12-07T03:41:00Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/898) |
 
@@ -77,15 +77,15 @@ flowchart LR
 
 ## 安全最佳实践
 
-| 实践                           | 说明                                                                              |
-| ---------------------------- | ------------------------------------------------------------------------------- |
-| **最小权限**                     | 顶层 `permissions: contents: read`，按 job 提升                                       |
-| **固定 Action 版本到 commit SHA** | `uses: actions/checkout@<sha>`，防供应链攻击                                           |
-| **OIDC 联合身份**                | `id-token: write` 向云平台换**短期凭据**，不存长期云密钥                                         |
-| 不信任 PR 输入                    | `pull_request_target` 与 `${{ github.event.pull_request.title }}` 注入脚本风险；用环境变量传入 |
-| fork PR                      | 默认无 secrets；自托管 runner 不要用于公开仓库                                                 |
-| 签名与溯源                        | cosign、`actions/attest-build-provenance`，见 cosign 签名、SBOM                       |
-| 依赖更新                         | Dependabot/Renovate 更新 Action 版本                                                |
+| 实践                           | 说明                                                                                                                  |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **最小权限**                     | 顶层 `permissions: contents: read`，按 job 提升                                                                           |
+| **固定 Action 版本到 commit SHA** | `uses: actions/checkout@<sha>`，防供应链攻击                                                                               |
+| **OIDC 联合身份**                | `id-token: write` 向云平台换**短期凭据**，不存长期云密钥                                                                             |
+| 不信任 PR 输入                    | `pull_request_target` 与 `${{ github.event.pull_request.title }}` 注入脚本风险；用环境变量传入                                     |
+| fork PR                      | 默认无 secrets；自托管 runner 不要用于公开仓库                                                                                     |
+| 签名与溯源                        | cosign、`actions/attest-build-provenance`，见 [cosign 签名](0917_Linux_Security_cosign.md)、[SBOM](0918_Security_SBOM.md) |
+| 依赖更新                         | Dependabot/Renovate 更新 Action 版本                                                                                    |
 
 ## 自托管 Runner
 
@@ -94,7 +94,8 @@ flowchart LR
 # Kubernetes：Actions Runner Controller（ARC）按需弹性创建 runner pod
 ```
 
-适合：内网部署、GPU/ARM 构建、缓存本地化。**临时（ephemeral）runner**、隔离容器，见 自建 CI 服务器。
+适合：内网部署、GPU/ARM 构建、缓存本地化。**临时（ephemeral）runner**、隔离容器，见 [自建 CI
+服务器](0953_Linux_Practice_CIServer.md)。
 
 ## 本地与调试
 
