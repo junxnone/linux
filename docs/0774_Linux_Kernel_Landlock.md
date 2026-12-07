@@ -2,7 +2,7 @@
 Title | Linux Kernel Landlock
 -- | --
 Created @ | `2026-12-06T03:59:26Z`
-Updated @| `2026-12-06T03:59:26Z`
+Updated @| `2026-12-07T03:52:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/774)
 
@@ -85,12 +85,13 @@ grep CONFIG_SECURITY_LANDLOCK /boot/config-$(uname -r)
 - **只能更严**：规则集叠加是交集，且无法撤销；对线程生效、`fork`/`clone` 继承。
 - 访问检查基于**目录层级**（"路径之下"），不是路径字符串匹配，抗符号链接/mount 绕过。
 - 不控制系统调用本身（用 seccomp 补充），不控制**已打开的 fd**（先打开再限制可保留访问权）。
-- 与容器：运行时可以为容器内进程默认加 Landlock；应用也可自我加固，见 seccomp profile。
+- 与容器：运行时可以为容器内进程默认加 Landlock；应用也可自我加固，见 [seccomp profile](0922_Security_seccompProfile.md)。
 - 与 [系统调用过滤与 audit](0712_Linux_Kernel_SyscallFilter.md) 的路径限制短板互补。
 
 ## Reference
 
 - [内核文档 Landlock](https://docs.kernel.org/userspace-api/landlock.html)
 - [landlock.io](https://landlock.io/)
+
 
 
