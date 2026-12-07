@@ -3,7 +3,7 @@
 | Title     | Linux Kernel Clocksource                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:44:44Z`                               |
-| Updated @ | `2026-12-06T03:44:44Z`                               |
+| Updated @ | `2026-12-07T03:50:26Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/725) |
 
@@ -55,7 +55,8 @@ echo hpet | sudo tee /sys/devices/system/clocksource/clocksource0/current_clocks
 
 内核按 **rating** 选择最高评分且可用的：`tsc`（300，快、可 vDSO）\> `hpet`（250）\>
 `acpi_pm`（200）。TSC 若被判为**不稳定**（频率漂移、跨核不同步），会回退到
-HPET/acpi\_pm，`clock_gettime` 变慢，见 时间戳与 TSC。
+HPET/acpi\_pm，`clock_gettime` 变慢，见 [时间戳与
+TSC](0729_Linux_Kernel_TSC.md)。
 
 ## 性能对比
 
@@ -74,12 +75,12 @@ perf stat -e syscalls:sys_enter_clock_gettime -a sleep 5      # 非 vDSO 时会�
 
 ## 切换到 clockevent 视角
 
-| 模式              | 说明                                     |
-| --------------- | -------------------------------------- |
-| 周期 tick         | 固定 `CONFIG_HZ`（100/250/1000）定时中断       |
-| 动态 tick（NO\_HZ） | 空闲/单任务时停止 tick，见 NO\_HZ 无滴答            |
-| 高精度（hrtimer）    | clockevent 设为 one-shot 模式，按下一个最近到期事件编程 |
-| 广播              | 深度 C-state 下 LAPIC 停转，由 HPET 广播唤醒      |
+| 模式              | 说明                                                       |
+| --------------- | -------------------------------------------------------- |
+| 周期 tick         | 固定 `CONFIG_HZ`（100/250/1000）定时中断                         |
+| 动态 tick（NO\_HZ） | 空闲/单任务时停止 tick，见 [NO\_HZ 无滴答](0726_Linux_Kernel_NOHZ.md) |
+| 高精度（hrtimer）    | clockevent 设为 one-shot 模式，按下一个最近到期事件编程                   |
+| 广播              | 深度 C-state 下 LAPIC 停转，由 HPET 广播唤醒                        |
 
 ## 排错
 
@@ -88,7 +89,7 @@ perf stat -e syscalls:sys_enter_clock_gettime -a sleep 5      # 非 vDSO 时会�
   - 虚拟机时间漂移：使用 `kvm-clock`、NTP/chrony，见 [NTP 与
     chrony](0280_Tools_OS_chrony.md)、[hwclock
     硬件时钟](0590_Tools_OS_hwclock.md)。
-  - 实时系统：固定频率并使用 TSC，见 实时系统调优。
+  - 实时系统：固定频率并使用 TSC，见 [实时系统调优](0793_Linux_RT_Tuning.md)。
 
 ## Reference
 
