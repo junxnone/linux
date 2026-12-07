@@ -3,7 +3,7 @@
 | Title     | Linux Embedded OpenWrt                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:40:05Z`                               |
-| Updated @ | `2026-12-06T04:40:05Z`                               |
+| Updated @ | `2026-12-07T03:48:54Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/871) |
 
@@ -28,18 +28,19 @@ flowchart TD
 
 图中：根文件系统是**只读压缩的 SquashFS + 可写
 overlay**，修改保存在可写分区，**恢复出厂**（`firstboot`）就是清空
-overlay；详见 squashfs 与只读根文件系统、[OverlayFS](0569_FileSystem_OverlayFS.md)。
+overlay；详见 [squashfs
+与只读根文件系统](0873_Linux_Embedded_SquashfsRO.md)、[OverlayFS](0569_FileSystem_OverlayFS.md)。
 
-| 组件                      | 说明                                                        |
-| ----------------------- | --------------------------------------------------------- |
-| **procd**               | PID 1（init 与进程监督），替代 systemd/sysvinit                     |
-| **UCI**                 | `/etc/config/*` 统一配置格式与命令（`uci`）                          |
-| **netifd**              | 网络接口守护进程，读取 `/etc/config/network`                         |
-| **LuCI**                | Web 管理界面（Lua → ucode）                                     |
-| **opkg / apk**          | 包管理（新版本迁移到 apk）                                           |
-| **musl libc + BusyBox** | 轻量，见 [Alpine Linux](0480_Linux_Distro_Alpine.md)、BusyBox  |
-| **firewall4（nftables）** | 防火墙（旧版 iptables），见 [防火墙](0271_Tools_Networks_Firewall.md) |
-| **ubus**                | 进程间总线（类似 D-Bus，见 [D-Bus](0759_Linux_IPC_DBus.md)）         |
+| 组件                      | 说明                                                                                         |
+| ----------------------- | ------------------------------------------------------------------------------------------ |
+| **procd**               | PID 1（init 与进程监督），替代 systemd/sysvinit                                                      |
+| **UCI**                 | `/etc/config/*` 统一配置格式与命令（`uci`）                                                           |
+| **netifd**              | 网络接口守护进程，读取 `/etc/config/network`                                                          |
+| **LuCI**                | Web 管理界面（Lua → ucode）                                                                      |
+| **opkg / apk**          | 包管理（新版本迁移到 apk）                                                                            |
+| **musl libc + BusyBox** | 轻量，见 [Alpine Linux](0480_Linux_Distro_Alpine.md)、[BusyBox](0877_Linux_Embedded_BusyBox.md) |
+| **firewall4（nftables）** | 防火墙（旧版 iptables），见 [防火墙](0271_Tools_Networks_Firewall.md)                                  |
+| **ubus**                | 进程间总线（类似 D-Bus，见 [D-Bus](0759_Linux_IPC_DBus.md)）                                          |
 
 ## UCI 配置
 
@@ -76,7 +77,8 @@ make image PROFILE=tplink_archer-c7-v2 PACKAGES="luci wireguard-tools -ppp -ppp-
 ```
 
 结构：`target/linux`（内核补丁与 target）、`package/`（软件包
-Makefile）、`feeds/`、`toolchain/`、`.config`；交叉工具链见 交叉编译工具链；设备树与内核见
+Makefile）、`feeds/`、`toolchain/`、`.config`；交叉工具链见
+[交叉编译工具链](0872_Linux_Embedded_Toolchain.md)；设备树与内核见
 [设备树](0439_Driver_Model_DeviceTree.md)。
 
 ## 常见使用与场景
@@ -84,7 +86,7 @@ Makefile）、`feeds/`、`toolchain/`、`.config`；交叉工具链见 交叉编
 | 场景          | 要点                                                                                                                                             |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | **家用路由器**   | 刷机（TFTP/U-Boot 恢复、`sysupgrade`），Wi-Fi 驱动 `mac80211`，见 [无线 mac80211](0757_Linux_Kernel_mac80211.md)                                             |
-| **旁路由/软路由** | x86/ARM 开发板运行 OpenWrt，见 家庭网关与旁路由                                                                                                               |
+| **旁路由/软路由** | x86/ARM 开发板运行 OpenWrt，见 [家庭网关与旁路由](0952_Linux_Practice_HomeGateway.md)                                                                         |
 | VPN/代理      | `wireguard-tools`、`openvpn`、`sing-box`/`passwall`，见 [WireGuard 配置](0582_Tools_Networks_WireGuard.md)、[OpenVPN](0581_Tools_Networks_OpenVPN.md) |
 | QoS/SQM     | `sqm-scripts`：`cake`/`fq_codel`，见 [qdisc 队列规则](0754_Linux_Kernel_Qdisc.md)                                                                     |
 | 加速          | 硬件流表卸载（flow offloading）、`nftables flowtable`                                                                                                   |
@@ -100,7 +102,8 @@ Makefile）、`feeds/`、`toolchain/`、`.config`；交叉工具链见 交叉编
     [rsyslog](0275_Tools_OS_rsyslog.md)。
   - 安全更新：关注 `ubus`/`uhttpd`/LuCI/内核 CVE；开放 WAN 管理口要加固，见 [SSH
     安全加固](0599_Security_SSH_Hardening.md)。
-  - OTA/A-B 分区：`sysupgrade` 单分区；商业产品常结合 OTA 升级 RAUC 与 SWUpdate。
+  - OTA/A-B 分区：`sysupgrade` 单分区；商业产品常结合 [OTA 升级 RAUC 与
+    SWUpdate](0874_Linux_Embedded_OTA.md)。
 
 ## Reference
 
