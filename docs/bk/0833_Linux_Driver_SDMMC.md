@@ -3,7 +3,7 @@
 | Title     | Linux Driver SDMMC                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:26:44Z`                               |
-| Updated @ | `2026-12-06T04:26:44Z`                               |
+| Updated @ | `2026-12-07T03:47:35Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/833) |
 
@@ -72,15 +72,15 @@ cat /sys/kernel/debug/mmc0/ios                      # timing spec: mmc HS400 enh
 
 ## 性能与可靠性
 
-| 点           | 说明                                                                                       |
-| ----------- | ---------------------------------------------------------------------------------------- |
-| 速度等级        | 看 `Class`/`UHS`/`A1/A2`（应用性能，随机 IOPS）：随机小 IO 对系统盘更重要                                     |
-| **eMMC 寿命** | `mmc extcsd read` 的 `Life Time Estimation A/B`（10% 递增）与 `Pre EOL info`；监控它               |
-| 写放大         | 小写 + 无 TRIM，开 `fstrim`（`discard` 支持情况因卡而异），见 [分区对齐与 4K 扇区](0573_FileSystem_Alignment.md) |
-| 文件系统        | **f2fs/ext4**；SD 卡频繁断电用 ext4 + `commit`、`data=ordered`                                   |
-| 假卡/低质量      | 容量虚标，用 `f3` 检测（`f3write`/`f3read`）                                                       |
-| 断电保护        | SD 卡无断电保护，意外断电易损坏 FTL/文件系统，用只读根 + overlay，见 squashfs 与只读根文件系统                            |
-| 高速模式 tuning | HS200/SDR104 需 **采样点调谐**，信号完整性差时会 `CRC error`，降低频率验证                                     |
+| 点           | 说明                                                                                                 |
+| ----------- | -------------------------------------------------------------------------------------------------- |
+| 速度等级        | 看 `Class`/`UHS`/`A1/A2`（应用性能，随机 IOPS）：随机小 IO 对系统盘更重要                                               |
+| **eMMC 寿命** | `mmc extcsd read` 的 `Life Time Estimation A/B`（10% 递增）与 `Pre EOL info`；监控它                         |
+| 写放大         | 小写 + 无 TRIM，开 `fstrim`（`discard` 支持情况因卡而异），见 [分区对齐与 4K 扇区](0573_FileSystem_Alignment.md)           |
+| 文件系统        | **f2fs/ext4**；SD 卡频繁断电用 ext4 + `commit`、`data=ordered`                                             |
+| 假卡/低质量      | 容量虚标，用 `f3` 检测（`f3write`/`f3read`）                                                                 |
+| 断电保护        | SD 卡无断电保护，意外断电易损坏 FTL/文件系统，用只读根 + overlay，见 [squashfs 与只读根文件系统](0873_Linux_Embedded_SquashfsRO.md) |
+| 高速模式 tuning | HS200/SDR104 需 **采样点调谐**，信号完整性差时会 `CRC error`，降低频率验证                                               |
 
 ## 常见错误
 
