@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:37&nbsp;&nbsp; [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
+- 2026-12-07 11:37&nbsp;&nbsp; [dd](/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
 - 2026-12-07 11:36&nbsp;&nbsp; [远程办公环境](/0956_Linux_Practice_RemoteWork)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:RemoteWork
 - 2026-12-07 11:36&nbsp;&nbsp; [自建 NAS](/0955_Linux_Practice_NAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:NAS
 - 2026-12-07 11:36&nbsp;&nbsp; [搭建博客与反向代理](/0954_Linux_Practice_Blog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Blog
@@ -1322,7 +1324,6 @@
 - 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
 - 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
 - 2026-12-06 11:13&nbsp;&nbsp; [打印 CUPS](/0594_Desktop_CUPS)&nbsp;&nbsp; :bookmark:Desktop :bookmark:CUPS
-- 2026-12-06 11:13&nbsp;&nbsp; [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
 - 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
 - 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
 - 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
@@ -1395,7 +1396,6 @@
 - 2026-12-06 10:56&nbsp;&nbsp; [rclone](/0523_Tools_File_rclone)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rclone
 - 2026-12-06 10:56&nbsp;&nbsp; [inotify 文件监控](/0522_Tools_File_inotify)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:inotify
 - 2026-12-06 10:56&nbsp;&nbsp; [硬链接与软链接](/0521_Tools_File_Links)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:Links
-- 2026-12-06 10:56&nbsp;&nbsp; [dd](/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
 - 2026-12-06 10:55&nbsp;&nbsp; [fd 与 ripgrep](/0519_Tools_File_fdrg)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:fdrg
 - 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
 - 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
