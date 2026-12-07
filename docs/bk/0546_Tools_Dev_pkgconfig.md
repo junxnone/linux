@@ -3,7 +3,7 @@
 | Title     | Tools Dev pkgconfig                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:04:05Z`                               |
-| Updated @ | `2026-12-06T03:04:05Z`                               |
+| Updated @ | `2026-12-07T04:03:50Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/546) |
 
@@ -105,7 +105,8 @@ flowchart LR
 
   - `Package xxx was not found`：未安装 `-dev` 包或 `PKG_CONFIG_PATH` 不含 `.pc`
     所在目录。
-  - 编译通过但运行找不到 `.so`：见 动态库与 LD\_LIBRARY\_PATH。
+  - 编译通过但运行找不到 `.so`：见 [动态库与
+    LD\_LIBRARY\_PATH](0551_Tools_Dev_SharedLib.md)。
 
 ## Reference
 
