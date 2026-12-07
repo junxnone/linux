@@ -3,7 +3,7 @@
 | Title     | Linux Debug kmemleak                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:34:47Z`                               |
-| Updated @ | `2026-12-06T04:34:47Z`                               |
+| Updated @ | `2026-12-07T03:43:42Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/858) |
 
@@ -64,7 +64,7 @@ flowchart TD
 | 误报标注        | 对不被指针引用的合法块用 `kmemleak_not_leak(ptr)`、`kmemleak_ignore(ptr)`、`kmemleak_no_scan(ptr)`                |
 | 启动阶段        | `kmemleak=on`，早期分配先缓存在 `early_log`；`CONFIG_DEBUG_KMEMLEAK_MEM_POOL_SIZE`                            |
 | 与 slab 调试配合 | `slub_debug=U`（用户跟踪）、KASAN（越界/UAF），见 [KASAN 与 lockdep](0465_Driver_Debug_KASAN.md)                  |
-| 测试自动化       | kselftest、`syzkaller` 运行后检查 kmemleak，见 syzkaller 模糊测试                                               |
+| 测试自动化       | kselftest、`syzkaller` 运行后检查 kmemleak，见 [syzkaller 模糊测试](0861_Linux_Debug_Syzkaller.md)              |
 
 ``` bash
 # 典型泄漏测试脚本
