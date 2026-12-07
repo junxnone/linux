@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:52&nbsp;&nbsp; [MGLRU](/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
+- 2026-12-07 11:52&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
+- 2026-12-07 11:52&nbsp;&nbsp; [Landlock](/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
 - 2026-12-07 11:52&nbsp;&nbsp; [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LKMM
 - 2026-12-07 11:51&nbsp;&nbsp; [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KprobeImpl
 - 2026-12-07 11:51&nbsp;&nbsp; [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
@@ -1186,8 +1189,6 @@
 - 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
 - 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
 - 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
-- 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
-- 2026-12-06 11:59&nbsp;&nbsp; [Landlock](/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
 - 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
 - 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
 - 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
@@ -1215,7 +1216,6 @@
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
-- 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
 - 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
