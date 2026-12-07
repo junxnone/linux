@@ -2,7 +2,7 @@
 Title | Linux Kernel cpuidle
 -- | --
 Created @ | `2026-12-06T04:05:03Z`
-Updated @| `2026-12-06T04:05:03Z`
+Updated @| `2026-12-07T03:55:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/796)
 
@@ -79,7 +79,7 @@ idle-states {
 | 需求 | 做法 |
 | -- | -- |
 | 低延迟/实时 | 限制深睡眠：`intel_idle.max_cstate=1`、`processor.max_cstate=1`；或进程通过 **PM QoS**（`/dev/cpu_dma_latency`）声明需要的最大延迟 |
-| 省电 | 允许深 C-state，保持 NO_HZ，减少唤醒源，见 [NO_HZ 无滴答](0726_Linux_Kernel_NOHZ.md)、powertop |
+| 省电 | 允许深 C-state，保持 NO_HZ，减少唤醒源，见 [NO_HZ 无滴答](0726_Linux_Kernel_NOHZ.md)、[powertop](0841_Tools_OS_powertop.md) |
 | 虚拟机 | 宿主 `idle=halt`/haltpoll；客户机避免过深 |
 
 ```bash
@@ -103,5 +103,6 @@ cat /sys/kernel/debug/cpuidle/* 2>/dev/null
 ## Reference
 
 - [内核文档 cpuidle](https://docs.kernel.org/admin-guide/pm/cpuidle.html)
+
 
 
