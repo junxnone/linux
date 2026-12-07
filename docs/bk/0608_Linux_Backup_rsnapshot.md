@@ -3,7 +3,7 @@
 | Title     | Linux Backup rsnapshot                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:15:31Z`                               |
-| Updated @ | `2026-12-06T03:15:31Z`                               |
+| Updated @ | `2026-12-07T03:39:39Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/608) |
 
@@ -106,7 +106,7 @@ du -shc /backup/rsnapshot/daily.*                                 # 一次统计
 
   - 备份盘用 ext4/xfs 等支持硬链接的文件系统。
   - 大文件（虚拟机镜像、数据库）微小改动也会整文件复制，空间效率差。
-  - 数据库先转储再备份，见 数据库备份与恢复。
+  - 数据库先转储再备份，见 [数据库备份与恢复](0610_Linux_Backup_Database.md)。
 
 ## Reference
 
