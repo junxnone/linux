@@ -960,6 +960,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:41&nbsp;&nbsp; [Helm](/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
+- 2026-12-07 11:41&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
+- 2026-12-07 11:41&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
 - 2026-12-07 11:41&nbsp;&nbsp; [GitHub Actions](/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
 - 2026-12-07 11:40&nbsp;&nbsp; [Ceph 入门](/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
 - 2026-12-07 11:40&nbsp;&nbsp; [CSI 存储](/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
@@ -1039,12 +1042,9 @@
 - 2026-12-06 12:56&nbsp;&nbsp; [keepalived](/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
 - 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
 - 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
-- 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
 - 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
 - 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
 - 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
-- 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
-- 2026-12-06 12:54&nbsp;&nbsp; [Helm](/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
 - 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
