@@ -3,7 +3,7 @@
 | Title     | Linux Install CloudServer                            |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T02:47:09Z`                               |
-| Updated @ | `2026-12-06T02:47:09Z`                               |
+| Updated @ | `2026-12-07T03:49:43Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/485) |
 
@@ -62,7 +62,7 @@ timedatectl](0279_Tools_OS_timedatectl.md)。
 
 ## 自动化
 
-批量机器使用 cloud-init 或 Ansible 把以上步骤代码化。
+批量机器使用 [cloud-init](0486_Linux_Install_CloudInit.md) 或 Ansible 把以上步骤代码化。
 
 ## Reference
 
