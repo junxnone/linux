@@ -563,6 +563,7 @@
   - [用户态驱动](/0423_Driver_Userspace)
 - [Linux Security](/0123_Security)
   - [PAM - Pluggable Authentication Module](/0065_Security_PAM)
+  - [双因子认证](/0926_Security_2FA)
   - [ACL](/0287_Security_ACL)
   - [AppArmor profile](/0910_Security_AppArmorProfile)
   - [CVE 与补丁管理](/0913_Security_CVEPatch)
@@ -570,10 +571,12 @@
   - [GPG 加密与签名](/0602_Security_GPG)
   - [系统加固](/0290_Security_Hardening)
   - [应急响应流程](/0923_Security_IncidentResponse)
+  - [渗透测试环境 Kali](/0927_Security_Kali)
   - [Kerberos](/0911_Security_Kerberos)
   - [LDAP 与 SSSD](/0912_Security_LDAPSSSD)
   - [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)
   - [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)
+  - [PKI 与证书链](/0925_Security_PKI)
   - [SBOM](/0918_Security_SBOM)
   - [SELinux 与 AppArmor](/0288_Security_SELinux)
   - [SELinux 策略编写](/0919_Security_SELinuxPolicy)
@@ -974,4 +977,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1128401207</sub></kbd>
+<kbd><sub>@1129001207</sub></kbd>

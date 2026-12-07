@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 11:28&nbsp;&nbsp; [渗透测试环境 Kali](/0927_Security_Kali)&nbsp;&nbsp; :bookmark:Security :bookmark:Kali
+- 2026-12-07 11:28&nbsp;&nbsp; [双因子认证](/0926_Security_2FA)&nbsp;&nbsp; :bookmark:Security :bookmark:2FA
+- 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI
 - 2026-12-07 11:28&nbsp;&nbsp; [取证 Volatility](/0924_Security_Volatility)&nbsp;&nbsp; :bookmark:Security :bookmark:Volatility
 - 2026-12-07 11:28&nbsp;&nbsp; [应急响应流程](/0923_Security_IncidentResponse)&nbsp;&nbsp; :bookmark:Security :bookmark:IncidentResponse
 - 2026-12-07 11:27&nbsp;&nbsp; [seccomp profile](/0922_Security_seccompProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:seccompProfile
@@ -928,6 +931,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:28&nbsp;&nbsp; [渗透测试环境 Kali](/0927_Security_Kali)&nbsp;&nbsp; :bookmark:Security :bookmark:Kali
+- 2026-12-07 11:28&nbsp;&nbsp; [双因子认证](/0926_Security_2FA)&nbsp;&nbsp; :bookmark:Security :bookmark:2FA
+- 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI
 - 2026-12-07 11:28&nbsp;&nbsp; [取证 Volatility](/0924_Security_Volatility)&nbsp;&nbsp; :bookmark:Security :bookmark:Volatility
 - 2026-12-07 11:28&nbsp;&nbsp; [应急响应流程](/0923_Security_IncidentResponse)&nbsp;&nbsp; :bookmark:Security :bookmark:IncidentResponse
 - 2026-12-07 11:27&nbsp;&nbsp; [seccomp profile](/0922_Security_seccompProfile)&nbsp;&nbsp; :bookmark:Security :bookmark:seccompProfile

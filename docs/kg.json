@@ -1036,6 +1036,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Security PKI",
+      "group": 2,
+      "title": "PKI 与证书链",
+      "url": "https://junxnone.github.io/linux/#/0925_Security_PKI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security 2FA",
+      "group": 2,
+      "title": "双因子认证",
+      "url": "https://junxnone.github.io/linux/#/0926_Security_2FA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Kali",
+      "group": 2,
+      "title": "渗透测试环境 Kali",
+      "url": "https://junxnone.github.io/linux/#/0927_Security_Kali",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -9094,6 +9121,27 @@
     {
       "source": "linux Security",
       "target": "linux Security Volatility",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security PKI",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security 2FA",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Kali",
       "value": 2,
       "visible": true,
       "expand": true
