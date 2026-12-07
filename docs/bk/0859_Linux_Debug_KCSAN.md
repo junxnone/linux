@@ -3,7 +3,7 @@
 | Title     | Linux Debug KCSAN                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:34:54Z`                               |
-| Updated @ | `2026-12-06T04:34:54Z`                               |
+| Updated @ | `2026-12-07T03:42:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/859) |
 
@@ -90,7 +90,7 @@ stats->count = data_race(stats->count + 1);
 | **KASAN**                    | 越界、UAF             | 见 [KASAN 与 lockdep](0465_Driver_Debug_KASAN.md)              |
 | **KMSAN**                    | 未初始化内存使用           | Clang                                                        |
 | ThreadSanitizer（TSan，用户态）    | 用户态数据竞争            | 同思路，见 [Valgrind 与 sanitizer 入门](0552_Tools_Dev_Sanitizer.md) |
-| syzkaller                    | 模糊测试，常结合 KCSAN     | 见 syzkaller 模糊测试                                             |
+| syzkaller                    | 模糊测试，常结合 KCSAN     | 见 [syzkaller 模糊测试](0861_Linux_Debug_Syzkaller.md)            |
 
 ## 使用建议
 
