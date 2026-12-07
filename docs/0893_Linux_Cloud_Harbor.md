@@ -2,7 +2,7 @@
 Title | Linux Cloud Harbor
 -- | --
 Created @ | `2026-12-06T04:55:05Z`
-Updated @| `2026-12-06T04:55:05Z`
+Updated @| `2026-12-07T03:41:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/893)
 
@@ -46,16 +46,16 @@ HTTPS 证书见 [openssl 与证书](0600_Security_openssl.md)、[Let's Encrypt �
 | 功能 | 说明 |
 | -- | -- |
 | **项目 + RBAC** | 公有/私有项目，角色（管理员、维护者、开发者、访客），**机器人账号**用于 CI |
-| **漏洞扫描** | 集成 **Trivy**，推送时自动扫描；可设**阻止拉取高危镜像**，见 Trivy 镜像扫描 |
-| **镜像签名/验证** | **cosign/Notation**，见 cosign 签名 |
+| **漏洞扫描** | 集成 **Trivy**，推送时自动扫描；可设**阻止拉取高危镜像**，见 [Trivy 镜像扫描](0916_Linux_Security_Trivy.md) |
+| **镜像签名/验证** | **cosign/Notation**，见 [cosign 签名](0917_Linux_Security_cosign.md) |
 | **复制（Replication）** | 在多个 Harbor 或 Docker Hub、ECR 间 push/pull 同步 |
 | **代理缓存（Proxy Cache）** | 缓存 Docker Hub 等上游，规避限流、加速，见 [国内镜像源配置](0484_Linux_Install_Mirror.md) |
 | **标签保留/不可变策略** | 自动清理旧 tag，防止覆盖 |
 | **配额** | 项目存储限额 |
 | **垃圾回收（GC）** | 回收未引用的层（需调度，建议只读窗口运行） |
 | **审计日志、Webhook** | 事件通知 CI/CD |
-| **SBOM** | 保存与查看，见 SBOM |
-| **OIDC/LDAP/AD** | 单点登录，见 LDAP 与 SSSD |
+| **SBOM** | 保存与查看，见 [SBOM](0918_Security_SBOM.md) |
+| **OIDC/LDAP/AD** | 单点登录，见 [LDAP 与 SSSD](0912_Security_LDAPSSSD.md) |
 
 ## 运维
 
@@ -85,5 +85,6 @@ crane ls harbor.example.com/proj/app
 ## Reference
 
 - [Harbor 文档](https://goharbor.io/docs/)
+
 
 
