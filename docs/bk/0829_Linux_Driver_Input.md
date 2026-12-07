@@ -3,7 +3,7 @@
 | Title     | Linux Driver Input                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:26:17Z`                               |
-| Updated @ | `2026-12-06T04:26:17Z`                               |
+| Updated @ | `2026-12-07T03:46:01Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/829) |
 
@@ -80,17 +80,17 @@ gpio-keys { compatible = "gpio-keys";
 
 ## 要点
 
-| 点      | 说明                                                                  |
-| ------ | ------------------------------------------------------------------- |
-| 去抖     | 机械按键需要软件/硬件去抖，`debounce-interval`                                   |
-| 自动重复   | input core 的 `rep`（`EV_REP`）处理，默认 250ms/33ms                        |
-| 唤醒     | 按键作为系统唤醒源（`wakeup-source`），见 [系统睡眠流程](0799_Linux_Kernel_Suspend.md) |
-| 多点触控协议 | **Type B**（带 slot 跟踪）优先；`libinput` 做手势、palm rejection               |
-| 校准与旋转  | 触摸屏坐标变换（`touchscreen-inverted-x`、`touchscreen-swapped-x-y`），见 触摸屏驱动 |
-| 权限     | `/dev/input/event*` 默认 `root:input`；Wayland/logind 动态授权             |
-| 安全     | 能读事件即能记录按键（keylogger），生产环境限制 `input` 组                              |
-| 力反馈    | `EV_FF`，手柄振动                                                        |
-| 虚拟设备   | `uinput`（`/dev/uinput`）用户态创建虚拟键盘/鼠标，自动化测试/远程控制                      |
+| 点      | 说明                                                                                                      |
+| ------ | ------------------------------------------------------------------------------------------------------- |
+| 去抖     | 机械按键需要软件/硬件去抖，`debounce-interval`                                                                       |
+| 自动重复   | input core 的 `rep`（`EV_REP`）处理，默认 250ms/33ms                                                            |
+| 唤醒     | 按键作为系统唤醒源（`wakeup-source`），见 [系统睡眠流程](0799_Linux_Kernel_Suspend.md)                                     |
+| 多点触控协议 | **Type B**（带 slot 跟踪）优先；`libinput` 做手势、palm rejection                                                   |
+| 校准与旋转  | 触摸屏坐标变换（`touchscreen-inverted-x`、`touchscreen-swapped-x-y`），见 [触摸屏驱动](0848_Linux_Driver_Touchscreen.md) |
+| 权限     | `/dev/input/event*` 默认 `root:input`；Wayland/logind 动态授权                                                 |
+| 安全     | 能读事件即能记录按键（keylogger），生产环境限制 `input` 组                                                                  |
+| 力反馈    | `EV_FF`，手柄振动                                                                                            |
+| 虚拟设备   | `uinput`（`/dev/uinput`）用户态创建虚拟键盘/鼠标，自动化测试/远程控制                                                          |
 
 ## Reference
 
