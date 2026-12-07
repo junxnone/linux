@@ -3,7 +3,7 @@
 | Title     | Driver Dev APIStability                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:07:53Z`                               |
-| Updated @ | `2026-12-06T04:07:53Z`                               |
+| Updated @ | `2026-12-07T03:37:57Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/802) |
 
@@ -37,7 +37,8 @@ flowchart LR
 
 内核社区有意不保证内部
 API：保持**设计演进自由**、避免历史包袱、代码更小更安全。开发者改函数签名时，必须同时**修复树内所有调用者**（用
-Coccinelle 批量重构，见 sparse 与 Coccinelle）。
+Coccinelle 批量重构，见 [sparse 与
+Coccinelle](0862_Linux_Debug_SparseCoccinelle.md)）。
 
 ## 树外驱动怎么兼容多版本
 
