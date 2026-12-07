@@ -973,6 +973,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Security SBOM",
+      "group": 2,
+      "title": "SBOM",
+      "url": "https://junxnone.github.io/linux/#/0918_Security_SBOM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -7147,6 +7156,15 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Security cosign",
+      "group": 3,
+      "title": "cosign 签名",
+      "url": "https://junxnone.github.io/linux/#/0917_Linux_Security_cosign",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -8973,6 +8991,13 @@
     {
       "source": "linux Security",
       "target": "linux Security Suricata",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security SBOM",
       "value": 2,
       "visible": true,
       "expand": true

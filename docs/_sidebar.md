@@ -445,6 +445,7 @@
     - [Xenomai 与双内核](/0794_Linux_RT_Xenomai)
   - Security
     - [Trivy 镜像扫描](/0916_Linux_Security_Trivy)
+    - [cosign 签名](/0917_Linux_Security_cosign)
   - Software
     - [构建 deb 包](/0502_Linux_Software_BuildDeb)
     - [构建 rpm 包](/0503_Linux_Software_BuildRPM)
@@ -572,6 +573,7 @@
   - [LDAP 与 SSSD](/0912_Security_LDAPSSSD)
   - [Let's Encrypt 与 certbot](/0601_Security_LetsEncrypt)
   - [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)
+  - [SBOM](/0918_Security_SBOM)
   - [SELinux 与 AppArmor](/0288_Security_SELinux)
   - SSH
     - [SSH 安全加固](/0599_Security_SSH_Hardening)
@@ -966,4 +968,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1127421207</sub></kbd>
+<kbd><sub>@1127561207</sub></kbd>
