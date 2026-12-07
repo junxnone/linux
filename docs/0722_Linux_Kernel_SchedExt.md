@@ -2,7 +2,7 @@
 Title | Linux Kernel SchedExt
 -- | --
 Created @ | `2026-12-06T03:44:23Z`
-Updated @| `2026-12-06T03:44:23Z`
+Updated @| `2026-12-07T03:54:15Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/722)
 
@@ -68,7 +68,7 @@ SCX_OPS_DEFINE(my_ops, .select_cpu = (void *)my_select_cpu, .enqueue = (void *)m
 ## 价值与限制
 
 - **价值**：迭代快（改 BPF 重载即可）、可按应用优化（A/B 测试）、安全回退、不用内核补丁。
-- **限制**：需较新内核；BPF verifier 限制复杂度（见 eBPF verifier）；性能不一定超过默认调度器；与 cgroup、RT、deadline 类交互有边界。
+- **限制**：需较新内核；BPF verifier 限制复杂度（见 [eBPF verifier](0782_Linux_Kernel_BPFVerifier.md)）；性能不一定超过默认调度器；与 cgroup、RT、deadline 类交互有边界。
 - 调试：`bpftool prog`、`/sys/kernel/debug/sched/ext/`、`scx_stats`。
 
 ## 相关
@@ -79,5 +79,6 @@ SCX_OPS_DEFINE(my_ops, .select_cpu = (void *)my_select_cpu, .enqueue = (void *)m
 
 - [内核文档 sched-ext](https://docs.kernel.org/scheduler/sched-ext.html)
 - [sched-ext/scx](https://github.com/sched-ext/scx)
+
 
 
