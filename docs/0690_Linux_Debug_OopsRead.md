@@ -2,7 +2,7 @@
 Title | Linux Debug OopsRead
 -- | --
 Created @ | `2026-12-06T03:33:09Z`
-Updated @| `2026-12-06T03:33:09Z`
+Updated @| `2026-12-07T03:43:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/690)
 
@@ -91,7 +91,7 @@ flowchart TD
 | `kernel BUG at file:line` | 代码里的 `BUG()`/`BUG_ON()` 断言触发 |
 | `invalid opcode` | 非法指令（`BUG()`、代码损坏） |
 | `Unable to handle kernel paging request` | ARM 上的页错误，同上 |
-| `softlockup / hard LOCKUP / RCU stall` | 非 oops：CPU 长时间不让出，见 watchdog 与软死锁检测 |
+| `softlockup / hard LOCKUP / RCU stall` | 非 oops：CPU 长时间不让出，见 [watchdog 与软死锁检测](0727_Linux_Kernel_Watchdog.md) |
 | `Kernel panic - not syncing: ...` | 无法恢复，系统停止 |
 
 ## 保存现场
@@ -104,5 +104,6 @@ flowchart TD
 
 - [内核文档 Bug hunting](https://docs.kernel.org/admin-guide/bug-hunting.html)
 - [Tainted kernels](https://docs.kernel.org/admin-guide/tainted-kernels.html)
+
 
 
