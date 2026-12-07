@@ -960,6 +960,17 @@
 
 #### **Updated**
 
+- 2026-12-07 11:39&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
+- 2026-12-07 11:39&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
+- 2026-12-07 11:38&nbsp;&nbsp; [GPU 容器 nvidia-container-toolkit](/0934_Linux_AI_NvidiaContainer)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaContainer
+- 2026-12-07 11:38&nbsp;&nbsp; [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaCUDA
+- 2026-12-07 11:38&nbsp;&nbsp; [NCCL](/0929_Linux_AI_NCCL)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NCCL
+- 2026-12-07 11:38&nbsp;&nbsp; [Jupyter 远程](/0938_Linux_AI_Jupyter)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:Jupyter
+- 2026-12-07 11:38&nbsp;&nbsp; [OverlayFS](/0569_FileSystem_OverlayFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:OverlayFS
+- 2026-12-07 11:38&nbsp;&nbsp; [分区对齐与 4K 扇区](/0573_FileSystem_Alignment)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Alignment
+- 2026-12-07 11:38&nbsp;&nbsp; [Linux 驱动学习路线](/0801_Driver_Dev_Learning)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Learning
+- 2026-12-07 11:38&nbsp;&nbsp; [驱动开发环境搭建](/0800_Driver_Dev_Environment)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Environment
+- 2026-12-07 11:37&nbsp;&nbsp; [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
 - 2026-12-07 11:37&nbsp;&nbsp; [蓝牙 bluetoothctl](/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
 - 2026-12-07 11:37&nbsp;&nbsp; [dd](/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
 - 2026-12-07 11:36&nbsp;&nbsp; [远程办公环境](/0956_Linux_Practice_RemoteWork)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:RemoteWork
@@ -978,19 +989,13 @@
 - 2026-12-07 11:34&nbsp;&nbsp; [Linux 面试题](/0943_Linux_Practice_InterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:InterviewQA
 - 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
 - 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
-- 2026-12-07 11:32&nbsp;&nbsp; [pip 镜像与依赖管理](/0940_Linux_AI_pip)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:pip
-- 2026-12-07 11:32&nbsp;&nbsp; [conda 与 mamba](/0939_Linux_AI_conda)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:conda
-- 2026-12-07 11:32&nbsp;&nbsp; [Jupyter 远程](/0938_Linux_AI_Jupyter)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:Jupyter
 - 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
 - 2026-12-07 11:32&nbsp;&nbsp; [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:MultiGPUTopo
 - 2026-12-07 11:31&nbsp;&nbsp; [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:LLMServing
-- 2026-12-07 11:31&nbsp;&nbsp; [GPU 容器 nvidia-container-toolkit](/0934_Linux_AI_NvidiaContainer)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaContainer
 - 2026-12-07 11:31&nbsp;&nbsp; [ROCm](/0933_Linux_AI_ROCm)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:ROCm
 - 2026-12-07 11:31&nbsp;&nbsp; [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:RDMA
 - 2026-12-07 11:31&nbsp;&nbsp; [OpenVINO](/0931_Linux_AI_OpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OpenVINO
 - 2026-12-07 11:31&nbsp;&nbsp; [NUMA 与 PCIe 亲和](/0930_Linux_AI_NUMAPCIe)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NUMAPCIe
-- 2026-12-07 11:31&nbsp;&nbsp; [NCCL](/0929_Linux_AI_NCCL)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NCCL
-- 2026-12-07 11:31&nbsp;&nbsp; [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:NvidiaCUDA
 - 2026-12-07 11:28&nbsp;&nbsp; [渗透测试环境 Kali](/0927_Security_Kali)&nbsp;&nbsp; :bookmark:Security :bookmark:Kali
 - 2026-12-07 11:28&nbsp;&nbsp; [双因子认证](/0926_Security_2FA)&nbsp;&nbsp; :bookmark:Security :bookmark:2FA
 - 2026-12-07 11:28&nbsp;&nbsp; [PKI 与证书链](/0925_Security_PKI)&nbsp;&nbsp; :bookmark:Security :bookmark:PKI
@@ -1116,9 +1121,6 @@
 - 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
 - 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
-- 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
-- 2026-12-06 12:07&nbsp;&nbsp; [Linux 驱动学习路线](/0801_Driver_Dev_Learning)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Learning
-- 2026-12-06 12:07&nbsp;&nbsp; [驱动开发环境搭建](/0800_Driver_Dev_Environment)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Environment
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
 - 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
@@ -1343,11 +1345,9 @@
 - 2026-12-06 11:10&nbsp;&nbsp; [bridge 与 bonding](/0576_Tools_Networks_BridgeBond)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:BridgeBond
 - 2026-12-06 11:10&nbsp;&nbsp; [ethtool](/0575_Tools_Networks_ethtool)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ethtool
 - 2026-12-06 11:09&nbsp;&nbsp; [磁盘满排查 inode 耗尽](/0574_FileSystem_DiskFull)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:DiskFull
-- 2026-12-06 11:08&nbsp;&nbsp; [分区对齐与 4K 扇区](/0573_FileSystem_Alignment)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Alignment
 - 2026-12-06 11:08&nbsp;&nbsp; [fsck 文件系统修复](/0572_FileSystem_fsck)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:fsck
 - 2026-12-06 11:08&nbsp;&nbsp; [磁盘克隆与镜像](/0571_FileSystem_Clone)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Clone
 - 2026-12-06 11:08&nbsp;&nbsp; [tmpfs 与 ramfs](/0570_FileSystem_tmpfs)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:tmpfs
-- 2026-12-06 11:08&nbsp;&nbsp; [OverlayFS](/0569_FileSystem_OverlayFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:OverlayFS
 - 2026-12-06 11:08&nbsp;&nbsp; [ZFS 基础](/0568_FileSystem_ZFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:ZFS
 - 2026-12-06 11:08&nbsp;&nbsp; [Btrfs 子卷与快照](/0567_FileSystem_Btrfs_Snapshot)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Btrfs :bookmark:Snapshot
 - 2026-12-06 11:08&nbsp;&nbsp; [systemd-networkd 与 resolved](/0566_Linux_systemd_Networkd)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Networkd
