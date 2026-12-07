@@ -2,7 +2,7 @@
 Title | Linux Migrate KernelRollback
 -- | --
 Created @ | `2026-12-07T03:35:45Z`
-Updated @| `2026-12-07T03:35:45Z`
+Updated @| `2026-12-07T03:56:23Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/950)
 
@@ -43,7 +43,7 @@ grep -E "menuentry |submenu " /boot/grub/grub.cfg | cut -d"'" -f2
 ## 无法启动时
 
 1. 从旧内核或 Live USB 启动；
-2. 通过 chroot 修复，见 [启动救援案例](0696_Linux_Perf_CaseBootRescue.md)、initramfs；
+2. 通过 chroot 修复，见 [启动救援案例](0696_Linux_Perf_CaseBootRescue.md)、[initramfs](0361_Linux_Boot_initramfs.md)；
 3. 重新生成 initramfs：`update-initramfs -u -k 版本`、`dracut -f`；
 4. 查看日志：`journalctl -b -1`（上一次启动）。
 
@@ -55,5 +55,6 @@ grep -E "menuentry |submenu " /boot/grub/grub.cfg | cut -d"'" -f2
 ## Reference
 
 - GRUB 手册、发行版内核管理文档
+
 
 
