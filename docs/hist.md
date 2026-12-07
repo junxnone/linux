@@ -960,6 +960,7 @@
 
 #### **Updated**
 
+- 2026-12-07 13:22&nbsp;&nbsp; [APT Ubuntu 包管理工具](/0015_Ubuntu_APT)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:APT
 - 2026-12-07 13:17&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-12-07 12:07&nbsp;&nbsp; [SystemTap](/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
 - 2026-12-07 12:07&nbsp;&nbsp; [KernelShark](/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
@@ -1854,7 +1855,6 @@
 - 2023-06-07 20:47&nbsp;&nbsp; [ctags](/0003_Tools_ctags)&nbsp;&nbsp; :bookmark:Tools :bookmark:ctags
 - 2023-06-07 20:38&nbsp;&nbsp; [VNC System](/0105_Linux_VNC)&nbsp;&nbsp; :bookmark:Linux :bookmark:VNC
 - 2023-06-07 18:01&nbsp;&nbsp; [Yocto](/0084_Linux_Yocto)&nbsp;&nbsp; :bookmark:Linux :bookmark:Yocto
-- 2023-06-06 22:34&nbsp;&nbsp; [APT Ubuntu 包管理工具](/0015_Ubuntu_APT)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:APT
 - 2023-06-06 15:15&nbsp;&nbsp; [Ubuntu OS Version Upgrade](/0089_Ubuntu_Upgrade)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Upgrade
 - 2023-03-24 10:27&nbsp;&nbsp; [write](/0116_Tools_OS_write)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:write
 - 2023-03-24 10:21&nbsp;&nbsp; [wall](/0115_Tools_OS_wall)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:wall
