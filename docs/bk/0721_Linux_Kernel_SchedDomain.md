@@ -3,7 +3,7 @@
 | Title     | Linux Kernel SchedDomain                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:44:15Z`                               |
-| Updated @ | `2026-12-06T03:44:15Z`                               |
+| Updated @ | `2026-12-07T03:54:08Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/721) |
 
@@ -33,12 +33,12 @@ lscpu -e ; lstopo                                       # 拓扑
 
 ## 负载均衡类型
 
-| 类型                 | 触发                                          |
-| ------------------ | ------------------------------------------- |
-| 周期均衡               | 定时（tick），间隔随域大小增长                           |
-| 空闲均衡（idle balance） | CPU 即将空闲时主动**拉取**任务                         |
-| 新建/唤醒均衡            | `fork`、`exec`、唤醒时选择较空闲的 CPU（wake affine）    |
-| NOHZ 空闲均衡          | 空闲 CPU 关闭 tick 时由一个代理 CPU 代为均衡，见 NO\_HZ 无滴答 |
+| 类型                 | 触发                                                                       |
+| ------------------ | ------------------------------------------------------------------------ |
+| 周期均衡               | 定时（tick），间隔随域大小增长                                                        |
+| 空闲均衡（idle balance） | CPU 即将空闲时主动**拉取**任务                                                      |
+| 新建/唤醒均衡            | `fork`、`exec`、唤醒时选择较空闲的 CPU（wake affine）                                 |
+| NOHZ 空闲均衡          | 空闲 CPU 关闭 tick 时由一个代理 CPU 代为均衡，见 [NO\_HZ 无滴答](0726_Linux_Kernel_NOHZ.md) |
 
 均衡依据 [PELT 负载跟踪](0720_Linux_Kernel_PELT.md) 的负载，比较各 group 的
 `avg_load`，从最忙 CPU 迁移任务到最闲 CPU，同时检查**亲和性、cache
@@ -50,7 +50,7 @@ hot**（刚运行过的任务迁移成本高）、迁移失败计数。
 taskset -c 0-7 ./app                                     # 亲和性限制迁移，见 [taskset](0034_Tools_Process_taskset.md)
 perf stat -e cpu-migrations,context-switches ./app       # 迁移次数
 perf sched record -- sleep 5 ; perf sched latency        # 调度延迟
-cat /proc/schedstat                                       # 各域均衡统计，见 调度统计 schedstat
+cat /proc/schedstat                                       # 各域均衡统计，见 [调度统计 schedstat](0724_Linux_Kernel_Schedstat.md)
 sudo bpftrace -e 'tracepoint:sched:sched_migrate_task { @[args->comm] = count(); }'
 ```
 
