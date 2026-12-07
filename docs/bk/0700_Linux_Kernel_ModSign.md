@@ -3,7 +3,7 @@
 | Title     | Linux Kernel ModSign                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:36:52Z`                               |
-| Updated @ | `2026-12-06T03:36:52Z`                               |
+| Updated @ | `2026-12-07T03:52:47Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/700) |
 
@@ -52,19 +52,20 @@ sudo /usr/src/linux-headers-$(uname -r)/scripts/sign-file sha256 MOK.priv MOK.de
 #   mok_certificate=/var/lib/shim-signed/mok/MOK.der
 ```
 
-DKMS 见 DKMS\](0428\_Driver\_Module\_DKMS.md)，MOK 见 \[Secure Boot 与 MOK。
+DKMS 见 [DKMS](0428_Driver_Module_DKMS.md)，MOK 见 [Secure Boot 与
+MOK](0707_Linux_Boot_SecureBoot.md)。
 
 ## 内核配置选项
 
-| 选项                         | 含义                                        |
-| -------------------------- | ----------------------------------------- |
-| `CONFIG_MODULE_SIG`        | 支持模块签名验证                                  |
-| `CONFIG_MODULE_SIG_FORCE`  | 强制：未签名/无效签名**拒绝加载**                       |
-| `CONFIG_MODULE_SIG_ALL`    | 编译时自动给所有模块签名                              |
-| `CONFIG_MODULE_SIG_KEY`    | 签名密钥（默认 `certs/signing_key.pem`）          |
-| `CONFIG_MODULE_SIG_SHA512` | 哈希算法                                      |
-| `module.sig_enforce=1`     | 内核参数，强制                                   |
-| `lockdown`                 | Secure Boot 下自动启用，限制模块与内核访问，见 lockdown 模式 |
+| 选项                         | 含义                                                                         |
+| -------------------------- | -------------------------------------------------------------------------- |
+| `CONFIG_MODULE_SIG`        | 支持模块签名验证                                                                   |
+| `CONFIG_MODULE_SIG_FORCE`  | 强制：未签名/无效签名**拒绝加载**                                                        |
+| `CONFIG_MODULE_SIG_ALL`    | 编译时自动给所有模块签名                                                               |
+| `CONFIG_MODULE_SIG_KEY`    | 签名密钥（默认 `certs/signing_key.pem`）                                           |
+| `CONFIG_MODULE_SIG_SHA512` | 哈希算法                                                                       |
+| `module.sig_enforce=1`     | 内核参数，强制                                                                    |
+| `lockdown`                 | Secure Boot 下自动启用，限制模块与内核访问，见 [lockdown 模式](0776_Linux_Kernel_Lockdown.md) |
 
 ## 常见问题
 
@@ -77,7 +78,7 @@ DKMS 见 DKMS\](0428\_Driver\_Module\_DKMS.md)，MOK 见 \[Secure Boot 与 MOK�
 
 ## 安全建议
 
-私钥离线保管；生产使用 `SIG_FORCE`；配合 IMA 与 EVM 与
+私钥离线保管；生产使用 `SIG_FORCE`；配合 [IMA 与 EVM](0773_Linux_Kernel_IMAEVM.md) 与
 [内核加固](0417_Linux_Kernel_Security_Hardening.md)；`modules_disabled=1`
 禁止再加载任何模块（启动完成后可设置）。
 
