@@ -3,7 +3,7 @@
 | Title     | Linux Driver devres                                  |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:20:55Z`                               |
-| Updated @ | `2026-12-06T04:20:55Z`                               |
+| Updated @ | `2026-12-07T03:48:26Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/814) |
 
@@ -39,10 +39,10 @@ d->clk = devm_clk_get(dev, NULL);                     if (IS_ERR(d->clk)) return
 | 内存          | `devm_kzalloc`、`devm_kmalloc_array`、`devm_kasprintf`、`dmam_alloc_coherent`，见 [内核内存分配 API](0803_Linux_Driver_KernelAlloc.md)                           |
 | MMIO        | `devm_ioremap_resource`、`devm_platform_ioremap_resource`、`devm_of_iomap`，见 [ioremap 与 MMIO](0737_Linux_Kernel_ioremap.md)                             |
 | 中断          | `devm_request_irq`、`devm_request_threaded_irq`                                                                                                        |
-| 时钟/电源       | `devm_clk_get`（`_enabled` 变体自动使能）、`devm_regulator_get`，见 clk 子系统、regulator 子系统                                                                        |
+| 时钟/电源       | `devm_clk_get`（`_enabled` 变体自动使能）、`devm_regulator_get`，见 [clk 子系统](0818_Linux_Driver_Clk.md)、[regulator 子系统](0819_Linux_Driver_Regulator.md)          |
 | GPIO/复位/PWM | `devm_gpiod_get`、`devm_reset_control_get`、`devm_pwm_get`                                                                                              |
 | 子系统注册       | `devm_input_allocate_device`、`devm_iio_device_register`、`devm_led_classdev_register`、`devm_hwmon_device_register_with_info`、`devm_request_mem_region` |
-| regmap      | `devm_regmap_init_mmio/i2c/spi`，见 regmap                                                                                                              |
+| regmap      | `devm_regmap_init_mmio/i2c/spi`，见 [regmap](0816_Linux_Driver_Regmap.md)                                                                               |
 | 任意清理        | **`devm_add_action_or_reset(dev, fn, data)`**                                                                                                         |
 | 分组          | `devres_open_group/close_group/release_group`                                                                                                         |
 
@@ -83,7 +83,7 @@ if (ret) return ret;
 
 ``` bash
 echo 'file drivers/base/devres.c +p' | sudo tee /sys/kernel/debug/dynamic_debug/control    # CONFIG_DEBUG_DEVRES
-cat /sys/kernel/debug/devices_deferred      # 延后探测的设备，见 延迟探测 EPROBE_DEFER
+cat /sys/kernel/debug/devices_deferred      # 延后探测的设备，见 [延迟探测 EPROBE_DEFER](0823_Linux_Driver_EprobeDefer.md)
 ```
 
 kmemleak 对 devm 内存不会误报；KASAN 能抓 UAF，见 [KASAN 与
