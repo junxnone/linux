@@ -3,7 +3,7 @@
 | Title     | Tools Trace SystemTap                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:31:56Z`                               |
-| Updated @ | `2026-12-06T03:31:56Z`                               |
+| Updated @ | `2026-12-07T04:07:17Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/681) |
 
@@ -71,13 +71,13 @@ flowchart LR
 
 ## 对比 eBPF
 
-| 项目 | SystemTap         | eBPF/bpftrace                 |
-| -- | ----------------- | ----------------------------- |
-| 安全 | 内核模块，可能崩溃内核       | verifier 保证安全，见 eBPF verifier |
-| 启动 | 慢（编译）             | 快                             |
-| 依赖 | debuginfo、headers | BTF（CO-RE，见 BTF 与 CO-RE）      |
-| 能力 | 极强，可内嵌 C          | 受 verifier 限制，逐版本增强           |
-| 适用 | 旧内核、RHEL 7/8、复杂探测 | 新内核首选                         |
+| 项目 | SystemTap         | eBPF/bpftrace                                                     |
+| -- | ----------------- | ----------------------------------------------------------------- |
+| 安全 | 内核模块，可能崩溃内核       | verifier 保证安全，见 [eBPF verifier](0782_Linux_Kernel_BPFVerifier.md) |
+| 启动 | 慢（编译）             | 快                                                                 |
+| 依赖 | debuginfo、headers | BTF（CO-RE，见 [BTF 与 CO-RE](0778_Linux_Kernel_BTFCORE.md)）          |
+| 能力 | 极强，可内嵌 C          | 受 verifier 限制，逐版本增强                                               |
+| 适用 | 旧内核、RHEL 7/8、复杂探测 | 新内核首选                                                             |
 
 ## Reference
 
