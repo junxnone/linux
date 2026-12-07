@@ -3,7 +3,7 @@
 | Title     | Linux Kernel IRQAffinity                             |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:45:05Z`                               |
-| Updated @ | `2026-12-06T03:45:05Z`                               |
+| Updated @ | `2026-12-07T03:51:31Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/728) |
 
@@ -51,7 +51,7 @@ flowchart LR
 | 多队列网卡/NVMe | 每队列绑一个核，与网卡**同 NUMA 节点**                                                                               |
 | 低延迟/实时     | 把所有中断集中到 housekeeping CPU（`irqaffinity=0-1`），业务核无中断，见 [isolcpus 与 CPU 隔离](0645_Linux_Perf_isolcpus.md) |
 | 避免超线程冲突    | 绑到不同物理核而非兄弟线程                                                                                          |
-| 虚拟化        | vCPU 与中断同核，直通设备注意 VFIO 与 IOMMU                                                                         |
+| 虚拟化        | vCPU 与中断同核，直通设备注意 [VFIO 与 IOMMU](0788_Linux_Virt_VFIO.md)                                              |
 
 ``` bash
 # 启动参数：把默认中断放到 CPU 0-1
