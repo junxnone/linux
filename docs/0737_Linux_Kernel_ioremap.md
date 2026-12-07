@@ -2,7 +2,7 @@
 Title | Linux Kernel ioremap
 -- | --
 Created @ | `2026-12-06T03:50:02Z`
-Updated @| `2026-12-06T03:50:02Z`
+Updated @| `2026-12-07T03:55:48Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/737)
 
@@ -59,7 +59,7 @@ PCI 驱动用 `pcim_iomap()`、`pci_iomap(pdev, bar, 0)`，见 [platform 驱动]
 | `ioremap_wc` | **写合并**，用于显存/帧缓冲，提升突发写吞吐 |
 | `ioremap_cache` | 可缓存（少用，如固件 ROM） |
 
-**不要**直接解引用 `__iomem` 指针（`*(u32 *)base`），应使用访问函数（sparse 会警告，见 sparse 与 Coccinelle）。
+**不要**直接解引用 `__iomem` 指针（`*(u32 *)base`），应使用访问函数（sparse 会警告，见 [sparse 与 Coccinelle](0862_Linux_Debug_SparseCoccinelle.md)）。
 
 ## 内存屏障与顺序
 
@@ -70,7 +70,7 @@ writel(1, base + REG_START);        // 启动
 (void)readl(base + REG_STAT);       // 读回：保证之前 posted write 已到达设备（PCI 的 posted write 刷新）
 ```
 
-PCIe 的**写入是 posted 的**（不等确认），"读回"是强制写到达设备的惯用法。顺序问题见 原子操作与内存屏障](https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics)、[内核内存模型 LKMM。
+PCIe 的**写入是 posted 的**（不等确认），"读回"是强制写到达设备的惯用法。顺序问题见 [原子操作与内存屏障](https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics)、[内核内存模型 LKMM](0764_Linux_Kernel_LKMM.md)。
 
 ## 用户态访问 MMIO
 
@@ -81,7 +81,7 @@ sudo cat /proc/iomem | head -30           # 物理地址空间布局
 sudo cat /proc/ioports
 ```
 
-`/dev/mem` 受 `CONFIG_STRICT_DEVMEM` 限制，Secure Boot/lockdown 下禁用，见 lockdown 模式；正式方案用 **UIO/VFIO**，见 [用户态驱动](0423_Driver_Userspace.md)。
+`/dev/mem` 受 `CONFIG_STRICT_DEVMEM` 限制，Secure Boot/lockdown 下禁用，见 [lockdown 模式](0776_Linux_Kernel_Lockdown.md)；正式方案用 **UIO/VFIO**，见 [用户态驱动](0423_Driver_Userspace.md)。
 
 ## 常见问题
 
@@ -90,12 +90,13 @@ sudo cat /proc/ioports
 | `ioremap` 返回 NULL / 区域冲突 | 与其他驱动重叠；先 `request_mem_region`；`/proc/iomem` 查占用 |
 | 读到全 `0xFFFFFFFF` | PCIe 设备掉线/电源关闭、未使能 BAR（`pci_enable_device`） |
 | 写不生效/乱序 | 缺少屏障；posted write 未刷新 |
-| 系统挂死 | 访问未供电/未时钟的外设（需先开 clk 子系统、电源） |
-| 在虚拟机中 MMIO 很慢 | 每次访问触发 VM exit，见 virtio 设备模型 |
+| 系统挂死 | 访问未供电/未时钟的外设（需先开 [clk 子系统](0818_Linux_Driver_Clk.md)、电源） |
+| 在虚拟机中 MMIO 很慢 | 每次访问触发 VM exit，见 [virtio 设备模型](0786_Linux_Virt_Virtio.md) |
 
 ## Reference
 
 - [内核文档 io_mapping](https://docs.kernel.org/driver-api/io-mapping.html)
 - 《Linux Device Drivers》第 9 章
+
 
 
