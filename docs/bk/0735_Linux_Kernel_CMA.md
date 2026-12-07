@@ -3,7 +3,7 @@
 | Title     | Linux Kernel CMA                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:49:48Z`                               |
-| Updated @ | `2026-12-06T03:49:48Z`                               |
+| Updated @ | `2026-12-07T03:50:11Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/735) |
 
@@ -66,7 +66,8 @@ dma_free_coherent(dev, size, cpu_addr, dma_handle);
 // 或 dma_alloc_attrs(..., DMA_ATTR_FORCE_CONTIGUOUS)
 ```
 
-DMA 接口见 DMA\](0442\_Driver\_Hardware\_DMA.md)；零拷贝缓冲共享见 \[DMA-BUF 与零拷贝。
+DMA 接口见 [DMA](0442_Driver_Hardware_DMA.md)；零拷贝缓冲共享见 [DMA-BUF
+与零拷贝](0843_Linux_Driver_DMABUF.md)。
 
 ## 查看
 
@@ -89,7 +90,8 @@ cat /proc/pagetypeinfo | grep -i cma
 
 ## 替代方案
 
-  - **IOMMU/SMMU**：设备通过 IOMMU 访问**分散物理页**，不再需要连续内存，见 IOMMU 驱动。
+  - **IOMMU/SMMU**：设备通过 IOMMU 访问**分散物理页**，不再需要连续内存，见 [IOMMU
+    驱动](0821_Linux_Driver_IOMMU.md)。
   - **启动时预留**（`memmap=`、`mem=`）：浪费但最简单。
   - `scatter-gather` DMA：设备支持的话优先。
 
