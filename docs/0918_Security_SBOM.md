@@ -2,7 +2,7 @@
 Title | Security SBOM
 -- | --
 Created @ | `2026-12-07T03:27:31Z`
-Updated @| `2026-12-07T03:27:31Z`
+Updated @| `2026-12-07T04:02:37Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/918)
 
@@ -56,7 +56,7 @@ flowchart LR
 | -- | -- |
 | 组件名/版本 | 标识用 **purl**（`pkg:deb/ubuntu/openssl@3.0.2`）、**CPE** |
 | 哈希 | 组件文件摘要 |
-| 许可证 | SPDX 标识符（`Apache-2.0`），检查合规，见 Linux 面试题 之外的开源合规实践 |
+| 许可证 | SPDX 标识符（`Apache-2.0`），检查合规，见 [Linux 面试题](0943_Linux_Practice_InterviewQA.md) 之外的开源合规实践 |
 | 依赖关系 | 直接/传递依赖图 |
 | 供应商/来源 | 下载地址 |
 | 生成时间/工具 | 可信度 |
@@ -74,5 +74,6 @@ flowchart LR
 
 - [SPDX](https://spdx.dev/)
 - [CycloneDX](https://cyclonedx.org/)
+
 
 
