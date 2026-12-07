@@ -2,7 +2,7 @@
 Title | FileSystem Alignment
 -- | --
 Created @ | `2026-12-06T03:08:52Z`
-Updated @| `2026-12-06T03:08:52Z`
+Updated @| `2026-12-07T03:38:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/573)
 
@@ -73,12 +73,13 @@ flowchart LR
 
 ## 其它优化
 
-- SSD 开启周期 TRIM：`systemctl enable --now fstrim.timer`，见 NVMe 调优。
+- SSD 开启周期 TRIM：`systemctl enable --now fstrim.timer`，见 [NVMe 调优](0656_Linux_Perf_NVMe.md)。
 - 格式化 512e/4Kn 磁盘时指定 `mkfs.ext4 -b 4096`。
 
 ## Reference
 
 - [Linux 分区对齐](https://www.thomas-krenn.com/en/wiki/Partition_Alignment)
 - `man parted`
+
 
 
