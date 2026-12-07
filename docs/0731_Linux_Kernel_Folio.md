@@ -2,7 +2,7 @@
 Title | Linux Kernel Folio
 -- | --
 Created @ | `2026-12-06T03:49:19Z`
-Updated @| `2026-12-06T03:49:19Z`
+Updated @| `2026-12-07T03:50:47Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/731)
 
@@ -65,11 +65,12 @@ folio_lock(folio); folio_mark_dirty(folio); folio_unlock(folio);
 
 - 大 folio 提高吞吐但可能增加**内存占用与延迟抖动**（拆分、整理），与 [内存碎片分析](0651_Linux_Perf_Fragmentation.md) 相关。
 - 内核代码里要区分 `folio_nr_pages()`，不要假设单页。
-- 相关：页缓存](0384_Linux_Kernel_Memory_PageCache.md)、[MGLRU、[伙伴系统与 slab](0383_Linux_Kernel_Memory_BuddySlab.md)。
+- 相关：[页缓存](0384_Linux_Kernel_Memory_PageCache.md)、[MGLRU](0732_Linux_Kernel_MGLRU.md)、[伙伴系统与 slab](0383_Linux_Kernel_Memory_BuddySlab.md)。
 
 ## Reference
 
 - [内核文档 folio](https://docs.kernel.org/mm/physical_memory.html)
 - [Memory folios (LWN)](https://lwn.net/Articles/849538/)
+
 
 
