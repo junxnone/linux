@@ -3,7 +3,7 @@
 | Title     | Linux Driver Reset                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:21:37Z`                               |
-| Updated @ | `2026-12-06T04:21:37Z`                               |
+| Updated @ | `2026-12-07T03:47:20Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/820) |
 
@@ -96,17 +96,18 @@ sudo trace-cmd record -e reset 2>/dev/null
 sudo devmem2 0x40023810 w
 ```
 
-| 常见问题              | 原因                                           |
-| ----------------- | -------------------------------------------- |
-| 访问外设寄存器总线卡死       | 复位未释放/时钟未开                                   |
-| 偶发初始化失败           | 复位脉宽/释放后等待时间不足，需 `usleep_range`（数据手册规定）      |
-| shared reset 行为异常 | 多驱动互相影响，只能 assert/deassert 而不能 `reset()`     |
-| 探测延迟              | 控制器驱动未就绪，`EPROBE_DEFER`，见 延迟探测 EPROBE\_DEFER |
-| 复位 PHY/USB 后无法枚举  | 顺序：电源→时钟→PHY 复位→控制器复位                        |
+| 常见问题              | 原因                                                                               |
+| ----------------- | -------------------------------------------------------------------------------- |
+| 访问外设寄存器总线卡死       | 复位未释放/时钟未开                                                                       |
+| 偶发初始化失败           | 复位脉宽/释放后等待时间不足，需 `usleep_range`（数据手册规定）                                          |
+| shared reset 行为异常 | 多驱动互相影响，只能 assert/deassert 而不能 `reset()`                                         |
+| 探测延迟              | 控制器驱动未就绪，`EPROBE_DEFER`，见 [延迟探测 EPROBE\_DEFER](0823_Linux_Driver_EprobeDefer.md) |
+| 复位 PHY/USB 后无法枚举  | 顺序：电源→时钟→PHY 复位→控制器复位                                                            |
 
 ## 其他复位概念
 
-  - **系统复位/重启**：`reboot`、`restart handler`（PMIC/看门狗触发整机复位），见 watchdog。
+  - **系统复位/重启**：`reboot`、`restart handler`（PMIC/看门狗触发整机复位），见
+    [watchdog](0828_Linux_Driver_Watchdog.md)。
   - **PCIe/USB FLR（Function Level Reset）**：协议内的设备复位，VFIO 直通依赖，见 [VFIO 与
     IOMMU](0788_Linux_Virt_VFIO.md)。
 
