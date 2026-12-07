@@ -3,7 +3,7 @@
 | Title     | Linux Driver UARTtty                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:25:42Z`                               |
-| Updated @ | `2026-12-06T04:25:42Z`                               |
+| Updated @ | `2026-12-07T03:47:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/824) |
 
@@ -55,14 +55,14 @@ uart_add_one_port(&my_uart, &d->port);            // probe 中：port.membase/ir
 
 ## 控制台与调试
 
-| 项              | 说明                                                                                     |
-| -------------- | -------------------------------------------------------------------------------------- |
-| 内核控制台          | 启动参数 `console=ttyS0,115200n8`，`earlycon`/`earlyprintk` 更早输出，见 earlyprintk 与 netconsole |
-| getty          | `systemctl enable serial-getty@ttyS0` 提供串口登录                                           |
-| `printk` 到串口很慢 | 大量日志拖慢内核（持有 console\_lock）；降低 `loglevel`                                               |
-| 8250 兼容        | PC 与许多 SoC 用 `8250/16550`，FIFO 16 字节，`/sys/class/tty/ttyS0/`                           |
-| 流控             | XON/XOFF（软件）、RTS/CTS（硬件）                                                               |
-| RS-485         | `ioctl(TIOCSRS485)`、DT `linux,rs485-enabled-at-boot-time`，方向控制引脚                       |
+| 项              | 说明                                                                                                                        |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 内核控制台          | 启动参数 `console=ttyS0,115200n8`，`earlycon`/`earlyprintk` 更早输出，见 [earlyprintk 与 netconsole](0863_Linux_Debug_Earlyprintk.md) |
+| getty          | `systemctl enable serial-getty@ttyS0` 提供串口登录                                                                              |
+| `printk` 到串口很慢 | 大量日志拖慢内核（持有 console\_lock）；降低 `loglevel`                                                                                  |
+| 8250 兼容        | PC 与许多 SoC 用 `8250/16550`，FIFO 16 字节，`/sys/class/tty/ttyS0/`                                                              |
+| 流控             | XON/XOFF（软件）、RTS/CTS（硬件）                                                                                                  |
+| RS-485         | `ioctl(TIOCSRS485)`、DT `linux,rs485-enabled-at-boot-time`，方向控制引脚                                                          |
 
 排错：收到乱码 → 波特率/时钟/电平（TTL vs RS-232）不一致；丢字符 → FIFO 溢出/缺流控/中断延迟，开
 DMA；`stty` 与对端配置核对。设备树配置见 [设备树](0439_Driver_Model_DeviceTree.md)，引脚复用见

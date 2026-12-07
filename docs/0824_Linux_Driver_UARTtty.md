@@ -2,7 +2,7 @@
 Title | Linux Driver UARTtty
 -- | --
 Created @ | `2026-12-06T04:25:42Z`
-Updated @| `2026-12-06T04:25:42Z`
+Updated @| `2026-12-07T03:47:59Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/824)
 
@@ -50,7 +50,7 @@ uart_add_one_port(&my_uart, &d->port);            // probe 中：port.membase/ir
 
 | 项 | 说明 |
 | -- | -- |
-| 内核控制台 | 启动参数 `console=ttyS0,115200n8`，`earlycon`/`earlyprintk` 更早输出，见 earlyprintk 与 netconsole |
+| 内核控制台 | 启动参数 `console=ttyS0,115200n8`，`earlycon`/`earlyprintk` 更早输出，见 [earlyprintk 与 netconsole](0863_Linux_Debug_Earlyprintk.md) |
 | getty | `systemctl enable serial-getty@ttyS0` 提供串口登录 |
 | `printk` 到串口很慢 | 大量日志拖慢内核（持有 console_lock）；降低 `loglevel` |
 | 8250 兼容 | PC 与许多 SoC 用 `8250/16550`，FIFO 16 字节，`/sys/class/tty/ttyS0/` |
@@ -63,5 +63,6 @@ uart_add_one_port(&my_uart, &d->port);            // probe 中：port.membase/ir
 
 - [内核文档 serial](https://docs.kernel.org/driver-api/serial/index.html)
 - `man 3 termios`
+
 
 
