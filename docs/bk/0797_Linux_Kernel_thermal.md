@@ -3,7 +3,7 @@
 | Title     | Linux Kernel thermal                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:05:10Z`                               |
-| Updated @ | `2026-12-06T04:05:10Z`                               |
+| Updated @ | `2026-12-07T03:56:09Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/797) |
 
@@ -85,7 +85,8 @@ thermal-zones {
 };
 ```
 
-见 设备树\](0439\_Driver\_Model\_DeviceTree.md)、\[hwmon。
+见
+[设备树](0439_Driver_Model_DeviceTree.md)、[hwmon](0831_Linux_Driver_hwmon.md)。
 
 ## 与调频的关系
 
@@ -104,12 +105,12 @@ sudo rdmsr -a 0x19c                              # IA32_THERM_STATUS：bit0 ther
 sudo dmesg | grep -i 'cpu clock throttled'
 ```
 
-| 现象        | 对策                                          |
-| --------- | ------------------------------------------- |
-| 持续高负载频率下降 | 清灰、改善风道/导热硅脂、服务器风扇策略、降低功耗上限                 |
-| 笔记本烫      | `thermald`、`power-profiles-daemon`、限制 Turbo |
-| 突然关机      | critical trip，检查传感器与散热                      |
-| 服务器风扇噪音   | BMC 风扇曲线，见 ipmitool 与 BMC                   |
+| 现象        | 对策                                                     |
+| --------- | ------------------------------------------------------ |
+| 持续高负载频率下降 | 清灰、改善风道/导热硅脂、服务器风扇策略、降低功耗上限                            |
+| 笔记本烫      | `thermald`、`power-profiles-daemon`、限制 Turbo            |
+| 突然关机      | critical trip，检查传感器与散热                                 |
+| 服务器风扇噪音   | BMC 风扇曲线，见 [ipmitool 与 BMC](0840_Tools_OS_ipmitool.md) |
 
 ## 虚拟机与服务器
 
