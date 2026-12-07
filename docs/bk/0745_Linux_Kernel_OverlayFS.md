@@ -3,7 +3,7 @@
 | Title     | Linux Kernel OverlayFS                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:50:59Z`                               |
-| Updated @ | `2026-12-06T03:50:59Z`                               |
+| Updated @ | `2026-12-07T03:53:18Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/745) |
 
@@ -75,7 +75,7 @@ cat /sys/module/overlay/parameters/*
 | `inotify`       | 对下层修改不触发事件（只监听 overlay 层的操作），见 [inotify 文件监控](0522_Tools_File_inotify.md)                  |
 | 硬链接             | 跨层断开，`index=on` 修复                                                                         |
 | 下层必须只读          | 修改下层目录会导致行为未定义（容器运行时保证）                                                                    |
-| SELinux/user ns | 需要 `userxattr`、idmapped mounts 配合，见 user namespace                                         |
+| SELinux/user ns | 需要 `userxattr`、idmapped mounts 配合，见 [user namespace](0768_Linux_Kernel_UserNS.md)          |
 
 ## 对比同类
 
