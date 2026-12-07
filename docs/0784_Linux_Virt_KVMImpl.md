@@ -2,7 +2,7 @@
 Title | Linux Virt KVMImpl
 -- | --
 Created @ | `2026-12-06T04:03:29Z`
-Updated @| `2026-12-06T04:03:29Z`
+Updated @| `2026-12-07T04:01:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/784)
 
@@ -58,8 +58,8 @@ for (;;) {
 | -- | -- | -- |
 | 外部中断、定时器 | **内核** KVM | 注入/调度，快 |
 | `CPUID`、`MSR`、控制寄存器、`HLT` | 内核 | 模拟 |
-| EPT violation（缺页） | 内核 | 见 VT-x 与 EPT |
-| **端口 IO / MMIO（设备访问）** | **返回 QEMU**（用户态）或内核内 vhost | 慢路径，见 virtio 设备模型、vhost 与 vhost-user |
+| EPT violation（缺页） | 内核 | 见 [VT-x 与 EPT](0785_Linux_Virt_EPT.md) |
+| **端口 IO / MMIO（设备访问）** | **返回 QEMU**（用户态）或内核内 vhost | 慢路径，见 [virtio 设备模型](0786_Linux_Virt_Virtio.md)、[vhost 与 vhost-user](0787_Linux_Virt_Vhost.md) |
 | 异常/NMI | 内核 | |
 
 **性能关键**：减少 VM Exit 次数，尤其是需要回用户态的 Exit。
@@ -95,5 +95,6 @@ cat /sys/module/kvm_intel/parameters/{nested,ept,enable_apicv}
 
 - [内核文档 KVM API](https://docs.kernel.org/virt/kvm/api.html)
 - [KVM 示例 kvmtool / kvm-hello-world](https://github.com/dpw/kvm-hello-world)
+
 
 
