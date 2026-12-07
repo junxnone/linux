@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:58&nbsp;&nbsp; [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
+- 2026-12-07 11:58&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
+- 2026-12-07 11:58&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-12-07 11:58&nbsp;&nbsp; [MLC 内存延迟](/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
+- 2026-12-07 11:58&nbsp;&nbsp; [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
+- 2026-12-07 11:57&nbsp;&nbsp; [CPU governor 调优](/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
 - 2026-12-07 11:57&nbsp;&nbsp; [内存碎片分析](/0651_Linux_Perf_Fragmentation)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Fragmentation
 - 2026-12-07 11:57&nbsp;&nbsp; [火焰图读法 CPU 篇](/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
 - 2026-12-07 11:57&nbsp;&nbsp; [DPDK 简介](/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
@@ -1272,7 +1278,6 @@
 - 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
 - 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
 - 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
-- 2026-12-06 11:29&nbsp;&nbsp; [MLC 内存延迟](/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
 - 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
 - 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
 - 2026-12-06 11:29&nbsp;&nbsp; [pgbench](/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
@@ -1285,16 +1290,13 @@
 - 2026-12-06 11:28&nbsp;&nbsp; [io_uring 性能](/0661_Linux_Perf_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:iouring
 - 2026-12-06 11:28&nbsp;&nbsp; [ioping](/0660_Tools_Perf_ioping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:ioping
 - 2026-12-06 11:28&nbsp;&nbsp; [fsync 与数据持久性](/0659_Linux_Perf_fsync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:fsync
-- 2026-12-06 11:28&nbsp;&nbsp; [文件系统挂载选项调优](/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
 - 2026-12-06 11:27&nbsp;&nbsp; [I/O 调度器选择](/0657_Linux_Perf_IOScheduler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:IOScheduler
 - 2026-12-06 11:27&nbsp;&nbsp; [NVMe 调优](/0656_Linux_Perf_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NVMe
-- 2026-12-06 11:25&nbsp;&nbsp; [内存 cgroup 限流排查](/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
 - 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
 - 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
 - 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
 - 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
 - 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
-- 2026-12-06 11:24&nbsp;&nbsp; [CPU governor 调优](/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
 - 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
 - 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
 - 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
@@ -1303,7 +1305,6 @@
 - 2026-12-06 11:23&nbsp;&nbsp; [glances](/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
 - 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
 - 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
-- 2026-12-06 11:22&nbsp;&nbsp; [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
 - 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
 - 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
 - 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
@@ -1494,7 +1495,6 @@
 - 2026-12-01 16:14&nbsp;&nbsp; [Squid](/0141_Tools_Networks_Proxy_Squid)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Squid
 - 2026-12-01 16:14&nbsp;&nbsp; [proxychains](/0140_Tools_Networks_Proxy_proxychains)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:proxychains
 - 2026-12-01 16:14&nbsp;&nbsp; [Privoxy](/0139_Tools_Networks_Proxy_Privoxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Privoxy
-- 2026-12-01 16:14&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-12-01 16:14&nbsp;&nbsp; [V2Ray](/0066_Tools_Networks_Proxy_V2Ray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray
 - 2026-12-01 16:04&nbsp;&nbsp; [SSH 连接不稳定](/0100_Tools_Remote_ssh_WorkUnStable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:WorkUnStable
 - 2026-12-01 16:04&nbsp;&nbsp; [ssh 密钥](/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key
