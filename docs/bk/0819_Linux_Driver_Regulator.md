@@ -3,7 +3,7 @@
 | Title     | Linux Driver Regulator                               |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:21:30Z`                               |
-| Updated @ | `2026-12-06T04:21:30Z`                               |
+| Updated @ | `2026-12-07T03:47:13Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/819) |
 
@@ -53,7 +53,8 @@ regulator_disable(vdd);
 
 `regulator_enable` 内部可能**等待上电稳定（`enable_time`、ramp
 delay）**，是**可睡眠**的；上电顺序不当会造成外设无响应，需要按数据手册时序（电源 →
-复位释放 → 时钟，见 reset 控制器、[clk 子系统](0818_Linux_Driver_Clk.md)）。
+复位释放 → 时钟，见 [reset 控制器](0820_Linux_Driver_Reset.md)、[clk
+子系统](0818_Linux_Driver_Clk.md)）。
 
 ## 设备树
 
