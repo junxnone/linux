@@ -3,7 +3,7 @@
 | Title     | Linux Kernel runc                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:58:58Z`                               |
-| Updated @ | `2026-12-06T03:58:58Z`                               |
+| Updated @ | `2026-12-07T03:56:02Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/770) |
 
@@ -27,7 +27,8 @@ flowchart TD
 ```
 
 图中：高层负责**镜像、网络、存储**，低层 OCI 运行时只负责**把一个 bundle 变成运行的容器进程**；可替换为 crun（C
-实现，更快）、gVisor/Kata（强隔离），见 gVisor 与 Kata。
+实现，更快）、gVisor/Kata（强隔离），见 [gVisor 与
+Kata](0921_Security_gVisorKata.md)。
 
 ## bundle 与 config.json
 
@@ -50,7 +51,7 @@ sudo runc list ; sudo runc state demo ; sudo runc exec demo sh ; sudo runc kill 
 | `mounts`                            | `/proc`、`/dev`、`/sys`、bind、tmpfs                                                                 |
 | `linux.namespaces`                  | pid、network、ipc、uts、mount、user、cgroup                                                            |
 | `linux.resources`                   | cgroup 限额（memory、cpu、pids、devices）                                                               |
-| `linux.seccomp`                     | 系统调用过滤，见 seccomp profile                                                                         |
+| `linux.seccomp`                     | 系统调用过滤，见 [seccomp profile](0922_Security_seccompProfile.md)                                      |
 | `linux.maskedPaths / readonlyPaths` | 屏蔽 `/proc/kcore` 等                                                                               |
 | `hooks`                             | prestart/poststart/poststop                                                                      |
 | `linux.uidMappings`                 | 用户映射，见 [user namespace](0768_Linux_Kernel_UserNS.md)                                             |
@@ -83,19 +84,20 @@ sudo runc --root /run/containerd/runc/k8s.io state <id>
 
 ## 其他 OCI 运行时
 
-| 运行时                 | 特点                                     |
-| ------------------- | -------------------------------------- |
-| **crun**            | C 实现，启动快、内存省，RHEL/Podman 默认            |
-| **youki**           | Rust 实现                                |
-| **gVisor（runsc）**   | 用户态内核拦截系统调用，隔离更强、性能代价                  |
-| **Kata Containers** | 每个容器/Pod 一个轻量虚拟机，硬件级隔离，见 gVisor 与 Kata |
-| **Firecracker**     | microVM，配合 containerd 使用               |
+| 运行时                 | 特点                                                                    |
+| ------------------- | --------------------------------------------------------------------- |
+| **crun**            | C 实现，启动快、内存省，RHEL/Podman 默认                                           |
+| **youki**           | Rust 实现                                                               |
+| **gVisor（runsc）**   | 用户态内核拦截系统调用，隔离更强、性能代价                                                 |
+| **Kata Containers** | 每个容器/Pod 一个轻量虚拟机，硬件级隔离，见 [gVisor 与 Kata](0921_Security_gVisorKata.md) |
+| **Firecracker**     | microVM，配合 containerd 使用                                              |
 
 ## 安全历史
 
 runc 曾出现容器逃逸漏洞（如 **CVE-2019-5736** 覆盖宿主 runc 二进制、**CVE-2024-21626** 泄漏
 fd）。要点：及时升级、避免特权容器、启用 user namespace、只读根、最小 capabilities，见
-内核加固\](0417\_Linux\_Kernel\_Security\_Hardening.md)、\[CVE 与补丁管理。
+[内核加固](0417_Linux_Kernel_Security_Hardening.md)、[CVE
+与补丁管理](0913_Security_CVEPatch.md)。
 
 ## Reference
 
