@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 12:00&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
+- 2026-12-07 12:00&nbsp;&nbsp; [Linux 面试题](/0943_Linux_Practice_InterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:InterviewQA
 - 2026-12-07 12:00&nbsp;&nbsp; [命令速查表](/0945_Linux_Practice_CheatSheet)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:CheatSheet
 - 2026-12-07 12:00&nbsp;&nbsp; [py-spy 与 Python 剖析](/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
 - 2026-12-07 12:00&nbsp;&nbsp; [perf c2c 伪共享](/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
@@ -1153,7 +1155,6 @@
 - 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
 - 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow
 - 2026-12-07 11:35&nbsp;&nbsp; [内核面试题](/0944_Linux_Practice_KernelInterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:KernelInterviewQA
-- 2026-12-07 11:34&nbsp;&nbsp; [Linux 面试题](/0943_Linux_Practice_InterviewQA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:InterviewQA
 - 2026-12-07 11:32&nbsp;&nbsp; [GPUDirect](/0942_Linux_AI_GPUDirect)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:GPUDirect
 - 2026-12-07 11:32&nbsp;&nbsp; [uv](/0941_Linux_AI_uv)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:uv
 - 2026-12-07 11:32&nbsp;&nbsp; [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:AI :bookmark:OneAPI
@@ -1235,7 +1236,6 @@
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
 - 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
 - 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
-- 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
 - 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
 - 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
 - 2026-12-06 12:04&nbsp;&nbsp; [SR-IOV](/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
