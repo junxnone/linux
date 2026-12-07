@@ -2,7 +2,7 @@
 Title | Linux Debug SparseCoccinelle
 -- | --
 Created @ | `2026-12-06T04:35:15Z`
-Updated @| `2026-12-06T04:35:15Z`
+Updated @| `2026-12-07T03:43:13Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/862)
 
@@ -112,7 +112,7 @@ flowchart LR
 
 ## 实践
 
-1. 新驱动：`make C=2` 与 `make coccicheck`，**警告清零**再提交，见 第一个内核补丁。
+1. 新驱动：`make C=2` 与 `make coccicheck`，**警告清零**再提交，见 [第一个内核补丁](0869_Linux_Dev_FirstPatch.md)。
 2. 批量重构：先写 `.cocci` 在小目录验证，再 `-j` 并行全树，**按子系统拆分补丁**。
 3. 注意**误报**：用 `__force`/`__acquire/__release`（sparse）或在 cocci 中增加条件。
 4. 用户空间项目也可用 Coccinelle（C 代码重构），OCaml 实现，规则语言通用。
@@ -122,4 +122,5 @@ flowchart LR
 - [内核文档 sparse](https://docs.kernel.org/dev-tools/sparse.html)
 - [内核文档 coccinelle](https://docs.kernel.org/dev-tools/coccinelle.html)
 - [Coccinelle](https://coccinelle.gitlabpages.inria.fr/website/)
+
 
