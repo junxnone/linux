@@ -2,7 +2,7 @@
 Title | Linux Kernel MutexRwsem
 -- | --
 Created @ | `2026-12-06T03:56:15Z`
-Updated @| `2026-12-06T03:56:15Z`
+Updated @| `2026-12-07T03:52:54Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/767)
 
@@ -114,10 +114,11 @@ D 状态栈里出现 `__mutex_lock_slowpath`、`rwsem_down_read_slowpath` 就是
 | 可能睡眠、较长 | **mutex** |
 | 读极多写极少 | rwsem（或更好用 [RCU](0408_Linux_Kernel_Sync_RCU.md)、[seqlock](0762_Linux_Kernel_Seqlock.md)） |
 | 等待事件 | [completion 与 wait queue](0765_Linux_Kernel_Completion.md) |
-| PREEMPT_RT 内核 | spinlock 被转换为 rt_mutex，见 PREEMPT_RT |
+| PREEMPT_RT 内核 | spinlock 被转换为 rt_mutex，见 [PREEMPT_RT](0791_Linux_RT_PREEMPTRT.md) |
 
 ## Reference
 
 - [内核文档 mutex-design](https://docs.kernel.org/locking/mutex-design.html)
 - [内核文档 locking](https://docs.kernel.org/locking/index.html)
+
 
