@@ -2,7 +2,7 @@
 Title | Tools Shell fzf
 -- | --
 Created @ | `2026-12-06T02:52:28Z`
-Updated @| `2026-12-06T02:52:28Z`
+Updated @| `2026-12-07T04:06:49Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/510)
 
@@ -42,7 +42,7 @@ export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border'
 export FZF_CTRL_T_OPTS="--preview 'bat --color=always {} | head -100'"
 ```
 
-`fd`、`ripgrep` 比 `find` 更快，见 fd 与 ripgrep。
+`fd`、`ripgrep` 比 `find` 更快，见 [fd 与 ripgrep](0519_Tools_File_fdrg.md)。
 
 ## zoxide
 
@@ -76,5 +76,6 @@ flowchart LR
 
 - [fzf](https://github.com/junegunn/fzf)
 - [zoxide](https://github.com/ajeetdsouza/zoxide)
+
 
 
