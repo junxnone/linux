@@ -3,7 +3,7 @@
 | Title     | Linux Virt EPT                                       |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:03:36Z`                               |
-| Updated @ | `2026-12-06T04:03:36Z`                               |
+| Updated @ | `2026-12-07T04:01:20Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/785) |
 
@@ -99,7 +99,8 @@ Tables）**、**AVIC**、**SEV/SEV-ES/SEV-SNP**（客户机内存加密、机密
 
 ## 嵌套虚拟化
 
-在虚拟机里再运行虚拟机，需要 L0 hypervisor 模拟 VMX 给 L1，见 嵌套虚拟化。
+在虚拟机里再运行虚拟机，需要 L0 hypervisor 模拟 VMX 给 L1，见
+[嵌套虚拟化](0790_Linux_Virt_Nested.md)。
 
 ## 常见问题
 
