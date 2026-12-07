@@ -960,6 +960,11 @@
 
 #### **Updated**
 
+- 2026-12-07 11:53&nbsp;&nbsp; [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Qdisc
+- 2026-12-07 11:53&nbsp;&nbsp; [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
+- 2026-12-07 11:53&nbsp;&nbsp; [PELT 负载跟踪](/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
+- 2026-12-07 11:53&nbsp;&nbsp; [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
+- 2026-12-07 11:53&nbsp;&nbsp; [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NOHZ
 - 2026-12-07 11:52&nbsp;&nbsp; [mutex 与 rwsem 实现](/0767_Linux_Kernel_MutexRwsem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MutexRwsem
 - 2026-12-07 11:52&nbsp;&nbsp; [内核模块签名](/0700_Linux_Kernel_ModSign)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ModSign
 - 2026-12-07 11:52&nbsp;&nbsp; [memcg 实现](/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
@@ -1203,7 +1208,6 @@
 - 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
 - 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
 - 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
-- 2026-12-06 11:54&nbsp;&nbsp; [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Qdisc
 - 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
 - 2026-12-06 11:54&nbsp;&nbsp; [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPCongestion
 - 2026-12-06 11:54&nbsp;&nbsp; [TCP 状态机](/0751_Linux_Kernel_TCPState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPState
@@ -1211,20 +1215,16 @@
 - 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
 - 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
 - 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
-- 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
-- 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
-- 2026-12-06 11:44&nbsp;&nbsp; [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NOHZ
 - 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
 - 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
 - 2026-12-06 11:44&nbsp;&nbsp; [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedDomain
-- 2026-12-06 11:44&nbsp;&nbsp; [PELT 负载跟踪](/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
 - 2026-12-06 11:39&nbsp;&nbsp; [进程创建的开销](/0719_Linux_Kernel_ForkCost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkCost
 - 2026-12-06 11:39&nbsp;&nbsp; [协程与用户态线程](/0718_Linux_Kernel_Coroutine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Coroutine
 - 2026-12-06 11:39&nbsp;&nbsp; [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ELFLoad
