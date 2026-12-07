@@ -2,7 +2,7 @@
 Title | Linux Boot SystemdBoot
 -- | --
 Created @ | `2026-12-06T03:37:33Z`
-Updated @| `2026-12-06T03:37:33Z`
+Updated @| `2026-12-07T03:40:31Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/706)
 
@@ -72,7 +72,7 @@ BLS（Boot Loader Specification）+ `kernel-install`：新内核安装时自动�
 ukify build --linux=/boot/vmlinuz --initrd=/boot/initrd.img --cmdline='root=UUID=... quiet' --output=linux.efi
 ```
 
-UKI 配合 TPM 与 Secure Boot，见 Secure Boot 与 MOK、TPM 与度量启动。
+UKI 配合 TPM 与 Secure Boot，见 [Secure Boot 与 MOK](0707_Linux_Boot_SecureBoot.md)、[TPM 与度量启动](0777_Linux_Kernel_TPM.md)。
 
 ## 启动流程
 
@@ -97,5 +97,6 @@ flowchart LR
 
 - [systemd-boot 文档](https://www.freedesktop.org/software/systemd/man/latest/systemd-boot.html)
 - [Boot Loader Specification](https://uapi-group.org/specifications/specs/boot_loader_specification/)
+
 
 
