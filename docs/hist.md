@@ -4,6 +4,9 @@
 
 #### **Created**
 
+- 2026-12-07 11:35&nbsp;&nbsp; [服务器初始化清单](/0951_Linux_Practice_ServerInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:ServerInit
+- 2026-12-07 11:35&nbsp;&nbsp; [内核升级回滚](/0950_Linux_Migrate_KernelRollback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:KernelRollback
+- 2026-12-07 11:35&nbsp;&nbsp; [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:DistUpgrade
 - 2026-12-07 11:35&nbsp;&nbsp; [系统迁移与克隆](/0948_Linux_Migrate_Clone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:Clone
 - 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
 - 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow
@@ -952,6 +955,9 @@
 
 #### **Updated**
 
+- 2026-12-07 11:35&nbsp;&nbsp; [服务器初始化清单](/0951_Linux_Practice_ServerInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:ServerInit
+- 2026-12-07 11:35&nbsp;&nbsp; [内核升级回滚](/0950_Linux_Migrate_KernelRollback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:KernelRollback
+- 2026-12-07 11:35&nbsp;&nbsp; [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:DistUpgrade
 - 2026-12-07 11:35&nbsp;&nbsp; [系统迁移与克隆](/0948_Linux_Migrate_Clone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:Clone
 - 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
 - 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow

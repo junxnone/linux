@@ -7435,6 +7435,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Migrate DistUpgrade",
+      "group": 3,
+      "title": "发行版大版本升级",
+      "url": "https://junxnone.github.io/linux/#/0949_Linux_Migrate_DistUpgrade",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Migrate KernelRollback",
+      "group": 3,
+      "title": "内核升级回滚",
+      "url": "https://junxnone.github.io/linux/#/0950_Linux_Migrate_KernelRollback",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice ServerInit",
+      "group": 3,
+      "title": "服务器初始化清单",
+      "url": "https://junxnone.github.io/linux/#/0951_Linux_Practice_ServerInit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",

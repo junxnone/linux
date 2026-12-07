@@ -376,6 +376,8 @@
     - [GPL](/0193_Linux_License_GPL)
   - Migrate
     - [系统迁移与克隆](/0948_Linux_Migrate_Clone)
+    - [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)
+    - [内核升级回滚](/0950_Linux_Migrate_KernelRollback)
   - Ops
     - [告警与通知](/0633_Linux_Ops_Alerting)
     - [Ansible](/0627_Linux_Ops_Ansible)
@@ -461,6 +463,7 @@
     - [术语表](/0947_Linux_Practice_Glossary)
     - [Linux 面试题](/0943_Linux_Practice_InterviewQA)
     - [内核面试题](/0944_Linux_Practice_KernelInterviewQA)
+    - [服务器初始化清单](/0951_Linux_Practice_ServerInit)
     - [排错速查流程图](/0946_Linux_Practice_TroubleFlow)
   - RT
     - [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)
@@ -1001,4 +1004,4 @@
 - [Wiki History](/hist)
 
 ---
-<kbd><sub>@1135581207</sub></kbd>
+<kbd><sub>@1136181207</sub></kbd>
