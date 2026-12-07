@@ -960,6 +960,14 @@
 
 #### **Updated**
 
+- 2026-12-07 11:48&nbsp;&nbsp; [OpenWrt](/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
+- 2026-12-07 11:48&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
+- 2026-12-07 11:48&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
+- 2026-12-07 11:48&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
+- 2026-12-07 11:48&nbsp;&nbsp; [devres 托管资源](/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
+- 2026-12-07 11:48&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
+- 2026-12-07 11:48&nbsp;&nbsp; [等待队列](/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
+- 2026-12-07 11:48&nbsp;&nbsp; [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
 - 2026-12-07 11:47&nbsp;&nbsp; [UART 与 tty 子系统](/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
 - 2026-12-07 11:47&nbsp;&nbsp; [触摸屏驱动](/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
 - 2026-12-07 11:47&nbsp;&nbsp; [SD 与 MMC](/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
@@ -1094,7 +1102,6 @@
 - 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
 - 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
 - 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
-- 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
 - 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
 - 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
 - 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
@@ -1102,22 +1109,18 @@
 - 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
 - 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
 - 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
-- 2026-12-06 12:40&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
 - 2026-12-06 12:40&nbsp;&nbsp; [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
 - 2026-12-06 12:40&nbsp;&nbsp; [交叉编译工具链](/0872_Linux_Embedded_Toolchain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Toolchain
-- 2026-12-06 12:40&nbsp;&nbsp; [OpenWrt](/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
 - 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
 - 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
 - 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
 - 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
-- 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
 - 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
 - 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
 - 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
 - 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
-- 2026-12-06 12:30&nbsp;&nbsp; [V4L2 M2M 编解码](/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
 - 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
 - 2026-12-06 12:29&nbsp;&nbsp; [powertop](/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
 - 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
@@ -1127,7 +1130,6 @@
 - 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
 - 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
 - 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
-- 2026-12-06 12:26&nbsp;&nbsp; [hwmon](/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
 - 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
 - 2026-12-06 12:26&nbsp;&nbsp; [watchdog](/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
 - 2026-12-06 12:26&nbsp;&nbsp; [RTC](/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
@@ -1136,13 +1138,11 @@
 - 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
 - 2026-12-06 12:21&nbsp;&nbsp; [regmap](/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
 - 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
-- 2026-12-06 12:20&nbsp;&nbsp; [devres 托管资源](/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
 - 2026-12-06 12:20&nbsp;&nbsp; [完整字符设备实战](/0813_Linux_Driver_CharDemo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CharDemo
 - 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
 - 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
 - 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
 - 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
-- 2026-12-06 12:08&nbsp;&nbsp; [等待队列](/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
 - 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
