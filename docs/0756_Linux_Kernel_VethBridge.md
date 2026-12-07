@@ -2,7 +2,7 @@
 Title | Linux Kernel VethBridge
 -- | --
 Created @ | `2026-12-06T03:54:58Z`
-Updated @| `2026-12-06T03:54:58Z`
+Updated @| `2026-12-07T03:55:20Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/756)
 
@@ -89,7 +89,7 @@ flowchart LR
     D --> E["宿主 netfilter conntrack 物理网卡"]
 ```
 
-图中：容器流量要经过**两套协议栈**（容器内、宿主），加上 veth 传递、网桥、netfilter、conntrack，所以延迟/吞吐比宿主直接访问略低。**macvlan/ipvlan、SR-IOV、host 网络、XDP（Cilium）**能减少开销，见 容器网络模型 CNI。
+图中：容器流量要经过**两套协议栈**（容器内、宿主），加上 veth 传递、网桥、netfilter、conntrack，所以延迟/吞吐比宿主直接访问略低。**macvlan/ipvlan、SR-IOV、host 网络、XDP（Cilium）**能减少开销，见 [容器网络模型 CNI](0771_Linux_Cloud_CNI.md)。
 
 ## 常见问题
 
@@ -105,5 +105,6 @@ flowchart LR
 
 - `man ip-link`（veth）、`man bridge`
 - [内核文档 bridge](https://docs.kernel.org/networking/bridge.html)
+
 
 
