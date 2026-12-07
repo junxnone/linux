@@ -2,7 +2,7 @@
 Title | Linux Perf asyncprofiler
 -- | --
 Created @ | `2026-12-06T03:30:06Z`
-Updated @| `2026-12-06T03:30:06Z`
+Updated @| `2026-12-07T03:59:41Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/675)
 
@@ -58,7 +58,7 @@ flowchart LR
 - 颜色区分：Java（绿）、内联（青）、本地（黄）、内核（红）。
 - **JIT 内联**使栈看起来比源码浅；`-Xint` 才无内联但不代表生产。
 - `Interpreted` 帧多说明代码还没预热。
-- GC 线程（`G1 Conc#`）出现说明 GC 开销，对照 `-Xlog:gc`、内存泄漏案例 思路。
+- GC 线程（`G1 Conc#`）出现说明 GC 开销，对照 `-Xlog:gc`、[内存泄漏案例](0693_Linux_Perf_CaseMemLeak.md) 思路。
 - 通用读法见 [火焰图读法 CPU 篇](0649_Linux_Perf_FlameCPU.md)。
 
 ## 其他 JVM 工具
@@ -85,5 +85,6 @@ docker cp app:/tmp/out.html .
 ## Reference
 
 - [async-profiler](https://github.com/async-profiler/async-profiler)
+
 
 
