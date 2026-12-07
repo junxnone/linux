@@ -3,7 +3,7 @@
 | Title     | Linux Perf DPDK                                      |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:29:09Z`                               |
-| Updated @ | `2026-12-06T03:29:09Z`                               |
+| Updated @ | `2026-12-07T03:57:33Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/667) |
 
@@ -43,7 +43,7 @@ flowchart LR
 ``` bash
 # 1 IOMMU 与大页（启动参数）
 #   intel_iommu=on iommu=pt default_hugepagesz=1G hugepagesz=1G hugepages=8 isolcpus=2-7 nohz_full=2-7
-# 2 绑定网卡到 vfio-pci（见 VFIO 与 IOMMU）
+# 2 绑定网卡到 vfio-pci（见 [VFIO 与 IOMMU](0788_Linux_Virt_VFIO.md)）
 sudo modprobe vfio-pci
 sudo dpdk-devbind.py --status
 sudo dpdk-devbind.py --bind=vfio-pci 0000:03:00.0
@@ -62,7 +62,7 @@ HugePages 调优](0652_Linux_Perf_THP.md)。
 | 内核栈 + 调优                                | 通用，工具齐全，PPS 有上限，见 [网卡多队列 RSS RPS RFS](0663_Linux_Perf_NICQueues.md) |
 | [XDP / AF\_XDP](0665_Linux_Perf_XDP.md) | 内核内/近内核，保留驱动与工具，性能接近 DPDK                                           |
 | **DPDK**                                | 极限性能，需要独占网卡与核，运维与调试复杂                                               |
-| 智能网卡 / DPU / SR-IOV                     | 卸载到硬件，见 SR-IOV                                                      |
+| 智能网卡 / DPU / SR-IOV                     | 卸载到硬件，见 [SR-IOV](0789_Linux_Virt_SRIOV.md)                          |
 
 ## SPDK（存储）
 
