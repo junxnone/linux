@@ -2,14 +2,14 @@
 Title | Tools File inotify
 -- | --
 Created @ | `2026-12-06T02:56:19Z`
-Updated @| `2026-12-06T02:56:19Z`
+Updated @| `2026-12-07T04:03:58Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/522)
 
 ---
 # inotify 文件监控
 
-**inotify** 是内核提供的文件系统事件通知机制：应用订阅某个文件/目录，发生创建、修改、删除、移动等事件时内核主动通知，避免定时轮询扫描。IDE 自动刷新、`tail -f`、同步工具（syncthing、lsyncd）、热加载、构建监视器都用它。内核层见 inotify 与 fanotify。
+**inotify** 是内核提供的文件系统事件通知机制：应用订阅某个文件/目录，发生创建、修改、删除、移动等事件时内核主动通知，避免定时轮询扫描。IDE 自动刷新、`tail -f`、同步工具（syncthing、lsyncd）、热加载、构建监视器都用它。内核层见 [inotify 与 fanotify](0748_Linux_Kernel_Inotify.md)。
 
 ## 事件类型
 
@@ -91,5 +91,6 @@ flowchart LR
 ## Reference
 
 - `man 7 inotify`、[inotify-tools](https://github.com/inotify-tools/inotify-tools)
+
 
 
