@@ -960,6 +960,7 @@
 
 #### **Updated**
 
+- 2026-12-07 11:44&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
 - 2026-12-07 11:43&nbsp;&nbsp; [MySQL 与 MariaDB](/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
 - 2026-12-07 11:43&nbsp;&nbsp; [pstore 与 ramoops](/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
 - 2026-12-07 11:43&nbsp;&nbsp; [kmemleak](/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
@@ -1306,7 +1307,6 @@
 - 2026-12-06 11:19&nbsp;&nbsp; [Ansible](/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
 - 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
 - 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
-- 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
 - 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
 - 2026-12-06 11:18&nbsp;&nbsp; [Redis](/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
 - 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
