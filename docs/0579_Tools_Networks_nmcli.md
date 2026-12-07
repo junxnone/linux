@@ -2,7 +2,7 @@
 Title | Tools Networks nmcli
 -- | --
 Created @ | `2026-12-06T03:11:05Z`
-Updated @| `2026-12-06T03:11:05Z`
+Updated @| `2026-12-07T04:05:18Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/579)
 
@@ -58,7 +58,7 @@ nmcli connection show "SSID" | grep -i psk
 nmcli device wifi hotspot ifname wlan0 ssid MyAP password "12345678"    # 开热点
 ```
 
-Wi-Fi 底层见 Wi-Fi iw 与 wpa_supplicant。
+Wi-Fi 底层见 [Wi-Fi iw 与 wpa_supplicant](0580_Tools_Networks_WiFi.md)。
 
 ## 其它
 
@@ -93,5 +93,6 @@ flowchart LR
 ## Reference
 
 - `man nmcli`、`man nmcli-examples`
+
 
 
