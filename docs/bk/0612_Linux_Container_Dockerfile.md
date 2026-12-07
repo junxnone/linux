@@ -3,7 +3,7 @@
 | Title     | Linux Container Dockerfile                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:17:49Z`                               |
-| Updated @ | `2026-12-06T03:17:49Z`                               |
+| Updated @ | `2026-12-07T03:42:21Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/612) |
 
@@ -69,7 +69,7 @@ flowchart TD
 ``` bash
 docker build --pull -t app:1.0 .
 docker history app:1.0 ; docker image ls
-trivy image app:1.0                    # 漏洞扫描，见 Trivy 镜像扫描
+trivy image app:1.0                    # 漏洞扫描，见 [Trivy 镜像扫描](0916_Linux_Security_Trivy.md)
 hadolint Dockerfile                    # Dockerfile 静态检查
 docker run --read-only --cap-drop ALL --security-opt no-new-privileges app:1.0
 ```
