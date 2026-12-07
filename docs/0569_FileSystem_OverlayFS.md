@@ -2,14 +2,14 @@
 Title | FileSystem OverlayFS
 -- | --
 Created @ | `2026-12-06T03:08:23Z`
-Updated @| `2026-12-06T03:08:23Z`
+Updated @| `2026-12-07T03:38:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/569)
 
 ---
 # OverlayFS
 
-OverlayFS 是一种**联合文件系统**：把多个目录层叠成一个统一视图。下层（lowerdir）只读，上层（upperdir）可写，修改发生在上层，下层保持不变。它是 **Docker 容器镜像分层**的默认存储驱动，也用于 live CD 与只读根文件系统。内核实现见 OverlayFS 实现。
+OverlayFS 是一种**联合文件系统**：把多个目录层叠成一个统一视图。下层（lowerdir）只读，上层（upperdir）可写，修改发生在上层，下层保持不变。它是 **Docker 容器镜像分层**的默认存储驱动，也用于 live CD 与只读根文件系统。内核实现见 [OverlayFS 实现](0745_Linux_Kernel_OverlayFS.md)。
 
 ## 结构
 
@@ -64,7 +64,7 @@ sudo ls /var/lib/docker/overlay2/
 ## 应用
 
 - 容器与容器运行时（`runc`、`containerd`）的根文件系统。
-- **只读系统 + 可写层**：嵌入式设备 squashfs 根 + overlay（见 squashfs 与只读根文件系统）。
+- **只读系统 + 可写层**：嵌入式设备 squashfs 根 + overlay（见 [squashfs 与只读根文件系统](0873_Linux_Embedded_SquashfsRO.md)）。
 - Live USB：ISO 的只读层 + 内存/持久化可写层。
 
 ## 限制
@@ -76,5 +76,6 @@ sudo ls /var/lib/docker/overlay2/
 ## Reference
 
 - [内核文档 overlayfs](https://docs.kernel.org/filesystems/overlayfs.html)
+
 
 
