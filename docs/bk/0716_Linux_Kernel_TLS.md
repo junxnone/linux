@@ -3,7 +3,7 @@
 | Title     | Linux Kernel TLS                                     |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:38:53Z`                               |
-| Updated @ | `2026-12-06T03:38:53Z`                               |
+| Updated @ | `2026-12-07T03:54:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/716) |
 
@@ -60,7 +60,8 @@ objdump -d lib.so | grep tls_get_addr
 ```
 
 `.tdata`（已初始化 TLS 模板）与 `.tbss`（零初始化）节在线程创建时被**复制/清零**到每线程的 TLS 块中。动态库用
-`dlopen` 加载后的 TLS 由动态链接器（`ld.so`）在 `dtv`（动态线程向量）中管理，见 ELF 加载与动态链接。
+`dlopen` 加载后的 TLS 由动态链接器（`ld.so`）在 `dtv`（动态线程向量）中管理，见 [ELF
+加载与动态链接](0717_Linux_Kernel_ELFLoad.md)。
 
 ## 内核视角
 
@@ -69,18 +70,19 @@ objdump -d lib.so | grep tls_get_addr
   - `arch_prctl(ARCH_SET_FS, addr)`：glibc 在进程启动时为主线程设置。
   - 上下文切换时保存/恢复 `FS/GS` 基址，见 [fork exec
     clone](0368_Linux_Kernel_ForkExecClone.md)、[task\_struct](0367_Linux_Kernel_TaskStruct.md)。
-  - 内核自己的"每 CPU 变量"（`GS` 基址指向 per-CPU 区）是类似概念，见 per-CPU 变量。
+  - 内核自己的"每 CPU 变量"（`GS` 基址指向 per-CPU 区）是类似概念，见 [per-CPU
+    变量](0763_Linux_Kernel_PerCPU.md)。
 
 ## 典型坑
 
-| 问题                     | 说明                                                                  |
-| ---------------------- | ------------------------------------------------------------------- |
-| 线程池里复用线程时 TLS 状态**残留** | `thread_local` 对象在线程退出才析构；池化线程会持有旧数据                                |
-| 协程/用户态调度与 TLS          | 协程切换线程后 TLS 地址可能变（编译器缓存 `fs:` 基址导致错误），见 协程与用户态线程                    |
-| `dlopen` 的库用大量 TLS     | 全局动态 TLS 有静态预留空间限制（`GLIBC_TUNABLES=glibc.rtld.optional_static_tls`） |
-| 内存占用                   | 每线程一份副本，大对象 × 线程数                                                   |
-| 在信号处理函数中使用 TLS         | 安全性依实现而定，避免                                                         |
-| 静态链接/musl 实现差异         | 动态模型细节不同                                                            |
+| 问题                     | 说明                                                                                 |
+| ---------------------- | ---------------------------------------------------------------------------------- |
+| 线程池里复用线程时 TLS 状态**残留** | `thread_local` 对象在线程退出才析构；池化线程会持有旧数据                                               |
+| 协程/用户态调度与 TLS          | 协程切换线程后 TLS 地址可能变（编译器缓存 `fs:` 基址导致错误），见 [协程与用户态线程](0718_Linux_Kernel_Coroutine.md) |
+| `dlopen` 的库用大量 TLS     | 全局动态 TLS 有静态预留空间限制（`GLIBC_TUNABLES=glibc.rtld.optional_static_tls`）                |
+| 内存占用                   | 每线程一份副本，大对象 × 线程数                                                                  |
+| 在信号处理函数中使用 TLS         | 安全性依实现而定，避免                                                                        |
+| 静态链接/musl 实现差异         | 动态模型细节不同                                                                           |
 
 ## Reference
 
