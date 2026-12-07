@@ -960,6 +960,7 @@
 
 #### **Updated**
 
+- 2026-12-07 11:49&nbsp;&nbsp; [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SCMRights
 - 2026-12-07 11:49&nbsp;&nbsp; [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
 - 2026-12-07 11:49&nbsp;&nbsp; [D-Bus](/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
 - 2026-12-07 11:49&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
@@ -1185,7 +1186,6 @@
 - 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
 - 2026-12-06 11:55&nbsp;&nbsp; [seqlock](/0762_Linux_Kernel_Seqlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Seqlock
 - 2026-12-06 11:55&nbsp;&nbsp; [共享内存性能对比](/0761_Linux_IPC_ShmPerf)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:ShmPerf
-- 2026-12-06 11:55&nbsp;&nbsp; [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SCMRights
 - 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
 - 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
 - 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
