@@ -3,7 +3,7 @@
 | Title     | Linux Security cosign                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:27:23Z`                               |
-| Updated @ | `2026-12-07T03:27:23Z`                               |
+| Updated @ | `2026-12-07T04:00:59Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/917) |
 
@@ -59,7 +59,8 @@ cosign sign-blob --key cosign.key file.tgz --output-signature file.sig        # 
 1.  构建并推送镜像，得到 digest，见 [镜像构建 CI](0900_Linux_Cloud_ImageCI.md)。
 2.  扫描通过后 **cosign 签名**，附加 **SBOM** 与
     **provenance**（`actions/attest-build-provenance`、SLSA），见
-    SBOM、[Trivy 镜像扫描](0916_Linux_Security_Trivy.md)。
+    [SBOM](0918_Security_SBOM.md)、[Trivy
+    镜像扫描](0916_Linux_Security_Trivy.md)。
 3.  **部署端强制验证**：Kubernetes admission（**Kyverno `verifyImages`**、Sigstore
     **policy-controller**、Connaisseur、Gatekeeper），未签名/身份不符的镜像**拒绝运行**。
 
