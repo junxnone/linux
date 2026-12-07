@@ -3,7 +3,7 @@
 | Title     | Linux Debug SysRq                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:32:31Z`                               |
-| Updated @ | `2026-12-06T03:32:31Z`                               |
+| Updated @ | `2026-12-07T03:43:21Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/686) |
 
@@ -97,7 +97,8 @@ KEY_B`。
 
   - 安全考虑：本地有物理访问者可用，生产服务器可限制为只允许 sync/重启（`176`）。
   - 部分键盘/笔记本需要 `Fn`；SysRq 键即 PrtSc。
-  - 内核完全冻结（中断关闭）时 SysRq 无效，需要硬件复位或 NMI watchdog，见 watchdog 与软死锁检测。
+  - 内核完全冻结（中断关闭）时 SysRq 无效，需要硬件复位或 NMI watchdog，见 [watchdog
+    与软死锁检测](0727_Linux_Kernel_Watchdog.md)。
 
 ## Reference
 
