@@ -3,7 +3,7 @@
 | Title     | Linux Debug coredumpctl                              |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:32:45Z`                               |
-| Updated @ | `2026-12-06T03:32:45Z`                               |
+| Updated @ | `2026-12-07T03:43:35Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/688) |
 
@@ -97,8 +97,8 @@ DEBUGINFOD_URLS=https://debuginfod.ubuntu.com`。
 | SIGFPE (8)   | 算术异常                           |
 | SIGILL (4)   | 非法指令（CPU 指令集不匹配）               |
 
-gdb 调试见 gdb 调试\](0350\_Linux\_Debug\_gdb.md)，更多崩溃分析 \[AddressSanitizer
-崩溃分析。
+gdb 调试见 [gdb 调试](0350_Linux_Debug_gdb.md)，更多崩溃分析 [AddressSanitizer
+崩溃分析](0689_Linux_Debug_ASan.md)。
 
 ## 注意
 
