@@ -3,7 +3,7 @@
 | Title     | Linux Driver hwmon                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:26:31Z`                               |
-| Updated @ | `2026-12-06T04:26:31Z`                               |
+| Updated @ | `2026-12-07T03:48:33Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/831) |
 
@@ -60,14 +60,14 @@ hdev = devm_hwmon_device_register_with_info(dev, "mychip", d, &my_chip, NULL);
 
 ## 常见来源
 
-| 芯片/驱动                       | 说明                                                       |
-| --------------------------- | -------------------------------------------------------- |
-| `coretemp`、`k10temp`        | CPU 核心/封装温度                                              |
-| `nvme`、`drivetemp`          | SSD / SATA 盘温度，见 [SMART 磁盘健康](0263_Tools_OS_smartctl.md) |
-| Super I/O（`nct6775`、`it87`） | 主板温度/电压/风扇，需 `sensors-detect` 指示                         |
-| BMC/IPMI                    | `ipmitool sensor`，见 ipmitool 与 BMC                       |
-| `amdgpu`、`nvidia-smi`       | GPU 温度/功耗，见 nvidia-smi 与 nvtop                           |
-| PMIC/ADC、`ina2xx`（电流功率监测）   | 嵌入式功耗测量                                                  |
+| 芯片/驱动                       | 说明                                                              |
+| --------------------------- | --------------------------------------------------------------- |
+| `coretemp`、`k10temp`        | CPU 核心/封装温度                                                     |
+| `nvme`、`drivetemp`          | SSD / SATA 盘温度，见 [SMART 磁盘健康](0263_Tools_OS_smartctl.md)        |
+| Super I/O（`nct6775`、`it87`） | 主板温度/电压/风扇，需 `sensors-detect` 指示                                |
+| BMC/IPMI                    | `ipmitool sensor`，见 [ipmitool 与 BMC](0840_Tools_OS_ipmitool.md) |
+| `amdgpu`、`nvidia-smi`       | GPU 温度/功耗，见 [nvidia-smi 与 nvtop](0842_Tools_OS_nvidiasmi.md)    |
+| PMIC/ADC、`ina2xx`（电流功率监测）   | 嵌入式功耗测量                                                         |
 
 ## 监控与告警
 
