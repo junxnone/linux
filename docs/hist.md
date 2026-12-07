@@ -960,6 +960,12 @@
 
 #### **Updated**
 
+- 2026-12-07 11:55&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
+- 2026-12-07 11:55&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
+- 2026-12-07 11:55&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
+- 2026-12-07 11:55&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
+- 2026-12-07 11:55&nbsp;&nbsp; [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
+- 2026-12-07 11:55&nbsp;&nbsp; [进程状态机](/0714_Linux_Kernel_TaskState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskState
 - 2026-12-07 11:54&nbsp;&nbsp; [线程本地存储 TLS](/0716_Linux_Kernel_TLS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TLS
 - 2026-12-07 11:54&nbsp;&nbsp; [TCP 状态机](/0751_Linux_Kernel_TCPState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPState
 - 2026-12-07 11:54&nbsp;&nbsp; [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPCongestion
@@ -1191,8 +1197,6 @@
 - 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
 - 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
 - 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
-- 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
-- 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
 - 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
 - 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
 - 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
@@ -1215,26 +1219,22 @@
 - 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
 - 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
 - 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
-- 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
 - 2026-12-06 11:54&nbsp;&nbsp; [netlink](/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
 - 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
 - 2026-12-06 11:54&nbsp;&nbsp; [IP 层与路由查找](/0750_Linux_Kernel_IPRoute)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IPRoute
 - 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
 - 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
-- 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
 - 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
 - 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
-- 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
 - 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
 - 2026-12-06 11:39&nbsp;&nbsp; [进程创建的开销](/0719_Linux_Kernel_ForkCost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkCost
 - 2026-12-06 11:39&nbsp;&nbsp; [协程与用户态线程](/0718_Linux_Kernel_Coroutine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Coroutine
 - 2026-12-06 11:39&nbsp;&nbsp; [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ELFLoad
 - 2026-12-06 11:38&nbsp;&nbsp; [进程组与会话](/0715_Linux_Kernel_ProcessGroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcessGroup
-- 2026-12-06 11:38&nbsp;&nbsp; [进程状态机](/0714_Linux_Kernel_TaskState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskState
 - 2026-12-06 11:38&nbsp;&nbsp; [glibc 封装与 syscall 函数](/0713_Linux_Kernel_GlibcSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:GlibcSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
 - 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
