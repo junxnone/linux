@@ -960,6 +960,11 @@
 
 #### **Updated**
 
+- 2026-12-07 12:04&nbsp;&nbsp; [DHCP 与 dnsmasq](/0583_Tools_Networks_DHCPdnsmasq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DHCPdnsmasq
+- 2026-12-07 12:03&nbsp;&nbsp; [inotify 文件监控](/0522_Tools_File_inotify)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:inotify
+- 2026-12-07 12:03&nbsp;&nbsp; [pkg-config](/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
+- 2026-12-07 12:03&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
+- 2026-12-07 12:03&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
 - 2026-12-07 12:03&nbsp;&nbsp; [readelf objdump nm](/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
 - 2026-12-07 12:03&nbsp;&nbsp; [rkhunter 与 chkrootkit](/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
 - 2026-12-07 12:03&nbsp;&nbsp; [openssl 与证书](/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
@@ -1343,7 +1348,6 @@
 - 2026-12-06 11:11&nbsp;&nbsp; [网络命名空间实验](/0586_Tools_Networks_Netns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Netns
 - 2026-12-06 11:11&nbsp;&nbsp; [HAProxy](/0585_Tools_Networks_HAProxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:HAProxy
 - 2026-12-06 11:11&nbsp;&nbsp; [Nginx 反向代理](/0584_Tools_Networks_Nginx)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Nginx
-- 2026-12-06 11:11&nbsp;&nbsp; [DHCP 与 dnsmasq](/0583_Tools_Networks_DHCPdnsmasq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DHCPdnsmasq
 - 2026-12-06 11:11&nbsp;&nbsp; [WireGuard 配置](/0582_Tools_Networks_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WireGuard
 - 2026-12-06 11:11&nbsp;&nbsp; [OpenVPN](/0581_Tools_Networks_OpenVPN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:OpenVPN
 - 2026-12-06 11:11&nbsp;&nbsp; [Wi-Fi iw 与 wpa_supplicant](/0580_Tools_Networks_WiFi)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WiFi
@@ -1371,12 +1375,9 @@
 - 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
 - 2026-12-06 11:05&nbsp;&nbsp; [expect](/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
 - 2026-12-06 11:05&nbsp;&nbsp; [time 与 timeout](/0553_Tools_Misc_time)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:time
-- 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
 - 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
 - 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
-- 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
 - 2026-12-06 11:04&nbsp;&nbsp; [ccache](/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
-- 2026-12-06 11:04&nbsp;&nbsp; [pkg-config](/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
 - 2026-12-06 11:03&nbsp;&nbsp; [Makefile 编写](/0545_Tools_Dev_Makefile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Makefile
 - 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
 - 2026-12-06 11:01&nbsp;&nbsp; [lftp](/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
@@ -1400,7 +1401,6 @@
 - 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
 - 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
 - 2026-12-06 10:56&nbsp;&nbsp; [rclone](/0523_Tools_File_rclone)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rclone
-- 2026-12-06 10:56&nbsp;&nbsp; [inotify 文件监控](/0522_Tools_File_inotify)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:inotify
 - 2026-12-06 10:56&nbsp;&nbsp; [硬链接与软链接](/0521_Tools_File_Links)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:Links
 - 2026-12-06 10:55&nbsp;&nbsp; [fd 与 ripgrep](/0519_Tools_File_fdrg)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:fdrg
 - 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
