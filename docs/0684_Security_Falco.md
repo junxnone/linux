@@ -2,14 +2,14 @@
 Title | Security Falco
 -- | --
 Created @ | `2026-12-06T03:32:17Z`
-Updated @| `2026-12-06T03:32:17Z`
+Updated @| `2026-12-07T04:02:16Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/684)
 
 ---
 # Tracee 与 Falco
 
-**Falco**（CNCF）与 **Tracee**（Aqua）是基于 **eBPF** 的**运行时安全检测**工具：监视系统调用与内核事件，按**规则**识别可疑行为（容器逃逸、读敏感文件、异常 shell、反向连接），并告警。它们是 OSSEC 与 Wazuh 这类主机 IDS 的云原生补充。
+**Falco**（CNCF）与 **Tracee**（Aqua）是基于 **eBPF** 的**运行时安全检测**工具：监视系统调用与内核事件，按**规则**识别可疑行为（容器逃逸、读敏感文件、异常 shell、反向连接），并告警。它们是 [OSSEC 与 Wazuh](0914_Security_Wazuh.md) 这类主机 IDS 的云原生补充。
 
 ## 工作原理
 
@@ -64,7 +64,7 @@ tracee --events execve,openat --filter container
 | -- | -- | -- |
 | 来源 | Sysdig → CNCF | Aqua Security |
 | 规则 | YAML 条件表达式 | Go/Rego 签名 |
-| 驱动 | modern eBPF（CO-RE，见 BTF 与 CO-RE） | eBPF CO-RE |
+| 驱动 | modern eBPF（CO-RE，见 [BTF 与 CO-RE](0778_Linux_Kernel_BTFCORE.md)） | eBPF CO-RE |
 | 生态 | K8s 审计日志插件、Falcosidekick | 与 Aqua 平台集成 |
 
 ## 典型检测
@@ -81,13 +81,14 @@ tracee --events execve,openat --filter container
 ## 实践建议
 
 1. 先**观察模式**运行，收集误报，再调规则；用 `macro`/`list` 管理白名单。
-2. 告警要有**处置流程**，见 应急响应流程。
-3. 与 seccomp、AppArmor 组合（**预防 + 检测**），见 seccomp profile。
+2. 告警要有**处置流程**，见 [应急响应流程](0923_Security_IncidentResponse.md)。
+3. 与 seccomp、AppArmor 组合（**预防 + 检测**），见 [seccomp profile](0922_Security_seccompProfile.md)。
 4. 性能开销通常 < 5%，高事件量（`open`/`read`）要过滤。
 
 ## Reference
 
 - [Falco](https://falco.org/docs/)
 - [Tracee](https://aquasecurity.github.io/tracee/)
+
 
 
