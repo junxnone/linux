@@ -2,7 +2,7 @@
 Title | Linux Embedded SquashfsRO
 -- | --
 Created @ | `2026-12-06T04:40:20Z`
-Updated @| `2026-12-06T04:40:20Z`
+Updated @| `2026-12-07T03:49:01Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/873)
 
@@ -78,7 +78,7 @@ exec switch_root /newroot /sbin/init
 | fstab | `/ ro`；`/etc/fstab` 中 `tmpfs /var/log tmpfs ...` |
 | systemd | `systemd-remount-fs`、`StateDirectory`、`ProtectSystem=strict` 配合 |
 | 不要 `fsck`/`discard` | 只读不需要 |
-| 软件更新 | **整体替换 squashfs**（A/B 分区，原子切换），见 OTA 升级 RAUC 与 SWUpdate |
+| 软件更新 | **整体替换 squashfs**（A/B 分区，原子切换），见 [OTA 升级 RAUC 与 SWUpdate](0874_Linux_Embedded_OTA.md) |
 | 磨损 | 减少对 Flash 写入（[MTD 与 Flash](0832_Linux_Driver_MTD.md)）：日志到内存、周期同步 |
 
 ## 完整性：dm-verity
@@ -88,7 +88,7 @@ veritysetup format rootfs.squashfs rootfs.hash                  # 生成哈希�
 # 内核命令行：root=/dev/dm-0 dm-mod.create="vroot,,,ro,0 <sectors> verity 1 /dev/mmcblk0p2 /dev/mmcblk0p3 4096 4096 <data_blocks> 1 sha256 <root_hash> <salt>"
 ```
 
-只读 squashfs + dm-verity 保证**根文件系统未被篡改**，见 [dm-verity 与 fscrypt](0747_Linux_Kernel_VerityFscrypt.md)、Verified Boot。
+只读 squashfs + dm-verity 保证**根文件系统未被篡改**，见 [dm-verity 与 fscrypt](0747_Linux_Kernel_VerityFscrypt.md)、[Verified Boot](0875_Linux_Embedded_VerifiedBoot.md)。
 
 ## 对比其他只读/压缩方案
 
@@ -115,5 +115,6 @@ unsquashfs -s rootfs.squashfs                                    # 超级块信�
 
 - [内核文档 SquashFS](https://docs.kernel.org/filesystems/squashfs.html)
 - [EROFS](https://docs.kernel.org/filesystems/erofs.html)
+
 
 
