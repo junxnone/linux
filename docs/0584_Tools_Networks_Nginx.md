@@ -2,7 +2,7 @@
 Title | Tools Networks Nginx
 -- | --
 Created @ | `2026-12-06T03:11:41Z`
-Updated @| `2026-12-06T03:11:41Z`
+Updated @| `2026-12-07T04:04:56Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/584)
 
@@ -75,7 +75,7 @@ server {
 }
 ```
 
-证书可用 Let's Encrypt 与 certbot 获取。
+证书可用 [Let's Encrypt 与 certbot](0601_Security_LetsEncrypt.md) 获取。
 
 ## 常用指令
 
@@ -97,10 +97,11 @@ server {
 - **后端拿到的是 127.0.0.1**：没设置 `X-Forwarded-For`/`X-Real-IP`，应用需要读取该头。
 - `proxy_pass` 带不带末尾 `/` 会影响 URI 改写：`proxy_pass http://b/;` 会去掉 location 前缀。
 
-多后端和高可用见 Nginx 负载均衡、HAProxy。
+多后端和高可用见 [Nginx 负载均衡](0904_Linux_Cloud_Nginx_LB.md)、[HAProxy](0585_Tools_Networks_HAProxy.md)。
 
 ## Reference
 
 - [Nginx 文档](https://nginx.org/en/docs/)
+
 
 
