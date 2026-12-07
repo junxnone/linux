@@ -3,7 +3,7 @@
 | Title     | Linux systemd Analyze                                |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:07:47Z`                               |
-| Updated @ | `2026-12-06T03:07:47Z`                               |
+| Updated @ | `2026-12-07T04:01:55Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/564) |
 
@@ -80,8 +80,8 @@ systemd-analyze log-level debug                               # 动态调整 sys
 ## 注意
 
   - 容器里 `systemd-analyze` 通常不可用。
-  - 配合 journalctl\](0257\_Tools\_OS\_journalctl.md) 的 `-b`
-    查看本次启动日志；启动更多优化见 \[启动耗时优化。
+  - 配合 [journalctl](0257_Tools_OS_journalctl.md) 的 `-b` 查看本次启动日志；启动更多优化见
+    [启动耗时优化](0709_Linux_Boot_Optimize.md)。
 
 ## Reference
 
