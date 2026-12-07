@@ -1009,6 +1009,33 @@
       "childLinks": []
     },
     {
+      "id": "linux Security seccompProfile",
+      "group": 2,
+      "title": "seccomp profile",
+      "url": "https://junxnone.github.io/linux/#/0922_Security_seccompProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security IncidentResponse",
+      "group": 2,
+      "title": "应急响应流程",
+      "url": "https://junxnone.github.io/linux/#/0923_Security_IncidentResponse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Volatility",
+      "group": 2,
+      "title": "取证 Volatility",
+      "url": "https://junxnone.github.io/linux/#/0924_Security_Volatility",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -9046,6 +9073,27 @@
     {
       "source": "linux Security",
       "target": "linux Security gVisorKata",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security seccompProfile",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security IncidentResponse",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Volatility",
       "value": 2,
       "visible": true,
       "expand": true
