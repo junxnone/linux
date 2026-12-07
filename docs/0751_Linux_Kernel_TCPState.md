@@ -2,7 +2,7 @@
 Title | Linux Kernel TCPState
 -- | --
 Created @ | `2026-12-06T03:54:12Z`
-Updated @| `2026-12-06T03:54:12Z`
+Updated @| `2026-12-07T03:54:52Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/751)
 
@@ -95,11 +95,12 @@ nstat -az | grep -E 'ListenOverflows|ListenDrops|TCPReqQFullDrop|SyncookiesSent'
 | 半关闭 | 一方 `shutdown(SHUT_WR)` 后仍可读 |
 | keepalive | 空闲探测死连接 `tcp_keepalive_time`（默认 7200s） |
 
-抓包验证见 tcpdump](0273_Tools_Networks_tcpdump.md)；拥塞与重传见 [TCP 拥塞控制。
+抓包验证见 [tcpdump](0273_Tools_Networks_tcpdump.md)；拥塞与重传见 [TCP 拥塞控制](0752_Linux_Kernel_TCPCongestion.md)。
 
 ## Reference
 
 - RFC 9293 (TCP)
 - 《TCP/IP Illustrated, Vol.1》
+
 
 
