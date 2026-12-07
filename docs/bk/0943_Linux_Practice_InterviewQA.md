@@ -3,7 +3,7 @@
 | Title     | Linux Practice InterviewQA                           |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-07T03:34:54Z`                               |
-| Updated @ | `2026-12-07T03:34:54Z`                               |
+| Updated @ | `2026-12-07T04:00:30Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/943) |
 
@@ -11,7 +11,9 @@
 
 # Linux 面试题
 
-Linux 运维/开发面试的高频题，按主题整理，每题给出回答要点。内核层面的题见 内核面试题，命令见 命令速查表。
+Linux 运维/开发面试的高频题，按主题整理，每题给出回答要点。内核层面的题见
+[内核面试题](0944_Linux_Practice_KernelInterviewQA.md)，命令见
+[命令速查表](0945_Linux_Practice_CheatSheet.md)。
 
 ## 基础与进程
 
