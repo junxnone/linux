@@ -960,6 +960,10 @@
 
 #### **Updated**
 
+- 2026-12-07 11:56&nbsp;&nbsp; [Ansible](/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
+- 2026-12-07 11:56&nbsp;&nbsp; [告警与通知](/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
+- 2026-12-07 11:56&nbsp;&nbsp; [内核升级回滚](/0950_Linux_Migrate_KernelRollback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:KernelRollback
+- 2026-12-07 11:56&nbsp;&nbsp; [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:DistUpgrade
 - 2026-12-07 11:56&nbsp;&nbsp; [thermal 框架](/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
 - 2026-12-07 11:56&nbsp;&nbsp; [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
 - 2026-12-07 11:55&nbsp;&nbsp; [无线 mac80211](/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
@@ -1113,8 +1117,6 @@
 - 2026-12-07 11:36&nbsp;&nbsp; [自建 CI 服务器](/0953_Linux_Practice_CIServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:CIServer
 - 2026-12-07 11:36&nbsp;&nbsp; [家庭网关与旁路由](/0952_Linux_Practice_HomeGateway)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:HomeGateway
 - 2026-12-07 11:35&nbsp;&nbsp; [服务器初始化清单](/0951_Linux_Practice_ServerInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:ServerInit
-- 2026-12-07 11:35&nbsp;&nbsp; [内核升级回滚](/0950_Linux_Migrate_KernelRollback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:KernelRollback
-- 2026-12-07 11:35&nbsp;&nbsp; [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:DistUpgrade
 - 2026-12-07 11:35&nbsp;&nbsp; [系统迁移与克隆](/0948_Linux_Migrate_Clone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Migrate :bookmark:Clone
 - 2026-12-07 11:35&nbsp;&nbsp; [术语表](/0947_Linux_Practice_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:Glossary
 - 2026-12-07 11:35&nbsp;&nbsp; [排错速查流程图](/0946_Linux_Practice_TroubleFlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Practice :bookmark:TroubleFlow
@@ -1301,13 +1303,11 @@
 - 2026-12-06 11:22&nbsp;&nbsp; [Little 定律与排队论](/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
 - 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
 - 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
-- 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
 - 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
 - 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
 - 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
 - 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
 - 2026-12-06 11:19&nbsp;&nbsp; [Terraform](/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform
-- 2026-12-06 11:19&nbsp;&nbsp; [Ansible](/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
 - 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
 - 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
 - 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
