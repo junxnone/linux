@@ -2,7 +2,7 @@
 Title | Linux Perf RDT
 -- | --
 Created @ | `2026-12-06T03:24:18Z`
-Updated @| `2026-12-06T03:24:18Z`
+Updated @| `2026-12-07T03:59:06Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/648)
 
@@ -68,7 +68,7 @@ flowchart LR
 - **云与容器平台**：Kubernetes（`resctrl` 支持、Intel RDT Operator）、`containerd` RDT 支持。
 - **电信 NFV / DPDK**：保证数据面核心的缓存不被控制面污染，配合 [isolcpus 与 CPU 隔离](0645_Linux_Perf_isolcpus.md)。
 - **混合部署**：在线（延迟敏感）与离线（批处理）任务共置。
-- 与 numactl 与 NUMA 调优 一起考虑内存位置。
+- 与 [numactl 与 NUMA 调优](0650_Linux_Perf_numactl.md) 一起考虑内存位置。
 
 ## 观察效果
 
@@ -90,5 +90,6 @@ sudo pqos -m all:<PID>               # 监控
 
 - [内核文档 resctrl](https://docs.kernel.org/arch/x86/resctrl.html)
 - [intel-cmt-cat](https://github.com/intel/intel-cmt-cat)
+
 
 
