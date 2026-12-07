@@ -3,7 +3,7 @@
 | Title     | Linux Driver GPUVirt                                 |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:34:26Z`                               |
-| Updated @ | `2026-12-06T04:34:26Z`                               |
+| Updated @ | `2026-12-07T03:45:45Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/855) |
 
@@ -68,13 +68,13 @@ echo "options vfio-pci ids=10de:2204,10de:1aef" | sudo tee /etc/modprobe.d/vfio.
 
 ## 多租户云 GPU
 
-| 需求       | 方案                                                                      |
-| -------- | ----------------------------------------------------------------------- |
-| 强隔离与 SLA | **MIG / SR-IOV / 整卡直通**                                                 |
-| 提高利用率    | 时间切片、MPS、vGPU（需评估干扰），见 [GPU 调度与 cgroup](0853_Linux_Driver_GPUCgroup.md) |
-| 容器（K8s）  | device plugin + MIG；GPU Operator，见 GPU 容器 nvidia-container-toolkit      |
-| 实时迁移     | 直通难；vGPU/virtio-gpu 可迁移（VFIO migration 在发展）                             |
-| 安全       | 显存清零、固件/驱动隔离、侧信道（GPU.zip 类研究）                                           |
+| 需求       | 方案                                                                                                     |
+| -------- | ------------------------------------------------------------------------------------------------------ |
+| 强隔离与 SLA | **MIG / SR-IOV / 整卡直通**                                                                                |
+| 提高利用率    | 时间切片、MPS、vGPU（需评估干扰），见 [GPU 调度与 cgroup](0853_Linux_Driver_GPUCgroup.md)                                |
+| 容器（K8s）  | device plugin + MIG；GPU Operator，见 [GPU 容器 nvidia-container-toolkit](0934_Linux_AI_NvidiaContainer.md) |
+| 实时迁移     | 直通难；vGPU/virtio-gpu 可迁移（VFIO migration 在发展）                                                            |
+| 安全       | 显存清零、固件/驱动隔离、侧信道（GPU.zip 类研究）                                                                          |
 
 ## 性能与排错
 
