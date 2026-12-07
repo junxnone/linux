@@ -2,7 +2,7 @@
 Title | Linux RoadMap
 -- | --
 Created @ | `2024-06-21T18:04:04Z`
-Updated @| `2026-12-07T03:58:21Z`
+Updated @| `2026-12-07T05:17:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
@@ -10,6 +10,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 # [Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)
 
 > 硬件与系统相关条目（命令行工具、内存与 NUMA、perf、UEFI、启动与硬件接口）与 [硬件 RoadMap](https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap) 互相引用；带链接的条目指向该系列文章。
+
+> 学习顺序：1 入门 → 2 命令行 → 3 系统管理 → 4 内核基础（含系统编程）→ 5 性能与排错 → 6 驱动与内核开发 → 7 云原生与运维实践 → 8 安全进阶 → 9 AI 与异构计算环境 → 10 综合实战与速查。后一层默认以前一层为先修；标「待补充」的条目是路线中已规划、尚未成文的知识点。
 
 ## 1 入门
 
@@ -22,6 +24,10 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Unix 哲学与一切皆文件](/0474_Linux_Basic_Philosophy)
   - [x] [Linux 常用术语表](/0475_Linux_Basic_Glossary)
   - [x] [Linux 学习路线](/0476_Linux_Basic_LearningPath)
+  - [ ] 操作系统基本概念 进程 内存 文件（待补充）
+  - [ ] 计算机硬件基础 CPU 内存 存储 总线（待补充）
+  - [ ] Linux 典型应用场景 服务器 嵌入式 桌面 云（待补充）
+  - [ ] 开源社区与提问的艺术（待补充）
 - 发行版
   - [x] [Ubuntu](/0120_Ubuntu)
   - [x] [CentOS](/0107_Desktop_CentOS)
@@ -43,6 +49,9 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [云服务器初始化](/0485_Linux_Install_CloudServer)
   - [x] [cloud-init](/0486_Linux_Install_CloudInit)
   - [x] [Kickstart 与 preseed 自动安装](/0487_Linux_Install_Kickstart)
+  - [ ] 桌面版与服务器版选择（待补充）
+  - [ ] BIOS UEFI 设置与启动顺序（待补充）
+  - [ ] Live USB 试用与硬件兼容检查（待补充）
 - 第一次使用
   - [x] [终端与 Shell 的区别](/0198_Tools_Shell_Terminal)
   - [x] [目录结构 FHS](/0199_Linux_FHS)
@@ -52,6 +61,12 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [终端模拟器与字体](/0488_Linux_Basic_Terminal)
   - [x] [locale 与字符编码](/0489_Linux_Basic_Locale)
   - [x] [常用目录与配置文件速查](/0490_Linux_Basic_ConfigFiles)
+  - [ ] 文件类型与 ls -l 输出解读（待补充）
+  - [ ] 设备文件与 /dev 目录（待补充）
+  - [ ] 命令格式 选项与参数约定（待补充）
+  - [ ] 关机 重启与会话管理（待补充）
+  - [ ] Vi 生存指南 最小编辑技能（待补充）
+  - [ ] 提示符 root 与普通用户（待补充）
 - 文件权限
   - [x] [权限位 rwx](/0184_Linux_Permission)
   - [x] [chmod chown umask](/0184_Linux_Permission)
@@ -70,6 +85,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [密码策略与 chage](/0496_Linux_User_chage)
   - [x] [锁定与删除用户](/0497_Linux_User_LockDelete)
 - 软件管理
+  - [ ] 包管理概念 依赖 仓库 签名（待补充）
   - [x] [APT 包管理](/0015_Ubuntu_APT)
   - [x] [APT 源](/0119_Ubuntu_APT_Source)
   - [x] [snap](/0021_Tools_OS_snap)
@@ -91,6 +107,16 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 
 - 总览
   - [x] [Linux Tools 总览](/0059_Tools)
+- 编辑器
+  - [x] [Vi](/0039_Tools_Text_Vi)
+  - [x] [Vi UseCase](/0018_Tools_Text_Vi_UseCase)
+  - [x] [Vi Plugins](/0017_Tools_Text_Vi_Plugins)
+  - [x] [nano](/0233_Tools_Text_nano)
+  - [x] [Vim 配置](/0234_Tools_Text_Vi_Config)
+  - [x] [Emacs](/0534_Tools_Text_Emacs)
+  - [x] [Neovim](/0535_Tools_Text_Neovim)
+  - [x] [VS Code Remote SSH](/0536_Tools_Text_VSCodeRemote)
+  - [x] [EditorConfig](/0537_Tools_Text_EditorConfig)
 - Shell
   - [x] [Shell](/0134_Tools_Shell)
   - [x] [快捷键](/0135_Tools_Shell_hotkey)
@@ -108,23 +134,10 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [命令补全机制](/0509_Tools_Shell_Completion)
   - [x] [fzf 与 zoxide](/0510_Tools_Shell_fzf)
   - [x] [Shell 启动文件加载顺序](/0511_Tools_Shell_Startup)
-- Shell 脚本
-  - [x] [script 记录终端](/0006_Tools_script)
-  - [x] [脚本基础与 shebang](/0214_Tools_Shell_Script_Basic)
-  - [x] [条件判断](/0215_Tools_Shell_Script_Condition)
-  - [x] [循环](/0216_Tools_Shell_Script_Loop)
-  - [x] [函数](/0217_Tools_Shell_Script_Function)
-  - [x] [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
-  - [x] [错误处理 set -euo pipefail](/0219_Tools_Shell_Script_ErrorHandling)
-  - [x] [脚本调试 set -x](/0220_Tools_Shell_Script_Debug)
-  - [x] [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
-  - [x] [数组与关联数组](/0512_Tools_Shell_Script_Array)
-  - [x] [字符串处理与参数展开](/0513_Tools_Shell_Script_String)
-  - [x] [here document](/0514_Tools_Shell_Script_HereDoc)
-  - [x] [进程替换](/0515_Tools_Shell_Script_ProcSubst)
-  - [x] [trap 与信号处理](/0516_Tools_Shell_Script_Trap)
-  - [x] [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)
-  - [x] [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)
+  - [ ] 退出码与 && || 逻辑运算（待补充）
+  - [ ] 内建命令与外部命令 type（待补充）
+  - [ ] 子 shell 与 source 的区别（待补充）
+  - [ ] readline 命令行编辑（待补充）
 - 文件操作
   - [x] [文件工具总览](/0077_Tools_File)
   - [x] [ls](/0023_Tools_File_ls)
@@ -148,8 +161,11 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [split 与 csplit](/0524_Tools_File_split)
   - [x] [mktemp 与临时文件](/0525_Tools_File_mktemp)
   - [x] [安全删除 shred](/0526_Tools_File_shred)
+  - [ ] 文件时间戳 atime mtime ctime（待补充）
+  - [ ] which type whereis 命令定位（待补充）
 - 文本处理
   - [x] [文本工具总览](/0078_Tools_Text)
+  - [x] [正则表达式](/0227_Tools_Text_Regex)
   - [x] [grep](/0025_Tools_Text_grep)
   - [x] [sed](/0027_Tools_Text_sed)
   - [x] [awk](/0052_Tools_Text_awk)
@@ -157,7 +173,6 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [tr](/0026_Tools_Text_tr)
   - [x] [xargs](/0022_Tools_xargs)
   - [x] [json](/0042_Tools_Text_json)
-  - [x] [正则表达式](/0227_Tools_Text_Regex)
   - [x] [cut paste join](/0228_Tools_Text_Columns)
   - [x] [uniq wc](/0229_Tools_Text_uniq)
   - [x] [tee](/0230_Tools_Text_tee)
@@ -170,16 +185,23 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [perl 一行式](/0531_Tools_Text_perl)
   - [x] [iconv 编码转换](/0532_Tools_Text_iconv)
   - [x] [sed 与 awk 实战案例](/0533_Tools_Text_Cases)
-- 编辑器
-  - [x] [Vi](/0039_Tools_Text_Vi)
-  - [x] [Vi UseCase](/0018_Tools_Text_Vi_UseCase)
-  - [x] [Vi Plugins](/0017_Tools_Text_Vi_Plugins)
-  - [x] [nano](/0233_Tools_Text_nano)
-  - [x] [Vim 配置](/0234_Tools_Text_Vi_Config)
-  - [x] [Emacs](/0534_Tools_Text_Emacs)
-  - [x] [Neovim](/0535_Tools_Text_Neovim)
-  - [x] [VS Code Remote SSH](/0536_Tools_Text_VSCodeRemote)
-  - [x] [EditorConfig](/0537_Tools_Text_EditorConfig)
+- Shell 脚本
+  - [x] [script 记录终端](/0006_Tools_script)
+  - [x] [脚本基础与 shebang](/0214_Tools_Shell_Script_Basic)
+  - [x] [条件判断](/0215_Tools_Shell_Script_Condition)
+  - [x] [循环](/0216_Tools_Shell_Script_Loop)
+  - [x] [函数](/0217_Tools_Shell_Script_Function)
+  - [x] [参数与 getopts](/0218_Tools_Shell_Script_Getopts)
+  - [x] [错误处理 set -euo pipefail](/0219_Tools_Shell_Script_ErrorHandling)
+  - [x] [脚本调试 set -x](/0220_Tools_Shell_Script_Debug)
+  - [x] [ShellCheck](/0221_Tools_Shell_Script_ShellCheck)
+  - [x] [数组与关联数组](/0512_Tools_Shell_Script_Array)
+  - [x] [字符串处理与参数展开](/0513_Tools_Shell_Script_String)
+  - [x] [here document](/0514_Tools_Shell_Script_HereDoc)
+  - [x] [进程替换](/0515_Tools_Shell_Script_ProcSubst)
+  - [x] [trap 与信号处理](/0516_Tools_Shell_Script_Trap)
+  - [x] [脚本最佳实践与模板](/0517_Tools_Shell_Script_Template)
+  - [x] [并行执行 parallel](/0518_Tools_Shell_Script_Parallel)
 - 文本对比
   - [x] [文本对比总览](/0054_Tools_TextCompare)
   - [x] [meld](/0004_Tools_TextCompare_meld)
@@ -241,6 +263,11 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [交叉编译](/0550_Tools_Dev_CrossCompile)
   - [x] [动态库与 LD_LIBRARY_PATH](/0551_Tools_Dev_SharedLib)
   - [x] [Valgrind 与 sanitizer 入门](/0552_Tools_Dev_Sanitizer)
+  - [ ] git 分支与协作工作流（待补充）
+  - [ ] git 进阶 rebase bisect stash（待补充）
+  - [ ] C 程序编译链接全过程（待补充）
+  - [ ] 静态库与动态库制作（待补充）
+  - [ ] gdb 进阶 core 与远程调试（待补充）
 - 小工具
   - [x] [date](/0024_Tools_date)
   - [x] [cal](/0007_Tools_cal)
@@ -274,13 +301,6 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [进程状态 D 与 Z](/0560_Tools_Process_State)
   - [x] [systemd-run 与 scope](/0561_Linux_systemd_Run)
   - [x] [GNU parallel 任务并行](/0518_Tools_Shell_Script_Parallel)
-- 定时任务
-  - [x] [任务调度总览](/0040_Tools_TaskSchedule)
-  - [x] [crontab](/0071_Tools_TaskSchedule_crontab)
-  - [x] [at](/0037_Tools_TaskSchedule_at)
-  - [x] [batch](/0038_Tools_TaskSchedule_batch)
-  - [x] [jobs](/0047_Tools_TaskSchedule_jobs)
-  - [x] [systemd timer](/0253_Tools_TaskSchedule_SystemdTimer)
 - 服务管理
   - [x] [systemd 概念](/0187_Linux_systemd)
   - [x] [systemctl](/0186_Tools_OS_systemctl)
@@ -294,6 +314,35 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [systemd-analyze](/0564_Linux_systemd_Analyze)
   - [x] [用户级 service](/0565_Linux_systemd_User)
   - [x] [systemd-networkd 与 resolved](/0566_Linux_systemd_Networkd)
+  - [ ] systemd 资源限制 cgroup 控制（待补充）
+  - [ ] 服务健康检查与 watchdog（待补充）
+- 定时任务
+  - [x] [任务调度总览](/0040_Tools_TaskSchedule)
+  - [x] [crontab](/0071_Tools_TaskSchedule_crontab)
+  - [x] [at](/0037_Tools_TaskSchedule_at)
+  - [x] [batch](/0038_Tools_TaskSchedule_batch)
+  - [x] [jobs](/0047_Tools_TaskSchedule_jobs)
+  - [x] [systemd timer](/0253_Tools_TaskSchedule_SystemdTimer)
+- 日志与启动信息
+  - [x] [Logs 对照](/0136_Logs)
+  - [x] [系统 log](/0127_Tools_OS_log)
+  - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
+  - [x] [rsyslog](/0275_Tools_OS_rsyslog)
+  - [x] [logrotate](/0276_Tools_OS_logrotate)
+  - [x] [dmesg](/0277_Tools_OS_dmesg)
+  - [x] [last 与 lastb](/0278_Tools_OS_last)
+  - [x] [journald 配置与持久化](/0587_Tools_OS_journald)
+  - [x] [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)
+  - [x] [日志审计与留存策略](/0589_Tools_OS_LogAudit)
+- 时间与主机
+  - [x] [hostname](/0072_Tools_OS_hostname)
+  - [x] [wall](/0115_Tools_OS_wall)
+  - [x] [write](/0116_Tools_OS_write)
+  - [x] [时区与 timedatectl](/0279_Tools_OS_timedatectl)
+  - [x] [NTP 与 chrony](/0280_Tools_OS_chrony)
+  - [x] [hwclock 硬件时钟](/0590_Tools_OS_hwclock)
+  - [x] [PTP 精确时间](/0591_Tools_OS_PTP)
+  - [x] [主机名与 machinectl](/0592_Tools_OS_machinectl)
 - 磁盘与文件系统
   - [x] [File System](/0064_FileSystem)
   - [x] [格式化与文件系统类型](/0081_FileSystem_Format)
@@ -317,6 +366,22 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [fsck 文件系统修复](/0572_FileSystem_fsck)
   - [x] [分区对齐与 4K 扇区](/0573_FileSystem_Alignment)
   - [x] [磁盘满排查 inode 耗尽](/0574_FileSystem_DiskFull)
+  - [ ] MBR 与 GPT 分区表（待补充）
+  - [ ] 文件系统结构 超级块 inode 数据块（待补充）
+  - [ ] iSCSI 与网络块存储（待补充）
+  - [ ] multipath 多路径（待补充）
+  - [ ] 磁盘热插拔与在线扩容（待补充）
+- 网络基础
+  - [ ] TCP/IP 分层与数据封装（待补充）
+  - [ ] IP 地址 子网掩码与 CIDR 划分（待补充）
+  - [ ] ARP 与邻居表（待补充）
+  - [ ] 路由原理与默认网关（待补充）
+  - [ ] DNS 解析流程（待补充）
+  - [ ] TCP 三次握手与四次挥手（待补充）
+  - [ ] HTTP 与 TLS 基础（待补充）
+  - [ ] NAT 与私网地址（待补充）
+  - [ ] 端口 socket 与连接状态（待补充）
+  - [ ] IPv6 基础（待补充）
 - 网络配置
   - [x] [网络工具总览](/0060_Tools_Networks)
   - [x] [端口](/0133_Tools_OS_Port)
@@ -344,6 +409,16 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Nginx 反向代理](/0584_Tools_Networks_Nginx)
   - [x] [HAProxy](/0585_Tools_Networks_HAProxy)
   - [x] [网络命名空间实验](/0586_Tools_Networks_Netns)
+  - [ ] iptables 表 链 规则详解（待补充）
+  - [ ] nftables 语法与迁移（待补充）
+  - [ ] firewalld 区域与服务（待补充）
+  - [ ] 策略路由 ip rule（待补充）
+  - [ ] MTU 与 PMTU 问题（待补充）
+  - [ ] 隧道 GRE 与 VXLAN（待补充）
+  - [ ] DNS 服务器 unbound 与 bind（待补充）
+  - [ ] iftop 与 nethogs 流量监控（待补充）
+  - [ ] Linux 作为路由器（待补充）
+  - [ ] 网络分层排错方法（待补充）
 - 代理
   - [x] [代理总览](/0080_Tools_Networks_Proxy)
   - [x] [代理对比](/0180_Tools_Networks_Proxy_Comparison)
@@ -397,26 +472,6 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
     - [x] [Nginx](/0172_Tools_Networks_Proxy_V2Ray_Nginx)
     - [x] [Client](/0173_Tools_Networks_Proxy_V2Ray_Client)
     - [x] [Troubleshooting](/0174_Tools_Networks_Proxy_V2Ray_Troubleshooting)
-- 日志与启动信息
-  - [x] [Logs 对照](/0136_Logs)
-  - [x] [系统 log](/0127_Tools_OS_log)
-  - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
-  - [x] [rsyslog](/0275_Tools_OS_rsyslog)
-  - [x] [logrotate](/0276_Tools_OS_logrotate)
-  - [x] [dmesg](/0277_Tools_OS_dmesg)
-  - [x] [last 与 lastb](/0278_Tools_OS_last)
-  - [x] [journald 配置与持久化](/0587_Tools_OS_journald)
-  - [x] [集中日志 Loki 与 ELK](/0588_Tools_OS_LogCentral)
-  - [x] [日志审计与留存策略](/0589_Tools_OS_LogAudit)
-- 时间与主机
-  - [x] [hostname](/0072_Tools_OS_hostname)
-  - [x] [wall](/0115_Tools_OS_wall)
-  - [x] [write](/0116_Tools_OS_write)
-  - [x] [时区与 timedatectl](/0279_Tools_OS_timedatectl)
-  - [x] [NTP 与 chrony](/0280_Tools_OS_chrony)
-  - [x] [hwclock 硬件时钟](/0590_Tools_OS_hwclock)
-  - [x] [PTP 精确时间](/0591_Tools_OS_PTP)
-  - [x] [主机名与 machinectl](/0592_Tools_OS_machinectl)
 - 硬件信息
   - [x] [OS 工具总览](/0122_Tools_OS)
   - [x] [硬件信息](/0068_Tools_OS_HardwareInfo)
@@ -450,6 +505,18 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [截屏与录屏](/0596_Desktop_Screenshot)
   - [x] [HiDPI 与多显示器配置](/0597_Desktop_HiDPI)
   - [x] [声音 PipeWire 与 PulseAudio](/0598_Desktop_Audio)
+- 备份与恢复
+  - [x] [rsync](/0044_Tools_Remote_rsync)
+  - [x] [tar 备份](/0292_Linux_Backup_tar)
+  - [x] [快照](/0293_Linux_Backup_Snapshot)
+  - [x] [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
+  - [x] [restic](/0606_Linux_Backup_restic)
+  - [x] [borg](/0607_Linux_Backup_borg)
+  - [x] [rsnapshot](/0608_Linux_Backup_rsnapshot)
+  - [x] [3-2-1 备份策略](/0609_Linux_Backup_321Rule)
+  - [x] [数据库备份与恢复](/0610_Linux_Backup_Database)
+  - [ ] 容灾 RTO 与 RPO（待补充）
+  - [ ] 备份验证与恢复演练（待补充）
 - 安全
   - [x] [Security 总览](/0123_Security)
   - [x] [PAM 认证](/0065_Security_PAM)
@@ -465,18 +532,6 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [lynis 安全审计](/0603_Security_lynis)
   - [x] [OpenSCAP 合规扫描](/0604_Security_OpenSCAP)
   - [x] [rkhunter 与 chkrootkit](/0605_Security_rkhunter)
-- 备份与恢复
-  - [x] [rsync](/0044_Tools_Remote_rsync)
-  - [x] [tar 备份](/0292_Linux_Backup_tar)
-  - [x] [快照](/0293_Linux_Backup_Snapshot)
-  - [x] [系统恢复与救援模式](/0294_Linux_Backup_Recovery)
-  - [x] [restic](/0606_Linux_Backup_restic)
-  - [x] [borg](/0607_Linux_Backup_borg)
-  - [x] [rsnapshot](/0608_Linux_Backup_rsnapshot)
-  - [x] [3-2-1 备份策略](/0609_Linux_Backup_321Rule)
-  - [x] [数据库备份与恢复](/0610_Linux_Backup_Database)
-- 常见问题
-  - [x] [Ubuntu 问题总览](/0121_Ubuntu_Issues)
 - 容器与虚拟化
   - [x] [Docker 基础](/0295_Linux_Container_Docker)
   - [x] [镜像与容器](/0296_Linux_Container_Docker_Image)
@@ -491,6 +546,13 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Vagrant](/0616_Linux_Virtualization_Vagrant)
   - [x] [Kubernetes 入门](/0617_Linux_Container_Kubernetes)
   - [x] [kind 与 minikube](/0618_Linux_Container_kindMinikube)
+  - [ ] Docker 资源限制与 cgroup（待补充）
+  - [ ] rootless 容器（待补充）
+  - [ ] 容器排错 nsenter 与 docker exec（待补充）
+  - [ ] 镜像精简 多阶段构建与 distroless（待补充）
+  - [ ] qemu-img 与镜像格式（待补充）
+  - [ ] KVM 性能调优 CPU 绑定与 virtio（待补充）
+  - [ ] 容器安全基础（待补充）
 - 服务部署
   - [x] [Nginx](/0584_Tools_Networks_Nginx)
   - [x] [Apache](/0619_Linux_Deploy_Apache)
@@ -510,10 +572,249 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Zabbix](/0632_Linux_Ops_Zabbix)
   - [x] [告警与通知](/0633_Linux_Ops_Alerting)
   - [x] [Shell 运维脚本集](/0634_Linux_Ops_ScriptCollection)
+- 常见问题
+  - [x] [Ubuntu 问题总览](/0121_Ubuntu_Issues)
 
-## 4 性能与排错
+## 4 内核基础
+
+- 前置知识 体系结构与 C
+  - [ ] CPU 特权级与中断模型（待补充）
+  - [ ] 缓存 MMU 与总线基础（待补充）
+  - [ ] x86-64 与 ARM64 汇编入门（待补充）
+  - [ ] ABI 与调用约定（待补充）
+  - [ ] 内核 C 惯用法 container_of 与宏（待补充）
+  - [ ] GCC 扩展 attribute 与内联汇编（待补充）
+- Linux 系统编程
+  - [ ] 文件 IO open read write（待补充）
+  - [ ] 标准 IO 与缓冲（待补充）
+  - [ ] 进程控制 fork exec wait 实战（待补充）
+  - [ ] 信号编程（待补充）
+  - [ ] pthread 多线程编程（待补充）
+  - [ ] socket 编程 TCP 与 UDP（待补充）
+  - [ ] epoll 高并发服务器（待补充）
+  - [ ] 守护进程编写（待补充）
+  - [ ] 进程间通信编程实战（待补充）
+  - [ ] dlopen 与动态加载（待补充）
+  - [ ] errno 与错误处理规范（待补充）
+  - [ ] POSIX 定时器与 clock_gettime（待补充）
+- 内核与版本
+  - [x] [Kernel 概览](/0013_Linux_Kernel)
+  - [x] [设置默认内核](/0114_Ubuntu_SetDefaultKernel)
+  - [x] [内核升级](/0073_Tools_OS_KernelUpgrade)
+  - [x] [内核源码树结构](/0353_Linux_Kernel_Source)
+  - [x] [内核版本与 LTS](/0353_Linux_Kernel_Source)
+  - [x] [内核配置 menuconfig](/0354_Linux_Kernel_Config)
+  - [x] [编译与安装内核](/0355_Linux_Kernel_Build)
+  - [x] [内核启动参数](/0356_Linux_Kernel_Cmdline)
+  - [x] [sysctl 参数](/0357_Linux_Kernel_sysctl)
+  - [x] [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
+  - [x] [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)
+  - [x] [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
+  - [x] [内核模块签名](/0700_Linux_Kernel_ModSign)
+  - [x] [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)
+  - [x] [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
+  - [x] [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)
+- 启动流程
+  - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
+  - [x] [UEFI 与 BIOS](https://junxnone.github.io/xwiki/#/0343_X_BIOS_UEFI)
+  - [x] [GRUB](/0360_Linux_Boot_GRUB)
+  - [x] [initramfs](/0361_Linux_Boot_initramfs)
+  - [x] [init 与 systemd](/0362_Linux_Boot_Init)
+  - [x] [从加电到 login 全流程](/0704_Linux_Boot_Process)
+  - [x] [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)
+  - [x] [systemd-boot](/0706_Linux_Boot_SystemdBoot)
+  - [x] [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)
+  - [x] [PXE 网络启动](/0708_Linux_Boot_PXE)
+  - [x] [启动耗时优化](/0709_Linux_Boot_Optimize)
+- 系统调用
+  - [x] [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
+  - [x] [系统调用路径](/0364_Linux_Kernel_Syscall)
+  - [x] [vDSO](/0365_Linux_Kernel_vDSO)
+  - [x] [seccomp](/0366_Linux_Kernel_seccomp)
+  - [x] [ptrace 原理](/0710_Linux_Kernel_ptrace)
+  - [x] [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)
+  - [x] [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)
+  - [x] [glibc 封装与 syscall 函数](/0713_Linux_Kernel_GlibcSyscall)
+- 进程与线程
+  - [x] [task_struct](/0367_Linux_Kernel_TaskStruct)
+  - [x] [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
+  - [x] [线程与 futex](/0369_Linux_Kernel_Futex)
+  - [x] [信号机制](/0370_Linux_Kernel_Signal)
+  - [x] [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
+  - [x] [进程状态机](/0714_Linux_Kernel_TaskState)
+  - [x] [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
+  - [x] [线程本地存储 TLS](/0716_Linux_Kernel_TLS)
+  - [x] [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)
+  - [x] [协程与用户态线程](/0718_Linux_Kernel_Coroutine)
+  - [x] [进程创建的开销](/0719_Linux_Kernel_ForkCost)
+- IPC
+  - [x] [IPC 总览](/0086_Linux_IPC)
+  - [x] [POSIX 与 System V](/0082_Linux_POSIX与SystemV)
+  - [x] [共享内存](/0087_Linux_IPC_SharedMemory)
+  - [x] [信号量](/0088_Linux_IPC_Semaphore)
+  - [x] [管道与 FIFO](/0404_Linux_IPC_Pipe)
+  - [x] [消息队列](/0405_Linux_IPC_MessageQueue)
+  - [x] [Unix domain socket](/0406_Linux_IPC_UnixSocket)
+  - [x] [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)
+  - [x] [D-Bus](/0759_Linux_IPC_DBus)
+  - [x] [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)
+  - [x] [共享内存性能对比](/0761_Linux_IPC_ShmPerf)
+- 调度
+  - [x] [chrt](/0012_Tools_chrt)
+  - [x] [taskset](/0034_Tools_Process_taskset)
+  - [x] [CFS 与 EEVDF](/0372_Linux_Kernel_Sched_CFS)
+  - [x] [实时调度 FIFO RR DEADLINE](/0373_Linux_Kernel_Sched_RealTime)
+  - [x] [抢占模型](/0374_Linux_Kernel_Sched_Preempt)
+  - [x] [CPU 亲和与 NUMA 调度](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
+  - [x] [cgroup CPU 控制](/0376_Linux_Kernel_Sched_cgroupCPU)
+  - [x] [PELT 负载跟踪](/0720_Linux_Kernel_PELT)
+  - [x] [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)
+  - [x] [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)
+  - [x] [能效调度 EAS](/0723_Linux_Kernel_EAS)
+  - [x] [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)
+- 中断与时间
+  - [x] [硬中断与软中断](/0377_Linux_Kernel_IRQ)
+  - [x] [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
+  - [x] [时钟与定时器](/0379_Linux_Kernel_Clock)
+  - [x] [hrtimer](/0380_Linux_Kernel_hrtimer)
+  - [x] [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)
+  - [x] [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)
+  - [x] [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)
+  - [x] [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
+  - [x] [时间戳与 TSC](/0729_Linux_Kernel_TSC)
+- 同步与并发
+  - [x] [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)
+  - [x] [RCU](/0408_Linux_Kernel_Sync_RCU)
+  - [x] [原子操作与内存屏障](https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics)
+  - [x] [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)
+  - [x] [seqlock](/0762_Linux_Kernel_Seqlock)
+  - [x] [per-CPU 变量](/0763_Linux_Kernel_PerCPU)
+  - [x] [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)
+  - [x] [completion 与 wait queue](/0765_Linux_Kernel_Completion)
+  - [x] [无锁队列](/0766_Linux_Kernel_LockFree)
+  - [x] [mutex 与 rwsem 实现](/0767_Linux_Kernel_MutexRwsem)
+- 内存管理
+  - [x] [增加 Swap](/0083_Ubuntu_IncreaseSwap)
+  - [x] [虚拟内存与页表](https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory)
+  - [x] [缺页异常](/0382_Linux_Kernel_Memory_PageFault)
+  - [x] [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
+  - [x] [页缓存](/0384_Linux_Kernel_Memory_PageCache)
+  - [x] [内存回收与 kswapd](/0385_Linux_Kernel_Memory_Reclaim)
+  - [x] [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
+  - [x] [大页与透明大页](https://junxnone.github.io/xwiki/#/0375_Hardware_Memory_HugePage)
+  - [x] [NUMA](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
+  - [x] [mmap 与 brk](/0389_Linux_Kernel_Memory_mmap)
+  - [x] [OOM killer](/0390_Linux_Kernel_Memory_OOMKiller)
+  - [x] [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)
+  - [x] [folio 与大页面](/0731_Linux_Kernel_Folio)
+  - [x] [MGLRU](/0732_Linux_Kernel_MGLRU)
+  - [x] [KSM 内存合并](/0733_Linux_Kernel_KSM)
+  - [x] [userfaultfd](/0734_Linux_Kernel_Userfaultfd)
+  - [x] [CMA 连续内存](/0735_Linux_Kernel_CMA)
+  - [x] [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
+  - [x] [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)
+  - [x] [内存热插拔](/0738_Linux_Kernel_MemHotplug)
+  - [x] [CXL 内存](/0739_Linux_Kernel_CXL)
+  - [x] [memcg 实现](/0740_Linux_Kernel_Memcg)
+  - [ ] 物理内存布局 node zone memblock（待补充）
+  - [ ] GFP 标志与内存分配路径（待补充）
+  - [ ] 写时复制 COW（待补充）
+- 文件系统与存储
+  - [x] [File System](/0064_FileSystem)
+  - [x] [LVM](/0131_Linux_LVM)
+  - [x] [VFS](/0391_Linux_Kernel_VFS)
+  - [x] [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
+  - [x] [页缓存与写回](/0393_Linux_Kernel_Writeback)
+  - [x] [ext4 实现](/0394_Linux_Kernel_ext4)
+  - [x] [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
+  - [x] [NVMe](/0396_Linux_Kernel_NVMe)
+  - [x] [device mapper](/0397_Linux_Kernel_DeviceMapper)
+  - [x] [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)
+  - [x] [Btrfs 实现](/0742_Linux_Kernel_Btrfs)
+  - [x] [XFS 实现](/0743_Linux_Kernel_XFS)
+  - [x] [FUSE](/0744_Linux_Kernel_FUSE)
+  - [x] [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)
+  - [x] [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)
+  - [x] [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)
+  - [x] [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)
+  - [x] [DAX 与持久内存](/0749_Linux_Kernel_DAX)
+  - [ ] 文件描述符与 struct file（待补充）
+  - [ ] mount 命名空间与挂载传播（待补充）
+  - [ ] bio 与块 IO 提交路径（待补充）
+  - [ ] Direct IO 与 O_DIRECT（待补充）
+- 网络协议栈
+  - [x] [sk_buff](/0398_Linux_Kernel_Network_SKB)
+  - [x] [socket 与 TCP](/0399_Linux_Kernel_Network_Socket)
+  - [x] [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
+  - [x] [epoll](/0401_Linux_Kernel_Network_epoll)
+  - [x] [io_uring](/0402_Linux_Kernel_Network_iouring)
+  - [x] [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)
+  - [x] [IP 层与路由查找](/0750_Linux_Kernel_IPRoute)
+  - [x] [TCP 状态机](/0751_Linux_Kernel_TCPState)
+  - [x] [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)
+  - [x] [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)
+  - [x] [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)
+  - [x] [netlink](/0755_Linux_Kernel_Netlink)
+  - [x] [veth 与网桥](/0756_Linux_Kernel_VethBridge)
+  - [x] [XDP 与 AF_XDP](/0665_Linux_Perf_XDP)
+  - [x] [无线 mac80211](/0757_Linux_Kernel_mac80211)
+  - [ ] 数据包收发全路径（待补充）
+  - [ ] TCP 窗口与缓冲区（待补充）
+  - [ ] VXLAN 与隧道设备（待补充）
+  - [ ] IPv6 协议栈（待补充）
+  - [ ] 路由子系统 FIB（待补充）
+  - [ ] conntrack 实现（待补充）
+- 容器基础
+  - [x] [namespace](/0411_Linux_Kernel_Container_Namespace)
+  - [x] [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
+  - [x] [capabilities](/0413_Linux_Kernel_Container_Capabilities)
+  - [x] [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
+  - [x] [user namespace](/0768_Linux_Kernel_UserNS)
+  - [x] [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)
+  - [x] [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)
+  - [x] [容器网络模型 CNI](/0771_Linux_Cloud_CNI)
+  - [x] [容器文件系统 overlay](/0569_FileSystem_OverlayFS)
+  - [ ] cgroup v2 控制器 cpu memory io pids（待补充）
+  - [ ] 容器启动全流程 从 runc 到 clone（待补充）
+- 安全机制
+  - [x] [LSM](/0415_Linux_Kernel_Security_LSM)
+  - [x] [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)
+  - [x] [内核加固](/0417_Linux_Kernel_Security_Hardening)
+  - [x] [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)
+  - [x] [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)
+  - [x] [Landlock](/0774_Linux_Kernel_Landlock)
+  - [x] [内核 keyring](/0775_Linux_Kernel_Keyring)
+  - [x] [lockdown 模式](/0776_Linux_Kernel_Lockdown)
+  - [x] [TPM 与度量启动](/0777_Linux_Kernel_TPM)
+- 追踪基础设施
+  - [x] [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)
+  - [x] [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
+  - [x] [perf events](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
+  - [x] [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)
+  - [x] [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)
+  - [x] [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)
+  - [x] [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)
+  - [x] [perf 采样原理](/0781_Linux_Kernel_PerfSampling)
+  - [x] [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)
+  - [x] [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)
+- 虚拟化原理
+  - [x] [KVM 实现原理](/0784_Linux_Virt_KVMImpl)
+  - [x] [VT-x 与 EPT](/0785_Linux_Virt_EPT)
+  - [x] [virtio 设备模型](/0786_Linux_Virt_Virtio)
+  - [x] [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)
+  - [x] [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)
+  - [x] [SR-IOV](/0789_Linux_Virt_SRIOV)
+  - [x] [嵌套虚拟化](/0790_Linux_Virt_Nested)
+- 实时 Linux
+  - [x] [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)
+  - [x] [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)
+  - [x] [实时系统调优](/0793_Linux_RT_Tuning)
+  - [x] [Xenomai 与双内核](/0794_Linux_RT_Xenomai)
+
+## 5 性能与排错
 
 - 方法
+  - [ ] 性能分析 60 秒清单（待补充）
   - [x] [USE 方法](/0300_Linux_Perf_USE)
   - [x] [延迟与吞吐](/0301_Linux_Perf_LatencyThroughput)
   - [x] [排错流程](/0302_Linux_Perf_Troubleshooting)
@@ -525,6 +826,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [容量规划](/0637_Linux_Perf_Capacity)
   - [x] [性能回归测试](/0638_Linux_Perf_Regression)
   - [x] [性能问题复盘模板](/0639_Linux_Perf_Postmortem)
+  - [ ] SLO SLI 与 P99 延迟（待补充）
+  - [ ] Amdahl 定律与瓶颈分析（待补充）
 - 全局观测
   - [x] [top](/0009_Tools_Process_top)
   - [x] [iostat](/0045_Tools_OS_iostat)
@@ -581,6 +884,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [fsync 与数据持久性](/0659_Linux_Perf_fsync)
   - [x] [ioping](/0660_Tools_Perf_ioping)
   - [x] [io_uring 性能](/0661_Linux_Perf_iouring)
+  - [ ] 块 IO 延迟观测 biolatency（待补充）
 - 网络
   - [x] [网络性能工具](/0106_Tools_Networks_PerformanceTools)
   - [x] [ss 详解](/0328_Tools_Networks_ss_Detail)
@@ -650,213 +954,12 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [网络丢包案例](/0695_Linux_Perf_CasePacketLoss)
   - [x] [启动失败救援案例](/0696_Linux_Perf_CaseBootRescue)
   - [x] [容器 OOM 案例](/0697_Linux_Perf_CaseContainerOOM)
-
-## 5 内核基础
-
-- 内核与版本
-  - [x] [Kernel 概览](/0013_Linux_Kernel)
-  - [x] [设置默认内核](/0114_Ubuntu_SetDefaultKernel)
-  - [x] [内核升级](/0073_Tools_OS_KernelUpgrade)
-  - [x] [内核源码树结构](/0353_Linux_Kernel_Source)
-  - [x] [内核版本与 LTS](/0353_Linux_Kernel_Source)
-  - [x] [内核配置 menuconfig](/0354_Linux_Kernel_Config)
-  - [x] [编译与安装内核](/0355_Linux_Kernel_Build)
-  - [x] [内核启动参数](/0356_Linux_Kernel_Cmdline)
-  - [x] [sysctl 参数](/0357_Linux_Kernel_sysctl)
-  - [x] [proc 与 sys 文件系统](/0358_Linux_Kernel_ProcSys)
-  - [x] [内核裁剪与 CONFIG 精简](/0698_Linux_Kernel_ConfigTrim)
-  - [x] [livepatch 热补丁](/0699_Linux_Kernel_Livepatch)
-  - [x] [内核模块签名](/0700_Linux_Kernel_ModSign)
-  - [x] [内核发布节奏与稳定版回移](/0701_Linux_Kernel_ReleaseCycle)
-  - [x] [内核文档阅读方法](/0702_Linux_Kernel_ReadDocs)
-  - [x] [内核源码阅读工具 cscope 与 elixir](/0703_Linux_Kernel_SourceTools)
-- 启动流程
-  - [x] [启动信息](/0061_Tools_OS_ShowBootInfo)
-  - [x] [UEFI 与 BIOS](https://junxnone.github.io/xwiki/#/0343_X_BIOS_UEFI)
-  - [x] [GRUB](/0360_Linux_Boot_GRUB)
-  - [x] [initramfs](/0361_Linux_Boot_initramfs)
-  - [x] [init 与 systemd](/0362_Linux_Boot_Init)
-  - [x] [从加电到 login 全流程](/0704_Linux_Boot_Process)
-  - [x] [start_kernel 与早期启动](/0705_Linux_Boot_StartKernel)
-  - [x] [systemd-boot](/0706_Linux_Boot_SystemdBoot)
-  - [x] [Secure Boot 与 MOK](/0707_Linux_Boot_SecureBoot)
-  - [x] [PXE 网络启动](/0708_Linux_Boot_PXE)
-  - [x] [启动耗时优化](/0709_Linux_Boot_Optimize)
-- 系统调用
-  - [x] [用户态与内核态](/0363_Linux_Kernel_UserKernelMode)
-  - [x] [系统调用路径](/0364_Linux_Kernel_Syscall)
-  - [x] [vDSO](/0365_Linux_Kernel_vDSO)
-  - [x] [seccomp](/0366_Linux_Kernel_seccomp)
-  - [x] [ptrace 原理](/0710_Linux_Kernel_ptrace)
-  - [x] [新增一个系统调用](/0711_Linux_Kernel_AddSyscall)
-  - [x] [系统调用过滤与 audit](/0712_Linux_Kernel_SyscallFilter)
-  - [x] [glibc 封装与 syscall 函数](/0713_Linux_Kernel_GlibcSyscall)
-- 进程与线程
-  - [x] [task_struct](/0367_Linux_Kernel_TaskStruct)
-  - [x] [fork exec clone](/0368_Linux_Kernel_ForkExecClone)
-  - [x] [线程与 futex](/0369_Linux_Kernel_Futex)
-  - [x] [信号机制](/0370_Linux_Kernel_Signal)
-  - [x] [进程的虚拟地址空间](/0371_Linux_Kernel_AddressSpace)
-  - [x] [进程状态机](/0714_Linux_Kernel_TaskState)
-  - [x] [进程组与会话](/0715_Linux_Kernel_ProcessGroup)
-  - [x] [线程本地存储 TLS](/0716_Linux_Kernel_TLS)
-  - [x] [ELF 加载与动态链接](/0717_Linux_Kernel_ELFLoad)
-  - [x] [协程与用户态线程](/0718_Linux_Kernel_Coroutine)
-  - [x] [进程创建的开销](/0719_Linux_Kernel_ForkCost)
-- 调度
-  - [x] [chrt](/0012_Tools_chrt)
-  - [x] [taskset](/0034_Tools_Process_taskset)
-  - [x] [CFS 与 EEVDF](/0372_Linux_Kernel_Sched_CFS)
-  - [x] [实时调度 FIFO RR DEADLINE](/0373_Linux_Kernel_Sched_RealTime)
-  - [x] [抢占模型](/0374_Linux_Kernel_Sched_Preempt)
-  - [x] [CPU 亲和与 NUMA 调度](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
-  - [x] [cgroup CPU 控制](/0376_Linux_Kernel_Sched_cgroupCPU)
-  - [x] [PELT 负载跟踪](/0720_Linux_Kernel_PELT)
-  - [x] [调度域与负载均衡](/0721_Linux_Kernel_SchedDomain)
-  - [x] [sched_ext 可扩展调度](/0722_Linux_Kernel_SchedExt)
-  - [x] [能效调度 EAS](/0723_Linux_Kernel_EAS)
-  - [x] [调度统计 schedstat](/0724_Linux_Kernel_Schedstat)
-- 中断与时间
-  - [x] [硬中断与软中断](/0377_Linux_Kernel_IRQ)
-  - [x] [tasklet 与 workqueue](/0378_Linux_Kernel_Workqueue)
-  - [x] [时钟与定时器](/0379_Linux_Kernel_Clock)
-  - [x] [hrtimer](/0380_Linux_Kernel_hrtimer)
-  - [x] [clocksource 与 clockevent](/0725_Linux_Kernel_Clocksource)
-  - [x] [NO_HZ 无滴答](/0726_Linux_Kernel_NOHZ)
-  - [x] [watchdog 与软死锁检测](/0727_Linux_Kernel_Watchdog)
-  - [x] [IRQ 亲和性](/0728_Linux_Kernel_IRQAffinity)
-  - [x] [时间戳与 TSC](/0729_Linux_Kernel_TSC)
-- 内存管理
-  - [x] [增加 Swap](/0083_Ubuntu_IncreaseSwap)
-  - [x] [虚拟内存与页表](https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory)
-  - [x] [缺页异常](/0382_Linux_Kernel_Memory_PageFault)
-  - [x] [伙伴系统与 slab](/0383_Linux_Kernel_Memory_BuddySlab)
-  - [x] [页缓存](/0384_Linux_Kernel_Memory_PageCache)
-  - [x] [内存回收与 kswapd](/0385_Linux_Kernel_Memory_Reclaim)
-  - [x] [交换与 zswap](/0386_Linux_Kernel_Memory_zswap)
-  - [x] [大页与透明大页](https://junxnone.github.io/xwiki/#/0375_Hardware_Memory_HugePage)
-  - [x] [NUMA](https://junxnone.github.io/xwiki/#/0158_Hardware_NUMA)
-  - [x] [mmap 与 brk](/0389_Linux_Kernel_Memory_mmap)
-  - [x] [OOM killer](/0390_Linux_Kernel_Memory_OOMKiller)
-  - [x] [五级页表与地址转换](/0730_Linux_Kernel_PageTable5)
-  - [x] [folio 与大页面](/0731_Linux_Kernel_Folio)
-  - [x] [MGLRU](/0732_Linux_Kernel_MGLRU)
-  - [x] [KSM 内存合并](/0733_Linux_Kernel_KSM)
-  - [x] [userfaultfd](/0734_Linux_Kernel_Userfaultfd)
-  - [x] [CMA 连续内存](/0735_Linux_Kernel_CMA)
-  - [x] [vmalloc 与 kmalloc](/0736_Linux_Kernel_Kmalloc)
-  - [x] [ioremap 与 MMIO](/0737_Linux_Kernel_ioremap)
-  - [x] [内存热插拔](/0738_Linux_Kernel_MemHotplug)
-  - [x] [CXL 内存](/0739_Linux_Kernel_CXL)
-  - [x] [memcg 实现](/0740_Linux_Kernel_Memcg)
-- 文件系统与存储
-  - [x] [File System](/0064_FileSystem)
-  - [x] [LVM](/0131_Linux_LVM)
-  - [x] [VFS](/0391_Linux_Kernel_VFS)
-  - [x] [inode 与 dentry](/0392_Linux_Kernel_InodeDentry)
-  - [x] [页缓存与写回](/0393_Linux_Kernel_Writeback)
-  - [x] [ext4 实现](/0394_Linux_Kernel_ext4)
-  - [x] [块层与 I/O 调度](/0395_Linux_Kernel_BlockLayer)
-  - [x] [NVMe](/0396_Linux_Kernel_NVMe)
-  - [x] [device mapper](/0397_Linux_Kernel_DeviceMapper)
-  - [x] [日志与崩溃一致性](/0741_Linux_Kernel_Journaling)
-  - [x] [Btrfs 实现](/0742_Linux_Kernel_Btrfs)
-  - [x] [XFS 实现](/0743_Linux_Kernel_XFS)
-  - [x] [FUSE](/0744_Linux_Kernel_FUSE)
-  - [x] [OverlayFS 实现](/0745_Linux_Kernel_OverlayFS)
-  - [x] [blk-mq 多队列块层](/0746_Linux_Kernel_BlkMq)
-  - [x] [dm-verity 与 fscrypt](/0747_Linux_Kernel_VerityFscrypt)
-  - [x] [inotify 与 fanotify](/0748_Linux_Kernel_Inotify)
-  - [x] [DAX 与持久内存](/0749_Linux_Kernel_DAX)
-- 网络协议栈
-  - [x] [sk_buff](/0398_Linux_Kernel_Network_SKB)
-  - [x] [socket 与 TCP](/0399_Linux_Kernel_Network_Socket)
-  - [x] [netfilter 与 iptables](/0400_Linux_Kernel_Network_netfilter)
-  - [x] [epoll](/0401_Linux_Kernel_Network_epoll)
-  - [x] [io_uring](/0402_Linux_Kernel_Network_iouring)
-  - [x] [网络设备与 NAPI](/0403_Linux_Kernel_Network_NAPI)
-  - [x] [IP 层与路由查找](/0750_Linux_Kernel_IPRoute)
-  - [x] [TCP 状态机](/0751_Linux_Kernel_TCPState)
-  - [x] [TCP 拥塞控制](/0752_Linux_Kernel_TCPCongestion)
-  - [x] [UDP 与 QUIC](/0753_Linux_Kernel_UDPQUIC)
-  - [x] [qdisc 队列规则](/0754_Linux_Kernel_Qdisc)
-  - [x] [netlink](/0755_Linux_Kernel_Netlink)
-  - [x] [veth 与网桥](/0756_Linux_Kernel_VethBridge)
-  - [x] [XDP 与 AF_XDP](/0665_Linux_Perf_XDP)
-  - [x] [无线 mac80211](/0757_Linux_Kernel_mac80211)
-- IPC
-  - [x] [IPC 总览](/0086_Linux_IPC)
-  - [x] [POSIX 与 System V](/0082_Linux_POSIX与SystemV)
-  - [x] [共享内存](/0087_Linux_IPC_SharedMemory)
-  - [x] [信号量](/0088_Linux_IPC_Semaphore)
-  - [x] [管道与 FIFO](/0404_Linux_IPC_Pipe)
-  - [x] [消息队列](/0405_Linux_IPC_MessageQueue)
-  - [x] [Unix domain socket](/0406_Linux_IPC_UnixSocket)
-  - [x] [eventfd signalfd timerfd](/0758_Linux_IPC_EventFD)
-  - [x] [D-Bus](/0759_Linux_IPC_DBus)
-  - [x] [socketpair 与 SCM_RIGHTS](/0760_Linux_IPC_SCMRights)
-  - [x] [共享内存性能对比](/0761_Linux_IPC_ShmPerf)
-- 同步与并发
-  - [x] [自旋锁与互斥锁](/0407_Linux_Kernel_Sync_Lock)
-  - [x] [RCU](/0408_Linux_Kernel_Sync_RCU)
-  - [x] [原子操作与内存屏障](https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics)
-  - [x] [死锁与 lockdep](/0410_Linux_Kernel_Sync_Lockdep)
-  - [x] [seqlock](/0762_Linux_Kernel_Seqlock)
-  - [x] [per-CPU 变量](/0763_Linux_Kernel_PerCPU)
-  - [x] [内核内存模型 LKMM](/0764_Linux_Kernel_LKMM)
-  - [x] [completion 与 wait queue](/0765_Linux_Kernel_Completion)
-  - [x] [无锁队列](/0766_Linux_Kernel_LockFree)
-  - [x] [mutex 与 rwsem 实现](/0767_Linux_Kernel_MutexRwsem)
-- 容器基础
-  - [x] [namespace](/0411_Linux_Kernel_Container_Namespace)
-  - [x] [cgroup v2](/0412_Linux_Kernel_Container_cgroupv2)
-  - [x] [capabilities](/0413_Linux_Kernel_Container_Capabilities)
-  - [x] [chroot 与 pivot_root](/0414_Linux_Kernel_Container_chroot)
-  - [x] [user namespace](/0768_Linux_Kernel_UserNS)
-  - [x] [cgroup v1 与 v2 对比](/0769_Linux_Kernel_CgroupV1V2)
-  - [x] [runc 与 OCI 运行时](/0770_Linux_Kernel_runc)
-  - [x] [容器网络模型 CNI](/0771_Linux_Cloud_CNI)
-  - [x] [容器文件系统 overlay](/0569_FileSystem_OverlayFS)
-- 安全机制
-  - [x] [LSM](/0415_Linux_Kernel_Security_LSM)
-  - [x] [SELinux 与 AppArmor 原理](/0416_Linux_Kernel_Security_MAC)
-  - [x] [内核加固](/0417_Linux_Kernel_Security_Hardening)
-  - [x] [KASLR 与 CFI](/0772_Linux_Kernel_KASLRCFI)
-  - [x] [IMA 与 EVM](/0773_Linux_Kernel_IMAEVM)
-  - [x] [Landlock](/0774_Linux_Kernel_Landlock)
-  - [x] [内核 keyring](/0775_Linux_Kernel_Keyring)
-  - [x] [lockdown 模式](/0776_Linux_Kernel_Lockdown)
-  - [x] [TPM 与度量启动](/0777_Linux_Kernel_TPM)
-- 追踪基础设施
-  - [x] [tracepoint](/0418_Linux_Kernel_Trace_Tracepoint)
-  - [x] [ftrace 原理](/0419_Linux_Kernel_Trace_ftrace)
-  - [x] [perf events](https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf)
-  - [x] [eBPF 原理](/0421_Linux_Kernel_Trace_eBPF)
-  - [x] [BTF 与 CO-RE](/0778_Linux_Kernel_BTFCORE)
-  - [x] [kprobe 实现原理](/0779_Linux_Kernel_KprobeImpl)
-  - [x] [uprobe 实现原理](/0780_Linux_Kernel_UprobeImpl)
-  - [x] [perf 采样原理](/0781_Linux_Kernel_PerfSampling)
-  - [x] [eBPF verifier](/0782_Linux_Kernel_BPFVerifier)
-  - [x] [bpf map 与 helper](/0783_Linux_Kernel_BPFMaps)
-- 虚拟化原理
-  - [x] [KVM 实现原理](/0784_Linux_Virt_KVMImpl)
-  - [x] [VT-x 与 EPT](/0785_Linux_Virt_EPT)
-  - [x] [virtio 设备模型](/0786_Linux_Virt_Virtio)
-  - [x] [vhost 与 vhost-user](/0787_Linux_Virt_Vhost)
-  - [x] [VFIO 与 IOMMU](/0788_Linux_Virt_VFIO)
-  - [x] [SR-IOV](/0789_Linux_Virt_SRIOV)
-  - [x] [嵌套虚拟化](/0790_Linux_Virt_Nested)
-- 实时 Linux
-  - [x] [PREEMPT_RT](/0791_Linux_RT_PREEMPTRT)
-  - [x] [cyclictest 延迟测量](/0792_Linux_RT_Cyclictest)
-  - [x] [实时系统调优](/0793_Linux_RT_Tuning)
-  - [x] [Xenomai 与双内核](/0794_Linux_RT_Xenomai)
-- 电源与热管理
-  - [x] [cpufreq 框架](/0795_Linux_Kernel_cpufreq)
-  - [x] [cpuidle 框架](/0796_Linux_Kernel_cpuidle)
-  - [x] [thermal 框架](/0797_Linux_Kernel_thermal)
-  - [x] [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)
-  - [x] [系统睡眠流程](/0799_Linux_Kernel_Suspend)
+  - [ ] 文件描述符耗尽案例（待补充）
+  - [ ] DNS 解析慢案例（待补充）
+  - [ ] TCP 连接耗尽与 TIME_WAIT 案例（待补充）
+  - [ ] 时钟漂移与 NTP 案例（待补充）
+  - [ ] 磁盘只读 remount 案例（待补充）
+  - [ ] 内核 panic 案例（待补充）
 
 ## 6 驱动与内核开发
 
@@ -880,6 +983,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [内核定时器](/0807_Linux_Driver_KernelTimer)
   - [x] [内核符号 kallsyms](/0808_Linux_Driver_Kallsyms)
   - [x] [模块加载流程](/0809_Linux_Driver_ModuleLoad)
+  - [ ] procfs sysfs debugfs 接口编写（待补充）
+  - [ ] 内核与用户态交互方式对比（待补充）
 - 字符设备
   - [x] [file_operations](/0429_Driver_Char_FileOperations)
   - [x] [cdev 与设备号](/0430_Driver_Char_cdev)
@@ -932,6 +1037,28 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [1-Wire](/0835_Linux_Driver_1Wire)
   - [x] [Thunderbolt 与 USB4](/0836_Linux_Driver_Thunderbolt)
   - [x] [蓝牙驱动](/0837_Linux_Driver_BluetoothDrv)
+  - [ ] 用户态访问 i2c-dev spidev 与 libgpiod（待补充）
+  - [ ] USB gadget 与 configfs（待补充）
+- 电源与热管理
+  - [x] [cpufreq 框架](/0795_Linux_Kernel_cpufreq)
+  - [x] [cpuidle 框架](/0796_Linux_Kernel_cpuidle)
+  - [x] [thermal 框架](/0797_Linux_Kernel_thermal)
+  - [x] [runtime PM 内核实现](/0798_Linux_Kernel_RuntimePM)
+  - [x] [系统睡眠流程](/0799_Linux_Kernel_Suspend)
+- 存储驱动
+  - [x] [块设备驱动](/0884_Linux_Driver_BlockDev)
+  - [x] [SCSI 子系统](/0885_Linux_Driver_SCSI)
+  - [x] [NVMe 驱动](/0886_Linux_Driver_NVMeDrv)
+  - [x] [libata 与 SATA](/0887_Linux_Driver_libata)
+  - [x] [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)
+  - [x] [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)
+- 网络驱动
+  - [x] [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)
+  - [x] [ethtool 接口](/0879_Linux_Driver_EthtoolOps)
+  - [x] [PHY 与 phylib](/0880_Linux_Driver_Phylib)
+  - [x] [XDP 驱动支持](/0881_Linux_Driver_XDP)
+  - [x] [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)
+  - [x] [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)
 - 多媒体与显示
   - [x] [V4L2 框架](/0450_Driver_Media_V4L2)
   - [x] [V4L2 相机驱动](/0451_Driver_Media_Camera)
@@ -958,6 +1085,20 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [GPU 调度与 cgroup](/0853_Linux_Driver_GPUCgroup)
   - [x] [NPU 与 OpenVINO](/0854_Linux_Driver_NPUOpenVINO)
   - [x] [GPU 虚拟化](/0855_Linux_Driver_GPUVirt)
+- 嵌入式构建
+  - [x] [Yocto](/0084_Linux_Yocto)
+  - [x] [Yocto 静态 IP](/0085_Linux_Yocto_SetStaticIP)
+  - [x] [Buildroot](/0471_Linux_Embedded_Buildroot)
+  - [x] [U-Boot](/0472_Linux_Embedded_UBoot)
+  - [x] [BSP](/0473_Linux_Embedded_BSP)
+  - [x] [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)
+  - [x] [OpenWrt](/0871_Linux_Embedded_OpenWrt)
+  - [x] [交叉编译工具链](/0872_Linux_Embedded_Toolchain)
+  - [x] [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)
+  - [x] [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)
+  - [x] [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)
+  - [x] [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)
+  - [x] [BusyBox](/0877_Linux_Embedded_BusyBox)
 - 内核调试
   - [x] [printk 与 dmesg](/0459_Driver_Debug_printk)
   - [x] [dynamic debug](/0460_Driver_Debug_DynamicDebug)
@@ -986,44 +1127,35 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)
   - [x] [稳定版回移流程](/0868_Linux_Dev_StableBackport)
   - [x] [第一个内核补丁](/0869_Linux_Dev_FirstPatch)
-- 嵌入式构建
-  - [x] [Yocto](/0084_Linux_Yocto)
-  - [x] [Yocto 静态 IP](/0085_Linux_Yocto_SetStaticIP)
-  - [x] [Buildroot](/0471_Linux_Embedded_Buildroot)
-  - [x] [U-Boot](/0472_Linux_Embedded_UBoot)
-  - [x] [BSP](/0473_Linux_Embedded_BSP)
-  - [x] [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)
-  - [x] [OpenWrt](/0871_Linux_Embedded_OpenWrt)
-  - [x] [交叉编译工具链](/0872_Linux_Embedded_Toolchain)
-  - [x] [squashfs 与只读根文件系统](/0873_Linux_Embedded_SquashfsRO)
-  - [x] [OTA 升级 RAUC 与 SWUpdate](/0874_Linux_Embedded_OTA)
-  - [x] [Verified Boot](/0875_Linux_Embedded_VerifiedBoot)
-  - [x] [Raspberry Pi 内核](/0876_Linux_Embedded_RaspiKernel)
-  - [x] [BusyBox](/0877_Linux_Embedded_BusyBox)
-- 网络驱动
-  - [x] [net_device 与 NAPI 驱动](/0878_Linux_Driver_NetDevNAPI)
-  - [x] [ethtool 接口](/0879_Linux_Driver_EthtoolOps)
-  - [x] [PHY 与 phylib](/0880_Linux_Driver_Phylib)
-  - [x] [XDP 驱动支持](/0881_Linux_Driver_XDP)
-  - [x] [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)
-  - [x] [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)
-- 存储驱动
-  - [x] [块设备驱动](/0884_Linux_Driver_BlockDev)
-  - [x] [SCSI 子系统](/0885_Linux_Driver_SCSI)
-  - [x] [NVMe 驱动](/0886_Linux_Driver_NVMeDrv)
-  - [x] [libata 与 SATA](/0887_Linux_Driver_libata)
-  - [x] [UFS 与 eMMC](/0888_Linux_Driver_UFSeMMC)
-  - [x] [RAID 与 dm 驱动](/0889_Linux_Driver_DMRAID)
 
 ## 7 云原生与运维实践
 
 - 容器编排
+  - [ ] kubeadm 集群部署（待补充）
   - [x] [Kubernetes 架构](/0617_Linux_Container_Kubernetes)
   - [x] [Pod 与 Service](/0890_Linux_Cloud_PodService)
   - [x] [CNI 网络](/0771_Linux_Cloud_CNI)
   - [x] [CSI 存储](/0891_Linux_Cloud_CSI)
   - [x] [Helm](/0892_Linux_Cloud_Helm)
   - [x] [镜像仓库 Harbor](/0893_Linux_Cloud_Harbor)
+- Kubernetes 工作负载与配置
+  - [ ] Deployment StatefulSet DaemonSet（待补充）
+  - [ ] ConfigMap 与 Secret（待补充）
+  - [ ] Ingress 与 Gateway API（待补充）
+  - [ ] 资源 requests limits 与 QoS（待补充）
+  - [ ] 调度 亲和 污点与容忍（待补充）
+- Kubernetes 运维与排错
+  - [ ] kubectl 排错（待补充）
+  - [ ] RBAC 与 ServiceAccount（待补充）
+  - [ ] kubelet 与节点排障（待补充）
+  - [ ] etcd 备份与恢复（待补充）
+  - [ ] kube-proxy iptables 与 ipvs（待补充）
+  - [ ] 集群升级与运维（待补充）
+- Kubernetes 扩展与服务网格
+  - [ ] HPA 与弹性伸缩（待补充）
+  - [ ] Operator 与 CRD（待补充）
+  - [ ] Cilium eBPF 网络（待补充）
+  - [ ] 服务网格 Istio 入门（待补充）
 - 可观测性
   - [x] [Prometheus](/0630_Linux_Ops_Prometheus)
   - [x] [Grafana](/0630_Linux_Ops_Prometheus)
@@ -1059,7 +1191,10 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Suricata](/0915_Security_Suricata)
   - [x] [应急响应流程](/0923_Security_IncidentResponse)
   - [x] [取证 Volatility](/0924_Security_Volatility)
+  - [ ] Linux 提权路径与 SUID 审计（待补充）
 - 加密与身份
+  - [ ] 密码学基础 对称 非对称 哈希（待补充）
+  - [ ] TLS 握手与证书校验流程（待补充）
   - [x] [openssl 实战](/0600_Security_openssl)
   - [x] [GPG](/0602_Security_GPG)
   - [x] [PKI 与证书链](/0925_Security_PKI)
@@ -1067,6 +1202,7 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [Kerberos](/0911_Security_Kerberos)
   - [x] [双因子认证](/0926_Security_2FA)
 - 漏洞与合规
+  - [ ] 缓冲区溢出与 ASLR NX 栈保护（待补充）
   - [x] [CVE 与补丁管理](/0913_Security_CVEPatch)
   - [x] [Lynis](/0603_Security_lynis)
   - [x] [OpenSCAP](/0604_Security_OpenSCAP)
@@ -1078,6 +1214,8 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
   - [x] [gVisor 与 Kata](/0921_Security_gVisorKata)
   - [x] [SBOM](/0918_Security_SBOM)
   - [x] [cosign 签名](/0917_Linux_Security_cosign)
+  - [ ] Kubernetes 安全 Pod Security 与 NetworkPolicy（待补充）
+  - [ ] 密钥管理 Vault（待补充）
 - 内核级防护
   - [x] [eBPF 安全](/0920_Security_eBPFSec)
   - [x] [SELinux 策略编写](/0919_Security_SELinuxPolicy)
@@ -1088,50 +1226,64 @@ Edit @| [here](https://github.com/junxnone/linux/issues/130)
 ## 9 AI 与异构计算环境
 
 - 驱动与运行时
+  - [ ] GPU 架构基础 SM 显存与带宽（待补充）
   - [x] [NVIDIA 驱动与 CUDA](/0928_Linux_AI_NvidiaCUDA)
   - [x] [Intel GPU 与 oneAPI](/0937_Linux_AI_OneAPI)
   - [x] [OpenVINO 安装与使用](/0931_Linux_AI_OpenVINO)
   - [x] [ROCm](/0933_Linux_AI_ROCm)
   - [x] [GPU 容器 nvidia-container-toolkit](/0934_Linux_AI_NvidiaContainer)
+  - [ ] CUDA 容器镜像构建（待补充）
+  - [ ] MIG 与多租户切分（待补充）
 - Python 环境
   - [x] [conda 与 mamba](/0939_Linux_AI_conda)
   - [x] [pip 镜像与依赖管理](/0940_Linux_AI_pip)
   - [x] [Jupyter 远程](/0938_Linux_AI_Jupyter)
   - [x] [uv](/0941_Linux_AI_uv)
-- 大模型部署
-  - [x] [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)
-  - [x] [HugePages 与内存调优](/0652_Linux_Perf_THP)
+  - [ ] PyTorch 环境与 CUDA 版本排错（待补充）
+- 高性能互连
   - [x] [多 GPU 监控与拓扑](/0936_Linux_AI_MultiGPUTopo)
   - [x] [NUMA 与 PCIe 亲和](/0930_Linux_AI_NUMAPCIe)
-- 高性能互连
   - [x] [RDMA 与 InfiniBand](/0932_Linux_AI_RDMA)
   - [x] [NCCL](/0929_Linux_AI_NCCL)
   - [x] [GPUDirect](/0942_Linux_AI_GPUDirect)
   - [x] [DPDK 与 SPDK](/0667_Linux_Perf_DPDK)
+- 大模型部署
+  - [x] [模型服务 vLLM 与 llama.cpp](/0935_Linux_AI_LLMServing)
+  - [x] [HugePages 与内存调优](/0652_Linux_Perf_THP)
+  - [ ] Ollama 本地部署（待补充）
+  - [ ] 模型格式与量化 GGUF safetensors（待补充）
+- 训练与调优
+  - [ ] 分布式训练基础 DDP 与 DeepSpeed（待补充）
+  - [ ] Slurm 集群调度（待补充）
+  - [ ] PyTorch Profiler 与 Nsight（待补充）
+  - [ ] 数据加载与存储 IO 优化（待补充）
+  - [ ] 精度与量化 FP16 BF16 INT8（待补充）
 
 ## 10 综合实战与速查
 
+- 迁移与升级
+  - [x] [系统迁移与克隆](/0948_Linux_Migrate_Clone)
+  - [x] [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)
+  - [x] [内核升级回滚](/0950_Linux_Migrate_KernelRollback)
+  - [x] [服务器初始化清单](/0951_Linux_Practice_ServerInit)
 - 实战项目
   - [x] [自建 NAS](/0955_Linux_Practice_NAS)
   - [x] [家庭网关与旁路由](/0952_Linux_Practice_HomeGateway)
   - [x] [自建 CI 服务器](/0953_Linux_Practice_CIServer)
   - [x] [搭建博客与反向代理](/0954_Linux_Practice_Blog)
   - [x] [远程办公环境](/0956_Linux_Practice_RemoteWork)
+  - [ ] 搭建监控告警平台（待补充）
+  - [ ] 故障演练与复盘（待补充）
 - 面试与速查
   - [x] [Linux 面试题](/0943_Linux_Practice_InterviewQA)
   - [x] [命令速查表](/0945_Linux_Practice_CheatSheet)
   - [x] [内核面试题](/0944_Linux_Practice_KernelInterviewQA)
   - [x] [排错速查流程图](/0946_Linux_Practice_TroubleFlow)
   - [x] [术语表](/0947_Linux_Practice_Glossary)
-- 迁移与升级
-  - [x] [系统迁移与克隆](/0948_Linux_Migrate_Clone)
-  - [x] [发行版大版本升级](/0949_Linux_Migrate_DistUpgrade)
-  - [x] [内核升级回滚](/0950_Linux_Migrate_KernelRollback)
-  - [x] [服务器初始化清单](/0951_Linux_Practice_ServerInit)
-
 
 ## 所属系列
 
 本文属于 xwiki [网络 RoadMap](https://junxnone.github.io/xwiki/#/0569_Network_RoadMap) 的「7 Linux 网络工具」章节，同系列的其他文章和规划见该 RoadMap。
+
 
 
