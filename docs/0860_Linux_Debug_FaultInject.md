@@ -2,7 +2,7 @@
 Title | Linux Debug FaultInject
 -- | --
 Created @ | `2026-12-06T04:35:01Z`
-Updated @| `2026-12-06T04:35:01Z`
+Updated @| `2026-12-07T03:42:42Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/860)
 
@@ -106,7 +106,7 @@ sudo dmsetup create flaky --table "0 $(blockdev --getsz /dev/sdb) flakey /dev/sd
 | **kmemleak**、KASAN | 注入失败后检测泄漏、UAF，见 [kmemleak](0858_Linux_Debug_kmemleak.md) |
 | lockdep | 错误路径中的锁不匹配 |
 | syzkaller | 自动化：`syzkaller` 的 `fault-injection` 模式系统性对每个系统调用的第 N 次分配注入失败（`/proc/self/fail-nth`） |
-| kselftest、KUnit | 单元与集成测试，见 KUnit |
+| kselftest、KUnit | 单元与集成测试，见 [KUnit](0866_Linux_Dev_KUnit.md) |
 | LTP | Linux Test Project |
 
 `/proc/self/fail-nth`：写入 N 让**该任务第 N 次**可注入点失败，结合循环 N=1,2,3… 可**遍历所有失败点**：
@@ -125,5 +125,6 @@ for n in $(seq 1 200); do echo $n | sudo tee /proc/self/fail-nth >/dev/null; ./t
 ## Reference
 
 - [内核文档 fault-injection](https://docs.kernel.org/fault-injection/fault-injection.html)
+
 
 
