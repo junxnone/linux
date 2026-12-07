@@ -2,7 +2,7 @@
 Title | Linux Driver SCSI
 -- | --
 Created @ | `2026-12-06T04:44:43Z`
-Updated @| `2026-12-06T04:44:43Z`
+Updated @| `2026-12-07T03:47:27Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/885)
 
@@ -91,17 +91,17 @@ scsi_add_host(shost, &pdev->dev); scsi_scan_host(shost);
 ```bash
 iscsiadm -m discovery -t st -p 10.0.0.5 ; iscsiadm -m node -T iqn... -p 10.0.0.5 --login          # iSCSI 登录，磁盘出现为 /dev/sdX
 ls /sys/class/fc_host/host*/{port_name,port_state,speed} ; ls /sys/class/sas_phy/
-multipath -ll ; lsblk -f                                                                          # 多路径，见 RAID 与 dm 驱动
+multipath -ll ; lsblk -f                                                                          # 多路径，见 [RAID 与 dm 驱动](0889_Linux_Driver_DMRAID.md)
 ```
 
 ## 与 libata、NVMe
 
 | 栈 | 说明 |
 | -- | -- |
-| **SATA/PATA** | `libata` 作为 SCSI 下层 HBA 驱动，**ATA 命令 ↔ SCSI 命令转换**，见 libata 与 SATA |
-| **NVMe** | **不经过 SCSI**，使用独立 NVMe 驱动（见 NVMe 驱动），所以是 `/dev/nvme0n1` |
+| **SATA/PATA** | `libata` 作为 SCSI 下层 HBA 驱动，**ATA 命令 ↔ SCSI 命令转换**，见 [libata 与 SATA](0887_Linux_Driver_libata.md) |
+| **NVMe** | **不经过 SCSI**，使用独立 NVMe 驱动（见 [NVMe 驱动](0886_Linux_Driver_NVMeDrv.md)），所以是 `/dev/nvme0n1` |
 | **virtio-scsi / virtio-blk** | 虚拟机存储，见 [virtio 设备模型](0786_Linux_Virt_Virtio.md) |
-| **UFS** | 手机存储，使用 SCSI 命令集，见 UFS 与 eMMC |
+| **UFS** | 手机存储，使用 SCSI 命令集，见 [UFS 与 eMMC](0888_Linux_Driver_UFSeMMC.md) |
 
 ## 常用工具
 
@@ -111,5 +111,6 @@ multipath -ll ; lsblk -f                                                        
 
 - [内核文档 SCSI](https://docs.kernel.org/scsi/index.html)
 - [The Linux SCSI Generic (sg) HOWTO](https://sg.danny.cz/sg/)
+
 
 
