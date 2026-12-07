@@ -2,7 +2,7 @@
 Title | Linux Cloud OTel
 -- | --
 Created @ | `2026-12-06T04:55:12Z`
-Updated @| `2026-12-06T04:55:12Z`
+Updated @| `2026-12-07T03:41:44Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/894)
 
@@ -28,7 +28,7 @@ flowchart LR
 
 | 信号 | 说明 |
 | -- | -- |
-| **Trace** | 一次请求跨服务的调用树：**Span**（操作、耗时、属性、状态）+ **Trace ID/Span ID**，见 Jaeger 链路追踪 |
+| **Trace** | 一次请求跨服务的调用树：**Span**（操作、耗时、属性、状态）+ **Trace ID/Span ID**，见 [Jaeger 链路追踪](0895_Linux_Cloud_Jaeger.md) |
 | **Metric** | 数值时间序列：Counter、Gauge、Histogram，见 [Prometheus 与 Grafana](0630_Linux_Ops_Prometheus.md) |
 | **Log** | 结构化日志，带 `trace_id` 关联，见 [集中日志 Loki 与 ELK](0588_Tools_OS_LogCentral.md) |
 | Baggage / Context | 跨服务传播（W3C `traceparent` 头） |
@@ -41,7 +41,7 @@ pip install opentelemetry-distro opentelemetry-exporter-otlp ; opentelemetry-boo
 OTEL_SERVICE_NAME=orders OTEL_EXPORTER_OTLP_ENDPOINT=http://collector:4317 OTEL_TRACES_SAMPLER=parentbased_traceidratio OTEL_TRACES_SAMPLER_ARG=0.1 opentelemetry-instrument python app.py
 # Java：java -javaagent:opentelemetry-javaagent.jar -Dotel.service.name=orders -jar app.jar
 # Node：node --require @opentelemetry/auto-instrumentations-node/register app.js
-# Go/ C++/ Rust：库 + 手动；Go 可用 eBPF 自动插桩（Beyla / otel-go-instrumentation），见 eBPF 可观测 Cilium 与 Pixie
+# Go/ C++/ Rust：库 + 手动；Go 可用 eBPF 自动插桩（Beyla / otel-go-instrumentation），见 [eBPF 可观测 Cilium 与 Pixie](0896_Linux_Cloud_eBPFObs.md)
 ```
 
 手动 Span（Python）：
@@ -85,5 +85,6 @@ service: { pipelines: { traces: { receivers: [otlp], processors: [memory_limiter
 ## Reference
 
 - [OpenTelemetry](https://opentelemetry.io/docs/)
+
 
 
