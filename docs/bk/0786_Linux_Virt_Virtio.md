@@ -3,7 +3,7 @@
 | Title     | Linux Virt Virtio                                    |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T04:03:44Z`                               |
-| Updated @ | `2026-12-06T04:03:44Z`                               |
+| Updated @ | `2026-12-07T04:01:48Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/786) |
 
@@ -70,13 +70,13 @@ cat /sys/block/vda/queue/{rotational,scheduler}
 
 ## 常见设备
 
-| 设备                                                                 | 说明                                                         |
-| ------------------------------------------------------------------ | ---------------------------------------------------------- |
-| virtio-net                                                         | 网卡，多队列、TSO/GSO、vhost 加速，见 vhost 与 vhost-user               |
-| virtio-blk / virtio-scsi                                           | 块设备（scsi 支持更多、直通、热插拔）                                      |
-| virtio-fs                                                          | 共享宿主目录（基于 FUSE 协议，DAX），见 [FUSE](0744_Linux_Kernel_FUSE.md) |
-| virtio-balloon                                                     | 内存气球（回收/借用内存），见 [内存热插拔](0738_Linux_Kernel_MemHotplug.md)   |
-| virtio-gpu / virtio-input / virtio-vsock / virtio-rng / virtio-mem | 图形、输入、主机-客户机 socket、随机数、按块内存                               |
+| 设备                                                                 | 说明                                                                       |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| virtio-net                                                         | 网卡，多队列、TSO/GSO、vhost 加速，见 [vhost 与 vhost-user](0787_Linux_Virt_Vhost.md) |
+| virtio-blk / virtio-scsi                                           | 块设备（scsi 支持更多、直通、热插拔）                                                    |
+| virtio-fs                                                          | 共享宿主目录（基于 FUSE 协议，DAX），见 [FUSE](0744_Linux_Kernel_FUSE.md)               |
+| virtio-balloon                                                     | 内存气球（回收/借用内存），见 [内存热插拔](0738_Linux_Kernel_MemHotplug.md)                 |
+| virtio-gpu / virtio-input / virtio-vsock / virtio-rng / virtio-mem | 图形、输入、主机-客户机 socket、随机数、按块内存                                             |
 
 ## 性能调优要点
 
@@ -92,12 +92,12 @@ cat /sys/block/vda/queue/{rotational,scheduler}
 
 ## 与全模拟/直通对比
 
-| 方式             | 性能    | 兼容性      | 灵活性                   |
-| -------------- | ----- | -------- | --------------------- |
-| 全模拟（e1000、IDE） | 低     | **无需驱动** | 高                     |
-| **virtio**     | **高** | 需客户机驱动   | 高（可迁移、快照）             |
-| 设备直通（VFIO）     | 近原生   | 需硬件支持    | 低（难迁移），见 VFIO 与 IOMMU |
-| SR-IOV VF 直通   | 近原生   |          | 中，见 SR-IOV            |
+| 方式             | 性能    | 兼容性      | 灵活性                                              |
+| -------------- | ----- | -------- | ------------------------------------------------ |
+| 全模拟（e1000、IDE） | 低     | **无需驱动** | 高                                                |
+| **virtio**     | **高** | 需客户机驱动   | 高（可迁移、快照）                                        |
+| 设备直通（VFIO）     | 近原生   | 需硬件支持    | 低（难迁移），见 [VFIO 与 IOMMU](0788_Linux_Virt_VFIO.md) |
+| SR-IOV VF 直通   | 近原生   |          | 中，见 [SR-IOV](0789_Linux_Virt_SRIOV.md)           |
 
 ## Reference
 
