@@ -3,7 +3,7 @@
 | Title     | Linux Deploy Redis                                   |
 | --------- | ---------------------------------------------------- |
 | Created @ | `2026-12-06T03:18:59Z`                               |
-| Updated @ | `2026-12-06T03:18:59Z`                               |
+| Updated @ | `2026-12-07T03:44:17Z`                               |
 | Labels    | \`\`                                                 |
 | Edit @    | [here](https://github.com/junxnone/linux/issues/622) |
 
@@ -69,7 +69,8 @@ flowchart TD
     E["Cluster 16384 个槽位 分片"] --> F["多主多从"]
 ```
 
-图中：**主从 + Sentinel** 提供自动故障转移；**Cluster** 将数据按哈希槽分片，实现水平扩展。集群见 Redis 集群。
+图中：**主从 + Sentinel** 提供自动故障转移；**Cluster** 将数据按哈希槽分片，实现水平扩展。集群见 [Redis
+集群](0907_Linux_Cloud_RedisCluster.md)。
 
 ## 性能与排错
 
@@ -81,12 +82,12 @@ redis-cli INFO commandstats
 redis-benchmark -q -n 100000 -c 50       # 基准测试
 ```
 
-| 问题         | 方向                                                            |
-| ---------- | ------------------------------------------------------------- |
-| 偶发延迟       | 大 key、`KEYS`、持久化 fork（透明大页导致，见 THP 与 HugePages 调优）、慢命令        |
-| 内存暴涨       | 未设 `maxmemory`、碎片率高（`mem_fragmentation_ratio`）                |
-| 被 OOM kill | 见 [OOM 分析](0320_Linux_Perf_OOM.md)；设 `vm.overcommit_memory=1` |
-| 公网被入侵      | 绑定内网、密码、ACL、防火墙，见 [防火墙](0271_Tools_Networks_Firewall.md)      |
+| 问题         | 方向                                                                               |
+| ---------- | -------------------------------------------------------------------------------- |
+| 偶发延迟       | 大 key、`KEYS`、持久化 fork（透明大页导致，见 [THP 与 HugePages 调优](0652_Linux_Perf_THP.md)）、慢命令 |
+| 内存暴涨       | 未设 `maxmemory`、碎片率高（`mem_fragmentation_ratio`）                                   |
+| 被 OOM kill | 见 [OOM 分析](0320_Linux_Perf_OOM.md)；设 `vm.overcommit_memory=1`                    |
+| 公网被入侵      | 绑定内网、密码、ACL、防火墙，见 [防火墙](0271_Tools_Networks_Firewall.md)                         |
 
 ## Reference
 
