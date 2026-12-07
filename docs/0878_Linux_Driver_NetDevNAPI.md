@@ -2,7 +2,7 @@
 Title | Linux Driver NetDevNAPI
 -- | --
 Created @ | `2026-12-06T04:43:43Z`
-Updated @| `2026-12-06T04:43:43Z`
+Updated @| `2026-12-07T03:46:51Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/878)
 
@@ -81,7 +81,7 @@ static irqreturn_t my_isr(int irq, void *id) { disable_rx_irq(p); napi_schedule(
 | RX 缓冲 | `page_pool`（高性能，支持 XDP）或 `netdev_alloc_skb`；对齐 `NET_IP_ALIGN` |
 | 校验和/分段卸载 | `features`、`skb->ip_summed`、`skb_is_gso` |
 | 多队列 | 每队列独立 NAPI + 中断，`netif_set_real_num_tx_queues`，RSS 见 [网卡多队列 RSS RPS RFS](0663_Linux_Perf_NICQueues.md) |
-| 统计 | `ndo_get_stats64`（`ip -s link`）、ethtool 统计，见 ethtool 接口 |
+| 统计 | `ndo_get_stats64`（`ip -s link`）、ethtool 统计，见 [ethtool 接口](0879_Linux_Driver_EthtoolOps.md) |
 | 超时 | `ndo_tx_timeout` 重置硬件（`watchdog_timeo`） |
 | 并发 | TX 有 `HARD_TX_LOCK`；RX 在 NAPI 软中断（同一 NAPI 不并发）；配置路径靠 `rtnl_lock` |
 
@@ -100,5 +100,6 @@ dmesg | grep -iE 'eth0|NETDEV WATCHDOG|tx timeout'
 
 - [内核文档 NAPI](https://docs.kernel.org/networking/napi.html)
 - [net_device 文档](https://docs.kernel.org/networking/netdevices.html)
+
 
 
