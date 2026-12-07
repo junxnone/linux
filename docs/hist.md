@@ -960,6 +960,8 @@
 
 #### **Updated**
 
+- 2026-12-07 11:44&nbsp;&nbsp; [块设备驱动](/0884_Linux_Driver_BlockDev)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockDev
+- 2026-12-07 11:44&nbsp;&nbsp; [稳定版回移流程](/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
 - 2026-12-07 11:44&nbsp;&nbsp; [MAINTAINERS 与 b4](/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
 - 2026-12-07 11:44&nbsp;&nbsp; [KernelCI 与 0-day](/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
 - 2026-12-07 11:44&nbsp;&nbsp; [KUnit](/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
@@ -1071,7 +1073,6 @@
 - 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
 - 2026-12-06 12:44&nbsp;&nbsp; [NVMe 驱动](/0886_Linux_Driver_NVMeDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NVMeDrv
 - 2026-12-06 12:44&nbsp;&nbsp; [SCSI 子系统](/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
-- 2026-12-06 12:44&nbsp;&nbsp; [块设备驱动](/0884_Linux_Driver_BlockDev)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockDev
 - 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
 - 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
 - 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
@@ -1087,7 +1088,6 @@
 - 2026-12-06 12:40&nbsp;&nbsp; [OpenWrt](/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
 - 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
 - 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
-- 2026-12-06 12:39&nbsp;&nbsp; [稳定版回移流程](/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
 - 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
 - 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
 - 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
