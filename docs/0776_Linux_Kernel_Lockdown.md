@@ -2,7 +2,7 @@
 Title | Linux Kernel Lockdown
 -- | --
 Created @ | `2026-12-06T03:59:40Z`
-Updated @| `2026-12-06T03:59:40Z`
+Updated @| `2026-12-07T03:52:19Z`
 Labels | ``
 Edit @| [here](https://github.com/junxnone/linux/issues/776)
 
@@ -70,7 +70,7 @@ flowchart LR
 | Secure Boot | 建立信任根，lockdown 保持运行时信任 |
 | 模块签名 | 由 lockdown 强制 |
 | IMA/EVM | 保护文件完整性，见 [IMA 与 EVM](0773_Linux_Kernel_IMAEVM.md) |
-| TPM 度量 | 证明启动状态，见 TPM 与度量启动 |
+| TPM 度量 | 证明启动状态，见 [TPM 与度量启动](0777_Linux_Kernel_TPM.md) |
 | LSM | lockdown 是一个 LSM，与 SELinux/AppArmor 并存，见 [LSM](0415_Linux_Kernel_Security_LSM.md) |
 | kernel 加固 | 见 [内核加固](0417_Linux_Kernel_Security_Hardening.md) |
 
@@ -78,5 +78,6 @@ flowchart LR
 
 - `man 7 kernel_lockdown`
 - [内核文档 lockdown](https://docs.kernel.org/admin-guide/LSM/index.html)
+
 
 
